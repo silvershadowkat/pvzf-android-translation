@@ -1,0 +1,508 @@
+{
+  "base_en_sha256": "84f39dcfcb1b52308c4a55ba81469ec4dfc298901492f17c220e443a645e708b",
+  "base_ai_sha256": "78d4cd1cc656830800f286d6f50b3c9e9761934a34d008d0e8ba998fb054c48a",
+  "official_sha256": "6272551fd2573bd3e342acf1a214aa0ee6d44833260babe600e27301ef9a6390",
+  "blooms": {
+    "commit": "ccd24ec9d7d86da4e15967cecbbd7f7b26f6a41d",
+    "branch": "4.1",
+    "files": 15,
+    "changed_fields": 4
+  },
+  "fields": [],
+  "text_assets": [],
+  "metadata": [
+    {
+      "index": 1725,
+      "source": "<color=#800080>【火力全开】</color>：\n<color=red>究极樱桃射手</color>攻击时上下两行会有爆炸樱桃子弹协同射击；<color=red>究极火爆窝炬</color>的辣椒火焰将附带樱桃爆炸的属性；爆炸樱桃子弹会促进且按前者数量增伤后者的火焰",
+      "source_sha256": "44f5cf694a9694a4602aaf7ad94891fef4b1096c9915d3816b5c90fc6b750dcc",
+      "previous": "<nobr>Total Firepower</nobr>：\nGatling Cherrybomber now spreads its shots evenly across three lanes with sine and cosine trajectories, Jalapeno blasts Infernal Squashwoods acquire properties of Cherry Bomb explosions, and explosive cherries deal more damage proportionate to number of Gatling Cherrybombers after passing through Infernal Squashwoods",
+      "english": "Total Firepower:\nGatling Cherrybomber now spreads its shots evenly across three lanes with sine and cosine trajectories, Jalapeno blasts from Infernal Squashwoods acquire properties of Cherry Bomb explosions, and explosive cherries deal more damage proportionate to number of Gatling Cherrybombers after passing through Infernal Squashwoods",
+      "reason": "Latest Blooms complete modifier record, matched by source or unambiguous title."
+    },
+    {
+      "index": 20048,
+      "source": "落袋为安：积分获取效率增加120%，但减少当前轮数×10%",
+      "source_sha256": "c825f89e4e8242f42fe5149e28bf0b9589714faa9793517d55a244c764b47f85",
+      "previous": "Investing: Point gain increases by 120%, reduced by (current round ×10%).",
+      "english": "Fast Points:\nGet a 2.2x point multiplier, but this is decreased by 0.1x(round number) each round. E.g : Round 9 -> 1.3x multiplier",
+      "reason": "Latest Blooms complete modifier record, matched by source or unambiguous title."
+    },
+    {
+      "index": 17317,
+      "source": "命运无常：获得了{0}幸运",
+      "source_sha256": "af93140e823f8a231a9a9f19d1b7a3f376ead92baec0656cdde4548dfd761551",
+      "previous": "<nobr>Whims of Fate</nobr>：\nGained {0} points of Luck!",
+      "english": "<nobr>Whims of Fate</nobr>:\nReceived {0} points of Luck!",
+      "reason": "Latest Blooms notification wording; preserve numeric format argument."
+    }
+  ],
+  "runtime_exact": {
+    "<color=#800080>【火力全开】</color>：\n<color=red>究极樱桃射手</color>攻击时上下两行会有爆炸樱桃子弹协同射击；<color=red>究极火爆窝炬</color>的辣椒火焰将附带樱桃爆炸的属性；爆炸樱桃子弹会促进且按前者数量增伤后者的火焰": "Total Firepower:\nGatling Cherrybomber now spreads its shots evenly across three lanes with sine and cosine trajectories, Jalapeno blasts from Infernal Squashwoods acquire properties of Cherry Bomb explosions, and explosive cherries deal more damage proportionate to number of Gatling Cherrybombers after passing through Infernal Squashwoods",
+    "万劫不复：\n◆<nobr><color=red>究极超时空玉米</color></nobr>：黑洞的持续时间翻倍，且每存在1秒，伤害增加2%\n◆<nobr><color=red>究极超时空坚果</color></nobr>：黑洞的持续时间翻倍": "Temporal Dilation:\n◆ <nobr><color=red>Cosmo-pult</color></nobr>: Black holes last twice as long, and their damage increases by 2% for every second they remain active.\n◆ <nobr><color=red>Astro-nut</color></nobr>: Black holes last twice as long.",
+    "落袋为安：积分获取效率增加120%，但减少当前轮数×10%": "Fast Points:\nGet a 2.2x point multiplier, but this is decreased by 0.1x(round number) each round. E.g : Round 9 -> 1.3x multiplier",
+    "落袋为安": "Fast Points",
+    "命运无常：获得了{0}幸运": "<nobr>Whims of Fate</nobr>:\nReceived {0} points of Luck!",
+    "使当前连胜数变为4。获得400积分。": "Set the current win streak to 4. Gain 400 points.",
+    "免费刷新×{0}": "Free rerolls ×{0}",
+    "免费刷新已设为{0}": "Free rerolls set to {0}",
+    "免费刷新次数": "Free Rerolls",
+    "免费刷新（剩余{0}次）": "Free reroll ({0} remaining)",
+    "冷却时间额外降低50%，与面板乘算": "Cooldown is reduced by an additional 50%, applied multiplicatively to the displayed value.",
+    "冷却时间额外降低75%，与面板乘算": "Cooldown is reduced by an additional 75%, applied multiplicatively to the displayed value.",
+    "出售选中": "Sell Selected",
+    "分裂的子弹伤害+30%": "Split projectiles deal 30% more damage.",
+    "升为{0} · {1}阳光": "Upgrade to {0} · {1} Sun",
+    "升级为{0} · {1}阳光": "Upgrade to {0} · {1} Sun",
+    "卡牌立即就绪": "Cards immediately ready",
+    "卸下全部装备": "Unequip All Equipment",
+    "只在开局商店使用": "Only usable in the starting shop",
+    "只有两件基础装备可以合成": "Only two Basic equipment items can be combined.",
+    "只有进阶装备可以升级为究极": "Only Advanced equipment can be upgraded to its Ultimate form.",
+    "可合成装备（{0}）": "Equipment Available to Combine ({0})",
+    "可同步": "Sync Available",
+    "可选装备不足{0}件": "Fewer than {0} equipment items are available.",
+    "合成普通进阶装备时，改为获得1枚【好运令牌】。获得2件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。": "When combining regular Advanced equipment, receive 1 Luck Token instead. Gain 2 random Basic equipment items. Tap the token to choose 1 of 10 distinct random Advanced equipment items.",
+    "合成装备时，获得2次刷新。": "Gain 2 rerolls when combining equipment.",
+    "回满生命": "Restore Full HP",
+    "在进入7个新节点后，获得1个究极装备盒。": "After entering 7 new nodes, gain 1 Ultimate Equipment Box.",
+    "在遭遇节点战斗后，获得1个【基础装备盒】。获得600积分。": "After a battle at an Encounter node, gain 1 Basic Equipment Box. Gain 600 points.",
+    "损失20点小队生命值，4个节点后获得2个【基础装备盒】。": "Lose 20 squad HP. After 4 nodes, gain 2 Basic Equipment Boxes.",
+    "现在获得1枚好运令牌；之后每进入4个新节点，再获得1枚。点击后随机出现10件不重复的进阶装备，自选1件。": "Gain 1 Luck Token now, then another after every 4 new nodes. Tap a token to choose 1 of 10 distinct random Advanced equipment items.",
+    "移除1件": "Remove 1 item",
+    "移除并退装备": "Remove and Return Equipment",
+    "究极装备": "Ultimate Equipment",
+    "究极装备 · 本场战斗": "Ultimate Equipment · This Battle",
+    "究极装备 · 永久": "Ultimate Equipment · Permanent",
+    "究极装备卡": "Ultimate Equipment Card",
+    "究极装备盒": "Ultimate Equipment Box",
+    "立即获得1个基础装备盒。\n接下来5次进入新节点时，每次再获得1个基础装备盒。": "Gain 1 Basic Equipment Box now. Gain another each time you enter a new node for the next 5 nodes.",
+    "第{0}行生成{1}×{2}，旅行生命倍率与事件照常生效": "Spawn {1} ×{2} in lane {0}; Odyssey HP scaling and events apply normally.",
+    "第{0}项已更新": "Item {0} updated",
+    "第二大关选择时获得2600积分，第三大关选择时获得4500积分。\n进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.\nWhen entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+    "获得1个【好运令牌】。每累计进入4个节点后，获得1个【好运令牌】。": "Gain 1 Luck Token. Gain another after every 4 nodes entered.",
+    "获得1个【好运令牌】和1件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。": "Gain 1 Luck Token and 1 random Basic equipment item. Tap the token to choose 1 of 10 distinct random Advanced equipment items.",
+    "获得2个大麦。本局对基础装备使用大麦时，改为随机进阶装备。": "Gain 2 Barley. For this run, using Barley on Basic equipment turns it into random Advanced equipment.",
+    "超级小推车保护：免疫致命伤害，恢复40生命，获得6000积分": "Super Wheelbarrow Protection: Survive lethal damage, restore 40 HP and gain 6000 points.",
+    "进入3个节点后，获得1个【好运令牌】。点击后随机出现10件不重复的进阶装备，自选1件。": "After entering 3 nodes, gain 1 Luck Token. Tap it to choose 1 of 10 distinct random Advanced equipment items.",
+    "连胜已设为{0}": "Win streak set to {0}",
+    "铲除3×3内不高于{0}的向日葵\n每株返还当前价格×{1:0.##}阳光，花盆保留": "Shovel Sunflowers of level {0} or lower in a 3×3 area.\nEach refunds its current price ×{1:0.##} Sun; Flower Pots remain.",
+    "随机基础装备奖励改为基础装备盒；立即获得1个基础装备盒。": "Random Basic equipment rewards become Basic Equipment Boxes. Gain 1 Basic Equipment Box now.",
+    "随机获得一个大型礼包：5000积分、2张钻石卡、3个进阶装备盒，或4个基础装备盒加4次免费刷新。": "Receive one random large reward: 5000 points, 2 Diamond cards, 3 Advanced Equipment Boxes, or 4 Basic Equipment Boxes and 4 free rerolls."
+  },
+  "runtime_regex": [],
+  "runtime_regex_updates": [
+    {
+      "pattern": "^命运无常：获得了([^\\s:]+)幸运",
+      "previous": "Whims of Fate: Gained {0} points of Luck!",
+      "english": "Whims of Fate: Received {0} points of Luck!"
+    }
+  ],
+  "context": [
+    {
+      "index": 1725,
+      "source": "<color=#800080>【火力全开】</color>：\n<color=red>究极樱桃射手</color>攻击时上下两行会有爆炸樱桃子弹协同射击；<color=red>究极火爆窝炬</color>的辣椒火焰将附带樱桃爆炸的属性；爆炸樱桃子弹会促进且按前者数量增伤后者的火焰",
+      "source_sha256": "44f5cf694a9694a4602aaf7ad94891fef4b1096c9915d3816b5c90fc6b750dcc",
+      "previous": "<nobr>Total Firepower</nobr>：\nGatling Cherrybomber now spreads its shots evenly across three lanes with sine and cosine trajectories, Jalapeno blasts Infernal Squashwoods acquire properties of Cherry Bomb explosions, and explosive cherries deal more damage proportionate to number of Gatling Cherrybombers after passing through Infernal Squashwoods",
+      "english": "Total Firepower:\nGatling Cherrybomber now spreads its shots evenly across three lanes with sine and cosine trajectories, Jalapeno blasts from Infernal Squashwoods acquire properties of Cherry Bomb explosions, and explosive cherries deal more damage proportionate to number of Gatling Cherrybombers after passing through Infernal Squashwoods",
+      "reason": "Latest Blooms complete modifier record, matched by source or unambiguous title."
+    },
+    {
+      "index": 16341,
+      "source": "万劫不复：\n◆<nobr><color=red>究极超时空玉米</color></nobr>：黑洞的持续时间翻倍，且每存在1秒，伤害增加2%\n◆<nobr><color=red>究极超时空坚果</color></nobr>：黑洞的持续时间翻倍",
+      "source_sha256": "3f59fedcb669a731bf1d2af81ace444a8ac7d0946237198a2fd9333922a48d98",
+      "previous": "万劫不复：\n◆<nobr><color=red>究极超时空玉米</color></nobr>：黑洞的持续时间翻倍，且每存在1秒，伤害增加2%\n◆<nobr><color=red>究极超时空坚果</color></nobr>：黑洞的持续时间翻倍",
+      "english": "Temporal Dilation:\n◆ <nobr><color=red>Cosmo-pult</color></nobr>: Black holes last twice as long, and their damage increases by 2% for every second they remain active.\n◆ <nobr><color=red>Astro-nut</color></nobr>: Black holes last twice as long.",
+      "reason": "Blooms ultimateBuffs/31 canonical name; translate Android effect without adding mechanics."
+    },
+    {
+      "index": 20048,
+      "source": "落袋为安：积分获取效率增加120%，但减少当前轮数×10%",
+      "source_sha256": "c825f89e4e8242f42fe5149e28bf0b9589714faa9793517d55a244c764b47f85",
+      "previous": "Investing: Point gain increases by 120%, reduced by (current round ×10%).",
+      "english": "Fast Points:\nGet a 2.2x point multiplier, but this is decreased by 0.1x(round number) each round. E.g : Round 9 -> 1.3x multiplier",
+      "reason": "Latest Blooms complete modifier record, matched by source or unambiguous title."
+    },
+    {
+      "index": 17317,
+      "source": "命运无常：获得了{0}幸运",
+      "source_sha256": "af93140e823f8a231a9a9f19d1b7a3f376ead92baec0656cdde4548dfd761551",
+      "previous": "<nobr>Whims of Fate</nobr>：\nGained {0} points of Luck!",
+      "english": "<nobr>Whims of Fate</nobr>:\nReceived {0} points of Luck!",
+      "reason": "Latest Blooms notification wording; preserve numeric format argument."
+    },
+    {
+      "index": 16630,
+      "source": "使当前连胜数变为4。获得400积分。",
+      "source_sha256": "391b3a957cd452d27f371c62002581d059fc8500d7505d9ef14935fa6ff8c02a",
+      "previous": "使当前连胜数变为4。获得400积分。",
+      "english": "Set the current win streak to 4. Gain 400 points.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16799,
+      "source": "免费刷新×{0}",
+      "source_sha256": "08beda42fccd6357c86fbaf4cace6b7207eb448e6ffebba3d4948dc8d5bb210d",
+      "previous": "免费刷新×{0}",
+      "english": "Free rerolls ×{0}",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16800,
+      "source": "免费刷新已设为{0}",
+      "source_sha256": "e632063eae7ea28b43facf18e91fd2cee3d7154d3addbcf936935168409d7b64",
+      "previous": "免费刷新已设为{0}",
+      "english": "Free rerolls set to {0}",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16801,
+      "source": "免费刷新次数",
+      "source_sha256": "199d9ff8c9e5263f0a15ad64bfa46ea2d499ce83826fda8b5f8bb551e931924b",
+      "previous": "免费刷新次数",
+      "english": "Free Rerolls",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16803,
+      "source": "免费刷新（剩余{0}次）",
+      "source_sha256": "88a3c221af7809c966c70c9f41a02d11ddf8f9c721c2de998ffff6ca4fba8b2d",
+      "previous": "免费刷新（剩余{0}次）",
+      "english": "Free reroll ({0} remaining)",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16909,
+      "source": "冷却时间额外降低50%，与面板乘算",
+      "source_sha256": "58b23125b2b7f9d69dc57f36c09c55396c89220d90940e1f90bb3361a1a5c769",
+      "previous": "冷却时间额外降低50%，与面板乘算",
+      "english": "Cooldown is reduced by an additional 50%, applied multiplicatively to the displayed value.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16910,
+      "source": "冷却时间额外降低75%，与面板乘算",
+      "source_sha256": "169c4c1786db502c310d871d874141482c2b59d5d95cb995ccc313f0d3098be0",
+      "previous": "冷却时间额外降低75%，与面板乘算",
+      "english": "Cooldown is reduced by an additional 75%, applied multiplicatively to the displayed value.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16945,
+      "source": "出售选中",
+      "source_sha256": "f09f7547e365794860c6d90a4510ae1035e2e16ca46bbda2968be9d4d5ad173d",
+      "previous": "出售选中",
+      "english": "Sell Selected",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 16976,
+      "source": "分裂的子弹伤害+30%",
+      "source_sha256": "5a04fb084d915d8bee12ed5e14c26bfbbb101a659a13750096947833b184c801",
+      "previous": "分裂的子弹伤害+30%",
+      "english": "Split projectiles deal 30% more damage.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17143,
+      "source": "升为{0} · {1}阳光",
+      "source_sha256": "4238b96c5d30c3b786f4b859ef7272d5506930c6f57df23d0e530573c7d4d997",
+      "previous": "升为{0} · {1}阳光",
+      "english": "Upgrade to {0} · {1} Sun",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17147,
+      "source": "升级为{0} · {1}阳光",
+      "source_sha256": "460e202de81c7920147a7d3ad6a2e9b0eb02b0edb6e68694424eb34ba5dc4d2a",
+      "previous": "升级为{0} · {1}阳光",
+      "english": "Upgrade to {0} · {1} Sun",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17178,
+      "source": "卡牌立即就绪",
+      "source_sha256": "b1fee1d04499b27b316632e9d983bcd55313637af355c99091633afe44302fbb",
+      "previous": "卡牌立即就绪",
+      "english": "Cards immediately ready",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17188,
+      "source": "卸下全部装备",
+      "source_sha256": "fc915a1f3a1e033a84862bb2ad4b9f4a82829f7de82c489bc276cd1aa08ee544",
+      "previous": "卸下全部装备",
+      "english": "Unequip All Equipment",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17222,
+      "source": "只在开局商店使用",
+      "source_sha256": "f5b0df730e39cb6d7ccb2efdd241e80bfb9c281de3a2f3f440d7644508f464f7",
+      "previous": "只在开局商店使用",
+      "english": "Only usable in the starting shop",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17225,
+      "source": "只有两件基础装备可以合成",
+      "source_sha256": "e8bcad1224261bf74e863844269d349c713f2c7a71e28abe8c5590e33498250d",
+      "previous": "只有两件基础装备可以合成",
+      "english": "Only two Basic equipment items can be combined.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17227,
+      "source": "只有进阶装备可以升级为究极",
+      "source_sha256": "a9a7b78eb0bc905e23e0628e1c24cebf1fb44812ae011fb9c1607128d7477e85",
+      "previous": "只有进阶装备可以升级为究极",
+      "english": "Only Advanced equipment can be upgraded to its Ultimate form.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17244,
+      "source": "可合成装备（{0}）",
+      "source_sha256": "4d0078753da31fdb81cf27e4876d312792c1248edcfd64d8fb92be7278447f19",
+      "previous": "可合成装备（{0}）",
+      "english": "Equipment Available to Combine ({0})",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17245,
+      "source": "可同步",
+      "source_sha256": "f450fddb8f2feb21c95c81b528c14235dd85afdce387101ea8a7089cf02bdccb",
+      "previous": "可同步",
+      "english": "Sync Available",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17253,
+      "source": "可选装备不足{0}件",
+      "source_sha256": "0404d670bc8f6821c96b62645cec9e578f08b07c1f9be9f27b7639cad887bb1f",
+      "previous": "可选装备不足{0}件",
+      "english": "Fewer than {0} equipment items are available.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17267,
+      "source": "合成普通进阶装备时，改为获得1枚【好运令牌】。获得2件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。",
+      "source_sha256": "f3ca4cfd78ef469e4f58796fc0e565bd97c3a56bbe46f0c1ac38f0d2a1374530",
+      "previous": "合成普通进阶装备时，改为获得1枚【好运令牌】。获得2件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。",
+      "english": "When combining regular Advanced equipment, receive 1 Luck Token instead. Gain 2 random Basic equipment items. Tap the token to choose 1 of 10 distinct random Advanced equipment items.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17268,
+      "source": "合成装备时，获得2次刷新。",
+      "source_sha256": "54da4e0447bffff3c1a83efafb71ca9b101dcb22464578b2ffba0626e53f6c86",
+      "previous": "合成装备时，获得2次刷新。",
+      "english": "Gain 2 rerolls when combining equipment.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17357,
+      "source": "回满生命",
+      "source_sha256": "a1f25642e1d5c20c67b900b5945511c53d692bffb6205c0c07c5f17bc3b6fb0d",
+      "previous": "回满生命",
+      "english": "Restore Full HP",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17415,
+      "source": "在进入7个新节点后，获得1个究极装备盒。",
+      "source_sha256": "9b9fa5b76175e69d47bbaad3d68d4c3c902ec684c63481fd4910bf1f40d76570",
+      "previous": "在进入7个新节点后，获得1个究极装备盒。",
+      "english": "After entering 7 new nodes, gain 1 Ultimate Equipment Box.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 17417,
+      "source": "在遭遇节点战斗后，获得1个【基础装备盒】。获得600积分。",
+      "source_sha256": "c77d7e0ff40068cc5e0213f02db849a2c43b1dea4c26b0285867819111d369a7",
+      "previous": "在遭遇节点战斗后，获得1个【基础装备盒】。获得600积分。",
+      "english": "After a battle at an Encounter node, gain 1 Basic Equipment Box. Gain 600 points.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 18335,
+      "source": "损失20点小队生命值，4个节点后获得2个【基础装备盒】。",
+      "source_sha256": "ef01a3ba5d10b447fc231e99d365a95c4bca8fec1cc3c0724000f159c69dc6ff",
+      "previous": "损失20点小队生命值，4个节点后获得2个【基础装备盒】。",
+      "english": "Lose 20 squad HP. After 4 nodes, gain 2 Basic Equipment Boxes.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19365,
+      "source": "现在获得1枚好运令牌；之后每进入4个新节点，再获得1枚。点击后随机出现10件不重复的进阶装备，自选1件。",
+      "source_sha256": "1b7740b1555ea3c5ad969832725e22dec4a9e3863ef1ce79cdc905c90301e732",
+      "previous": "现在获得1枚好运令牌；之后每进入4个新节点，再获得1枚。点击后随机出现10件不重复的进阶装备，自选1件。",
+      "english": "Gain 1 Luck Token now, then another after every 4 new nodes. Tap a token to choose 1 of 10 distinct random Advanced equipment items.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19568,
+      "source": "移除1件",
+      "source_sha256": "4ec6f5a498a0f98e2660614864d7136dff4cf68a2f2e304e72abfa837d7bf456",
+      "previous": "移除1件",
+      "english": "Remove 1 item",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19570,
+      "source": "移除并退装备",
+      "source_sha256": "229f6d7da58cc7f433fb61b5030b2e04b93130f10e5c513842240b4685dca9c7",
+      "previous": "移除并退装备",
+      "english": "Remove and Return Equipment",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19584,
+      "source": "究极装备",
+      "source_sha256": "d22db1ee92743d349f041b4c0bd5332e3d8e37daaf9d08b4cf8c3b00b54e4ef5",
+      "previous": "究极装备",
+      "english": "Ultimate Equipment",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19585,
+      "source": "究极装备 · 本场战斗",
+      "source_sha256": "ebb2b413d4e6d26daac62df32e49837830f05d1476826da9cb573234dbd8c49a",
+      "previous": "究极装备 · 本场战斗",
+      "english": "Ultimate Equipment · This Battle",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19586,
+      "source": "究极装备 · 永久",
+      "source_sha256": "8bf08a5c7c54ba553c132aaed68a0d230043fb287eb2ee58370579704ed4ff6c",
+      "previous": "究极装备 · 永久",
+      "english": "Ultimate Equipment · Permanent",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19587,
+      "source": "究极装备卡",
+      "source_sha256": "a7eca87791818cc285c5e83f586c7cf01f3043c5254923f0171f7f7a655df008",
+      "previous": "究极装备卡",
+      "english": "Ultimate Equipment Card",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19588,
+      "source": "究极装备盒",
+      "source_sha256": "b6f4b8127ebf24bc48a26b9f72db2dd60e48ae53558b669b084194a6ec978c9e",
+      "previous": "究极装备盒",
+      "english": "Ultimate Equipment Box",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19622,
+      "source": "立即获得1个基础装备盒。\n接下来5次进入新节点时，每次再获得1个基础装备盒。",
+      "source_sha256": "586732afb7d73306147965ea424860c49a55f880ec000835468eb4c4736d3ebd",
+      "previous": "立即获得1个基础装备盒。\n接下来5次进入新节点时，每次再获得1个基础装备盒。",
+      "english": "Gain 1 Basic Equipment Box now. Gain another each time you enter a new node for the next 5 nodes.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19661,
+      "source": "第{0}行生成{1}×{2}，旅行生命倍率与事件照常生效",
+      "source_sha256": "0da9eaea123226a6350cd973937eb23a7dbc324e7e41d2019ddcb2cee5d82863",
+      "previous": "第{0}行生成{1}×{2}，旅行生命倍率与事件照常生效",
+      "english": "Spawn {1} ×{2} in lane {0}; Odyssey HP scaling and events apply normally.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19669,
+      "source": "第{0}项已更新",
+      "source_sha256": "15b830fd7fa6e7ee1334d6be92ca32482e66c04537e88714f52af095337ad94a",
+      "previous": "第{0}项已更新",
+      "english": "Item {0} updated",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19675,
+      "source": "第二大关选择时获得2600积分，第三大关选择时获得4500积分。\n进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。",
+      "source_sha256": "3390d66a854eb0b2e5b3a8b98e04447677ba445f2c22a68c2efe44689b8b7c59",
+      "previous": "第二大关选择时获得2600积分，第三大关选择时获得4500积分。\n进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。",
+      "english": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.\nWhen entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19957,
+      "source": "获得1个【好运令牌】。每累计进入4个节点后，获得1个【好运令牌】。",
+      "source_sha256": "23a82d98070bb5d596b5b3b54d45373abf168bc012269c27784609c7d4fbcba2",
+      "previous": "获得1个【好运令牌】。每累计进入4个节点后，获得1个【好运令牌】。",
+      "english": "Gain 1 Luck Token. Gain another after every 4 nodes entered.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19958,
+      "source": "获得1个【好运令牌】和1件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。",
+      "source_sha256": "d4e6dad85715e4c7862f6b4da75f27d3320a46c82b8d035d40467914f477a5da",
+      "previous": "获得1个【好运令牌】和1件随机基础装备。令牌点击后随机出现10件不重复的进阶装备，自选1件。",
+      "english": "Gain 1 Luck Token and 1 random Basic equipment item. Tap the token to choose 1 of 10 distinct random Advanced equipment items.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 19992,
+      "source": "获得2个大麦。本局对基础装备使用大麦时，改为随机进阶装备。",
+      "source_sha256": "ff754f42351d4e54cb264f484dd87c8eb2186cdb0398f084d5812b6a20049ca9",
+      "previous": "获得2个大麦。本局对基础装备使用大麦时，改为随机进阶装备。",
+      "english": "Gain 2 Barley. For this run, using Barley on Basic equipment turns it into random Advanced equipment.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20502,
+      "source": "超级小推车保护：免疫致命伤害，恢复40生命，获得6000积分",
+      "source_sha256": "2e8efc4b274ad5b3a95f6d4241f3b3715f72cd73079ac33cbe6c4fe44ef2af5c",
+      "previous": "超级小推车保护：免疫致命伤害，恢复40生命，获得6000积分",
+      "english": "Super Wheelbarrow Protection: Survive lethal damage, restore 40 HP and gain 6000 points.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20614,
+      "source": "进入3个节点后，获得1个【好运令牌】。点击后随机出现10件不重复的进阶装备，自选1件。",
+      "source_sha256": "8c016451afbe8af4f12dfacb25fe378d46d3ba54d0128eb6069f4db8a6872ccc",
+      "previous": "进入3个节点后，获得1个【好运令牌】。点击后随机出现10件不重复的进阶装备，自选1件。",
+      "english": "After entering 3 nodes, gain 1 Luck Token. Tap it to choose 1 of 10 distinct random Advanced equipment items.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20660,
+      "source": "连胜已设为{0}",
+      "source_sha256": "0ca8e936a5172778d020bc0a262b2714728b22386d00f3e9d7ad68a26cbd5898",
+      "previous": "连胜已设为{0}",
+      "english": "Win streak set to {0}",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20789,
+      "source": "铲除3×3内不高于{0}的向日葵\n每株返还当前价格×{1:0.##}阳光，花盆保留",
+      "source_sha256": "f79cfa73d0cea470a352c10aa3d522bfe59224364b53c9056716b8d348259174",
+      "previous": "铲除3×3内不高于{0}的向日葵\n每株返还当前价格×{1:0.##}阳光，花盆保留",
+      "english": "Shovel Sunflowers of level {0} or lower in a 3×3 area.\nEach refunds its current price ×{1:0.##} Sun; Flower Pots remain.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20865,
+      "source": "随机基础装备奖励改为基础装备盒；立即获得1个基础装备盒。",
+      "source_sha256": "7311794211764f739675aaa3b2d59eabc6b24323ec3c49ebf2edcb016e45e04e",
+      "previous": "随机基础装备奖励改为基础装备盒；立即获得1个基础装备盒。",
+      "english": "Random Basic equipment rewards become Basic Equipment Boxes. Gain 1 Basic Equipment Box now.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    },
+    {
+      "index": 20873,
+      "source": "随机获得一个大型礼包：5000积分、2张钻石卡、3个进阶装备盒，或4个基础装备盒加4次免费刷新。",
+      "source_sha256": "10ce07159f2f594ea28539ba6b6bb3b4cc3a18df938134d5410a7edaebe2dc69",
+      "previous": "随机获得一个大型礼包：5000积分、2张钻石卡、3个进阶装备盒，或4个基础装备盒加4次免费刷新。",
+      "english": "Receive one random large reward: 5000 points, 2 Diamond cards, 3 Advanced Equipment Boxes, or 4 Basic Equipment Boxes and 4 free rerolls.",
+      "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
+    }
+  ],
+  "counts": {
+    "modifier_title_records": 438,
+    "modifier_title_aliases": 882,
+    "runtime_exact_updates": 51,
+    "metadata_updates": 3
+  }
+}

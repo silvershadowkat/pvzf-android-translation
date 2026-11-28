@@ -1,0 +1,134 @@
+{
+  "method": "Cached complete JSON inventory with guarded pre9 edits; game bundle byte-identical to pre9. Actual release Java translator, plus compiled C++ title resolver.",
+  "json_assets_inspected": 306,
+  "display_fields_checked": 5966,
+  "by_catalog": {
+    "DetailStrings": 96,
+    "LawnStrings": 2968,
+    "ShootingAlmanacIndex": 519,
+    "ZombieStrings": 714
+  },
+  "remaining_cjk_fields": 14,
+  "remaining": [
+    {
+      "asset": "306CustomIZ3-3",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Making Waves 3-3<size=12>\n<alpha=#60>(Level made by 树桩上的火炎, edited by MirteorShower)\n<alpha=#04>Best Solution: 850 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=9>\n<size=18>Beluga Rider Yeti can only be placed in water lanes but vaults an extremely\nlong distance (4 tiles!) and then turn around to attack plants from behind.\nUnsure with which plant to fuse your Squashes? Consider the vanilla plants on the field. (Except Sunflowers)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=9>\n",
+      "rendered": "<size=18>Making Waves 3-3<size=12>\n<alpha=#60>(Level made by 树桩上的火炎, edited by MirteorShower)\n<alpha=#04>Best Solution: 850 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=9>\n<size=18>Beluga Rider Yeti can only be placed in water lanes but vaults an extremely\nlong distance (4 tiles!) and then turn around to attack plants from behind.\nUnsure with which plant to fuse your Squashes? Consider the vanilla plants on the field. (Except Sunflowers)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=9>\n"
+    },
+    {
+      "asset": "315CustomIZ3-8",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Making Waves 3-8<size=12>\n<alpha=#60>(Level made by 树桩上的火炎, edited by MirteorShower)\n<alpha=#04>Best Solution: 625 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpicy Squash Zombie can instantly wipe an entire lane, as long as it isn't chilled. (See the Almanac for details)\n<alpha=#FF>Keep it warm. Use fertilizer and ice-fire conflict to prevent it from getting chilled.\nTip: Bugs may occur when using the Spicy Squash Zombie along with a higher game speed. If you are using the Spicy Squash Zombie, please do not try to enable higher game speeds...\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "rendered": "<size=18>Making Waves 3-8<size=12>\n<alpha=#60>(Level made by 树桩上的火炎, edited by MirteorShower)\n<alpha=#04>Best Solution: 625 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpicy Squash Zombie can instantly wipe an entire lane, as long as it isn't chilled. (See the Almanac for details)\n<alpha=#FF>Keep it warm. Use fertilizer and ice-fire conflict to prevent it from getting chilled.\nTip: Bugs may occur when using the Spicy Squash Zombie along with a higher game speed. If you are using the Spicy Squash Zombie, please do not try to enable higher game speeds...\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "asset": "405CustomIZ4-2",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Polarity Shift  4-2<size=12>\n<alpha=#60>(Level made by help from 小董玩的好)\n<alpha=#04>Best Solution: 750 Sun left\n<alpha=#FF><size=330>\n<size=18>Bucknut-copter Zombies are a Balloon Zombie variant that can resist some anti-air attacks without being popped.\nHowever, they can still be intercepted by Thorn-nuts. Although, getting shot down midway isn't always a bad thing.<alpha=#FF>\n<size=370>\n",
+      "rendered": "<size=18>Polarity Shift  4-2<size=12>\n<alpha=#60>(Level made by help from 小董玩的好)\n<alpha=#04>Best Solution: 750 Sun left\n<alpha=#FF><size=330>\n<size=18>Bucknut-copter Zombies are a Balloon Zombie variant that can resist some anti-air attacks without being popped.\nHowever, they can still be intercepted by Thorn-nuts. Although, getting shot down midway isn't always a bad thing.<alpha=#FF>\n<size=370>\n"
+    },
+    {
+      "asset": "407CustomIZ4-3",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Polarity Shift  4-3<size=12>\n<alpha=#60>(Level made by help from 小董玩的好, edited by MirteorShower)\n<alpha=#04>Best Solution: 725 Sun left\n<alpha=#FF><size=322>\n<size=18>Zomppelins are powerful flying units with high HP that can bomb an entire lane.\nTheir downside is their high cost and inability to eat brains, so they're best used only when truly needed.<alpha=#FF>\n<size=16>Tip: When using Lumos Angler's lane-switching, make sure its lane is empty (if zombies are already present, switching won't trigger).\n<size=362>\n",
+      "rendered": "<size=18>Polarity Shift  4-3<size=12>\n<alpha=#60>(Level made by help from 小董玩的好, edited by MirteorShower)\n<alpha=#04>Best Solution: 725 Sun left\n<alpha=#FF><size=322>\n<size=18>Zomppelins are powerful flying units with high HP that can bomb an entire lane.\nTheir downside is their high cost and inability to eat brains, so they're best used only when truly needed.<alpha=#FF>\n<size=16>Tip: When using Lumos Angler's lane-switching, make sure its lane is empty (if zombies are already present, switching won't trigger).\n<size=362>\n"
+    },
+    {
+      "asset": "413CustomIZ4-6",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Polarity Shift  4-6<size=12>\n<alpha=#60>(Level made by help from 树桩上的火炎, edited by MirteorShower)\n<alpha=#03>Best Solution: 700 Sun left\n<alpha=#FF><size=320>\n<size=18>Pogo Zombies can jump over most plants, but they also just hop off the lawn instead of eating the brains.\nIf blocked by Tall-nuts or disarmed by Magnet-shrooms, they'll be knocked down and start attacking normally\n(and yes, they can eat brains then).\nTip: Breaking magnetic links can massively reduce Pumpkin Morph's damage!<alpha=#FF>\n<size=360>\n",
+      "rendered": "<size=18>Polarity Shift  4-6<size=12>\n<alpha=#60>(Level made by help from 树桩上的火炎, edited by MirteorShower)\n<alpha=#03>Best Solution: 700 Sun left\n<alpha=#FF><size=320>\n<size=18>Pogo Zombies can jump over most plants, but they also just hop off the lawn instead of eating the brains.\nIf blocked by Tall-nuts or disarmed by Magnet-shrooms, they'll be knocked down and start attacking normally\n(and yes, they can eat brains then).\nTip: Breaking magnetic links can massively reduce Pumpkin Morph's damage!<alpha=#FF>\n<size=360>\n"
+    },
+    {
+      "asset": "415CustomIZ4-7",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Polarity Shift  4-7<size=12>\n<alpha=#60>(Level made with help from 小董玩得好, edited by MirteorShower)\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18>Buck-shooter zombies won't get insta-killed by Magnet-shrooms but they still take damage from Pumpkin Morphs.\nAlso, Buckshoot-copter zombies can be deployed over water. Sure, they'll disappear eventually,\nbut not before doing some serious damage to the frontline.\nTip: Zombies killed by Doomplate-shroom drop more Iron Buckets.<alpha=#FF>\n<size=360>\n",
+      "rendered": "<size=18>Polarity Shift  4-7<size=12>\n<alpha=#60>(Level made with help from 小董玩得好, edited by MirteorShower)\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18>Buck-shooter zombies won't get insta-killed by Magnet-shrooms but they still take damage from Pumpkin Morphs.\nAlso, Buckshoot-copter zombies can be deployed over water. Sure, they'll disappear eventually,\nbut not before doing some serious damage to the frontline.\nTip: Zombies killed by Doomplate-shroom drop more Iron Buckets.<alpha=#FF>\n<size=360>\n"
+    },
+    {
+      "asset": "504CustomIZ5-2",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-2<size=12>\n<alpha=#60>(Level made by help from 树桩上的火炎, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18>\t<color=#00BD00>Melon Pogo Zombie</color> will charge for a while after being placed, then leap forward about 4 tiles (ignoring most plants along the way).\n\tLike Pogo Zombies, they won't eat brains while on their Pogos: you'll need to knock them down with Umbrella Leaves or Tall-nuts.\n<alpha=#FF>Tip: Try using the fusion techniques you learned from Chapter 3 on plants placed on <color=#00E3E3>Ice Pots</color>.<alpha=#FF>\n<size=360>\n",
+      "rendered": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-2<size=12>\n<alpha=#60>(Level made by help from 树桩上的火炎, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18>\t<color=#00BD00>Melon Pogo Zombie</color> will charge for a while after being placed, then leap forward about 4 tiles (ignoring most plants along the way).\n\tLike Pogo Zombies, they won't eat brains while on their Pogos: you'll need to knock them down with Umbrella Leaves or Tall-nuts.\n<alpha=#FF>Tip: Try using the fusion techniques you learned from Chapter 3 on plants placed on <color=#00E3E3>Ice Pots</color>.<alpha=#FF>\n<size=360>\n"
+    },
+    {
+      "asset": "506CustomIZ5-3",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-3<size=12>\n<alpha=#60>(Level made with help from 小董玩得好, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18><color=#990000>Lifelink Ladder Zombie</color> has a ladder that cannot be attracted by Magnet-shroom plants and continuously adds <color=#b30000>curse stacks</color> onto the plant it is placed on. If a plant has more <color=#b30000>curse stacks</color> than its current HP, it will instantly die.\nNote that if you kill the Lifelink Ladder Zombie itself, the ladder also disappears, so make sure to keep the zombie alive for as long as possible.<alpha=#FF>Tip: Do not hesitate to use your <color=#FFFF00>Coffe Beans</color>! You practically have unlimited money in this level.<alpha=#FF>\n<size=360>\n",
+      "rendered": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-3<size=12>\n<alpha=#60>(Level made with help from 小董玩得好, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 650 Sun left\n<alpha=#FF><size=320>\n<size=18><color=#990000>Lifelink Ladder Zombie</color> has a ladder that cannot be attracted by Magnet-shroom plants and continuously adds <color=#b30000>curse stacks</color> onto the plant it is placed on. If a plant has more <color=#b30000>curse stacks</color> than its current HP, it will instantly die.\nNote that if you kill the Lifelink Ladder Zombie itself, the ladder also disappears, so make sure to keep the zombie alive for as long as possible.<alpha=#FF>Tip: Do not hesitate to use your <color=#FFFF00>Coffe Beans</color>! You practically have unlimited money in this level.<alpha=#FF>\n<size=360>\n"
+    },
+    {
+      "asset": "507CustomIZ5-4",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-4<size=12>\n<alpha=#00>(Level made by help from 树桩上的火炎, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 600 Sun left\n<alpha=#FF><size=320>\n<size=17><color=#FF0000>Explode-o-pult Zombie</color> throws <color=#FF0000>Explosive Cherries basketballs</color> at the leftmost plant,\ndealing massive splash damage and breaking through most Umbrellas.\nHowever, <color=#00FF00>Umbrella Rinds</color> and <color=#FF0000>Bombrellas</color> are very resistant to cherry explosion; targeting them with cherries may not be wise.\nTip: Coins are limited in this level! If you run out, you can spend 25 Sun to deploy a <color=#F8F8F860>Silver Statue Zombie</color> for an extra 1000 coins.<alpha=#FF>\n<size=360>\n",
+      "rendered": "<size=18><color=#FFAF60>All Roads Lead to Roof 5-4<size=12>\n<alpha=#00>(Level made by help from 树桩上的火炎, edited by MirteorShower)</color>\n<alpha=#04>Best Solution: 600 Sun left\n<alpha=#FF><size=320>\n<size=17><color=#FF0000>Explode-o-pult Zombie</color> throws <color=#FF0000>Explosive Cherries basketballs</color> at the leftmost plant,\ndealing massive splash damage and breaking through most Umbrellas.\nHowever, <color=#00FF00>Umbrella Rinds</color> and <color=#FF0000>Bombrellas</color> are very resistant to cherry explosion; targeting them with cherries may not be wise.\nTip: Coins are limited in this level! If you run out, you can spend 25 Sun to deploy a <color=#F8F8F860>Silver Statue Zombie</color> for an extra 1000 coins.<alpha=#FF>\n<size=360>\n"
+    },
+    {
+      "asset": "601CustomIZ特别感谢",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>\n\nThank you for Playing!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=18>This has been I, Zombie Adventure\n<size=12>Main Director & Contributor: MirteorShower                 With  help from: 43056721, 树桩上的火炎\n<size=18>Special Thanks to:\n<size=12>蓝飘飘fly and all other Fusion developers\n<u>爱嗑猫薄荷, 红烧黛鱼 (beta-testing)</u>    <u>Infinity75, 听雨夜荷, 梧萱梦汐X (Better I,Z Editor)</u>\nEnglish Translators: MamoruKun, cassidy\nAnd you - for making it all the way here.\n<size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "rendered": "<size=18>\n\nThank you for Playing!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<size=18>This has been I, Zombie Adventure\n<size=12>Main Director & Contributor: MirteorShower                 With  help from: 43056721, 树桩上的火炎\n<size=18>Special Thanks to:\n<size=12>蓝飘飘fly and all other Fusion developers\n<u>爱嗑猫薄荷, 红烧黛鱼 (beta-testing)</u>    <u>Infinity75, 听雨夜荷, 梧萱梦汐X (Better I,Z Editor)</u>\nEnglish Translators: MamoruKun, cassidy\nAnd you - for making it all the way here.\n<size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "asset": "703CustomIZ2-8B",
+      "path": [
+        "tips"
+      ],
+      "stored": "<color=#66B3FF><size=18>Shroomshade 2-8B / Prerequisite: 3-3<size=12>\n<alpha=#FF>Level Maker: 树桩上的火炎, Best Solution: 550 Sun left</color>\n<alpha=#00>Best Solution: 800 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n<size=310>\n<size=18>Some B-Side levels may make use of mechanics from later chapters early.\nIt is recommended to clear the level marked as <color=yellow>Prerequisite</color> first before attempting this level.\n<size=18><color=#FFBFFF>Hypno Chomper</color> can devour hypnotized zombies and produce Hypno-shroom seed packets.\nBut if the zombie was cursed by a Curse-shroom, it will detonate.</color>\n<size=12>If you don't want the cursed zombie to detonate too soon, you can deliberately feed zombies to Hypno Chomper to trigger digestion, temporarily pausing its targeting.<size=18>\n<size=360>\n",
+      "rendered": "<color=#66B3FF><size=18>Shroomshade 2-8B / Prerequisite: 3-3<size=12>\n<alpha=#FF>Level Maker: 树桩上的火炎, Best Solution: 550 Sun left</color>\n<alpha=#00>Best Solution: 800 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n<size=310>\n<size=18>Some B-Side levels may make use of mechanics from later chapters early.\nIt is recommended to clear the level marked as <color=yellow>Prerequisite</color> first before attempting this level.\n<size=18><color=#FFBFFF>Hypno Chomper</color> can devour hypnotized zombies and produce Hypno-shroom seed packets.\nBut if the zombie was cursed by a Curse-shroom, it will detonate.</color>\n<size=12>If you don't want the cursed zombie to detonate too soon, you can deliberately feed zombies to Hypno Chomper to trigger digestion, temporarily pausing its targeting.<size=18>\n<size=360>\n"
+    },
+    {
+      "asset": "704CustomIZ3-6B",
+      "path": [
+        "tips"
+      ],
+      "stored": "<size=18>Making Waves 3-6B<size=12>\n<alpha=#FF>Level Maker: 爱嗑猫薄荷, Best Solution: 525 Sun left\n<alpha=#88>\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOh no, the plants have set up a full-on death trap for the Football Knight Captain.\nBut wait - they brought Pyro Cannons too? Check the map carefully for fusion opportunities.\nTip: Maybe SP Twin Solar-nut can help generate more Sun? Maybe hypnotizing a zombie from afar lets others slip through?\nPS: Every plant that can be fused actually matters. Think carefully.<size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "rendered": "<size=18>Making Waves 3-6B<size=12>\n<alpha=#FF>Level Maker: 爱嗑猫薄荷, Best Solution: 525 Sun left\n<alpha=#88>\n<alpha=#00>.<alpha=#FF><size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOh no, the plants have set up a full-on death trap for the Football Knight Captain.\nBut wait - they brought Pyro Cannons too? Check the map carefully for fusion opportunities.\nTip: Maybe SP Twin Solar-nut can help generate more Sun? Maybe hypnotizing a zombie from afar lets others slip through?\nPS: Every plant that can be fused actually matters. Think carefully.<size=18>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "asset": "705CustomIZ4-7B",
+      "path": [
+        "tips"
+      ],
+      "stored": "<color=#A8A8FF><size=18>Polarity Shift 4-7B<size=12>\n<alpha=#FF>Level Makers: 憋坏灯磁 x MirteorShower, Best Solution: 475 Sun left</color>\n<alpha=#00>Best Solution: 800 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n<size=310>\n<size=15>Besides Buckets, <color=yellow>Digger' Pickaxes (obtained via Magnet-shrooms)</color> can also fuse with certain magnetic plants for special effects. For example,\n[Starmorph + Pickaxe → Starpick]: no longer blocks zombies\n[Pumpkin Morph + Pickaxe → Miner Pumpkin]: forces Diggers to surface\nIf you fuse the Miner Pumpkin when the Digger is mid-tile, it won't be targeted by plants inside the Pumpkin.</color>\n<size=360>\n",
+      "rendered": "<color=#A8A8FF><size=18>Polarity Shift 4-7B<size=12>\n<alpha=#FF>Level Makers: 憋坏灯磁 x MirteorShower, Best Solution: 475 Sun left</color>\n<alpha=#00>Best Solution: 800 Sun left\n<alpha=#00>.<alpha=#FF><size=18>\n<size=310>\n<size=15>Besides Buckets, <color=yellow>Digger' Pickaxes (obtained via Magnet-shrooms)</color> can also fuse with certain magnetic plants for special effects. For example,\n[Starmorph + Pickaxe → Starpick]: no longer blocks zombies\n[Pumpkin Morph + Pickaxe → Miner Pumpkin]: forces Diggers to surface\nIf you fuse the Miner Pumpkin when the Digger is mid-tile, it won't be targeted by plants inside the Pumpkin.</color>\n<size=360>\n"
+    },
+    {
+      "asset": "level1314-磁性西瓜投手4.1",
+      "path": [
+        "tips"
+      ],
+      "stored": "\n\n\n\n\n\n\n\n\nTry giving Buckets or Chrono Cores to Melon Morphs!\nMetal-pult dishes out enormous damage while Portal-pult spreads Chronoshift!\nPerfect matches for Buckshooter (for knockback) and Chrono Pea (Chronoshift source)!\n\n\n\n\n==============Fusion Showcase==============\nSpecial Thanks: 冰蓝色微笑、红烧黛鱼、卡波姆、Mengluo、Miku喵、裴璃Daze、Raykilling、若致萝卜、零只羊、一盆游戏菌\nemememek、咕咕之鸽、路人·无名、罗太のqueen、手机被占、托卡马克、窝不想取名字、弦海青鱼、心明\nEnglish Translators: MamoruKun, cassidy, revo,\nand you the players!",
+      "rendered": "\n\n\n\n\n\n\n\n\nTry giving Buckets or Chrono Cores to Melon Morphs!\nMetal-pult dishes out enormous damage while Portal-pult spreads Chronoshift!\nPerfect matches for Buckshooter (for knockback) and Chrono Pea (Chronoshift source)!\n\n\n\n\n==============Fusion Showcase==============\nSpecial Thanks: 冰蓝色微笑、红烧黛鱼、卡波姆、Mengluo、Miku喵、裴璃Daze、Raykilling、若致萝卜、零只羊、一盆游戏菌\nemememek、咕咕之鸽、路人·无名、罗太のqueen、手机被占、托卡马克、窝不想取名字、弦海青鱼、心明\nEnglish Translators: MamoruKun, cassidy, revo,\nand you the players!"
+    }
+  ],
+  "modifier_descriptions_checked": 438,
+  "modifier_description_cjk_remaining": 0,
+  "title_aliases_cpp_tested": 882,
+  "device_installations": 0,
+  "runtime_smoke_performed": false,
+  "remaining_classification": "14 creator-credit fields; names intentionally preserved. No remaining Chinese prose in this catalog census.",
+  "core_almanac_display_fields": 4297,
+  "core_almanac_cjk_remaining": 0
+}

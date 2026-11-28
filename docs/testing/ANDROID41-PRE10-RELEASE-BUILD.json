@@ -1,0 +1,139 @@
+{
+  "status": "Prepared and verified",
+  "tag": "v4.1-release-10",
+  "release_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.1-release-10",
+  "prerelease": true,
+  "release_date": "2026-11-28",
+  "source_base_commit": "4a7fb6e5e8e260653ae7c5a97815b61ce647749a",
+  "public_base_tag": "v4.1-release-9",
+  "blooms_branch": "4.1",
+  "blooms_checked_commit": "ccd24ec9d7d86da4e15967cecbbd7f7b26f6a41d",
+  "blooms_changed_fields": 4,
+  "assets": [
+    {
+      "sha256": "a105388bd1418142ab8a1e5e5b991ba8f50b849d238be353cab83b7f5e1f5385",
+      "bytes": 800378456,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4100129,
+      "version_name": "4.1-English-pre10",
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "variant": "en",
+      "file": "PvZ-Fusion-4.1-English-prerelease10.apk"
+    },
+    {
+      "sha256": "b38cba2e9de840cbf69f2cde8af2471e0b9cfcfd40149b0b25cb10fb2401480d",
+      "bytes": 1066021306,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4100130,
+      "version_name": "4.1-English-pre10-ENAI",
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "variant": "ai",
+      "file": "PvZ-Fusion-4.1-English-prerelease10-AI.apk"
+    }
+  ],
+  "translation_counts": {
+    "modifier_title_records": 438,
+    "modifier_title_aliases": 882,
+    "runtime_exact_updates": 51,
+    "metadata_updates": 3
+  },
+  "verification": {
+    "python_checks": 93,
+    "java_display_fixtures": 552,
+    "native_title_aliases": 882,
+    "catalog_display_fields": 5966,
+    "core_almanac_display_fields": 4297,
+    "core_almanac_cjk_remaining": 0,
+    "credit_fields_preserved": 14,
+    "modifier_descriptions_checked": 438,
+    "modifier_description_cjk_remaining": 0,
+    "metadata_restore_checks_per_edition": 4,
+    "almanac_restore_checks_per_edition": 12,
+    "managed_refresh_checks": 8,
+    "release_signatures_v1_v2_v3": true,
+    "alignment_16k": true,
+    "zip_integrity": true,
+    "translation_parity_baseline_tag": "v4.1-release-9",
+    "defender_custom_scan": {
+      "date": "2026-11-28",
+      "version": "4.18.26100.4",
+      "signature_version": "1.463.497.0",
+      "result": "No threats found",
+      "exit_code": 0
+    },
+    "editions": {
+      "en": {
+        "base_sha256": "84f39dcfcb1b52308c4a55ba81469ec4dfc298901492f17c220e443a645e708b",
+        "changed_entries": [
+          "AndroidManifest.xml",
+          "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+          "assets/english/manifest.json",
+          "assets/english/translations.json",
+          "lib/arm64-v8a/libpvzfenglish.so",
+          "lib/armeabi-v7a/libpvzfenglish.so"
+        ],
+        "all_other_entries_identical": true,
+        "compression_preserved": true,
+        "bundle_sha256": "868ea662b6194758199ef391f80ccc62542d5b3dbcc6cae8eecc27f908bca504",
+        "metadata_sha256": "129bd81d0071f391974289daf9978de83a0751deb929ad39050647749b1823cd",
+        "changed_metadata_slots": [
+          1725,
+          17317,
+          20048
+        ],
+        "protected_metadata_slots": 32,
+        "unity_bundle_and_managed_almanacs_byte_identical": true,
+        "bridge_abis_compiled": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "device_runtime_smoke": false
+      },
+      "ai": {
+        "base_sha256": "78d4cd1cc656830800f286d6f50b3c9e9761934a34d008d0e8ba998fb054c48a",
+        "changed_entries": [
+          "AndroidManifest.xml",
+          "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+          "assets/english/manifest.json",
+          "assets/english/translations.json",
+          "lib/arm64-v8a/libpvzfenglish.so",
+          "lib/armeabi-v7a/libpvzfenglish.so"
+        ],
+        "all_other_entries_identical": true,
+        "compression_preserved": true,
+        "bundle_sha256": "8c32a920b26ebd41fd353649a549457bb669fdc58b308f05ca6a95e11dfc42eb",
+        "metadata_sha256": "129bd81d0071f391974289daf9978de83a0751deb929ad39050647749b1823cd",
+        "changed_metadata_slots": [
+          1725,
+          17317,
+          20048
+        ],
+        "protected_metadata_slots": 32,
+        "unity_bundle_and_managed_almanacs_byte_identical": true,
+        "bridge_abis_compiled": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "device_runtime_smoke": false
+      }
+    }
+  },
+  "gameplay_data_unchanged": true,
+  "game_native_code_and_dex_unchanged": true,
+  "unity_bundle_unchanged": true,
+  "managed_almanacs_unchanged": true,
+  "runtime_bridge_updated": true,
+  "display_metadata_slots_changed": 3,
+  "audio_unchanged": true,
+  "recognition_assets_and_lifecycle_unchanged": true,
+  "pre8_vehicle_correction_retained": true,
+  "installed_on_any_device": false,
+  "device_or_emulator_operated": false,
+  "physical_device_tested_for_this_revision": false,
+  "known_limits": [
+    "No Android runtime smoke test was performed for this revision, as requested. Both native ABIs compile; resolver behavior was tested on the host.",
+    "Catalog census and complete-record title tests do not establish exhaustive coverage of every generated screen, texture, player-authored level or gameplay scenario.",
+    "Internal identifiers, developer logs, parsers, uncertain optional-mode character names and creator credits are preserved.",
+    "Recognition model/lifecycle and startup-loading behavior are unchanged."
+  ]
+}

@@ -1,3 +1,11 @@
+# Current release checkpoint: 4.1 pre-release 10
+
+Prepared November 28, 2026 on `agent/translation-4.1-prerelease10`. Publish only EN and ENAI; no APK installation or device/emulator operation is authorized for this revision. Preserve prior release tags. Read `docs/RELEASE-NOTES-4.1-PRE10.md`, `docs/testing/ANDROID41-PRE10-AUDIT.md`, `ANDROID41-PRE10-ALMANAC-COVERAGE.json`, `ANDROID41-PRE10-RELEASE-BUILD.json`, and the three prerelease10 review/provenance/title assets.
+
+Blooms 4.1 pin ccd24ec9d7d86da4e15967cecbbd7f7b26f6a41d. Fix separate Modifier Almanac title extraction with complete records and scoped helper interception: 438 descriptions, 882 aliases, no global enum/heading replacements. Includes Temporal Dilation, four upstream field changes and 46 additional messages. The 5966-field census covers 306 JSON assets; 14 remaining fields contain creator names only. All 4297 main Almanac fields remain English. Do not overstate exhaustive generated-mode coverage.
+
+Both editions derive from matching public pre9. Unity bundles and managed Almanacs unchanged; three guarded display literals updated, 32 protected parser slots intact. Six permitted APK changes including rebuilt translation bridges. DEX, game native code, audio and recognition unchanged. Host native title cases, 93 Python checks and 552 Java fixtures pass. No Android runtime smoke test for this revision; record that limit explicitly. Vehicle fixes retained; startup experiments disabled. Publication and final package verification remain to finish.
+
 # Current release checkpoint: 4.1 pre-release 9
 
 Published and verified November 24, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.1-release-9. Immutable tag points to `6effdd5ffacfb33aecba4e3cc6422d0dd0b864ec`; publication-record commits do not move it. Both APKs and both proof assets match remote SHA256/size checks. Main README points to prerelease 9. Workspace branch: `agent/translation-4.1-prerelease9`.

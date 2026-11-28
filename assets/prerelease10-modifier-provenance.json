@@ -1,0 +1,5700 @@
+{
+  "blooms_commit": "ccd24ec9d7d86da4e15967cecbbd7f7b26f6a41d",
+  "records": [
+    {
+      "metadata_index": 1711,
+      "source_sha256": "226820efabfbf5bb199abc4f677732d4fc2f9b845bdbccb255cadabecf232e61",
+      "previous_sha256": "759d6f640cbbded3cfe653e01799831dce4e48b3ea1cb53ac22b2946895df243",
+      "title": "SP Evolution",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1712,
+      "source_sha256": "a35ebbd9f645dbdc1c5e89206e3697658e45d30679038d13135d07a25f39ce04",
+      "previous_sha256": "5b221ec32dce178fab09641d4e7a3ddb9af0da1ffdf5b7595703ad2bfe06f6a9",
+      "title": "SP Evolution",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1713,
+      "source_sha256": "8621abb9a490d4c18ecb63db2f503e8baa5d705b8b6853599e304e26f9a1db96",
+      "previous_sha256": "d25fbde15a2965348b24d8389f08048fe2c00b576842dc0a47b2b6256d0cd5b1",
+      "title": "SP Evolution",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1714,
+      "source_sha256": "38e039f394556c0cf2a1f7bba4ee5e4c0bcfca58b54d722526c73bcd63b46a0c",
+      "previous_sha256": "e0f9c53938adab32e339d784c8c00f6de07a41fc0fb1e08e22b5716d4484b26f",
+      "title": "SP Evolution",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1715,
+      "source_sha256": "25f2921e2453ff04c826dde0a6405f08fbc2fc7c0ba7f7a2a856c6b6fdeb02b5",
+      "previous_sha256": "c8b57b42696178f4f117dd9d8842be2077a50c86f76c6d777ece53361c54fefa",
+      "title": "SP Evolution",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1716,
+      "source_sha256": "f56293db2f132e6b7e8fdd57fb8bc322fcc47d8979f7cb5a2543971198f06cf5",
+      "previous_sha256": "39d74649fb5d8aac793505f68c23b7fd5b0d9d19be747d0c6a9d11437b4e40de",
+      "title": "Elemental Fury",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1717,
+      "source_sha256": "dc1ad4568bbb44ce6134674806efc4859cfa2683283f20c5b708b13eeb7a0dd3",
+      "previous_sha256": "0314af5879d3f341353b34f6829a21c362ecccee2c213e2bb9b3579e94b76592",
+      "title": "Heaven's Wrath",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1718,
+      "source_sha256": "f3eaa796eb410778bdef971812cab8514dd88240014b828e98bdb442b429f8a0",
+      "previous_sha256": "d77cce6e548ce9e6502b6635f5d693517853b94251b2bb1378e880c8fa0b233a",
+      "title": "Little Miracle",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1719,
+      "source_sha256": "e219fa3730a3ceee7e4f7634939cdbf48af36d62372c76db014deed36cb93e7e",
+      "previous_sha256": "d606a319f4b859ad61fced5cbd2ff85155da70c6aaa1dbb6cf6c495cab03ab98",
+      "title": "Eternal Bulwark",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1720,
+      "source_sha256": "90340ef54f95672ef4405268c85e65dee0034242772af107fe3462cc5dd8b51a",
+      "previous_sha256": "d529e5feedf7eba339592fe0822e1eb5ac7d647aa5cdaef462ac63e220c43d6b",
+      "title": "Bullet Hell",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1721,
+      "source_sha256": "208c110f7d023dc289aa6b8b0489bb7c338296381aad612edf7d0e4d3def9663",
+      "previous_sha256": "38058393303a4debe2bc090d10cdd25225696cbb511b91a72065bcea76dcfcd8",
+      "title": "Celestial Beacon",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1722,
+      "source_sha256": "92a090faa73901a3008805e1376e435f93dd599f0a2f8807f7bb78de2955aaec",
+      "previous_sha256": "95ebfed788ea97f79dea85c3c0ffc34274f3b454f6abb6721f10a184ad3c038e",
+      "title": "Omnicidal Inferno",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1723,
+      "source_sha256": "a64525682a5a40d9995906c14220ea3e28f4ee7a4caff66bc27adcdb8d5a8a3a",
+      "previous_sha256": "4e77233c1aa1e2f2604384f9247abe888c9cbb66a5c93b664b1303b984bc11ea",
+      "title": "Astral Convergence",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1724,
+      "source_sha256": "9f056b8e576b5cf5ed8fd1958822143463423829aadc51c1c0ffcf1fa6220aed",
+      "previous_sha256": "22f80111828fdf3d9c13415951628a3f053b5dbbb07015dea51dcb602ae467db",
+      "title": "Event Horizon",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1725,
+      "source_sha256": "44f5cf694a9694a4602aaf7ad94891fef4b1096c9915d3816b5c90fc6b750dcc",
+      "previous_sha256": "aecc2b930bcd41dd7ea7a0aff053bf166431bcb318b0d745db1eddb95ca72758",
+      "title": "Total Firepower",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1726,
+      "source_sha256": "ad83608ef8369823a1d85f3d3a045531f9413da591be7b99189ff5bcd5082f2e",
+      "previous_sha256": "25ba59fe811435731d0a7b844c468c390498c8e704f1a1051aefb47e1e1099b3",
+      "title": "Ultranova",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1727,
+      "source_sha256": "afdc8cc8acfd4d8c089fcbb3ef4a35dcee25ecd652be629d7aa4d5d568df9ad6",
+      "previous_sha256": "5134861022c08ca456efa51841404f396a4b9a4ad6fbcbcdb476c0190b479400",
+      "title": "Coldsnap Insight II",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1022"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1864,
+      "source_sha256": "b713b8590a33f2cd83bd36c9efc20c261599512999301571486ef6c56aab6656",
+      "previous_sha256": "9ee242dc841b60dbdc9cb2b72c99bc4492c1f3b9bb0c871f4b51d2bbf9cea0c3",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3022"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1865,
+      "source_sha256": "e29481f69a3d07530329670b0aba8d89f8a9a158cd4e26fa572954137bc3a49d",
+      "previous_sha256": "cbdd7df674b01696786f69522bdaf3f95f065187dcd7da7237754ac7eea3a26f",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3026"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1866,
+      "source_sha256": "2c24fba507c4e6047f7363dffe47b29b370d91b4aa0db880cfc455ca38bcd97e",
+      "previous_sha256": "7f063ea23b3030b76f70931a3bd91fa90278bcd2914313a85ad2cc225975a9f2",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1867,
+      "source_sha256": "040e14af1b816745b29bc192e341d7b46649cdff3c6dff943189fca5a77f8752",
+      "previous_sha256": "2f81ec4cff720153e918fd6891812c74e2d459d7d143f9139a04b6c30a7a83e1",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1868,
+      "source_sha256": "601fe95cfab56bb3df3b765c9e099a8b173e73a87c2e33ca31de1daaddc673ec",
+      "previous_sha256": "b540d169f286e87e17f2619414e360ec907b6b7f40ed9eb2699e41adef13b551",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1869,
+      "source_sha256": "25fd6fa3de0074252314a6ee586b2d6af3c92656a18dd6af01ceb08c206f520c",
+      "previous_sha256": "69bbc1fb81dd892361d9d2cd93eeec9707099544060a069f75da5dd3a808649a",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1870,
+      "source_sha256": "0104072b5a389670bb3dd47c76657ef76df11b5f5bf9efd21734a3626ab7b004",
+      "previous_sha256": "fe6cfe5acd630402f605cba67f45689fc30d39430610ab5c234923151330b5d1",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3024"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1871,
+      "source_sha256": "ee3bec0ea564270f203bc0655d7e220edd7bc8c3889b4138cbaba69df4ea2bc3",
+      "previous_sha256": "1643891fe46c64d743dd12b08d3639f1a237c17d75fb0d8a74a55122b3997f9a",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1872,
+      "source_sha256": "03228a7c477183351563723625f889716c84bb5d1dc07c2a69165ef7696ba042",
+      "previous_sha256": "d149da01754fcf435a7737bd922360740a43c3b156829366bd8c9a6259cbd09f",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1873,
+      "source_sha256": "48c3dc045f87bc8f1841a2910023a387e380ea7572577b5b9cd4c5e659782be7",
+      "previous_sha256": "2db4df37636ccf1d60f02ea75e492f6e707ed9ac0a29663a9093d9c7ed7c41ae",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1874,
+      "source_sha256": "bc02e43f72c7e6acbbf6d29067e186d92dbb820d81838e70f40ec1533e2526c9",
+      "previous_sha256": "56753a71bd3f5962a46dce7e442ad0aec849a91e811ee9ec7bd901f6764769c9",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1875,
+      "source_sha256": "3e71765248558c12fa9392bfce8d175738b200309bf8e32646ef895d2b7bb4ae",
+      "previous_sha256": "eeba0da564c0a0250c9945bf4b1bf6084033b4aa57daef61d9db2737968f7570",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1876,
+      "source_sha256": "99c5df3c17e212a8729c98f61d262e3891b5b30488b98270d50c7840a31e53d0",
+      "previous_sha256": "f9451af2a02a477ba85089108fcb3720268ca0f77140be27a083b302939353a0",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3020"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1877,
+      "source_sha256": "3171ed53f2b05a49f9bd8efeb7b3b31922bcedd4286e51408caed53f64bd0643",
+      "previous_sha256": "56368a081c926561788371b3a4e3dd266859a05e177fbb956ed2c15508e2bee2",
+      "title": "Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1878,
+      "source_sha256": "2a575f7012a9fd8c00e835b7ce3bc8c5aa40b61dd97422100a6858b872fe5fa2",
+      "previous_sha256": "16bdb597728bd40946ca773531932515e860c354ab5cc7f8f1ccc69c943f47fc",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1879,
+      "source_sha256": "ba08fa85cb7d0bf458bf23b15d9c3927a9fd5095b72ba6252a60afe3486959d1",
+      "previous_sha256": "b6ed6e25314cd291a972747e5458388300aa3929da1a9f285bccb5a7ca35ab19",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1880,
+      "source_sha256": "2598abeffbc1095d56f448f43500d85bb0d63caf4de755e9ca983d015f4da794",
+      "previous_sha256": "46119bff2008beb9ac3f8b4611a317caacf9ff0dcf966ab4c227f56f497329b2",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1881,
+      "source_sha256": "4a8d2ab700ecd3e9f6bdfdabb89515d00567c208757e2a79810276fac5de1a17",
+      "previous_sha256": "a1a210549fce690a7474db23110d087b80880253be826f302f57f2f284433495",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1882,
+      "source_sha256": "eb16afdcd276b9c141a8ee8f4af0ea0e975025d947033185f66e56ffc33a0885",
+      "previous_sha256": "94f6d3864c1f9c9c514e050e0813dc3bbe5247d92e99c784d9f6d5ff420e216f",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1883,
+      "source_sha256": "f73742bdd119e51b86c86808d8746b2ab324ee862b1062123e2a638c3f19e042",
+      "previous_sha256": "976f979f0c2d7f483d9b59f648794707a43fa027475690c509a49e8fbff2d68f",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1884,
+      "source_sha256": "16f7a86647207f152128e5b72c16294fec20ff5a1343d49315229497b78c8a74",
+      "previous_sha256": "cef5c6acd59d7393dbb07503069735dc961781cd064f7c1e2bf503bb0d9f6079",
+      "title": "Crisis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1913,
+      "source_sha256": "8d9913baaaa9b17784f9eac6b168e733dff80690972fcc1922d82b96e7353d63",
+      "previous_sha256": "c35a2386b9c365bc9d6262cb52afc0ed7e778e8e3949a55ac4eb8770f09f149d",
+      "title": "Majestic Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1914,
+      "source_sha256": "642e053cb27961ae2f0dec1a6de8387c168f965e1b0ba30e75d0430cbf0bb6d8",
+      "previous_sha256": "954973756a8605c2316956ae371172613625d648f432b20af635d42b38924380",
+      "title": "Majestic Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1915,
+      "source_sha256": "437442099d1252cd3b4e4ba9efa7a624b28598646135cbdd87547dd014657f38",
+      "previous_sha256": "b416cc50bebe79c124ac30950eef2c98dd6966745e085973c78a1cde7d29637a",
+      "title": "Majestic Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1916,
+      "source_sha256": "d113bf6b8a7ef3e76e24c7a27881871e226f42e445eabd4d6d49d3b7f67ee849",
+      "previous_sha256": "9da4e777268ee0cfeb9a34950079b045584bfe0ebb0b763c18c0e2ed021be2f1",
+      "title": "Majestic Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 1917,
+      "source_sha256": "653cc79ccc6bed03f324e31346c20427e7391b216f9d79f067644e12efdcd78b",
+      "previous_sha256": "d74bc2c77de6c49bad1d0f8dadea12862331f69107dce82fa8d9c970f0ef3539",
+      "title": "Majestic Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16283,
+      "source_sha256": "16ecbdb0dd0c07ae5200f2a9780eae52c7c44c182b1ccc8f121597d033bd06fe",
+      "previous_sha256": "eb4fb587ac70252fa2b1a998fefb107b6e5bfcd06afa761b5dfebd81dcbeac7e",
+      "title": "Doomsday",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16288,
+      "source_sha256": "551b598e1c96cc54f697546cc834904845621cabcf94439cb509614082d0934b",
+      "previous_sha256": "07d68d90163fd622a195f5da5b399e16e79c714186de23893b65df10183b0439",
+      "title": "Curse of Pride",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16290,
+      "source_sha256": "6fd794f32865fee4d860c527ecf18911d8860d1c80c44ee41e708fdc59fb374a",
+      "previous_sha256": "b5b6c3c68f103aca1043ef0d6932df25bedb05185054b008e100b53a52bb24a4",
+      "title": "Purification",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16291,
+      "source_sha256": "6a17dcde47a4c447aea9fe08d52bffddaf9723926b7498f9d41793c3105db71e",
+      "previous_sha256": "d4414dcc84c32f3c6252e68047f7874b8b8093ec4ddbdf7e93d0a46828368149",
+      "title": "Momentum Sync",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16292,
+      "source_sha256": "4342618db4605f85dd2ee1387ca4ca911e5db3a40e8cbd994cf2b7d995b061da",
+      "previous_sha256": "fe9bb6bef0107ffcfe977de41e28ed299da644ecac44b4aa0adef231c5684e29",
+      "title": "Transcendence",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16293,
+      "source_sha256": "0c39795475fafa3de2dc146d57c408c578cae84bcff2f11f0b8344aba79b93a3",
+      "previous_sha256": "33e03a39d697e2720cd6526582e19dc4a928d1f07a5f91749adef3fd1eafe7a1",
+      "title": "Blaze of Glory",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16294,
+      "source_sha256": "1490e0d624c4839fadcea3c1175d4db38ad8d399ac997f5db9a8cdeb7f8f60d2",
+      "previous_sha256": "f8cd8d30d89361efd39bc940202b1c8c58a6499eb6b451b726d2be9e2591ce16",
+      "title": "Goliath Slayer",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16295,
+      "source_sha256": "14b11afa7653659092fb7026de3e93c058cfe6b8e2f119512798cfba9c241b67",
+      "previous_sha256": "56fd2cfc1d6eb9cda984108f495d244a10813b2c2a519c341d02866140f16293",
+      "title": "Line Formation",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16296,
+      "source_sha256": "8ebe8d99b7bcaecdfe080354a230ecee5b73e24b16381f5d790c4d56ad5f9d20",
+      "previous_sha256": "b8882304f95f696d0dc8d9c7773fc8ac489ea2f40a806338d311c0342ee6b7ef",
+      "title": "Trigger Happy",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16297,
+      "source_sha256": "731e61e3130209109b5f78675bf5db568a22e7de3782d81cbe6569c032fde0cd",
+      "previous_sha256": "b5316fd84d0eb8c99dcd351a561b3c7e73ce5d00d1e5156ce21a3cc5abf7e729",
+      "title": "Life Steal",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16298,
+      "source_sha256": "99d91bdcd1253a40e318b8d956635adb5c545e13ae1dd8f08c763391f08d3034",
+      "previous_sha256": "da8029367ee60532baa54fbbde8cc29ebf13b41d70ff6596b1c73d3372e570f1",
+      "title": "Apex Defender",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16299,
+      "source_sha256": "0dbd19b0f5ba60b96b7c5db859427055c9362d23a546e6c0fed1cf5c615567f4",
+      "previous_sha256": "1f44173fbaf271715a1cffaa627b024e8568f5952ed0846eb6449a5236cf9074",
+      "title": "Prodigy Cherryz",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16300,
+      "source_sha256": "4433f6cac62a8d3b0222661717a7a25108bf4f436266a700b101b1c09d49225a",
+      "previous_sha256": "5434606eb3e38f1d5609d682e8344558c5e64c2221baba42d16b8376390c5a82",
+      "title": "Imperor Hatchling",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16301,
+      "source_sha256": "b60851f0418e3f7b357971b5d22ad2e690ee1dc42b50bf7076c57b127141bac0",
+      "previous_sha256": "d83acedd9072555352dbb5ecf9954d1d5fa54d0ce96ca549d757db2e40256a3a",
+      "title": "Mini Pozeidon",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16302,
+      "source_sha256": "f13c5846c952f6478627438f16185cae337a9e9acd31e4bbffa36d8c62d90072",
+      "previous_sha256": "e2c45ccfd15339d85f569ce6944056dea030ef3172c87f62292d98281266079c",
+      "title": "Baby Jill",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16303,
+      "source_sha256": "40608a07197d3fbc04f76857bc08431758825fd6a909b8dce21e2bd282be22bd",
+      "previous_sha256": "b36fe28d95afb355b42ea3b2e582e1f9cd7c2572bbed48f8f9bbe6c0e629d8d0",
+      "title": "Prototype Iceborg",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16304,
+      "source_sha256": "abfd26c2e4355f76c88bb276f156eb3fa117a87535a17bc1538617a8db8b538b",
+      "previous_sha256": "09e1a9335b3c53112730980e779f8eecfd37d8c18bce5c85abe61e0e54ea7550",
+      "title": "Skyglider Mecha",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16305,
+      "source_sha256": "f14f5ff9e5b882035c2f807a620b6604a795ab64936c2e5c132f1be676840c09",
+      "previous_sha256": "c5c35a0451609db7b71c66d0b65dae59dcb7046469ac6d5ebf888a0a63710e1a",
+      "title": "Abyssal Chibi",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16306,
+      "source_sha256": "94987b0df36e59257568bfd272c45df9d7bdc24a8b770b0a8e29458ada298e50",
+      "previous_sha256": "91ac7ea2e73752d4a097f3aa4468f98b71a545d8861eea78d9639220674f4a83",
+      "title": "Young Duke",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16307,
+      "source_sha256": "4595deef3bc2140faeec743686ea43690b0b4660de5ff155d7983c32775087f7",
+      "previous_sha256": "45824c654fd71935250878fbbeecdeae3cf7d1fd206f4f42530ef0f84cab60cc",
+      "title": "Striker Junior",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16308,
+      "source_sha256": "722d0e03297c4d2537732b173e18669557fe38467e2c0827c7e94057145c3516",
+      "previous_sha256": "a25b7336611f9ca2aa6d1240b39fceebea89e5e74790e2fe083f9497e5835489",
+      "title": "Corrupting Touch",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16309,
+      "source_sha256": "ccfdee0321434ea1a2d89adfd736c0085ce46b6b25c0b3984e8e5e13d6bd5483",
+      "previous_sha256": "e9a70d4ca5a2498309864f3ab2021b63471f5d650b6b3c9c32c218a0cd2d0a41",
+      "title": "Adverse Adaptation",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16311,
+      "source_sha256": "624505f22033683992e3898aa468fc16db2bef5ed55f767de43cfb390ce4b471",
+      "previous_sha256": "4e868bcc87ce21fd96f976103c908dbcd11477767362f15ab7d00201ab12a7fd",
+      "title": "Divine Blade",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16312,
+      "source_sha256": "ed1c461969dcd0631137a38731f5d27817883b57d19835ec663cde230449514b",
+      "previous_sha256": "531d5ea49dc22570af9f08d86df869b50c32e9733d325727c1283e5f37a8b93e",
+      "title": "Curse of Greed",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16313,
+      "source_sha256": "e8769dbf150e24787a6ae817e79e7149450d9104bbf8fc57b838ef188e029fdb",
+      "previous_sha256": "ce206c722d3d13949ef792c09a80f369ba8a5343afcc50ba94f51cb596db8f1c",
+      "title": "Ambush Tactics",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16341,
+      "source_sha256": "3f59fedcb669a731bf1d2af81ace444a8ac7d0946237198a2fd9333922a48d98",
+      "previous_sha256": "3f59fedcb669a731bf1d2af81ace444a8ac7d0946237198a2fd9333922a48d98",
+      "title": "Temporal Dilation",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "31"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16342,
+      "source_sha256": "02867bd1d702218aa4a756b19f221d8404c84540fcf7d2391964be96defdb703",
+      "previous_sha256": "c5e5df5224b208de44d6f1c46aa7f611ddb148c0e83e1eb50a91ec8dc0d079c0",
+      "title": "Magnetomania",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "27"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16343,
+      "source_sha256": "4589b3021f9dab6e7d75629555192a1418420eb18ca68750e6da9c35b3467e9b",
+      "previous_sha256": "67a83c8d2310cb9cfcb385ce50a7713464540099ca32b1d9ad16dc7bd8b253bf",
+      "title": "Final Countdown",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "10"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16344,
+      "source_sha256": "f65358ca7fc6fbf285e6592c68cefc29ad8252c26b72adfd0ca4f4236e252bb7",
+      "previous_sha256": "f126dae9c3aaffd228db66fb08099fecfac1fba9cca084f46b3f0f5bb78c2e8a",
+      "title": "Trinity Strike",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "24"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16346,
+      "source_sha256": "433f25d7f90466e58dd02b1fcb8b4ed60d9c2d8a608efdbc74624e84176c7c13",
+      "previous_sha256": "839f7ec139ca740b2b9c6f6de21328ef5a338035641001625fea4dd210e30d62",
+      "title": "Thermal Shock",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "5"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16347,
+      "source_sha256": "0a336343f8ecaa8d0a657b2080872ceb108b233db6b490e7196e6d3c9461cbaf",
+      "previous_sha256": "4ae200115254dce7c5029105c7f2dab9b17c1b651cb61690c7dd00e867828d98",
+      "title": "Holy Fire",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "43"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16388,
+      "source_sha256": "03667a84747d1b165401e4c1a5304b3ffc145c246f76f1bd2210e5492da17115",
+      "previous_sha256": "0de4f715306fc7a89b6c01293bf52482a26e0c2e5f18e92b34d2dd31be7db0de",
+      "title": "Immortality",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "21"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16389,
+      "source_sha256": "a805a75e0d5a51210e397c67e920d59444ab410451b66ad91f8d3e34130a8d86",
+      "previous_sha256": "6748ca46bee24976a45ac51317f1d9ff53d89b3072360ec48b0cd9fbcadc1534",
+      "title": "Infernal Combustion - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13036"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16390,
+      "source_sha256": "5cbd6878ab971deaf11aa2bb10f027a7cceb52f5e1bbc82b5280284747ac88e0",
+      "previous_sha256": "30757bb8693a2cdceca0409678abda9adaaa411cf586bd243b40fbcb90fd0909",
+      "title": "Infernal Combustion - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13035"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16391,
+      "source_sha256": "8e2b7987982b4a14ea17b5198781c93cd2759db94080aeb87a4ce86dde15d211",
+      "previous_sha256": "c889f5ae65f83d16423f2e3b53c52f1efbcb582e67d232c18e9389848ca3b579",
+      "title": "Infernal Combustion",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13034"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16392,
+      "source_sha256": "e4f68ee9460a83dcc08133dd9dcc10d1d808ebcb777df731070e3c26d1c980e4",
+      "previous_sha256": "5f1bba5abe4fa896bcbe13452944d6fcf3d9ace93619bfa23e2fa48f06c11038",
+      "title": "Warhammer - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16393,
+      "source_sha256": "d828c0d55f76d21fa45bcb224bfe8840e13a62dc7045902f3e9cbe7c784eba8f",
+      "previous_sha256": "41d8c62f6c483238ef6772fb9a021a7442069712028bb8515a8475b286bdc3d1",
+      "title": "Warhammer",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16394,
+      "source_sha256": "fc952de10f84662422a2f5772e3e4f1720f56ba7d5e9b0e3a38fa56d11f41959",
+      "previous_sha256": "be1ed5955d3ec99588ed7e7e175d487e8e330cc7cd5bf17ebf97e9b1f801377e",
+      "title": "Warhammer - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16395,
+      "source_sha256": "8df5705c7f07cf5a9bddd74388589daa6edf6e3e14f2825bc07e5fcf9352b267",
+      "previous_sha256": "cae7aec38c24be1273a6170171a01773d02e5b90ce5e5ba3c67b7ea6aec4ae22",
+      "title": "Totem of Undying",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16396,
+      "source_sha256": "3922806b313e42f160fe82e66c2415e8b36a3a4cd688fd47cf3d8a998f4f4360",
+      "previous_sha256": "85d4c94bebdd4d4ca95927d6c4f25a56a768bc850671bbfdce46aac43f2d369f",
+      "title": "No Pains No Gains",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "14000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16416,
+      "source_sha256": "a5eb6f381dbe019d625b37da014cb530275544e4c9295fbcadd4e92dbafb9b32",
+      "previous_sha256": "2891ae1b614e9d317851e1bdd9c90d5d0f7e43613be1cbd5d38d1661cf69d98e",
+      "title": "Eon Shell",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "16"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16418,
+      "source_sha256": "4c2c2f75d7c0e59f59d804d9345205d0c5c1d9fd213503cea26a1808509225cd",
+      "previous_sha256": "7c6c5c17815816b787bab9fd5e7e383534c8fd963053f7cb5169c7538da15402",
+      "title": "Infernal Combustion - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13037"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16421,
+      "source_sha256": "c1376eb98cb90426b6d011c7046f0cd550f56465eaaf604e367822435ee6b87b",
+      "previous_sha256": "30ff46545482c791d563c54754effcb4cae0498a9e8e83a5397d4ff2bd8b4847",
+      "title": "Jinxed",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16432,
+      "source_sha256": "b79b9762e7fd7f7404006ea51083a4a969196fa12db6267af4f47be5707797b6",
+      "previous_sha256": "2c3195e60d5a3c37a0b99cd645e401f67a004b5eac7d5b452b998a0216e62ce7",
+      "title": "All or Nothing",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "14001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16433,
+      "source_sha256": "fa0ceb02a1a6205c005a9190c5915eb9e8a02de55f0017df87f48444d7b4ddef",
+      "previous_sha256": "1be077749decf288f2ad541ce537f87fa328b71bcb623130181ea66e8c176b58",
+      "title": "Guardian Shield",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "17"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16437,
+      "source_sha256": "fc5d9ca6691431fdf21cf95d3382f27c2377dbd1b99360640c72af7e6205eae4",
+      "previous_sha256": "270f4d48c9ff9b7443c4e1fddc15cf29d27f1b80a33cf5c35dc1f1445d7b68e9",
+      "title": "Ground Zero",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "14"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16449,
+      "source_sha256": "3cdfa9f749d0003948219362e17b029680dadbb381c88cb115a700c559585cc3",
+      "previous_sha256": "ac93602da4612296d62a52d643c81653d540102a4737cf7b231480635a336f78",
+      "title": "Hat Trick",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "44"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16451,
+      "source_sha256": "a4536f033db928002feec712b0ddc2e7d3c49c60c9113bf6a1e2c851d5e5ca42",
+      "previous_sha256": "fde6e2413c243abd70b1c7b7bf83bef26f2da207ce2a0e0e6df41f35e07c3612",
+      "title": "Hot Pursuit",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "35"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16462,
+      "source_sha256": "bac1284367760ab1aa4be1411c6434c8a33b2e8015ca85512bfccba4f74fde26",
+      "previous_sha256": "14ffedbdbfca5966f3f5e9d33bc530d11e412fe252e588ad086be67a2d165939",
+      "title": "Efficiency",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "6"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16474,
+      "source_sha256": "e8d3006222966aa16dca8353559914f72af561681d49cb73fe17dd60674acacc",
+      "previous_sha256": "f1ca535650ac7dce965f04f09dc8c1e966154bb1bb267436c211ea96ea53bad0",
+      "title": "Luck • Loan - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13029"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16477,
+      "source_sha256": "69f98f3d9f837c080c27e243e573d67c9d52d105d0ec06a07e4e0984867ec8eb",
+      "previous_sha256": "e3a11fc81841d2d1f9d6d1e3c59097198f15707553b248d4f4bba7bd14a38239",
+      "title": "Smart Shield",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "14"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16478,
+      "source_sha256": "be66d523622bc993a27fa67b144be244c43182a7c015e9f98ecd6bfeb56db921",
+      "previous_sha256": "ab5b674f2b4632c44a626cdc80b4ecd3926495690269a0ae162e11242b4707ef",
+      "title": "Lackey Comeback",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16479,
+      "source_sha256": "b7a8ef5fe0dc1985123a1bf304d3705cf195feda83a3d671a0587802ebf264a0",
+      "previous_sha256": "76ed8c9d7fceba5c97123bd21fd7a5f13940500a7a0a03fc6f68d7a4e39a7681",
+      "title": "Expert Fast-track",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16483,
+      "source_sha256": "ef619797bf28cac99f8f79f89ad88702c0d8d8b9e664d8ce7caf6bd42fb2fb79",
+      "previous_sha256": "9a10cb0defb8954e4f7dcc43594200ab020ae1c1c9db09514dd942195142ff8d",
+      "title": "Zenith Radiance",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "23"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16527,
+      "source_sha256": "540762ad5c434b2c40d459889a6e2eb1995203e4fc15318a3773d992c14e1001",
+      "previous_sha256": "a431903a8993ccbc7485d7e472e4634f137f74f927ecd5174f7f6bef34983514",
+      "title": "Volatile Barrier",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "11"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16537,
+      "source_sha256": "d41051272ab084adfb4067fa5a581b27778332237177db15167757b29382a146",
+      "previous_sha256": "4c82be6b9a4712387891f21443defe34e361959bee2b38f5f0461d961b7de426",
+      "title": "Syzygy",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "9"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16556,
+      "source_sha256": "49e66fb0dfdfab4f89b6c7c6bad8a6fbe038ed44c9db47d07016f23155ca8725",
+      "previous_sha256": "b6979ed078b73cb2678875114479ff91818fa3133685814f6e337b37d118ec32",
+      "title": "Exsanguination",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "2"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16706,
+      "source_sha256": "27f34772604d9863e54e80d8a34eefa99f17bf1a37ecfcd7fce2887bd2753aa4",
+      "previous_sha256": "79fa8d4d3c90bade42b0b1f0f373bf50c15cf000de43e364122558be39541cf7",
+      "title": "High Grounds",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "14002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16755,
+      "source_sha256": "dea39e940b3099171c0a6bc05736ef2142843cff17979fc38d1eea0e2f7f3e6e",
+      "previous_sha256": "90a2787291f4d52e524efbc08b96eb3f9209899ebbfa7764cb3033ec2173a365",
+      "title": "Scorched Earth",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "27"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16779,
+      "source_sha256": "ef03ffc77444b2510f67a765993dfe2deed95881a7264ef56f252d3dbb4cb09c",
+      "previous_sha256": "8e00f1896547ed9bfdb591538c92850086c5767431344aa4a0d4f745c6adf5e0",
+      "title": "Cobra Stance",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "34"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16784,
+      "source_sha256": "763b6a1c42a62aa2e0e664e815b90faeeaf6966274c87cde48b151cf48936f6d",
+      "previous_sha256": "abb5c0da31c4ae787664ba353bbc320754a833af7248b75efae0866dbe98829f",
+      "title": "First Strike",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "17"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16791,
+      "source_sha256": "3c3bfb7dccb429036e1a2dc9f0de662cbe6ff28ed184ff11bec100595a118cc5",
+      "previous_sha256": "abe26cc872d6aee3fdaa19df68da491860bd272dba330b1397465d5426556850",
+      "title": "Prism Fighter - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13041"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16796,
+      "source_sha256": "8ce30fd4a18f4a9932baaec656aa041908684e35e90aafc5ae6d4ea149c5c377",
+      "previous_sha256": "4f5903cac50d1e74f0d04ad728157a8dade630d0319082178b7017805cce94e0",
+      "title": "Luminous Feast",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "35"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16815,
+      "source_sha256": "139e42defa76f298d23f1802fe4bd2697c7056c27c13e642ba7e8a483db28d0c",
+      "previous_sha256": "f0421370268716245d2558c48645f8354489babb2fd34da67e6dd40363fc02f0",
+      "title": "Flexible Loadout",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16821,
+      "source_sha256": "240327e7ed2bf4fa026fc2633878a57d0d067a8e569d57b1595f3157f01d5d0f",
+      "previous_sha256": "180fb320b8024e4db37cc77993948b1e715250974782d7a798e5a812be97e655",
+      "title": "Backup Supply",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16826,
+      "source_sha256": "5ef51f516f2f7b42142ee40648b14f48e2269f6aacd278c678947b62a77c6743",
+      "previous_sha256": "3b27c87edb7ec3cc9c4e2a3cf010baa1a686b7c353233ed1c60dc256b81c11a6",
+      "title": "Omnipotence - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13049"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16840,
+      "source_sha256": "7f499e7ec278e17d8615b738671f03f4e691391590f40d52a367fb09ea20a7d2",
+      "previous_sha256": "fb3c2092ea70da1a4e5843b136f0afdaaad22c2ee41d9b323a664dba6526c556",
+      "title": "Shared Roots",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16869,
+      "source_sha256": "14935099915fcdb347b44c1238c2fe71d77a4e830d73e89d715cef6a3e4a64dd",
+      "previous_sha256": "c069964e889a0456af997474f9eee602cd701f06f9b12de6a9ff72a4b8dbefea",
+      "title": "Speedy Deployment",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "11000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16870,
+      "source_sha256": "045e06c80eb1bd7a7dcded239f2a91559171489127b3d74ec8dd49fb1401bf67",
+      "previous_sha256": "045e06c80eb1bd7a7dcded239f2a91559171489127b3d74ec8dd49fb1401bf67",
+      "title": "Hidden Plants",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "11002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16871,
+      "source_sha256": "3d435c993a29e8e76b39f14231d8083c8d9cfd41842ade7c25782bf501d94a83",
+      "previous_sha256": "432cf9e66b3fa7f87e783e7cf3192db1ba5830c2d4bddb954144b0daec48701a",
+      "title": "Instant Growth",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "11001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16879,
+      "source_sha256": "7340acc63ccf0f55fb9befaf4cba711613b9f9c3ebf8a6433cdc4f716de2dd79",
+      "previous_sha256": "e97d3dc7a880302a1cfdfcf6d11bf0e5ac646e4ea493a71431af04943ea185b1",
+      "title": "Artillery Battery",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "15"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16882,
+      "source_sha256": "6b3962227cfcdf4bef8515861d1a7f167a1f8ef65d8ec208986eb23023ecd223",
+      "previous_sha256": "6e40a0422113002d7fd6c3055823a6db445834e7c25df96f7ceb6878660eab60",
+      "title": "Lost Diagnostics",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16898,
+      "source_sha256": "cb0d56865ee7238a7c8d676968d70c5331e11454d006fa6c8839176f91283c6e",
+      "previous_sha256": "0527e3cfe29b8d6ebe8f5a6fb2dc7b1d0064062e0e396ff6ffdb45769e7a9e6a",
+      "title": "Frozen Horizon",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "39"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16899,
+      "source_sha256": "dff2ca635a63980ddf974e962bfdc715ed52c3e2d9629384d67651adcd290809",
+      "previous_sha256": "f13a9ec98ac7353d7c952a0f69b288d2404a76ed4728634336b831cd39c4afd3",
+      "title": "Frostfire Tempering",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "53"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16906,
+      "source_sha256": "80f67a58c283005685e63496e393b6e5cda24a1466129b31c03c1b487001778b",
+      "previous_sha256": "44fb62702d352cbab8f4aa765553265b3b1d4b621cb2c4687fe474ba8ed84cb4",
+      "title": "Hibernation",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16917,
+      "source_sha256": "4cfeb2a0db454d9a4f3ca3d2575dc94689d61642946052ae6c2ac6d07fd704c8",
+      "previous_sha256": "ced61043daa2b1b27cfd7c4267a5ed7259ec7734ef8cfef09f669d3971bcacfd",
+      "title": "Icebreaker",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "11"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16929,
+      "source_sha256": "69c376d00544c2550cd51359c6ae0f865ec58ef9e5409c23f01640f40efccb10",
+      "previous_sha256": "26a9546ff54b2f1f7e2bcd17ac4de48a5a762bdc1fcac71412511e973d76fcd9",
+      "title": "Absolute Zero",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "4"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 16973,
+      "source_sha256": "f5633e1219361a57145a7d316fddce00b91604ef6ac299b521e0bd18c519694c",
+      "previous_sha256": "9b361e51666ee430d6b6a6c1c2d42cb8de4c98255d7a6f9a4a5c0dd9207cf9e1",
+      "title": "Bankrupt",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17094,
+      "source_sha256": "31affc0ef80c9b067df8720b5d68a27f989506dd134762b260914dc71e2cf97e",
+      "previous_sha256": "4bbb30e2c008207657fd70dd7f9b9b012e04bfb3670b797de407ade706a38b1d",
+      "title": "Force Shield",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17095,
+      "source_sha256": "eb6fc45256b6df990db82baf9015e34274358bdc969298285611d3b6053f047d",
+      "previous_sha256": "eb6fc45256b6df990db82baf9015e34274358bdc969298285611d3b6053f047d",
+      "title": "Megaton Blast",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "2"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17096,
+      "source_sha256": "1025ae70fd59881c745fd19cc06188dee3b987a058cf2b725861ffdf9013d403",
+      "previous_sha256": "63b4b96730e5fceb66e059de8821a7cf4ace2c96459d1510b2ce2680fccebd2e",
+      "title": "The Last Ditch",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17118,
+      "source_sha256": "4d45007ccb0229ec4c4befffd5df75e0087fffb9c03e726aee31384d32309968",
+      "previous_sha256": "4d45007ccb0229ec4c4befffd5df75e0087fffb9c03e726aee31384d32309968",
+      "title": "Breakthrough",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "0"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17119,
+      "source_sha256": "b9fda4c2dc2f613bd9df0ce9f022e87ac7082c5a89e3a35a94bf17a0e0d565db",
+      "previous_sha256": "cd87aced219e0daa316a07dcbeadeace5f69968ca7fbc71a71e74a60772025c4",
+      "title": "Shattershot",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17121,
+      "source_sha256": "7f41d0f7e644e4d5778b593ee36acd8eb205e07ed72474bbb2f3b93bc61d174e",
+      "previous_sha256": "defd5f28f49a634e6d9c59ed1262e6ab06fd9b71017f47b7d8fac6345f0bfb0f",
+      "title": "Gamble of Bounty",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "29"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17181,
+      "source_sha256": "975b805f818e893e4887e03e0050fea2ff1a9e0e7646087f35b4653826497e6c",
+      "previous_sha256": "614f3c6238349086e8f55814bb2e84de0f937ca6f16024a2b339a8477514d4aa",
+      "title": "Coordinated Attack",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17189,
+      "source_sha256": "93bd9bf4de3b0e1d3b356c7bdc437e65864616dd40341db8eb1060188bc52eff",
+      "previous_sha256": "19cfb31e63561a014a00024a9401a3b742b8c0790baf65e3de8eca252e3f6130",
+      "title": "Treasure Hoard",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "28"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17213,
+      "source_sha256": "7efa046507b47eb8ae3bcfd2936de138a6efb7ef77e2e224cdb23b0c97928210",
+      "previous_sha256": "b0fc797f69724e7b3de18ea52fc1ed55c85f7fc98178f5253c1143a7d55932dc",
+      "title": "Reactive Armor",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "29"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17247,
+      "source_sha256": "12430ae728d0a2abbeef4ea476239ae8891a24e045c914f7cb476ad75e9d581c",
+      "previous_sha256": "1a0f6a566fb164293233b1a683aa5be1f76f959402c6e8ecfdcfff6808d1689c",
+      "title": "Controlled Fusion",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "18"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17273,
+      "source_sha256": "854f643fb790d71bc3e73dd219cee4d732043cdf2c507ab558a05b6d8785b4e4",
+      "previous_sha256": "854f643fb790d71bc3e73dd219cee4d732043cdf2c507ab558a05b6d8785b4e4",
+      "title": "Resourcefulness",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17274,
+      "source_sha256": "67a56ae0ee4286dbb0ceb7a617520647ecf9ccb7d5719857c28fd7cef68171a0",
+      "previous_sha256": "9e1cb955887fee4ad555fe03b26fa4bae604c85aa11c4a034fd8d12daebdc292",
+      "title": "Shadow Dance",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17278,
+      "source_sha256": "ec1afd01717378ec40efa3e950de9d7f9e2f86ca2f8ee06edbd36e84af1d23b5",
+      "previous_sha256": "cc5169c88c1e83f4418f6066b98ee0706d5547dac3ddd67cd45715d11d3c4c18",
+      "title": "Heal Leeching",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10028"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17316,
+      "source_sha256": "8669b5c5bf1c1ca1f2bf58d02173474be5166c212b53a16d04263729712b5e00",
+      "previous_sha256": "652e628b7c9d38b4e75d586d20e9687292dc0270fc789bff3cb9a5833f350836",
+      "title": "Whims of Fate",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10044"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17333,
+      "source_sha256": "1f5497d3f6240686026eace9bfade054639cfa608e9c09577c268c658f749124",
+      "previous_sha256": "c329446ae448f5fcb676e7edd9b112bd0b84636451dcf916ff6eebe0483f38a2",
+      "title": "Accelerator",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17345,
+      "source_sha256": "bf4f3c893c743367b5b538a063568ceb6dff72cb50419737917a951e7a0097f6",
+      "previous_sha256": "be42e0c85e8397acd888e899227a8a0ca8ec5579ef933ae58d15b2c67e41c6cc",
+      "title": "Bloodlust",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "0"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17353,
+      "source_sha256": "bdb89d562e81f2f44b770567478b31954ca74c74b1f1b1d48fbbfbd7418dd012",
+      "previous_sha256": "5d7977a736eba7d884e4cbf548282055e1de7f115523964355fc906f92c6a6e7",
+      "title": "Fate Reforged",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17365,
+      "source_sha256": "de3bbc269affa2b876094b054fbcca13128460602bea4204ba3350676cfff135",
+      "previous_sha256": "156fc123353e5c76dc6079952ec45aecb6325f6387d547f00248b39d3387422e",
+      "title": "Royal Resilience",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17386,
+      "source_sha256": "d8e3970a0fc9769dfbca61847194880cc3717832d24db27d01a6e906fbf97e68",
+      "previous_sha256": "9e889e0d2dd8ffd1ff6b0006efa35a104ff45b8199fd8667ece7a067a5489eb9",
+      "title": "Short Fuse",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "8"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17453,
+      "source_sha256": "23568bc1d6419b3e6f85643b0b69fc481cdd4e6da6f5d7c9249d9a2dadb0dc47",
+      "previous_sha256": "f8d3c005a6bbdf096a3f3416f1840d002e39fe14a7d915a89f97e58ee77a9180",
+      "title": "Rejuvenating Essence",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "54"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17466,
+      "source_sha256": "7e643fdbea1790b821a12380b4e3663e8d2ddd3d8f2cc4391b9b15ccb41e9bf7",
+      "previous_sha256": "d4479470a444c0367a4f39b9d5b47888bbf14f818128bc31938f5cf0dad11b07",
+      "title": "Large Ender Chest",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "47"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17487,
+      "source_sha256": "70094b350e6c41a4695b1cd5b3fe4825c23cb5ba3220da38ae1553921b64b9b3",
+      "previous_sha256": "bdc6b89b49b7c347bb19d597922cdc5da5fc04ab12b055a953779cd47741868d",
+      "title": "Fast Copy",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17494,
+      "source_sha256": "c46d9c18c176f0795aef76d033b96abde33e947833d64a538e8d74e95b3552d5",
+      "previous_sha256": "b542ccf3b30c25c7a47857258edc535365b92b65b3cbda787db9ebbf47a505f3",
+      "title": "Reinforced Hull",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17500,
+      "source_sha256": "fc5709542e3ef7c73bd0a7209988941be17f9889a632b45aa8af2e9d3a700bec",
+      "previous_sha256": "506f2b18b9b1c9ae88433972cc3b0d61520c5891c4a494cd02f0b824f70e96f1",
+      "title": "Penny Pincher",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17508,
+      "source_sha256": "f7b4df00aac1919c08a20c885be60b3abddcd606426e73c436b8999b26278033",
+      "previous_sha256": "107889dacd4a09177304cb49f7719b8380bac93c9acad19dffb9d7a407fcc58a",
+      "title": "Replicating Bomb",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "39"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17515,
+      "source_sha256": "631b0bf769b1b253c1d764d49319da369b1ed95297ff903c575a2a9f59a3a477",
+      "previous_sha256": "59825456e6241d10ae378193ddbed5b6a32daab9fa9b2e0995294ea8a833b3fe",
+      "title": "Power Bank",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "39"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17516,
+      "source_sha256": "880e046c403a1a21e80c30000a18001770a75fa6fdd010ccf53e0bda259500d1",
+      "previous_sha256": "971578cfeb218a36906961c920bbbe0d59b3e28f8ed1477be4aa4cd671afe307",
+      "title": "Numismatic Engine",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "20"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17549,
+      "source_sha256": "1efcead643e8e4383bf253d4a13fbdd0d1a5704b51b8c86e6f747b1c205cad90",
+      "previous_sha256": "68a4a0ed848ac8be1d8a6c34ef44b799feea8f0048f2259ea6f0f7d599f265a1",
+      "title": "Lightning Storm - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13045"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17568,
+      "source_sha256": "1318818380cc8837b443078ab0e74acec34fe05e39b0561c9a98e8bd51d52fe7",
+      "previous_sha256": "26e557d19d18ee0e033f79dc7d7495a74cc7af597bb62328d16d6344d8ec5e92",
+      "title": "Golden Rain",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "21"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17571,
+      "source_sha256": "7ed6b111864754e88980b8fec667c897cc67b177c5d97d69a736c668cbcae68c",
+      "previous_sha256": "90d16bcd1c8538daf83b10299e6915e7120312425943d7d2b7289d920ad63d75",
+      "title": "Photosynthesis",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "4"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17572,
+      "source_sha256": "fd39be509d24fb41e19bc8f3e9c3298403e40cebf511d97d061c7fca7de402f0",
+      "previous_sha256": "bb163fb9535c8a040763c0839afb264875e43c338bee409d882e75971bd40e55",
+      "title": "Predator Instinct",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "14003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17646,
+      "source_sha256": "02c1c973cdeb741a180f626dbba318802405c1b84ad9ce3af1fdccafcb70e472",
+      "previous_sha256": "668da14b624db233f04409036fddca5a18139cfe3d25d5ba36d85676790ed2e7",
+      "title": "Luck • Bounty - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13033"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17730,
+      "source_sha256": "59064794646cd43d96e656264e3ed316125fe42e664b27d4478a12e905291b54",
+      "previous_sha256": "e11f406f6748a74d4b8a79f3acb7d662b7acc31b43aa3599ef615d5c7bf8848a",
+      "title": "Desperate Detonation",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10031"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17739,
+      "source_sha256": "c26c0de6148a2f01c245881c55ec97efb379cec4b577326e219bffa3a7b3831a",
+      "previous_sha256": "5fc21082c8be89356f64b416a70190b6da754f77b5cf30ca7afc21cfc1d8e36e",
+      "title": "Clone Army",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17767,
+      "source_sha256": "0c8d78a89622a448c589bc4ca1d6554e29857e9dd23c2180e9c7ba83aa7c2d3e",
+      "previous_sha256": "82cc4d049f6f051787b3f95353f91ec9be4d5e93af9d1f0f91975dc8f56517f6",
+      "title": "Little but Nimble",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10034"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17779,
+      "source_sha256": "24cf6aba11a977f9aeee8cfd80fc70617d246c68bf3955cb9d22681a21129df5",
+      "previous_sha256": "8ddc8c6cb65e28a2243d5f9a7b638cc787c673d5c7c644645a2a69c6f12bd51c",
+      "title": "Path of Pain",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "6"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17780,
+      "source_sha256": "7642e8a285a6ba9efa8ede09fbbefb9db6482a7bc89b72c83bc22f518d51fc1b",
+      "previous_sha256": "197df81cbd2979b6c6d6422ca32afb217ed275c66a30dc5a9f8ba9f010f1c9ca",
+      "title": "Stickier Butter",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "32"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17793,
+      "source_sha256": "936f4ee1957d0c5034104ce42ee22eace8e67729eb064266fd26dd5433bc3b05",
+      "previous_sha256": "cfb2ff4a24205a12c2a573bf926c4d6ad147013e2bf80290a76fb1b743bd4de4",
+      "title": "Worldwide Parade",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "18"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17903,
+      "source_sha256": "2c331c76881bc1c4d47f4425a381a7b9e9d5068a5dc703429480db4e09dde5f9",
+      "previous_sha256": "7ad7b8646a3c0cea563c3cd790e6aebe067efb7289e5b7c5872f8b7ad027b46c",
+      "title": "Deathrider's Curse",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "37"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17922,
+      "source_sha256": "ab0de64a101eb8c3ef537bdee00c9a27293d0009256746447e018e1d78ec5843",
+      "previous_sha256": "2f16a068d2c9d9e10afbe40f76c0254a5f0b3ebb34ddfe0e162cb80bcfb66ac1",
+      "title": "Luck • Loan - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13027"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17923,
+      "source_sha256": "bd116caf0aba7d00d4201f192d257b31c15de56f083a088913eec7591d138b62",
+      "previous_sha256": "0ce2c544040f68818be895374326f9b0399218515b6eeb809037fa28a4ad64f4",
+      "title": "Luck • Loan - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13028"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17924,
+      "source_sha256": "a01184146ea252a3d9044c25bf2f9b4a11a2b3388b809ce92008c8226acc3a99",
+      "previous_sha256": "79e7364c3d32c4a532fa57109870ac189072f6c37d81d18f6f228fd959fb7109",
+      "title": "Luck • Loan",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13026"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17925,
+      "source_sha256": "682b12d4aad8ceaa84833b547d81dcbbeacbb6a6427fe2ed98d71dddbfaa5f7c",
+      "previous_sha256": "d32644d81297f94393b8b85f7b9a069e02d7a4a18259f20841b94438337d612a",
+      "title": "Luck • Bounty",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13030"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17926,
+      "source_sha256": "4da2831d0a9843f3ba291ca129659104950217512c3432b59d242962a282c196",
+      "previous_sha256": "d4d3a818340d368d4ff700ccc2be2d5a93beee83ae7f0d36e8c2022d70fc9b18",
+      "title": "Luck • Bounty - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13031"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17927,
+      "source_sha256": "32f78efae40c942e1cf87ca920a3144aaf368fcae416e3cc6431a68526678778",
+      "previous_sha256": "e032e74cacb87a6b1455e981bf633b47dede50855c07799c71c9253a48092a03",
+      "title": "Luck • Bounty - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13032"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17933,
+      "source_sha256": "234f595d6002200efaba6327a16fbf017a2871e553b44f232e8efb9eb483e098",
+      "previous_sha256": "faff5d40536e454557b2001be8e6715f588658472dfe8031dbb2c506cff0e707",
+      "title": "Lucky Loan",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10022"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17935,
+      "source_sha256": "2d95cb53ece4abdb1096c0d35c94a2e54e487ea428aa30890e2a06f63bb9bca8",
+      "previous_sha256": "3de99a9a91fb6d0220d419abd180bec0852053f4376539f210fa266b622e0343",
+      "title": "Phantom Waltz",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "13"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17937,
+      "source_sha256": "101e66f5fa99f6892c9463397e577fe2a8555eaddcffd627f15be2326cc5aac8",
+      "previous_sha256": "5d8e674a400c9416e5f718c7cf1d388f60220b6a72973a022bc085e6084fed57",
+      "title": "Speed Charge",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "26"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17938,
+      "source_sha256": "456f5f47f23a897e4564a3a08f0d380b8145f677bc6fd9fb6a9abea2a32787c4",
+      "previous_sha256": "e6fa282df0a200d843dd9c9f8a12f2b0b7f7bef77bc4f93da37e0ccca28a70f2",
+      "title": "Supply Drop",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17941,
+      "source_sha256": "395251ad9521ea980d20005857acd66c4042641e0aae1830d7e6b3a511aa67f1",
+      "previous_sha256": "64897838d8f20ccd60e62baf338c212cd62b81f1e7f4689d5e555e21853f66e8",
+      "title": "Cheap Aesthetics",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10036"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17942,
+      "source_sha256": "34c383f85f9763678fc2b20b0ef0c640e4ed439cc3af38c57c29bf350f7460b2",
+      "previous_sha256": "ef0a77867db2b2b16815faf158fbb5fc89ebf33ae7d068346582980b5d1dca3b",
+      "title": "Enduring Edge",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "32"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17961,
+      "source_sha256": "44669c33dec4e149cba76859c3a134bbb1f5c847905f58a6749747c362f06992",
+      "previous_sha256": "7f5dbe3568c4b1f34c42ad87edd8ac8ae0e9d41b6a786e032b721eeecbb95169",
+      "title": "Shell Shock",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "25"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17964,
+      "source_sha256": "a726346968b27efbd1b1d5f135a00195a0c061ec8de4f18b22f7691da89722b6",
+      "previous_sha256": "0d879763a4a84221f942cd2a7e141e9715b0ee2691d4af552f97d8a1b98ae98e",
+      "title": "Home Run",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17970,
+      "source_sha256": "6fed4193d5cc802792a1b0030abc087708c64379a14cfbf4d40457593dd05f59",
+      "previous_sha256": "2a8167ed6f59f1bfbfcf70f71907b9401439e3733e655d7e219041e381752efc",
+      "title": "Strength",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 17976,
+      "source_sha256": "8ac5d41c6d7f8e372c6227c30e233140537a871d4f6c6d78b9018197f03e5553",
+      "previous_sha256": "7343159d3846cbe928e93353e9f6ca2ec2a07e79833eb47627bc7bb6ae9cc54d",
+      "title": "Warlord's Might",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18028,
+      "source_sha256": "983e6a22b3277fd3eacd5cf9478f124718ee1c8d03c3b780403cfd146947120e",
+      "previous_sha256": "d4775ff64ba024f601b4b7b987291db66bd747a18a7dcecedc3fe5dde23098fa",
+      "title": "Necrotic Growth",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18029,
+      "source_sha256": "0b0d7e44c0e2becc117ab1836f2183a2c0d3b5c3f5ccb5746210ccbb43d24112",
+      "previous_sha256": "0ae93844dcebf5eaf511aac2974085a3923ead5dba26c4305a9fdad8effc230c",
+      "title": "Second Wind",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18101,
+      "source_sha256": "73333f2a22943e7dbf996d9e879d8bab67615299aa4d9caa635ada189d4ebb77",
+      "previous_sha256": "78daa27d15679813607fc758db3718db10b6510d46df5ab1c1dd4273d661092a",
+      "title": "Zomboss Protocol",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18108,
+      "source_sha256": "5bceaa6ba2a36c358a12cdfd23e042550a4f1b4ad9a50d58ce83b59504dacd1a",
+      "previous_sha256": "d27d9893dfcdad8c4a3f9662fc9b9d50b3f2bc39f2e71d4f8fb2af73348594e8",
+      "title": "Acquired Antibody",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18110,
+      "source_sha256": "fa594a6e4ff34ec544f700a0dcfd5bfe24f00aab1004e9c713036b75ded7b257",
+      "previous_sha256": "4c71467d12a60777acd0827980c3bcadc0321aa4e7ea39ba164224560feaeaee",
+      "title": "Rapid Reload",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "3"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18115,
+      "source_sha256": "e8892fae16cdbce38ef9a10d5c5283c9fd6ee6114596fd06de9140ca924b4f46",
+      "previous_sha256": "5de3400e6984bad4025d728fcd9561088884f5f4a98662b38fd9169721251c91",
+      "title": "Absolute Immunity",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18116,
+      "source_sha256": "ebc36d03506ff57b4aa8d4447b04ac504b3bab778d2a611fd1b22b0baea00beb",
+      "previous_sha256": "9d122b81c490ff4465a661196d029d924d0ff2421524140665d561f87c2c463c",
+      "title": "Melting Point",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "9"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18120,
+      "source_sha256": "0d5d44ae4514c0803f4fce27d814b61b5289fd7a4025f4c7dfd3c5cf289ac9a1",
+      "previous_sha256": "62a39c3471c9aca99a1aee17d1294548fb5981d1a4585ed182cbbce464eb65ba",
+      "title": "Restless Onslaught",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18131,
+      "source_sha256": "26198ed84e099aa75deb6a6de7e653ef5695d3de5414b515d3a8d54212f77972",
+      "previous_sha256": "9f6d525d4984519bd129a58139378e90df36d45569f8234b18a648146056007d",
+      "title": "Power in Number",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10039"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18141,
+      "source_sha256": "00e7ced5614a90ce8d3259163c70480a78f8a3793d38a38181e2e18d50eec80e",
+      "previous_sha256": "bc716ff1624bd3fa648c26acd35fce96113bfa30da0552844c6abfc305751497",
+      "title": "Bad to the Bone",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "38"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18145,
+      "source_sha256": "2e4fe12aea4200aa0f3a2eca678a3e3171db37b521ce871918402271e00da36c",
+      "previous_sha256": "9d96912a02c98f7031a1ca68f2714c570698fa71d0d0a132c64eb86ab497aa9d",
+      "title": "Cold Front",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "38"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18157,
+      "source_sha256": "a2b376100c9eb873b7be1f7c470ba112b27cb36b443c99acb9e9a50c22553864",
+      "previous_sha256": "eed5c46da68eead247ba8bb2f5f6fe240b1bd909257e3a4731c03887307214d7",
+      "title": "Zombie Ensemble",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18160,
+      "source_sha256": "7b17dd2f8ee6bc55c136fbc751c40a86e6ad3fea84ddd5c533b4b5900f67a91c",
+      "previous_sha256": "1c302b97c20c8cdef3ab0dc40caa24f1538d7140f58e5ce672418e1181374335",
+      "title": "Needlework",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "17"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18182,
+      "source_sha256": "9143b0e8585a3ebf50d210a7ed3f127f283be2be7378109a41fcc223a2714385",
+      "previous_sha256": "75668f0201ad1e08257337c5bb0682acd15045dd607bdb5338c71987cb1aee22",
+      "title": "Drone Master",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "16"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18188,
+      "source_sha256": "5325bf7c8ac4c9c0b5cbc853fc7ecdbfd91525706d840431dafa1b186170c420",
+      "previous_sha256": "b3ccb1254b51d86bece76578e14896b615ce16f44c883b804cdbab5369e714d1",
+      "title": "Escalating Apocalypse",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10030"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18189,
+      "source_sha256": "72e832caab5bcb7257599a7c227b9494b20124a3ac3432302f70705054e84ccc",
+      "previous_sha256": "6c1de1f50e85dcec1cc7ea44e1d2455f85d3f3ad1ad2a54f8198fdf811efe232",
+      "title": "Rampage Spiral",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18192,
+      "source_sha256": "da1bec83165a946d282e35c31e5d7162558ec0be1bf8e3b8bfc49a7a0d198f4b",
+      "previous_sha256": "1c04bd72952c37b717e92b595fd611e66a6b2803b0d7de1aaf94bea836657121",
+      "title": "Heat Riser",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18195,
+      "source_sha256": "06ed7917354c1001bb12d775d58ab102633847b25cd796a3621561e9d03c8552",
+      "previous_sha256": "63521fa39b9fa3aa75306bbfa7a8c663e1d3f6086027684ca720a3d808b26773",
+      "title": "Adrenaline Rush",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18222,
+      "source_sha256": "d9ad7bf3f6cbccfc3564470dcbd711303bc1c9d23c480e02852f31dfae76da93",
+      "previous_sha256": "f7114f68c5f1943b88b7abddc11dc6b3017b4b58b075c35e63754c1865c8c2b2",
+      "title": "Warhammer - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18258,
+      "source_sha256": "44bcdcc1a529bc53c6a8d7e8a93e13e7d2667d50314a6915ed344326acc5d1df",
+      "previous_sha256": "7398ce7fde18f182930a9c0a65b4432bf3f30c1a8025effb497cdac22d7d8451",
+      "title": "Limited Space",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18267,
+      "source_sha256": "8b6ae00bc365f65a8a30615236ecc2f53b6ec0c74dac4030fa1b1ee1e771c86c",
+      "previous_sha256": "b6733691f56df8f9edb1bee50b11c87d009ce452ed21976cd6035e6d7d93879f",
+      "title": "Grand Theft Mow-to",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18273,
+      "source_sha256": "bd184dd4f781dfb548d50169c0c80c2fa9b11f744dcf2b7bc828faa3f0364704",
+      "previous_sha256": "5dc6a7588c49ffc0c2a6dbd22a4330a47df4166821bf8c2c7716c4af84e977c6",
+      "title": "Enchanted Shield",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18276,
+      "source_sha256": "7abb86658cf584d8d162335a04bce4bca24f10ef39e93762e210e8b540572bee",
+      "previous_sha256": "3f56cddbd276038cd07f804523513a239f59c548e719af215f18cb07cd238cda",
+      "title": "Lightning Storm",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13042"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18277,
+      "source_sha256": "3259bf6acda17ec1fc4372e66b097f4956266ead42269aa0984cd5ae25e7ce24",
+      "previous_sha256": "d6c66ef0b6843d22e84c06f89d743d71cc3be862ca4a4faf0a0b355b4e4a3e5c",
+      "title": "Lightning Storm - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13043"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18278,
+      "source_sha256": "7ea7f210b66d1966b1a9abb003a6c62f8c2df47861119e6b45d8f49f77d51ef3",
+      "previous_sha256": "c79a82219ca4d57044bb4d61c0623845b671e980dc7620e8caa3024d0ec7651b",
+      "title": "Lightning Storm - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13044"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18286,
+      "source_sha256": "3d64f9e78b016be9d862971594c168fbeb3db05af7151d3c97b4feb8afad8830",
+      "previous_sha256": "17e3237e87a2af9be29c0a2912b290e9141be5a1ba83212a55daa290bbffd529",
+      "title": "Disassemble",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18300,
+      "source_sha256": "8f5b6592738962f964b19df6f1aefdee6d8d0852cf64fcd86b2e01584150f253",
+      "previous_sha256": "b628fe67e675ef33334343c8ead2de462bd202b2a1ce7ea35f0f2ebe6ca1a60a",
+      "title": "Alpha Escort",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "31"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18372,
+      "source_sha256": "a2cc8f4ec9fe35c265f021a7d5d2c515a84382825cd6f59bc21c013950b11acb",
+      "previous_sha256": "44988f275c87dd197fd09fe6ba360087492c4327302b922ffd4c8e002308336d",
+      "title": "Call to Arms",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "0"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18380,
+      "source_sha256": "cd7141e53a78af9b9a9c430b08c7ea9ff76438381da9ef0e5b1c75c67ec5f093",
+      "previous_sha256": "58844d10a9ea078fdf9e6d9adc54cf67d925ca869f424d9bf8db30f0b8b7aa2b",
+      "title": "Prism Fighter - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13039"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18381,
+      "source_sha256": "adae006c6d2111437823f1a3353b9df3d8ce4f1350d48577f0c0bc550532481b",
+      "previous_sha256": "9c3156caf9101be8fe9f1199bb1bce5cd36174597f233a5eeb7133b245d926af",
+      "title": "Prism Fighter - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13040"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18382,
+      "source_sha256": "e0a6085d6ad4cc57740237da50526b05e5aa4c5cc6a089e64dcbc046dda8d043",
+      "previous_sha256": "9adf032834caf7068ce6aa01d2e3bb999ea409a179d35c92ef46e5a358e1553a",
+      "title": "Prism Fighter",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13038"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18383,
+      "source_sha256": "a0a5d474b32d6227d7ce7b67165948d8578c759f80fb035638a73bb51b394dd6",
+      "previous_sha256": "0d3e6a8db790dd87b3d939c5f6e1151ba2df3979c9109002f9738e5b4e9bbd0b",
+      "title": "G-fish Bomber - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18384,
+      "source_sha256": "36758209fe9b23b63dacf1943ea40b79a15aaa1c6dc509a48b5e699897cc8225",
+      "previous_sha256": "510f79f9b761c63e34488f9e3cd0e02b2b8f1142e6d5664c3d3c98fca4166b4c",
+      "title": "G-fish Bomber - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18385,
+      "source_sha256": "71fb56b9e47720aba4109ce5edae6992bd16fff3253951a7245d42f3a7944890",
+      "previous_sha256": "d6427696010912384753908b021b35caa4c51f14b316287ff07b55ed07cc39a5",
+      "title": "G-fish Bomber",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18426,
+      "source_sha256": "6ee8aca9ec3ace00d32f00ad179153b3a3b713b9442fb87a6e2e5c3175ddb07e",
+      "previous_sha256": "0f74bfb80a7c04ff32d77b789fe7c3dc24c570e79b3ba49a5c78701de2c77531",
+      "title": "Fog of War",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18466,
+      "source_sha256": "f56ef833ef070fe900aa389d07d0d52b4da9b7d201d1942f25093686cf4e5de7",
+      "previous_sha256": "379fcbf61cd2c85be687618aecef3a705060d9d6947b450162c03535d20919f8",
+      "title": "Cosmic Cascade",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18467,
+      "source_sha256": "493b55612abe84e71ebac89520933d27fba3eb679f079d08a73c1289fc7d7efd",
+      "previous_sha256": "e7a51c024843b7f1c2ba2faa38e0bb542dbfb21392aa66cdec09aef3758b27f0",
+      "title": "Chaos Touch",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10029"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18469,
+      "source_sha256": "53d5728fcdac0ca5973feae58d5d18d31771d68b218c865f06a7cce0ed4831dc",
+      "previous_sha256": "2b6a51c1b1d697abe13dea3e5ed86528ab1c4a139c3d8c2794ddcfd95cabf38d",
+      "title": "Trophy Hunter",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "46"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18512,
+      "source_sha256": "b60bf4d9adcf44942d58d551f227a925536f994f527d3a6038bb17a9cb306d6e",
+      "previous_sha256": "069cd8633e6b5c7ce536cb7bee0b71cb03d7923f7cf04777ae48efffa1b441f9",
+      "title": "Hematopoiesis",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "5"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18516,
+      "source_sha256": "20380d56612914af5f79fdad4f3f9bb2da7e7819cf7ee60395b5b0836faea3db",
+      "previous_sha256": "58f4ccb2abe4f876bd626f476d8d05e578836b0d52fdcf9efe7a895210a21a8d",
+      "title": "Accretion Disk",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "30"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18540,
+      "source_sha256": "080cf68f68de18778c1732745fb63199629bee0bcaf70597602d76284ecc000c",
+      "previous_sha256": "77ef6fd0d3d455e0457f006a7e3b868b111d32b2bc67032ad1d0221ef852f48f",
+      "title": "Hesitation Penalty",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10043"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18555,
+      "source_sha256": "37f2eaa724a4e7a2004237c58f29236b70bb7ae69e1877465a392fea09cb3862",
+      "previous_sha256": "b0c0fa188d5d580ee5eb9e946bf85ad420cee8186e51dcbdbb1e896e578904d1",
+      "title": "Moonlight Veil - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13021"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18674,
+      "source_sha256": "38999cdd0a7735a02484025b30b396ff3ceb03ba10cb281895b308c16c08bcf2",
+      "previous_sha256": "bd176baf39e54a23ed22597663453c020c1e008b677d2ad543912c0cd4ea97b6",
+      "title": "Savior's Benevolence",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "18"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18675,
+      "source_sha256": "0b0aa6e4dc4b24b0f47e07a09393cb4d5e0ec956ed8abe01ac94573eda5d8c28",
+      "previous_sha256": "7153f99c2f46af194cc347384f171b6de65f5d7750f5f649bc3b7d158bc742c2",
+      "title": "Mass Mutation",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18736,
+      "source_sha256": "c3464be9ecc0de73642113ce8320609334f5f00c007196fe92604a8fd717ca72",
+      "previous_sha256": "b8988244eaf882408e4c8df4b297c41e2c397d8dd13af2a69d5621c2a0b8d402",
+      "title": "Voodoo Dummy - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18810,
+      "source_sha256": "a98b137c248a87c67758da7e4e7811d2e6213259b13005db40ee37ef210244a7",
+      "previous_sha256": "62c922dfa8bda5f76ca51f9c104c3cc7fa5af0011af4ac7ed0dde9d6f118af6f",
+      "title": "Cryostasis",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18813,
+      "source_sha256": "b08e64095d07b23363d638537b7753b72b1cfa8e4e962484b8f693f2c20ef7ad",
+      "previous_sha256": "cfcf76e3e9eb41db5f5cbdbb1e2066cffd9a3f93f48747b2dcf5129d98511754",
+      "title": "Voracity",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "1"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18815,
+      "source_sha256": "45074c84aa88a65aa802db4247991db92c9b864b175b6ac5c533f9220e455a0b",
+      "previous_sha256": "4353d88f7e1cc491ccb3fc1fcbbb1b9ee6306fa4ea46e70bb33e1c988dd64b82",
+      "title": "Dexterity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18816,
+      "source_sha256": "e8473aa6a6a2f7254e335731fbfcf3f53dd28002693f788a217058f7fce19367",
+      "previous_sha256": "71afb186c57e62179011e8f79bd7b8c3b9c1295dd20d170cc6d796330cabb5f6",
+      "title": "Battle Tempo",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "50"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18818,
+      "source_sha256": "433eaa04408bb2c89fb75120ef3276dc2d0efc5676b78d1961d2ee3b98bd093a",
+      "previous_sha256": "9cc59dbe07a59a7f574db30f68e1bf77c62474dd2a3c89cef2b29312e44855b0",
+      "title": "Overclock",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "2"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18821,
+      "source_sha256": "aaf030411eb16c1e606551976f5dc4c7a3c75c4b0955109cd5eb64385678ee65",
+      "previous_sha256": "9288303d03afda9e79250257fdc3b133d91c1451de690bc83984b2ac4d35fe71",
+      "title": "Deadeye",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "24"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18833,
+      "source_sha256": "3a98e3e9a149f6b7ca23b3ec14d8904508cf10084534752dc922654eb4de8723",
+      "previous_sha256": "84467c90ed77e2ad1130ac7db36387f07fb3b9340aeeb4a679b978c1ee967466",
+      "title": "Collateral Damage",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18835,
+      "source_sha256": "6597927e36732af2517ba44064c69218a1afcc5fcea141c39be56faf5f775566",
+      "previous_sha256": "edd0aa0f3d80ea45c518e8d9d7ba7843094883976e233f5251cbe3b0c1e40af4",
+      "title": "Overkill",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "3"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18836,
+      "source_sha256": "53b629aedb5f9f4371937e8317e2432ac99cc3bc56f4b9240d88999df1e70837",
+      "previous_sha256": "549464e6abe39c36811f651f7d3ba50e58329aa124a7a10c54928c44d84cef38",
+      "title": "Lingering Fallout",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "30"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18842,
+      "source_sha256": "c58846a6f989fc47536f7e470593b144c2a7713bc32f970e2a19f4e1e6336c54",
+      "previous_sha256": "be6d74870211a19563f9982bec67c77f92b6a498263f601f6b5ad7a7335670ce",
+      "title": "Zombie Parry",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5003"
+        }
+      ],
+      "match": "reviewed Android variant"
+    },
+    {
+      "metadata_index": 18843,
+      "source_sha256": "e48d14bfe87b01cd71b542cab60b49f7c5ccfb16e30f2d9b1ed183a92eb6f6bc",
+      "previous_sha256": "1910d525ac7890eb83bc25dc9886ed60930950e5ced76be28475abc077a7cc40",
+      "title": "Zombie Parry",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18871,
+      "source_sha256": "efbccfbef3b86454f29a8378c43e8649e1104e9fcefbe828bdca7f3cdbc50e16",
+      "previous_sha256": "1884c7f6b69495607c1888fb965b4e8f5b0fe7744dd6071f3ac97d569a438e60",
+      "title": "Disgrace Period",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18907,
+      "source_sha256": "5ef660e674fed776bbc22b32753b0ccd070a092da47ae3caba55e887086b5959",
+      "previous_sha256": "dbd7d2a49310244e69448a00e7cf6a1d46606cd1adc78f9f3de4b90784bf244c",
+      "title": "Curse of Envy",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18936,
+      "source_sha256": "f6f32a96c316e274913e597e861c9cccbd915173e331bc7473b2fbac88dc4e39",
+      "previous_sha256": "20af0b9b3e5c335ece4e087cd2cb457829fe9fd5026c62e0324d5fa83f69254a",
+      "title": "Counterstrike",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18943,
+      "source_sha256": "87c8f6e62f4a237e9a9c573f4d779639b3ddc6cc8d5b5e84b15375416a9e5c20",
+      "previous_sha256": "d3444ddf82fd734c579030dcdb734f8c4889609cd908823aa6275200131ff165",
+      "title": "Cam-brain Explosion",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18946,
+      "source_sha256": "199b4e7d4638e05d92ce4e89c08f072fe96abe6fc7543759086995f64ed45873",
+      "previous_sha256": "97ef70801c7a6750f773209474ca1474fe765c013fa7be439d86f564cf3f5235",
+      "title": "Elemental Confluence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "24"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 18953,
+      "source_sha256": "1be8a5d9fc15169004ef5ad7f9fb032a37b27bd95c8c4b978b5e50e49988f07e",
+      "previous_sha256": "91aeccdb664a1a8e87aef919e3af00b3c4c42033d4153ae184c1c9555587a900",
+      "title": "Undead March",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "36"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19074,
+      "source_sha256": "cf1003eb155fe463619090141befa265f8c8df958082672267a95ba4e01cea42",
+      "previous_sha256": "0668c39250b69990a0fe9961b12c07c3f67346c0ffe3e98e0b0b39f69f6c9d59",
+      "title": "Overcharge",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "26"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19088,
+      "source_sha256": "dcf1caad4fe1a8d8035f67f269ea7b7c2e7d8072b868436f1d6c3630ebc6f5cf",
+      "previous_sha256": "5aea18059f7f6062057e803b8ef42c54648ca68cdb464c91bc8b6e27f912ced3",
+      "title": "Permanent Damage",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19089,
+      "source_sha256": "42b92f41c23bf11685a9a58da8a7220e1550ebc74597b0cf8dd414b7b01926c0",
+      "previous_sha256": "1f2e3dc337c529057f7054eda0dd7468da13e9b5d83284f2145c3505028c7d9a",
+      "title": "Ceaseless Rhythm",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "19"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19090,
+      "source_sha256": "59f407281f2e7862d4e661a31f9b3489bfa92abbcf09ef29cfb320130c57e6dc",
+      "previous_sha256": "73818dbff7b2eacca3ce8a91eb3afe7cabe10e718ba7c3056820646a547c0399",
+      "title": "Necropolis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10023"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19094,
+      "source_sha256": "463b906aed5039e151c63ad6e09d62c6722bf65d3c1b36f07e133ebbf7bdaa50",
+      "previous_sha256": "96e9536c522e4bdd05a76de760674e2469152b6d9bb7cb3e64eb821bce3f3931",
+      "title": "Omnipotence",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13046"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19095,
+      "source_sha256": "f1645e06e3bd4f86be1c6a7cf5342c0a788fb348d7c929cdec198cf722e5e06d",
+      "previous_sha256": "2ac8951ec0ac09e3621bf7dc6fe40cb102afb6f1a5b333c8e370ef4ab4fac8b4",
+      "title": "Omnipotence - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13047"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19096,
+      "source_sha256": "7baddf4852a7ee5e29c865b2824064ea8ecbafa1d075a162117a8dc5fe9e4a64",
+      "previous_sha256": "e28b1ba4c9d2a6042717a3429c6b3806a8959abd246e1ce288ff3f03b244d6b9",
+      "title": "Omnipotence - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13048"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19149,
+      "source_sha256": "91cffcc25d3b5c43d98ec93eefd0a6affcaca1bf36bded2c1e711bf02ecb93cb",
+      "previous_sha256": "525a5beb8dff1068655ed02a422ae4d6904bef9121cd9bfdd2f67b54320e4d9c",
+      "title": "Arcane Prowess",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "40"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19155,
+      "source_sha256": "99ed356b5aa3c11b683d1e1c2332ab9ac674a9ed4a53f5010975697b79e2b10e",
+      "previous_sha256": "198ac219593b6f26eb4fa33c4db94012eb704b0f237313b04f0a0b160eb62f9c",
+      "title": "Meteor Storm",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "8"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19171,
+      "source_sha256": "fa621fb547124920bae39292564336281d3f3f15704dcdf836e4075a4d7e5f5b",
+      "previous_sha256": "a330d4880ff7cd1eae14bed6cce62c66e35e51c780e219e646f3e8de24d6a283",
+      "title": "Pozeidon's Blessing",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "27"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19182,
+      "source_sha256": "01d2ff7e4552d4865de514d6a9b758d931ebb133c5bbcf12ecc22693b3243bf4",
+      "previous_sha256": "2631258a385afc968784a7e2da1551db1a4f10d65af485ef549636a31df99c9a",
+      "title": "Debilitation",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19183,
+      "source_sha256": "d108b9731199a80856fe559bbf281897cf35bab063220e468ae796a34fd59716",
+      "previous_sha256": "cf21cc7a807177d9ec357ec606411e512c0ab19c65c793c27250cffd48d29904",
+      "title": "Eldritch Link",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "29"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19185,
+      "source_sha256": "d65afaaefeb761a455191f04168041ca67711e0920b5348ad0f4b3cf140c7384",
+      "previous_sha256": "eb2a8b4b18adcf15ead81bb220b2fc750036d6d06632faa761f03e806cc02053",
+      "title": "Feeding Frenzy",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "44"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19186,
+      "source_sha256": "936b51c1e0e256a05a1cd9d75dc534462b6eaabfb9d0ab77584450d76d24234b",
+      "previous_sha256": "18516db8bb87ca030d770d8322246a163f74133ad719d72ab616b4a56012ce14",
+      "title": "Ravenous Reach",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "34"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19223,
+      "source_sha256": "c45cb3baa2cd4525dfdb92098fcba4554e5f0144ddd72b160432738da098a5e3",
+      "previous_sha256": "c7ed6a26858bbcc40b936fb076fd5f75dfca45ac517e165099f7fd6324c2d1d1",
+      "title": "Slide Show",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "33"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19237,
+      "source_sha256": "0bce4d358a64fbeaa5124cf3cb58d0ab0a3fb32de45a9fec31adb867de3d2baa",
+      "previous_sha256": "1f970e1cafc3c577b3b9d0f5c320f7141a1ff9040381edb18fd52c48c7003de0",
+      "title": "Riptide",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "4"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19254,
+      "source_sha256": "6d7b2ccb7a271d34fc0684ba0947cd31793dd81e43a254870544cb902cf5fd25",
+      "previous_sha256": "eb34b2437a7bb333ea51933449d3abc5060eafceb531e7c2a3d7231a2c4ec77a",
+      "title": "Enlightenment",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19257,
+      "source_sha256": "8760793125e70bcd1bf4bae885619b85d232e9f83124793f23b0e897ace2b165",
+      "previous_sha256": "338ae0e7ebc1920124283b00d7cef8cbbe60481792bf27b8227c9217d3d852b5",
+      "title": "Brand of Ruin",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19258,
+      "source_sha256": "7eadabd6f760671587fabe6a1d512a41779f14c0ee8012c2d865491402945551",
+      "previous_sha256": "4f01f314150e804483236c2b95ad975158dc322ff4ad060f576fca36cc97fdaf",
+      "title": "Heat Wave",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "42"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19287,
+      "source_sha256": "46d7fbe8793e63cba512708dffdd8aac7ce1260044da7ec4bde51f041e92bf76",
+      "previous_sha256": "4eeef8146f50b1601a9908c0d86fa5e1687cbe54aba531e066cecedce3339177",
+      "title": "Midas Touch",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10038"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19294,
+      "source_sha256": "eed4a669aec3528ef6a30f38e87233df0c27074ce0c785e1297a86e2dd5e9850",
+      "previous_sha256": "4478cce29d2e2370c9aa2cd930311c884d9d020ea0d2b87cbd41b1146489afa3",
+      "title": "Heat Momentum",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "37"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19295,
+      "source_sha256": "12d9e0bef9d08432fc8128b13567080c590aeecc53eace8ce9a3c7f92ccedaa6",
+      "previous_sha256": "85ecef3b75128569c70ad45c25a75c9753f953f4062db7b44e5b4eecf257ba6a",
+      "title": "Infernal Squashwood Mastery I",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "6007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19297,
+      "source_sha256": "a6227b5ec0efe9ad47659a6726997a873712d8de95d2a5a8cca1535d0095933a",
+      "previous_sha256": "99f0b9e53743b3032146948fe871404276e12a85634f230e97a3fd9bc7e16dc0",
+      "title": "Solar Blast - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19298,
+      "source_sha256": "265dc896de7defec9677eafa447e64201d4e2f486ddb0405193e0a893cef2ed2",
+      "previous_sha256": "2c23436b390dba342b40e74e7d2172f1f99f97321b3fb63cd2218bc945a1be3d",
+      "title": "Aftershock",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "14"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19303,
+      "source_sha256": "45406ba9e94ec2e5023ff15b29a4d3b95ecbfdcf512e42a3bb4da4456f53252f",
+      "previous_sha256": "fe7522280bfe74ee9c29074a2063ccbe3b6510d533e9bbf6891440556989e469",
+      "title": "Abundant Sun",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19312,
+      "source_sha256": "4ab9449fd371665abb32d060849c629bda55bb3932b31942cd91499465708203",
+      "previous_sha256": "2fe0f5205eeb3da5ba3712486e71aaa4d2245a38672081660e8257e3835234b4",
+      "title": "Blast Protection",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19317,
+      "source_sha256": "0182d6876e7b77853e56efd5fbfb9ce0f2b704973135f4096c07a69373ef4616",
+      "previous_sha256": "4b5cfc041275b71cf365620f6c63e22ad32fe0de194710c4edd04cce077a322c",
+      "title": "Volcanic Havoc",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "36"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19318,
+      "source_sha256": "494f07454edc49ea9d498b23d9ca6eb156e3857791dc9115f85256d10edf4889",
+      "previous_sha256": "3a114beb4cd60386946750ff97374edcbb6e47f5ff7f094a62515d3a845b24db",
+      "title": "Explosive Breath",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "36"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19319,
+      "source_sha256": "1c253ad4e25ad18b86edc19384a6852f5116cb159fc5d8fa0b36f2c32b18d5a5",
+      "previous_sha256": "5af957768ab3a5436628d8d54fb819611066c1f8e6ec91b8ae309b85e930caba",
+      "title": "Lovebite",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "41"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19328,
+      "source_sha256": "a80792ff446e03f6306a8558a8f8d8f4cff76c118a39c752be7bc8a5858b3d18",
+      "previous_sha256": "2460740e58d24eb1f352acce8aeb91a840dcba9073422cb600b86d17d5e30297",
+      "title": "Zombie Sacrifice",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19331,
+      "source_sha256": "25ce969c4714acec81479cda30c3a5b6b8c1d021c3e097fdf7f235efd90b2550",
+      "previous_sha256": "25ce969c4714acec81479cda30c3a5b6b8c1d021c3e097fdf7f235efd90b2550",
+      "title": "Vanguard - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13051"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19332,
+      "source_sha256": "417c40e278e9a2b921c2ac85cfad30e64592a0c6a29dc2496eb9ee8a6e40711b",
+      "previous_sha256": "417c40e278e9a2b921c2ac85cfad30e64592a0c6a29dc2496eb9ee8a6e40711b",
+      "title": "Vanguard",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13050"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19333,
+      "source_sha256": "71f3727bebc7e0dc6976bc5d69297cbaf03535bfb8a6c9dc1b2843d24b830799",
+      "previous_sha256": "71f3727bebc7e0dc6976bc5d69297cbaf03535bfb8a6c9dc1b2843d24b830799",
+      "title": "Vanguard - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13052"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19334,
+      "source_sha256": "298bcb3ca79172c45c4e61e6329f91e91bd10d8d18356fb58ba53012c6751339",
+      "previous_sha256": "d0ee4b623d128879069218a13fa11db3e9c39a8419d598b032e55b06e27b9de3",
+      "title": "Desperation Drive",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "21"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19341,
+      "source_sha256": "d77d339e0ff4ae64e3c8557c774c47de50f030c7198a3b3c701003bcdc5a32d9",
+      "previous_sha256": "bb4e3698fcf0ca3564770d67e1835c4b480e9d6ccf608d61525605c2717f3e07",
+      "title": "Ruthless Pursuit",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "15"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19346,
+      "source_sha256": "04122e74262c38509a7883478aa2343577db0f728bddd8015c71e4a048a5144a",
+      "previous_sha256": "f1dfea24352b17ce7858ae59c9942f4e6a19e6bac17db6a9e8f3db53d955986d",
+      "title": "Eon of Nyan",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10041"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19376,
+      "source_sha256": "2bd7802db261504802129b77d30369cceec481b8075dd85b69f8bce9986a364c",
+      "previous_sha256": "96afa40e8c0238d73f2483c8eb80901df9779e028266aaeda5ae73fe12f3b3fd",
+      "title": "Insidious Evil",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19417,
+      "source_sha256": "f05e143b4bd215870503824cca42c4d1fbade00597842cfe879ea16145e3d463",
+      "previous_sha256": "ed5d99b0bb3df376df25631c4a90d0f315e33ba8813f80028be079c62be68081",
+      "title": "Perennial Vitality",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "33"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19418,
+      "source_sha256": "7c5b518ec4d6c97c83f3100bcdd2323e42168c2167524c16d5b74f6182a20d73",
+      "previous_sha256": "be645022269a4efdb4162768b4c684fd1edb56cd70f84b76260fb4783bea5ad5",
+      "title": "Flowing Lifeblood",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "55"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19430,
+      "source_sha256": "1cc0ec829ab9d447c8492e891156da468c1b48f4a6e47e35bf816f087e02e150",
+      "previous_sha256": "c8fc6dc461c4fb2d742bf928ec16b05e8d121b79c13d8b7ce422ede72d8c3aeb",
+      "title": "Flux Drive",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "26"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19441,
+      "source_sha256": "1b40de79db36b0c67c7cb7f5feae30bd8d139a6098323e8441ef97bfc88be113",
+      "previous_sha256": "8920c9f91957f37d35e13edd5a53b9464f6e5bdafb0eb6787ea8b5899b7f152a",
+      "title": "Silver Lining",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10040"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19445,
+      "source_sha256": "ff8855563a5378132899614ba15be600eb3fcb999c842f4bd56af0636ec510ae",
+      "previous_sha256": "4557a7493c58ee7c80bfa9bb78bc859dc68b0e3f8eae3cd479154d3c02230c41",
+      "title": "Piercing Flame",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "8"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19446,
+      "source_sha256": "587ab53bfebd269d3efa8f75e4e7d345eb9ce4fddea39c42adaf355f503cb48b",
+      "previous_sha256": "9ee7bad547b2b21e700785bb4387e8bcfdf35297f3baad74a2ee9feca4635feb",
+      "title": "Skin of Steel",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "7"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19447,
+      "source_sha256": "6b1bd9626bba6114d7bf0af5f0358f8b3816938165729934361a94cebec6e65e",
+      "previous_sha256": "629664cb03ea64a104061259e9b690604a101e7dccef222107f9b578d45b82dc",
+      "title": "Mega Horde",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19485,
+      "source_sha256": "0e0508935e5f099fbc6dc0416ad3e2cb0657c7b791290a2e3cee6462be2e8eb1",
+      "previous_sha256": "441264a1308048bb749405c56b61a61bb52c88d144ec59655228004ae8c16f89",
+      "title": "True Damage",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10027"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19486,
+      "source_sha256": "0676878042d4babf7d526d6319b06f19e0842bad3e74a43eac27c7113c3c85b0",
+      "previous_sha256": "4a8413f486aa067fe687271aafff612b724e43a0a192d5f49adbfde76b520fc3",
+      "title": "Cherry on Top",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19498,
+      "source_sha256": "135c7da72e83a974f3a3cc9e4d1a49e01a0c90c2e1a095bd72bc81339c343f43",
+      "previous_sha256": "d109d57475d5a6dbeee2ac63bbf4a51ead02d91c07f9d55e3cf4818c6e700c21",
+      "title": "Iron Curtain - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13025"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19504,
+      "source_sha256": "23b4111311e9639278993f181533ede64279d7e34dacdb818f0bc4227ca0ce3f",
+      "previous_sha256": "40b1083ed80aa9e0738d25ff64f8568afd67d6ef32413c99c37e1c16807689c8",
+      "title": "Magnetic Resonance",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "34"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19507,
+      "source_sha256": "c9fbbb3e80cf923b45cd0a1719cca6cd7842ba549350898b26b42a8b934a0fce",
+      "previous_sha256": "0fa8f34e9430e568059f25b220d0ede4e0389eb4cef5a7bb1c229d10fd06d1c8",
+      "title": "Dual Polarity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "35"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19516,
+      "source_sha256": "22f01ee237e8b951370c90f68b55f84e4727f1c041d3f1546af98a1123d9ab67",
+      "previous_sha256": "d00ca947589908517e8f8ff115e5a89388b9449df607de3821ca1770b836c63a",
+      "title": "Blessing of Aggression",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19517,
+      "source_sha256": "aaee04a440154d14d6592b3e0ef5bec27f487ca8eccb586780ef6ed59c4bd425",
+      "previous_sha256": "d7199069048a7ad6d782ceff26b3c66604cbf30e9d5a5d5ac9908c75ef24b701",
+      "title": "Blessing of Endurance",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19518,
+      "source_sha256": "f9feb6b6adef90c78396018795badcacda129038c2be710cd98426eaf33b3bb4",
+      "previous_sha256": "6e64875635788d1f58a4f836fd90195a9cd22648d10b575cedb010253e2a39c0",
+      "title": "Blessing of MCDXXXVII",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19519,
+      "source_sha256": "d699fcb5f0ac84991902feb90785c6defc924dd9ca77c550879c1c4838687887",
+      "previous_sha256": "d2544cd1e78118203c244ef6e32fde8a3758b3d277275a40ef7b80bc877184f6",
+      "title": "Blessing of Equity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19532,
+      "source_sha256": "87b0bbea083488d0a2c974f5f9c2e2d6cf98878469cb11a747fe1b7c111b6411",
+      "previous_sha256": "4747297e9bcc64a0199c667b7423d249b69d1c640db836a3721e53a491740ba8",
+      "title": "Heavy Knockout",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19560,
+      "source_sha256": "39f2bb9f3af8d32118a244b3ebaab275bbda8a0c6daae5177dfe0fee23dcbcbc",
+      "previous_sha256": "9f216a06dbcabefbd65e825e0d7651f737dffdb6d63a119b0d49a2ce593664bf",
+      "title": "Unhealthy Dying",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10042"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19572,
+      "source_sha256": "2d3587222176fb95cb767b4a2ca57a66c7acb18c4baba406bea9d3e7a056d8a7",
+      "previous_sha256": "5e8378063650e1cd0f10ccad127a66b8e12c87cfafdf3bf1423e9e6444252c57",
+      "title": "Unholy Grail",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10026"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19597,
+      "source_sha256": "c191eb5be13f6f71b98226057a34254727e11b5f8a4809a35087e9bc751855ac",
+      "previous_sha256": "e25368c676f06c98ca746970e9e54ef1d64edd6edcfb78c14857e9064a7a152f",
+      "title": "Capacity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "49"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19598,
+      "source_sha256": "16dd11d68e8e38ee26d70cd690d101c1939d2a6d6f4a54b792937a8c1e125cb3",
+      "previous_sha256": "dc7bbc1a1f82befc53e18a5f8ca6c32f34aca09da3d22b3cc59fc824a0f2814e",
+      "title": "Smasher",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "48"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19604,
+      "source_sha256": "dd51bb98ec4880b48fa2092ba5766cf838addc122c513faa8fadb4b42d2e2b52",
+      "previous_sha256": "42f879c34af2af29e9aea97844d4685930fb2810556b5d1d52e20d4ba5aa8fc2",
+      "title": "Overheat",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "7"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19672,
+      "source_sha256": "bbd4d6145c4c71c87e116e107ec8c3977bbd2076dbce6d778632b798634c53b8",
+      "previous_sha256": "f270c3678528f481862f8c43ba25dd32308c421fbbc472ab52a7b3db6edfc04c",
+      "title": "Reincarnation: Tiryak",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19674,
+      "source_sha256": "0fce32e0985234dd4bbc8ae4a2e7bcd607af9f91b61fb1b00bdfd4f3afbc11dc",
+      "previous_sha256": "51d525e964ac89424962962dc54d33d8facc6f89fab5f5fec68498e329a34604",
+      "title": "Reincarnation: Naraka",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19676,
+      "source_sha256": "9d4d6e64f68935c238779663055110f99041acfd1901b3f08b2a7d7037eac641",
+      "previous_sha256": "313cf6ea2ad07db203daf26ca66c709f954c56a80329858182d80fe34426204c",
+      "title": "Reincarnation: Preta",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19679,
+      "source_sha256": "62596461614556f2fe8ab87fe0d4f28b3fc9f2c7df863cf708fdebe391fda307",
+      "previous_sha256": "ecfc26d5f42e8e0e568276b04083dca6eb0dcfa4cd4a7ba6f88c8d14161fe21b",
+      "title": "Solar Economy",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19701,
+      "source_sha256": "3fdef91e0635640f7882739f35984176c692bd97f8653ce184a4e1524c16ea64",
+      "previous_sha256": "af347e01764f6b0a0a51196dfae14a0d4039c3d190edc3e98ce5724d091da705",
+      "title": "Elite Corps",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19702,
+      "source_sha256": "b8e2b2049f2a5cb3c0190e4a8ef78bebd8d765f000cce9ac46da13a9de96bef9",
+      "previous_sha256": "56e9c59aae581a535410b929c6677fbd45bb86eb790999788591b093d369545e",
+      "title": "Focused Fire",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "51"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19704,
+      "source_sha256": "8079ed11c43f14b3cad2c0836cab8a8eda6bd18b7e9535c3605f15a080f8b44c",
+      "previous_sha256": "d29114e1f67c797921a64f7c2e054ea962e829f44d2c1dcbe082792244d1ef39",
+      "title": "Sundering Smite",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19709,
+      "source_sha256": "f925c572b0a4454792b7d800f37f2aa80366340f4fe4336c89e0f12b6ebf0dd4",
+      "previous_sha256": "10d81f2a573cc0de2e44380f261dfd5a0b091bb4ad23a0aad984456973e83ec3",
+      "title": "Veteran Forces",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19720,
+      "source_sha256": "d47ba0e8038929499de3806e9e993af233cdc977a7ab1563ad0e778fc37b8e0c",
+      "previous_sha256": "5d02baddbfa02269edb526dffe4c55e7ffa54ebca76353f208ebec958e166819",
+      "title": "Steadfast",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "41"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19725,
+      "source_sha256": "b1bef72c38501bfcf5d3e8cf7abfceebe664e5029376ceaed6dbb7ba3f6eede1",
+      "previous_sha256": "c86dc786c426826636e7d48a24fa261114533641bed814ddccfff83432083d3f",
+      "title": "Limit Break",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19738,
+      "source_sha256": "fdc0918e346f74a958b5a089281bc35461a99da6aef54ebf0b1a1dbe1e692f16",
+      "previous_sha256": "d7f18d923efd2c494424993fa20e773deb5c8018a57d7f4682b107e75c78bc3c",
+      "title": "Inflation",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19746,
+      "source_sha256": "eb4fe94bea8bb6318ac004868546d999efb83b8d341066bf5fd74982c94ca983",
+      "previous_sha256": "d545a2f6d43acd7f0f1bce798005e7c5a42787ffda4787a11636850fb899c182",
+      "title": "Stampede",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "30"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19761,
+      "source_sha256": "2ba7459dd4a546e9faa40c765872478d34590074a9ae3e6062240580c594a134",
+      "previous_sha256": "52a7b2d14864a32506a94fd8d5564f6ae1a27c1bc75aee16c87a1683652ea2b6",
+      "title": "Shock Absorber",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "28"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19774,
+      "source_sha256": "b2e1644dc7f56622414dda163034b022a5f08f72bd1f5af63fc172d8f8f5e058",
+      "previous_sha256": "5726f8f924c2d7e3f4f4459d5c42d76d8ac0b8f786eff2111b92493da8d61088",
+      "title": "Certain Doom",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "28"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19784,
+      "source_sha256": "4784eb4e1089d64d495ca1ae1dc5c9ef4dd154c8310406186ad0a8358d6d26f6",
+      "previous_sha256": "ad692e251b6810c2959f48d7626ff87b4ca774cacbf23797031f8206359cb968",
+      "title": "Swarm Attack",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "45"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19786,
+      "source_sha256": "57db9394ed0c1893f2b0318468a3376ce07543aefebeb49c2f068e62871347b5",
+      "previous_sha256": "5289e2607255ea70e92e76db2c02f21f19d6ae180011df3288ef112eb7f1b0e3",
+      "title": "Voodoo Dummy - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19787,
+      "source_sha256": "e12a5effb86573b2f7dd0b36698ab7f15964306516146d5bb2a330c86e68e8d4",
+      "previous_sha256": "e12a5effb86573b2f7dd0b36698ab7f15964306516146d5bb2a330c86e68e8d4",
+      "title": "Voodoo Dummy",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19788,
+      "source_sha256": "02e42e83d673a2a425798953f585db128aae1b3eba84ec4776b1bf4bb8be54eb",
+      "previous_sha256": "8e6afa9b3f5e51d77a4ffc8ca2a279c35a39f8d6164dfdc96238b1ebe8d220be",
+      "title": "Voodoo Dummy - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19789,
+      "source_sha256": "7b8a30d506854a1d9e5054d50f274f34b067771f860c3a27fee5dea47e903064",
+      "previous_sha256": "a5992db0ff372fb0568290303b2c9ccff8bd76a0ece40e4e13d0d1522fefab38",
+      "title": "Solar Blast",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19790,
+      "source_sha256": "678135928d9295b26082ad8fd4ab8995eb8fd475583e69231a67425c29fdd8bc",
+      "previous_sha256": "776792f3ad1be2c62b51f1d677dffd8186c2e31814b7aa71ebee74489951d96e",
+      "title": "Solar Blast - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19791,
+      "source_sha256": "6cfc0859438e32eb82e36e2bf15fe9289f44f233646821488d591c69aacd48c9",
+      "previous_sha256": "fe2c6ea3c84a4c660b73f9bfe06c4a30d1ed6883ed687f7a1491f32a49ff8ce0",
+      "title": "Solar Blast - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19795,
+      "source_sha256": "d703af53946e303e973296ddf1c0d955bb6b7e42387f613c3687177cc1efccfc",
+      "previous_sha256": "7dbc09d51d4cc06da1f75db42f6d9dca5fc48e8b97d5513930faa45795234294",
+      "title": "Pedantic Crave",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10020"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19796,
+      "source_sha256": "69b04da00e621ae7dc627e9fc139f6a3cf7e1a9c1d53d70f6f908aba9893e23a",
+      "previous_sha256": "09cb5369dc2a6b5cb7be5068afbca28defa156c9aef430d688d89dc6878e2739",
+      "title": "Solar Reserve",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19797,
+      "source_sha256": "d6bc3e8984b8b1031d3714a01da8ae9e58678cb5df620fe713d9a6311e758b17",
+      "previous_sha256": "f3efeddb64fa916414b89a2877151969be64bfd478bc32da6c2cb1509f6c51b4",
+      "title": "Concentration",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "41"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19798,
+      "source_sha256": "eadfe3dd6eec22895eb4a41acf8e9f6148da486792d4e71ece7aa87965812118",
+      "previous_sha256": "e3174b3c5e50139402f99d0fbd7437cf132797aa171f60b783c318abb1a54c6c",
+      "title": "Spellbound",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "45"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19799,
+      "source_sha256": "e5b311c5ff7a0323b56496dab6b3018c1ac21a3152ef757a8af0951fa2fec788",
+      "previous_sha256": "481317b3737e598e7734031394f645baf387ff9034391edd7bc222785f64f7c4",
+      "title": "Revitalizing Charm",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19809,
+      "source_sha256": "756e48a9167e14dbf61651646777ac4e63b4fa07ac7b558ff7c724dd39beb8b1",
+      "previous_sha256": "ef4a88c4009c558f3e784cab20beafadeb73359bd93b5d3b251a51b1cd4d4f86",
+      "title": "Energy Discharge",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "49"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19818,
+      "source_sha256": "e5bd8014e2131c3884d3729889c12377e2dafa1b9851488ae154dc64c0f75378",
+      "previous_sha256": "bc742c5fcb8bf35721ad521f1e46fb495a92c5ecde5a4e5e863648b7489396c6",
+      "title": "Pact of Corruption",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19819,
+      "source_sha256": "f9b887499a201373fc20e891517bbf5b23c5a7df317e22648d6f62469d348dd5",
+      "previous_sha256": "a178ac29252d8479b37c72fa0242167ddd3d61f09bf47d62da64856480302a17",
+      "title": "Putrid Odor",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10025"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19820,
+      "source_sha256": "aa0998a84f89114ecf5a13670b170f70f644436e13a53bae220060b9046000b4",
+      "previous_sha256": "bb8b27c639046ba2993daa052f38d6bc86f42b7a4ac9bdf745e61a584f8af744",
+      "title": "Bloated Zombies",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10035"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19826,
+      "source_sha256": "c0f12f150d88fb1a6c3ac3ac65ee9c6ef39510528c36ca72b7e07dd3d0d7f2e6",
+      "previous_sha256": "af54988227a61fd107fee7108294da915e16c2f1b24b5d8ace3c5f57cd0c3245",
+      "title": "Salvage Scavenger",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "46"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19849,
+      "source_sha256": "29217b41c997d6e2e806e1b097c1d40e1a981d99b89357eb2770109a0d2433a2",
+      "previous_sha256": "8c060aaa4fa4f274028ba45d7311cedbb50ce1b4e6c370511d95096a8d39c42d",
+      "title": "War Machine",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "19"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19863,
+      "source_sha256": "a579fdc29a6626f1ddd2b72f6f6c5a274d2534276fb6a975be6d537a9c92942a",
+      "previous_sha256": "783c94e45404a0706af2670079d0880d8df9c01418877a59dbb3e66ffa265b7b",
+      "title": "Quick Hands",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19864,
+      "source_sha256": "8a40e1ff1456005a0572d3e7a46f8c3091a69f787d9d3b113e8a64ea1235fbaa",
+      "previous_sha256": "c90a4c69f65a0d9791ad6fc127dde7e3b08d0755e17169e763ac9f2966caaa5f",
+      "title": "Coup de Grâce",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19865,
+      "source_sha256": "9f6662978c1e39befe19b5f349d1df141e9aed468edbd63c44bae8eb04065dde",
+      "previous_sha256": "f15fed338e00ca13ad10023a90b3d7b49374404f48fd2c3ee1cb4dd1a4664511",
+      "title": "Jackson Variety Hour",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19900,
+      "source_sha256": "c2c114ad9d3df79b933157e52141b6d52d1abebedac3db04b37fd5c3886f3ead",
+      "previous_sha256": "e2ba17d3685c13079c874dc5ef068c66083bfdbc1378d29ebab837fe0a6b7625",
+      "title": "Pact of Promotion",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19901,
+      "source_sha256": "5eba8d2a2a54f9844b95c47d3f6a41efc7a8e40195316ceb7e2d89e9dc0b09bb",
+      "previous_sha256": "35c5c12ecc2f539b8c8a626c544714bd466db6d02453abb8220f5b2c3637dfd7",
+      "title": "Winter's Chosen One",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19902,
+      "source_sha256": "e13ce17015094db9424b18752efca715229064c8d2053d307e3d376b6b81c505",
+      "previous_sha256": "ed4be16cb3af0389c523e0f0486ceedbb275d718c48cdb82ce2570330dab77dd",
+      "title": "Hero's Bane",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19905,
+      "source_sha256": "c0847c0aba36a990702eb865240cf21312f69054c62b1f38421ce4b2a6f87f37",
+      "previous_sha256": "ecbde6432bfc09e0d925d6ec1e9d46643a59fc488dda6aac31e4c6d4d36e2b9c",
+      "title": "Wide Suction",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "23"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19906,
+      "source_sha256": "fa2c8adee6f23b7cc2a77aa96d99964e03d5e84ece37c1c904a75a5b4b2d4476",
+      "previous_sha256": "9ff8d4bb33e50f3d21c4283e69216a5e4ba061c017b09a6d40dc5cd438565dfe",
+      "title": "Sigil of Blight",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19911,
+      "source_sha256": "14357068b35da430bc9b40ba790cf602c2925c63535bfdfbac392c9e2a95f9b9",
+      "previous_sha256": "389058fe7620916d205ea3a733e00cb66402c1c058e9d78b02c3c1b6ecee3454",
+      "title": "Lawn Sweeper",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 19913,
+      "source_sha256": "bb714150cfd2f8d7d0af943c4a47122b778626fc8873281ebfa58ac51333032e",
+      "previous_sha256": "5d4010cd68ea3d289298bb086f94202bfddffa30dfb88d3a7d4f35addbe06866",
+      "title": "Wilting Blight",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20048,
+      "source_sha256": "c825f89e4e8242f42fe5149e28bf0b9589714faa9793517d55a244c764b47f85",
+      "previous_sha256": "13c4784b7577f4fd69b84ea65b7f8bf7a1b42a93a4447c1a0cc3b204ab960f19",
+      "title": "Fast Points",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1023"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20052,
+      "source_sha256": "24e3372f2c953cfd5176cd50f44b966f9a2cee5fb1f90ebc13cb8fcd59f54418",
+      "previous_sha256": "6d979d6ffa6048c02644862b314c6ee801580ac1218e1a1424f37bdd11176617",
+      "title": "Toxic Overdose",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "13"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20054,
+      "source_sha256": "ba52d58ef63446696dc1177768e092fc934c3ac90cd2696d90405775856b6737",
+      "previous_sha256": "7d52ffdf6f46c28bdcf58ed95482bceef2ccd0193d06c2e03b0c6c94eb166bf5",
+      "title": "Lumos Capacitor",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "48"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20057,
+      "source_sha256": "bb57fae3f5ca0a9a21a1c0bc7d212b76be73552cea55b595bb4c5656db27bfcd",
+      "previous_sha256": "1eb7a2c24c4266c881378aca43323d14663898a15aa18ce0813e0be21885c259",
+      "title": "All-out Assault",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20062,
+      "source_sha256": "f7b0b8b8ff77deb046c295caed755be5f7004abb07963cc71fe764807b674587",
+      "previous_sha256": "0c3b97811f98a6104ffe324fc10eb2e182706177051cbef377cb2e7e2ac63037",
+      "title": "Evolution Catalyst",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20076,
+      "source_sha256": "804982a086254a39f58da0de8c3670fa220c7767d1d084c7e384dc6f920684a5",
+      "previous_sha256": "53d372aa1e61574af52e339662e83efc61a7acd023de8da7eb5195e4c3e91dd4",
+      "title": "Grim Ascension",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "3021"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20106,
+      "source_sha256": "950bf072bb64921777817584983e3938f762ab837ade580e9ef9edc0a1dc3b16",
+      "previous_sha256": "cbe47f83e46e1088635be5ef26393cbe949a3872514b583b790f0d3b237030eb",
+      "title": "G-fish Bomber - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20126,
+      "source_sha256": "95c441de5ec215ab8910c96690e1f5f4d14c0ab0293e4f9339a307517922a365",
+      "previous_sha256": "f75aa30b1567fea7c94019a2669cae227d0e7026bf1a9bfe7886d838d0178bf4",
+      "title": "Perfect Pitch",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "12"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20127,
+      "source_sha256": "148b3037e3f147425b7ca47e7bc3aebe73223048487816ff8fa5b523ca8f0560",
+      "previous_sha256": "a118931d46617933ae6808bffc905e20f11f19047efa7608a7e9733641ff2704",
+      "title": "Deus Ex Machina",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20189,
+      "source_sha256": "99aed6b08ed1156c665f4859f2112f361fd39e9d1bbcf80fcdc539aec55cd764",
+      "previous_sha256": "8e63e7dbf0339aed23b756e61c816c9d5f47d85c3e30ce92e4c77266adc35043",
+      "title": "Curse of Aggression",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20190,
+      "source_sha256": "4ddd37f8050470232c501b3a9a120e5128b5658f9a5556de30381e1340338236",
+      "previous_sha256": "b43f2b727c8cd50fb8ebeeaf81e5d5b3a9e897496cd25481467e0e84cc1cca9e",
+      "title": "Curse of Endurance",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20191,
+      "source_sha256": "0777788f65457a6db8595e7b33ea4ed8a86beb1be215fcbc75a76e9fcace3e30",
+      "previous_sha256": "70e689f5dd1dd25aec9f7b3c3ad60ec7d6c0c9270c8e50cb6e270a2130eeb01e",
+      "title": "Curse of MCDXXXVII",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20192,
+      "source_sha256": "d88cec1295f86741c8a445056673ba0805d0e26bb3b11352a7cebd6813f59985",
+      "previous_sha256": "3092017a26caffdfaffefd51b47fb88e480de66e29582aea1dc8348ae60506eb",
+      "title": "Curse of Equity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "15004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20376,
+      "source_sha256": "36696e650db84298dbf160258cccaa044a3568636c881fbce8d45d6f964360ac",
+      "previous_sha256": "2abdde9ab9b2dcf92dc308b8b4716a7e80d4baece5843e5caa656ac679d7bb86",
+      "title": "Ascend: Swordsmanship",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12021"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20377,
+      "source_sha256": "6b98416e6dc850b3d00691521215aa5bb9eb0ef9cf0587545021e0cb23f4dd80",
+      "previous_sha256": "6f4d737d9a6b7d83e8005fbec037d27404edbe85327594196d4a52e2c39d9698",
+      "title": "Ascend: Supreme Fire",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12029"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20378,
+      "source_sha256": "f999efb0175cceea988d5d8e208381d4ad478952b1471c233daa369eb7552d3b",
+      "previous_sha256": "f3c2b8921b54868b6c675b03c36f6306e81cb8923b0a66b35cc32991a9a528e0",
+      "title": "Ascend: Golden Barrage",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20379,
+      "source_sha256": "4bbb742e56c0f3b2e4ef681a1fb2797991b9ffacef8d32634146a0d804536440",
+      "previous_sha256": "e1d0e7680672debfc05115e903662e068cb99ba9d7bcf87258b285b0cb553233",
+      "title": "Ascend: Partnership",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12031"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20380,
+      "source_sha256": "a993ae8d86a620b7f9689000c69b769182ae499a93f03c8ff0a036219e0fc947",
+      "previous_sha256": "bfd283588011e52aa1451e4a3d577e886dd237057b824e8bcec4fc789a29753a",
+      "title": "Ascend: Shield of Light",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12006"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20381,
+      "source_sha256": "07575a530fc3c7bc06b17a52920a2f41158c85b375a2161bb57ece871a764d43",
+      "previous_sha256": "1b605aaeb3025e215d8beb147301cb85b9922f2c6600ff7028b4556d3e23eb27",
+      "title": "Ascend: World of Ice",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12030"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20382,
+      "source_sha256": "cce3aa350a5cda2b422d2cad380dd0bae76d99a5fcb743af01d8bc4b13eb8125",
+      "previous_sha256": "c6e46275a3294d7a13cae0b06d28baabe83dea56c170c8d75ead689fa4b0d5df",
+      "title": "Ascend: Sorrow",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12027"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20383,
+      "source_sha256": "d3758b7f82362b15598e0e635111bf5e4a35287b953a8eefab01e8f22ac9b8a0",
+      "previous_sha256": "4c625701bfd236d028922a78d13fda97fb12b806baad666a38e043590429cc0f",
+      "title": "Ascend: Ricochet",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12011"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20384,
+      "source_sha256": "50d1ec6a9d136bd94253a99fd573c18b24b0d463a37a3baa48771a8d2deaba64",
+      "previous_sha256": "213711c73095dd729735b682656257e85c64dc642897b58accfa84dc75b707ee",
+      "title": "Ascend: The Maw",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12009"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20385,
+      "source_sha256": "308c34405043958b617c22a7972babb655f7a13d766b14d88ed5ac1032b8546f",
+      "previous_sha256": "dce08f0e61506dbc14226e670466d35d3ccf81e0bff2e1e51cfdb0bebf5be2b8",
+      "title": "Ascend: Summoner",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12032"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20386,
+      "source_sha256": "74b6a88bbcd685fc72fcaeb32fe7f62454bddcfa6877d7d40452777a67d44740",
+      "previous_sha256": "9623a71c0a785aa325733f6aec75d5757c719162962237b9f49f7af84a022545",
+      "title": "Ascend: Hardened Saw",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20387,
+      "source_sha256": "16980cf3f07ff85ab081b44b019eb2c14508b2b127a0dc77334b051eb35feb9b",
+      "previous_sha256": "5807219dd5c5fb5471f6bee8ee2fe1a2a004cee29ccc07a9a0e484e069f6bc72",
+      "title": "Ascend: Fortune",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20388,
+      "source_sha256": "fa467242999644a001b472fa733011f83a2f29c810fdb414a1ea208931150e2f",
+      "previous_sha256": "d7bdd0c31151983c91810136168e604f35d4aca2b6fa1f1c72fde2b37e64c704",
+      "title": "Ascend: Evocation",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12025"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20389,
+      "source_sha256": "789f0cd4352998e7be8f70f95327abd2b16bcc4a6edfa2f6ba6297f0bdfe2a5c",
+      "previous_sha256": "e10dce837faefd4250ed6949f2be6ed2341008352590a65b039bfc7c57197a5e",
+      "title": "Ascend: Gravity",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12007"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20390,
+      "source_sha256": "3d600ee819dfa42171d7c3c78d96f31f97f22e66a4fbd6593308644dd1b848ed",
+      "previous_sha256": "5278588d016836d1b0a5929999daaa5f2e18d21b9e827c23d752fd7fc7450b53",
+      "title": "Ascend: Decryption",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12016"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20391,
+      "source_sha256": "1545c5bd5bb706470ce6374b01c7627cb2c887bdc4c77775edd2568803d68c16",
+      "previous_sha256": "8155d8f4f25e4265e6bb2c47401f52a563417189312f0532d2bacdb97df4a8dd",
+      "title": "Ascend: Circle of Death",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12022"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20392,
+      "source_sha256": "fa1605d0dea255590a8dee6b43983d05ab80fc19e14abc9f2b448dacfb646715",
+      "previous_sha256": "7801ffd9c1029d700763e250cf301083fae299740e39e6b4ad3a244fb3929fde",
+      "title": "Ascend: Doom",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20393,
+      "source_sha256": "d7e38ce41397d4f3c8574d4e7c74cf424cf4026f386f4ab0d3ad7955e188c16c",
+      "previous_sha256": "d700bda3878575c716a8c307f2ce32faea82827a42ccc3562d89d24feb78ce5f",
+      "title": "Ascend: Hemorrhage",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12014"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20394,
+      "source_sha256": "d93b5424e350fe2d73f265f8f3a7eac87b7b6a3af0b6b514621b5a5ce6a421af",
+      "previous_sha256": "732040ebb63823ea2b9b3fc410af34c88cdda565d1e957d5dc5118eb3cfcd196",
+      "title": "Ascend: Chaos Beam",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12010"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20395,
+      "source_sha256": "639ec8877f8be7501b196508a135e5db854f27262e5aca3eca4fea011f631b20",
+      "previous_sha256": "bc686cf692bf73ca424a62c4f324fbb069842c60c0daab8f0dabb1ea0920df37",
+      "title": "Ascend: Oblivion",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20396,
+      "source_sha256": "c2c7079424483de3801ba455f24755a13a7f6ce720dc57591650fc2480cc9360",
+      "previous_sha256": "976d9457d4c584cae54c4f9c2d576d1a06c952c1d1d14bb4a8c1fc8058e169ac",
+      "title": "Ascend: Magical Index",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12026"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20397,
+      "source_sha256": "e03bcd1ba24e32bd9f88178e0dc7afab1107374af6b304cd6414dafff9679853",
+      "previous_sha256": "773a363c311a226c10191d40fb2a5bee46517d4ba8aa948eed99b9514c21429c",
+      "title": "Ascend: Inferno",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20398,
+      "source_sha256": "bfa6898195e9b6ccd010d7e52f73a0fa95a47148ffe214fc7f527887c23200d5",
+      "previous_sha256": "27702833362e5201799d69b1ddf743022f75666ec2d776c4ca4548040e67f766",
+      "title": "Ascend: Conflagration",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12023"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20399,
+      "source_sha256": "1d0f1e4a111cca985dfa79851250118941c25ce6886aee5a7096beeaf9a142c5",
+      "previous_sha256": "0ec8dcd5d9a3fc1efd9487608ba41d0a5092650d1c424ff03e00458b7c028f67",
+      "title": "Ascend: Blasting",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12003"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20400,
+      "source_sha256": "2c625d9e89cc78ece0c99f745955c8876dacb242cd801159fb2b511a075a4e70",
+      "previous_sha256": "c189c48acb319a43b93d7e7f428a37f2702f40a1c489b030c4e747ea775b5b17",
+      "title": "Ascend: Penetration",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20401,
+      "source_sha256": "a06132ac4cffa9f0a1bc33cf872011f07b66e60fcb2328bb0fa3b0c89ad95673",
+      "previous_sha256": "2aac36bff4985e47c7ec13112f90a6af17ba8ad86386c12e29971432aa146c34",
+      "title": "Ascend: True Aim",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20402,
+      "source_sha256": "06d9d8fe5d0394edbe10767dfb0e3f0ef57f583dc9f77d34b1335bfd604ffba9",
+      "previous_sha256": "650fafe1bad674674e0b3251413692165efb53713dd7111b1fc17438df02afbb",
+      "title": "Ascend: Veterancy",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12012"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20403,
+      "source_sha256": "8515e89c9cc00cb1489e4109db613d16dfc2a3e664ba063ec4e0954cdc6e9560",
+      "previous_sha256": "24039ecf4ded9e84a2dac0627641a9fca989b447d95ed8a79f07047362e1f429",
+      "title": "Ascend: Focus Fire",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12028"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20404,
+      "source_sha256": "efc97f519ae2afbd076c83261906989f72c92d1a234d04463f00e9abe9b8fb06",
+      "previous_sha256": "a8d3e356144e955af541dd7dfe7a325d7345dbe2e6cca6173476a0002687699d",
+      "title": "Ascend: Density",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12013"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20405,
+      "source_sha256": "916cf25760c29a194d79ebc3d1296e1c01b25120309314357e73711edaff2e32",
+      "previous_sha256": "e23d22f41c21b34690c45bf3d9e3b5e25f72f0884459377903fae844a1e19090",
+      "title": "Ascend: Gigantism",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12024"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20406,
+      "source_sha256": "d482a8f9ace50706a736cf64a06365e9345c6e9bb214c1305eb04b5552e3c316",
+      "previous_sha256": "682b2b0783330030b586396d4397d4d5f515edcce48bdf32d42269a8a252c85c",
+      "title": "Ascend: Clusterbomb",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12017"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20407,
+      "source_sha256": "ad2666b3b14f4ef580e7e1406fab2fb4e2a41abe304bf58514ecd8ce93411544",
+      "previous_sha256": "0b76b2066d37164cff17384e3d3ea4796185b813542e8fd4c21c7667e0279b8f",
+      "title": "Ascend: Burst",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20408,
+      "source_sha256": "d2f48d09e3cdc8e08aa136e29ae46616407b5badf610b1efb32ebfbb292314ff",
+      "previous_sha256": "113b662fc4ad6718c847a5a2a2944357fcd61f6672f71fc900c164ac9e7706ca",
+      "title": "Ascend: Total Eruption",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "12020"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20477,
+      "source_sha256": "9e29dd2ca5b1898e98ce959baa62546300198c4c7841cf478f826e3873a8699a",
+      "previous_sha256": "048be412d495bde54a8a67d087b5baccf95c8ebed6f9b7aa437a947b77e6050b",
+      "title": "Delay of Fate",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20481,
+      "source_sha256": "383b21f26dd98e63c371507cbba509e28fa60a946e3f1e4c57f16885bafc403b",
+      "previous_sha256": "7690b36c3248a108ce5107771b77c123cd0e3024a3bccbd8dc8373eaf7fd71d6",
+      "title": "Solar Grace",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10000"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20524,
+      "source_sha256": "192c8cebd82b9912f44349cca6898de3736943aa4886565fe2907d459b6ff800",
+      "previous_sha256": "3f31d78f8fa9a00b3c653fde27e58baa5b2017920e4985a68ef5f94a88885cd3",
+      "title": "Instant Promotion",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20533,
+      "source_sha256": "136a894e5ed275aa21c871010feb18ed2a971909c45bf534281ad44686605103",
+      "previous_sha256": "eb392c3452bd282ebe4c85057b89e00f97dcbcca2fa28da1f112253aa1512a37",
+      "title": "Critical Mass",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "37"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20551,
+      "source_sha256": "fb14b100ba645d2431dbaba7229844912de7293518185a5dc3964f8d3b21d18a",
+      "previous_sha256": "fb14b100ba645d2431dbaba7229844912de7293518185a5dc3964f8d3b21d18a",
+      "title": "Scatterthrow",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "11"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20577,
+      "source_sha256": "0c8cb0f48e3614feed3a25ad5456231958bb92d3460bd50758a4370b49cf7cd5",
+      "previous_sha256": "d3a9d7db6f2906e092a82a9bf3e761ba3c53ea4ebff4540f9d2f31173683757c",
+      "title": "Premium Cast",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "12"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20579,
+      "source_sha256": "035a5a5937879c84fbb9a6182ad403b90d2e09199685c99149c4bbf860aed1ea",
+      "previous_sha256": "e3e47b0df9388b0520378b0cdf6c3db1e94ff21501ebf7f3ec4bb175ff4477b3",
+      "title": "Hammer Time",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20637,
+      "source_sha256": "5a271681781f83386a72ddacd92dee55802c0c573ac96245e76ca3acb513bb16",
+      "previous_sha256": "b79cb0e215c27f71a7389d427841594f5df3342388bdc98e61a1208baa2457b5",
+      "title": "Ace Drop",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "20"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20641,
+      "source_sha256": "561643688cb5575f657058dffd1ad263e23dd99676168a8c672005934ae8924b",
+      "previous_sha256": "2244b1fe43b73cbb14c650be6eafff261d75f7260ef808ef686b088999fa99b5",
+      "title": "Far Sight",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "22"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20653,
+      "source_sha256": "ab7996008726ca10171e1e1a769bae6004e64078267056ee674315da6a112acd",
+      "previous_sha256": "8ad335a26119ab13a99fa5a635a26699a0f1c6fe93ab1d0ea04eca1ba5765aed",
+      "title": "Contagious Blast",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "9"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20661,
+      "source_sha256": "9fc557ab0b55244dd364715a1a247338fec2f19b15fdc94f14591271137b9741",
+      "previous_sha256": "25f158e7807623ea9fca328d7b8d1d55dee7baf9b7e02776313c99738af79022",
+      "title": "Phalanx",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20663,
+      "source_sha256": "222de5c3cabd66511f1829d86a1713e91974c410d9b76191c9354f78102b6088",
+      "previous_sha256": "b7dcc8225caf83fd81b1344b9a05cae9799b9ede3a54fb815db68e73bacf11ea",
+      "title": "Combustion Cycle",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "38"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20674,
+      "source_sha256": "0fa53f9603a1bd3b7c2ada23c043454bf5e28a009064fea89908620507b998b7",
+      "previous_sha256": "f276f248d19192d13c3f9a56c37ffebf3173b6587c076a7735ec8bf002493622",
+      "title": "Pain Response",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5002"
+        }
+      ],
+      "match": "reviewed Android variant"
+    },
+    {
+      "metadata_index": 20675,
+      "source_sha256": "9875f71654f1a98dd8b6ba7e583ecfac800b8b22025439a988c1c2c2cacf0364",
+      "previous_sha256": "def0a7d88aba99dd95ac060f3e3f85bd0d0b9e293051ff2356fb64e368888517",
+      "title": "Pain Response",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "5002"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20745,
+      "source_sha256": "73074ae612ef3078b89a1b58c43c9695a3d3e99447c06035c55e90e1ab4e4c90",
+      "previous_sha256": "f853b0b6f2f3fea1d24f1a34135ca13865b976f38b73543185484761be7e5404",
+      "title": "Healing Suppression",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1008"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20750,
+      "source_sha256": "3dfe1bfccd46e0230b0b7252288bfa57157c0e3a0b946c9589ae003d65f7c1a1",
+      "previous_sha256": "53c067943233e84263b6ec81e4f408703e3cffdafb3c518ad9af99d7fe7ada0c",
+      "title": "Flying Fortress",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1015"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20753,
+      "source_sha256": "0f32d083f4d5b99914c5fb8f24e87b0d0db5a822a30999fa5aa9bb6b12f04573",
+      "previous_sha256": "7fb5d0220fcc8f4e8bd2c30292409abf15746f71152c261768a3ce1d38b2d047",
+      "title": "Crystal Dynamo",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "22"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20755,
+      "source_sha256": "cc0b82fb3ae0c99aca9b32252d66ae4ee25dbc69bcfcb57288f3b9b430035bd3",
+      "previous_sha256": "1ac12c6b8dc03d2491c2104096cd91b5af8fad34692bc565cd5a0d405df4dc31",
+      "title": "Perihelion Surge",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "22"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20770,
+      "source_sha256": "9e48af32c0d9a6174b14761a4c58c96c979561e19a66d9c9f45031a31a9596d1",
+      "previous_sha256": "b613f73c4cabb4da7b87117fdcc5339f4ca6165ef57b1b8c877f4aa2d2233298",
+      "title": "Iron Swarm",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "7"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20777,
+      "source_sha256": "86cb294f785b01b899be2cde7f7ce87a427f1bc87706719da481de2764fc98f0",
+      "previous_sha256": "86cb294f785b01b899be2cde7f7ce87a427f1bc87706719da481de2764fc98f0",
+      "title": "Vanguard - X",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13053"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20778,
+      "source_sha256": "489e248959e843be27e8590471b36a92c7fd0c1b449bdf921ffe39a9a8f7700b",
+      "previous_sha256": "0aad9ad02384693dc9259e40b0ae01d2476ec1edc98c51ff4c95900196fa221b",
+      "title": "Moonlight Veil",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13018"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20779,
+      "source_sha256": "d535a0085bc920f6fd26a3b3cf8b827d73dece07b79958d63e90ef4dfe18f9ce",
+      "previous_sha256": "94c00a87f77febbea1352c645e8b697b6c2119cff50258f1cc0c2d605462b13b",
+      "title": "Moonlight Veil - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13020"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20780,
+      "source_sha256": "52e7876941c397849b86c471b026a96f51dcae7dd39308c1cfbdee24469fb7e9",
+      "previous_sha256": "444f7ec374f1d14eda9b2c2a81c73d0048c371df0b4dfce25cb911a60634a4a1",
+      "title": "Moonlight Veil - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13019"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20781,
+      "source_sha256": "b73d3dbbab9356fa3132bafc08d7dc7d23153974ea1b79be17489da6130aa8d5",
+      "previous_sha256": "ebeb5c4a28cefa9d682e21000523e9178fe6c81c82e7f46e7422d457780729ef",
+      "title": "Iron Curtain",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13022"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20782,
+      "source_sha256": "0bd967de3358ed27f867d44a6f3d5e37de4baf982d590b70d294db5f86f2caca",
+      "previous_sha256": "429b38a99d64a01e0f2dccf2179bb9833f9e0dedc021e2d17308fce63302dbc9",
+      "title": "Iron Curtain - A",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13023"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20783,
+      "source_sha256": "34a766493b5a3ecdd1267fd3ee22f7f737ec5fc4f4cad18fcbd8fb9a686ef8b0",
+      "previous_sha256": "b7c41620dcca6f2f94b092cddb43ca2f41dfbe6b21aa5e3b7d1be74e4ea60243",
+      "title": "Iron Curtain - B",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "13024"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20787,
+      "source_sha256": "d60751ed9e5abe49a9b767154dbf9a0bde58903bb097d2faa040781906ce781e",
+      "previous_sha256": "25856142da040cf6fb71d1ae4e7126ab2e7e6a2b8e8f4a0eec0a8b3f8d597ab0",
+      "title": "Sweeping Charge",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "40"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20794,
+      "source_sha256": "c38874a3e842426194af587d06b584d8558c26c63f07f92fa19310debccfc965",
+      "previous_sha256": "0c82a0ac78e2b865e35c26a8c7229e10c81ac0ca04a6551646157fecd7153973",
+      "title": "Chain Reaction",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "31"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20798,
+      "source_sha256": "3e9e20f8a2b7f97c890ec5a99f61d02a9a2fd0261ea5800c6f5566dfda92e793",
+      "previous_sha256": "b7b9782f3b308735f68dfc944d458d55e20849944bdc3202cdb0f8005d8a52aa",
+      "title": "Myriad Tridents",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "16"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20812,
+      "source_sha256": "6a8037904083f96e24b728a0977f8b84ddda894c8821742c5d414edd89ee8487",
+      "previous_sha256": "0507aa2a439cddc8c43cbfa4f6f505650eb98d93881c88ec1aace090191f5ed5",
+      "title": "Air Supremacy",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "25"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20817,
+      "source_sha256": "37682da2839089e649ee4ab347c5426f506045951dbace538e0c8ef8713dda61",
+      "previous_sha256": "0dc7bcaeccfd64f0d5eae07a411173bda3030845534d43b4c8b26fcdb1abfd38",
+      "title": "Nitro Rush",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10024"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20823,
+      "source_sha256": "c1bf6ae500b3e96387e5a782d4b02d7f0479ba816d98d3b3bd9e031169c4afef",
+      "previous_sha256": "619cc12cd7cb0e3a4361fd5a728f13a701182f563cd31f2b2b2079ce41d2063b",
+      "title": "Insulative Coating",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "32"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20824,
+      "source_sha256": "8fb227c552332e393b0c0e436d909a9ac7aa8ba731c4a4493dd4f7b537437970",
+      "previous_sha256": "b85ac2aa3cb0fe0d6d330a38278b61adcee419115015dfb44f0a4eb5f7c8fbd8",
+      "title": "Jet Propulsion",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "6"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20849,
+      "source_sha256": "faebf138ac7e472f6a9b12a4ec4492d78ef129d66f8235839594a7bb7a277c70",
+      "previous_sha256": "48e6e828ffd302da6c983d1c44151070e594269938e51e25a30eedee0c2d4cde",
+      "title": "Resurrection",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1005"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20852,
+      "source_sha256": "702cb86c491d56c3caf2e8c4b33619046783356bf6d43c868a19d150dea9b4f3",
+      "previous_sha256": "2cc61cf7ffdfa649546ef49c19eb3023e0e817f65c93f9803873d118b2e6881f",
+      "title": "Heavy Ordinance",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "20"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20858,
+      "source_sha256": "38e7230fa4ec7bca4b9ccfd53ffbff6cc26bc9654860254e69dcfe88e8193e44",
+      "previous_sha256": "f112d3c499d09ded07e6e5765582ba0568c3334daac0aad0519d582704c5b37b",
+      "title": "Horn of Power",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10032"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20890,
+      "source_sha256": "d1d368bb59002364080cb99e26d8e810db102d4bb3bea5bb890d234573aa42c8",
+      "previous_sha256": "4d14a6675bdb9d7ee3f63eed2bc99d3d08a98fbdfae2069bbb0a644a5d5ba565",
+      "title": "Target Lock",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "40"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20931,
+      "source_sha256": "daf54629696b5d95ec814d341b7c0fba797d8e124a86d42b78a52d33fe1ac166",
+      "previous_sha256": "798480054b638aa105f167e11c453301bd064bd50c2893a9abba6f3b7edcdea9",
+      "title": "Affinity Awakening",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "25"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20950,
+      "source_sha256": "18fbdcfcfb06d5003e6082c835cb7bb548abfc79c7be14fa7c3c7a3afddb4576",
+      "previous_sha256": "0638c94804cb860f1443fd23c1a08c621c26950d28b17169b41daa09526aa8b0",
+      "title": "Crisis of Nemesis",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10004"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20959,
+      "source_sha256": "8b749c9ab2a54c97f24e6bb9823a2de1b4e01a4f1e82bac20b552ed5b051b557",
+      "previous_sha256": "df90d92ab4356e84f75fc9d3df7ad6adafbcf77f95d8b87bbcc06c3baafa4834",
+      "title": "Weathering Gale",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "42"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20960,
+      "source_sha256": "fbf6a148e70d8c9536fe23fb7f77f25ccf08c8043262f30a410c3a730003b8fb",
+      "previous_sha256": "2cda26739c461d9bac1c9e98af81be5ec67ab592a398b94cde2a859ab152106a",
+      "title": "Full Throttle",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "19"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20961,
+      "source_sha256": "f5e1af2a686404fd3e503532191a3c1054ac8be2a7c2bed00f0c9477952797de",
+      "previous_sha256": "bf47e8a79caec4262ced39402f249e13d0ed802bf202aea1ca7e4f3034ce56db",
+      "title": "Swift Winds",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "43"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20963,
+      "source_sha256": "82eed9658bec63ba60ec1b96b3ce94c559d630e4c55cc826f180994bfa81b890",
+      "previous_sha256": "20ee9887df526f121231c5ecbc9cda7b1cd6e747c35b857479d7d8b3ab1211c6",
+      "title": "Extreme Sport",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10021"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20969,
+      "source_sha256": "1fe9c4f45cca89bb0a7aa2013c074fa608ef0fc58202e0361e367c8f0ef739c6",
+      "previous_sha256": "1fe9c4f45cca89bb0a7aa2013c074fa608ef0fc58202e0361e367c8f0ef739c6",
+      "title": "Trident Torrents",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20975,
+      "source_sha256": "bb868134a48f1d36d1dc7bd5c7c80feebdab1be22c147c0ef6826c5adc7620ed",
+      "previous_sha256": "4c1d3687a88835c7bb7c0ce83802e6e2d8075443d0e8615c10499e56a7861100",
+      "title": "Supreme Presence",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10033"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20977,
+      "source_sha256": "7e6e17f33488bfbab0502c8e3f73914c9cac8fa5622b35f3f37a9d9fa4bf1091",
+      "previous_sha256": "912e7ce11231bf140ca6b7f1ff9bd88bce4cdd9492f7f14b11bf031d2b504b6f",
+      "title": "Blitz Entry",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "33"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20980,
+      "source_sha256": "a326dc2526f7e2450ef738fca09216532373081b8c085fc2237f6fea1a95aa0c",
+      "previous_sha256": "d0a997fbda2a2643780a5cbe15b85e0c3b3b0910ff63e04561aa9c8b7323584b",
+      "title": "Healing Boost",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1020"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20984,
+      "source_sha256": "9bb6717b11dc30f90f7706c016407ecafb2154d417f8daf2be1367d6b47ab618",
+      "previous_sha256": "b03ae16c812a88a6293cea2b0c42889c31af017c201d3b0f6b3fcca806be85b3",
+      "title": "Energy Focus",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "23"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 20985,
+      "source_sha256": "f1a818c1f134b3e8e897adbfa61ca467607109024752c4dc833917539f219e62",
+      "previous_sha256": "596b0ea2a7f37ae1ad556c688e5aafd528bca40f0764d923c77a40261816e2bf",
+      "title": "Exquisite Aesthetics",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "10037"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 21003,
+      "source_sha256": "871d78b541f88ad1e8c61cfa719b48b08ea4d179f48adcff13eb3541aa7f81ab",
+      "previous_sha256": "c4aae63f12659b9d3950d0e239f412566bd1b4bae189242ae7f302d4641398d3",
+      "title": "Coldsnap Insight I",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "1021"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 21005,
+      "source_sha256": "f2b354ba2b013e367e9753feb5c174ac2d7d99901e94855841efefe5adef6b6a",
+      "previous_sha256": "c6ebc30d62b8c5f08d8fd215b44bf6137e26e161a99584126101c629232cd1b6",
+      "title": "Giga Guardian",
+      "pc_records": [
+        {
+          "section": "advancedBuffs",
+          "id": "10001"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 21026,
+      "source_sha256": "29d4e0d8cd32ee9f73c0fa264facd3254fd71c76e0177aa2a765a458e2254d77",
+      "previous_sha256": "dea9618836908c819ba30a329b44d5855afd1971e5a8b979ced25c1f5e0b2329",
+      "title": "Soul Curtain",
+      "pc_records": [
+        {
+          "section": "ultimateBuffs",
+          "id": "47"
+        }
+      ],
+      "match": "exact complete source"
+    },
+    {
+      "metadata_index": 21035,
+      "source_sha256": "287417d8c692c0e3313ad5d27ebcca5af0967c886871601f325fc3910d07517b",
+      "previous_sha256": "23a9bc1d3f18a704f3d293780fcf376caebfa7fdd9a8b0bbf061a96109d36bdc",
+      "title": "Blackout",
+      "pc_records": [
+        {
+          "section": "debuffs",
+          "id": "1000"
+        }
+      ],
+      "match": "exact complete source"
+    }
+  ],
+  "excluded_achievement_or_popup_fragments": 11
+}
