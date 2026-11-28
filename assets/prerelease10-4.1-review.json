@@ -499,9 +499,18 @@
       "reason": "Additional player-facing equipment, reward or card UI; direct Android translation, existing terminology and numeric arguments retained. Runtime display only."
     }
   ],
+  "native_fallbacks": [
+    {
+      "source": "Obsidian Formation:\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present.",
+      "title": "Obsidian Formation",
+      "pc_section": "ultimateBuffs",
+      "pc_id": "52"
+    }
+  ],
   "counts": {
-    "modifier_title_records": 438,
-    "modifier_title_aliases": 882,
+    "modifier_title_records": 439,
+    "modifier_title_aliases": 883,
+    "native_fallback_records": 1,
     "runtime_exact_updates": 51,
     "metadata_updates": 3
   }

@@ -34,7 +34,7 @@ static P modifierText(P self,P buff,M m){
     if(*static_cast<int*>(il2cpp_object_unbox(buff))!=52)return result;
     if(!sameText(result,u"未知索引")&&!sameText(result,u"Unknown Modifier ID"))return result;
     // Blooms 4.1 ultimateBuffs[52]. No gameplay value or dictionary is changed.
-    return str("Obsidian Formation:\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present.");
+    return il2cpp_string_new_utf16(modifierTitles::obsidianFormationSource.data(),modifierTitles::obsidianFormationSource.size());
 }
 static void initializeModifierDisplay(){
     P menu=cls("","AlmanacBuffMenu"),lawn=cls("","Lawnf");

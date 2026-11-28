@@ -5696,5 +5696,13 @@
       "match": "exact complete source"
     }
   ],
-  "excluded_achievement_or_popup_fragments": 11
+  "excluded_achievement_or_popup_fragments": 11,
+  "native_fallback_records": [
+    {
+      "source_sha256": "de1a6a76e9d1b3908c50d4ef56ec4bb8495820f98bbda6172191365559b9825e",
+      "title": "Obsidian Formation",
+      "pc_section": "ultimateBuffs",
+      "pc_id": "52"
+    }
+  ]
 }

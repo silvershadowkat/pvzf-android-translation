@@ -26,3 +26,9 @@ class ModifierTitleReviewTests(unittest.TestCase):
         self.assertIn('Fast Points',set(self.titles.values()))
         self.assertIn('Hidden Plants',set(self.titles.values()))
         self.assertEqual(self.review['runtime_regex_updates'][0]['english'],'Whims of Fate: Received {0} points of Luck!')
+    def test_native_unknown_description_fallback_has_its_own_title(self):
+        row=self.review['native_fallbacks'][0]
+        self.assertEqual((row['pc_section'],row['pc_id']),('ultimateBuffs','52'))
+        self.assertEqual(self.titles[row['source']],'Obsidian Formation')
+        source=(R/'runtime/modifier_display.inc').read_text('utf8')
+        self.assertIn('modifierTitles::obsidianFormationSource.data()',source)

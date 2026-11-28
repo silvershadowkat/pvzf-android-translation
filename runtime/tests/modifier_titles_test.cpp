@@ -20,5 +20,6 @@ int main(){
     assert(!resolve(u"狂战-铁卫",u"：",true));
     assert(!resolve(u"狂战-铁卫：unrecognized effect",u"：",true));
     assert(!resolve(u"",u"：",true));
+    assert(std::u16string_view(resolve(obsidianFormationSource,u"：",true))==u"Obsidian Formation");
     std::cout<<count<<" real title aliases passed; tiers, unknown inputs, separator and scope guards passed\n";
 }

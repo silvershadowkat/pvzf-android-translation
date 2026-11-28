@@ -125,10 +125,11 @@
   ],
   "modifier_descriptions_checked": 438,
   "modifier_description_cjk_remaining": 0,
-  "title_aliases_cpp_tested": 882,
+  "title_aliases_cpp_tested": 883,
   "device_installations": 0,
   "runtime_smoke_performed": false,
   "remaining_classification": "14 creator-credit fields; names intentionally preserved. No remaining Chinese prose in this catalog census.",
   "core_almanac_display_fields": 4297,
-  "core_almanac_cjk_remaining": 0
+  "core_almanac_cjk_remaining": 0,
+  "native_fallback_descriptions_checked": 1
 }

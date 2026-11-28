@@ -2,6 +2,7 @@
 #pragma once
 #include <string_view>
 namespace modifierTitles {
+inline constexpr std::u16string_view obsidianFormationSource=u"Obsidian Formation:\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present.";
 struct Entry { std::u16string_view source, title; };
 inline constexpr Entry entries[] = {
     {u"<color=#800080>【SP进化】</color>：\n<nobr>解锁<color=red>究极寒冰小喷菇</color>\n寒冰机枪小喷菇+豌豆射手</nobr>\n<nobr>解锁<color=red>究极阳光小喷菇</color>\n阳光机枪小喷菇+豌豆射手</nobr>\n继承原转换配方", u"SP Evolution"},
@@ -469,6 +470,7 @@ inline constexpr Entry entries[] = {
     {u"Melon-nut's projectile explodes mid-air and splits into several melons thrown at zombies across the lawn.", u"Ascend: Clusterbomb"},
     {u"Now fires continuously.", u"Ascend: Magical Index"},
     {u"Numismatic Engine:\n• Tycoonwood: Every 1000 Coins held increases the damage of its boosted projectiles by 1%.\n• Magnate Plantern: Shares this effect.", u"Numismatic Engine"},
+    {u"Obsidian Formation:\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present.", u"Obsidian Formation"},
     {u"Obsidian Tall-nut and its projections have vastly larger hitboxes and are immune to crushing from bosses\nHealing CD: 15s→10s", u"Ascend: Gigantism"},
     {u"Projectiles surrounding Mag-nut can now pierce infinitely, but their duration is reduced to 10s", u"Ascend: Circle of Death"},
     {u"Scatterthrow:\n◆ Giga Trident-nut Zombie targets the nearest plant, the plant with the highest HP, then the plant with the lowest HP in turn.\n◇ If not selected, Pozeidon brings an additional column of followers.", u"Scatterthrow"},
