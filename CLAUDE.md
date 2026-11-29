@@ -1,6 +1,6 @@
 # Current release checkpoint: 4.2 English pre-release 1
 
-Prepared November 29, 2026 on `agent/translation-4.2-prerelease1`.
+Published and verified November 29, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-1. Immutable source tag: `24bb341fef7aa65521e118172a2e7198fbafbb2f`. Publication records do not move the tag. All three remote assets match SHA256/size checks, and the main download page points to this release.
 
 EN only. Original Android 4.2 and PC reference hashes, translation pin, safeguards and limitations are in `docs/testing/ANDROID42-PRE1-AUDIT.md`; final artifact proof is in `ANDROID42-PRE1-RELEASE-BUILD.json`. Review source assets contain the pending display fields, new records, dictionary differences, typography guards and complete-source metadata corrections. Do not copy literal indexes or Unity pointers from older releases.
 

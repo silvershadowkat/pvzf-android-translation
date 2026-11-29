@@ -1,5 +1,5 @@
 {
-  "status": "Verified; ready for publication",
+  "status": "Published and verified",
   "version": "4.2-English-pre1",
   "version_code": 4200101,
   "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
@@ -10,7 +10,9 @@
     {
       "file": "PvZ-Fusion-4.2-English-prerelease1.apk",
       "bytes": 760413784,
-      "sha256": "0854221f0cd4bf44f7bd371d105e0be334efde36eae4b548652fb34f78b74797"
+      "sha256": "0854221f0cd4bf44f7bd371d105e0be334efde36eae4b548652fb34f78b74797",
+      "github_asset_id": 809781004,
+      "asset_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-1/PvZ-Fusion-4.2-English-prerelease1.apk"
     }
   ],
   "checks": {
@@ -51,5 +53,9 @@
     "No physical-device test or exhaustive gameplay test of every mode.",
     "Original creator names, chat command syntax and some baked artwork lettering are preserved.",
     "245 components referring to unavailable Unity default resources were left untouched."
-  ]
+  ],
+  "source_commit": "24bb341fef7aa65521e118172a2e7198fbafbb2f",
+  "release_id": 462645267,
+  "published_at": "2026-11-29T20:31:27Z",
+  "homepage_readme_commit": "269586d849916512cb3e68c3e7a6f9ce891ffaeb"
 }
