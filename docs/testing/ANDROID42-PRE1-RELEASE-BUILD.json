@@ -1,0 +1,55 @@
+{
+  "status": "Verified; ready for publication",
+  "version": "4.2-English-pre1",
+  "version_code": 4200101,
+  "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+  "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+  "official_sha256": "cb7e35e60fe3261a7b5dac1b9d9d45db2745098f0bc396b71664f5a9ab8f65db",
+  "pc_reference_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "assets": [
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease1.apk",
+      "bytes": 760413784,
+      "sha256": "0854221f0cd4bf44f7bd371d105e0be334efde36eae4b548652fb34f78b74797"
+    }
+  ],
+  "checks": {
+    "python_tests": 105,
+    "java_display_fixtures": 552,
+    "current_source_fixture_replacements": 7,
+    "native_title_aliases": 1585,
+    "actual_apk_restore_checks": 16,
+    "managed_refresh_checks": 8,
+    "save_settings_fixtures_preserved": 11,
+    "display_occurrences": 8766,
+    "creator_or_command_exceptions": 18,
+    "metadata_display_corrections": 151,
+    "protected_metadata_slots": 32,
+    "serialized_objects_compared": 236511,
+    "reviewed_bundle_objects_changed": 77,
+    "both_bridge_abis_compiled": true,
+    "original_native_libraries_unchanged": true,
+    "signature_certificate_manifest_and_alignment": true,
+    "defender": "No threats found",
+    "emulator": {
+      "apk_sha256": "0854221f0cd4bf44f7bd371d105e0be334efde36eae4b548652fb34f78b74797",
+      "runtime_initialized": true,
+      "render_callback": true,
+      "typed_modifier_hook_installed": true,
+      "stock_42_grounding_retained": true,
+      "restored_41_language_files_refreshed": {
+        "LawnStrings.json": "308e6c1647c595085e5398a5b17025d345211dd306de09350b860c3ceb863eaf",
+        "ZombieStrings.json": "88ee140d9fec7c84d880b8fa13c10dca18e3edc82fb2e8f08cf078e793478156",
+        "DetailStrings.json": "1f1ff96f2ba08e4362269e20a1bb0f1ffa90eea3587d9d65985abf0f883f94ec",
+        "il2cpp/Metadata/global-metadata.dat": "d2df325c39ce1882781956fec2816f819f8866d03c69256d05edd6376dcaf1a2"
+      },
+      "installed_apk_hash_verified": true,
+      "physical_device_tested": false
+    }
+  },
+  "limitations": [
+    "No physical-device test or exhaustive gameplay test of every mode.",
+    "Original creator names, chat command syntax and some baked artwork lettering are preserved.",
+    "245 components referring to unavailable Unity default resources were left untouched."
+  ]
+}

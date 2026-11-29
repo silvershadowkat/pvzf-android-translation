@@ -15,10 +15,11 @@ def render(records,fallback):
     return '\n'.join(out)+'\n'
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');p.add_argument('--version',choices=('4.1','4.2'),default='4.2');a=p.parse_args()
     root=Path(__file__).resolve().parents[1]
     fallback=json.loads((root/'assets/prerelease10-4.1-review.json').read_text('utf8'))['native_fallbacks'][0]['source']
-    output=render(json.loads((root/'assets/prerelease10-modifier-titles.json').read_text('utf8')),fallback)
+    asset='prerelease1-4.2-modifier-titles.json' if a.version=='4.2' else 'prerelease10-modifier-titles.json'
+    output=render(json.loads((root/'assets'/asset).read_text('utf8')),fallback)
     target=root/'runtime/modifier_titles.h'
     if a.check:assert target.read_text('utf8')==output,'Regenerate modifier_titles.h'
     else:target.write_text(output,'utf8')

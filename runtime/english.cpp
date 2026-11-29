@@ -202,6 +202,12 @@ static P displayText(P o,P source){
     // window's standalone close label uses Close; Disabled remains valid elsewhere.
     if((sameText(source,u"Disabled")||sameText(source,u"关闭")) &&
        (within(o,"GameLevel.EventNodes","CreatorHelpWindow")||editorToolButton(o)))return str("Close");
+    if(sameText(source,u"Disabled")||sameText(source,u"关闭")){
+        // Back buttons share the settings toggle's source text. Resolve the
+        // button identity only for this exact label, keeping toggle wording.
+        P button=parentComponent(o,"","UIButton");
+        if(button&&name(call(button,"get_gameObject"))=="Goback")return str("Close");
+    }
     // PC RuntimeNodeUI uses contextual _code keys for these three port labels.
     // Apply only at render time; node values, IDs and editable inputs stay intact.
     if((sameText(source,u"阳光不足")||sameText(source,u"金币不足")||sameText(source,u"输出")) &&
@@ -489,7 +495,11 @@ static void initialize(){
     hook(cls("","GameAPP"),"Update",0,(P)update,(P*)&oldUpdate);
     initializeModifierDisplay();
     initializeVehicleSprites();
+#ifndef PVZF_GAME_42
     initializeVehicleGrounding();
+#else
+    LOG("4.2 stock grounded-driver velocity retained; legacy vertical repair disabled");
+#endif
 #ifdef PVZF_LOCAL_PLANTBRUSH
     initializeOffline();
 #endif

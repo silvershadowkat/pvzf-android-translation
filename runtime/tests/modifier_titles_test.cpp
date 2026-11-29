@@ -1,4 +1,5 @@
 #include "../modifier_titles.h"
+#include "../modifier_ascend_titles.h"
 #include <cassert>
 #include <iostream>
 using namespace modifierTitles;
@@ -21,5 +22,10 @@ int main(){
     assert(!resolve(u"狂战-铁卫：unrecognized effect",u"：",true));
     assert(!resolve(u"",u"：",true));
     assert(std::u16string_view(resolve(obsidianFormationSource,u"：",true))==u"Obsidian Formation");
+    assert(std::u16string_view(resolveAscendHeading(u"<nobr>Qualitative change - Fire-bullet launcher</nobr>",true))==u"Ascend: Fire Launcher");
+    assert(std::u16string_view(resolveAscendHeading(u"Qualitative Change: serial explosions",true))==u"Ascend: Chain Blast");
+    assert(!resolveAscendHeading(u"Qualitative change - unknown",true));
+    assert(!resolveAscendHeading(u"Vanguard",true));
+    assert(!resolveAscendHeading(u"Qualitative change - Magneto",false));
     std::cout<<count<<" real title aliases passed; tiers, unknown inputs, separator and scope guards passed\n";
 }

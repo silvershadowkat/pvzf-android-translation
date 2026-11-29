@@ -1,4 +1,5 @@
 #include "modifier_titles.h"
+#include "modifier_ascend_titles.h"
 // Scope the shared string helper to the two Modifier Almanac display paths.
 // Other callers, enum identifiers and complete descriptions stay untouched.
 static thread_local unsigned modifierAlmanacDepth=0;
@@ -16,7 +17,16 @@ static P modifierBefore(P source,P separator,M m){
         if(const char16_t* title=modifierTitles::resolve(text,split,true))
             return il2cpp_string_new_utf16(title,std::char_traits<char16_t>::length(title));
     }
-    return oldModifierBefore(source,separator,m);
+    P heading=oldModifierBefore(source,separator,m);
+    if(heading&&modifierAlmanacDepth&&sameText(separator,u"：")){
+        // Exact, distinct headings only, after the original split. The full
+        // description and original enum/source strings are never rewritten.
+        P display=translated(heading);
+        if(display)if(const char16_t* title=modifierTitles::resolveAscendHeading(
+                std::u16string_view(il2cpp_string_chars(display),il2cpp_string_length(display)),true))
+            return il2cpp_string_new_utf16(title,std::char_traits<char16_t>::length(title));
+    }
+    return heading;
 }
 static void modifierInitCards(P self,M m){
     ModifierAlmanacScope scope;oldModifierInitCards(self,m);
@@ -37,11 +47,16 @@ static P modifierText(P self,P buff,M m){
     return il2cpp_string_new_utf16(modifierTitles::obsidianFormationSource.data(),modifierTitles::obsidianFormationSource.size());
 }
 static void initializeModifierDisplay(){
-    P menu=cls("","AlmanacBuffMenu"),lawn=cls("","Lawnf");
-    if(overload(lawn,"Before",{"System.String","System.String"})&&
+    P menu=cls("","AlmanacBuffMenu"),lawn=cls("Core","Lawnf");
+    M before=overload(lawn,"Before",{"System.String","System.String"});
+    if(before&&*(P*)before&&
        method(menu,"InitCards",0)&&method(menu,"OnCardClick",2)&&
        fieldInfo(menu,"buffTitle")&&fieldInfo(menu,"cardInfos")){
-        if(hook(lawn,"Before",2,(P)modifierBefore,(P*)&oldModifierBefore)){
+        // Core.Lawnf also has a (string,char) overload. Bind the checked method,
+        // never whichever same-arity overload happens to appear first.
+        int result=DobbyHook(*(P*)before,(P)modifierBefore,(P*)&oldModifierBefore);
+        LOG("Hook Core.Lawnf.Before(string,string): %d",result);
+        if(result==0){
             hook(menu,"InitCards",0,(P)modifierInitCards,(P*)&oldModifierInitCards);
             hook(menu,"OnCardClick",2,(P)modifierCardClick,(P*)&oldModifierCardClick);
         }

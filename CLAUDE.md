@@ -1,3 +1,11 @@
+# Current release checkpoint: 4.2 English pre-release 1
+
+Prepared November 29, 2026 on `agent/translation-4.2-prerelease1`.
+
+EN only. Original Android 4.2 and PC reference hashes, translation pin, safeguards and limitations are in `docs/testing/ANDROID42-PRE1-AUDIT.md`; final artifact proof is in `ANDROID42-PRE1-RELEASE-BUILD.json`. Review source assets contain the pending display fields, new records, dictionary differences, typography guards and complete-source metadata corrections. Do not copy literal indexes or Unity pointers from older releases.
+
+Fixed typed `Core.Lawnf.Before(string,string)` hook, scoped modifier captions, distinct Vanguard tiers, new Ascend headings, English fonts and Close buttons. Original 4.2 grounded velocity is retained; legacy vertical repair disabled. All original game native libraries and original audio are retained. New fusion/zombie prose and modifier values reviewed against current source. 105 Python tests, 552 display fixtures with seven reviewed 4.2 expectations, 1585 native title aliases, 16 actual-APK restore checks and 8766 display occurrences pass. Signature/alignment/hash/Defender checks pass. Emulator installs, starts, renders and refreshes restored 4.1 language files to exact manifest hashes. Physical devices were not tested. Preserve earlier immutable release tags.
+
 # Current release checkpoint: 4.1 pre-release 10
 
 Published and verified November 28, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.1-release-10. Immutable tag points to `77988b9724df8be0853fd794e445a5e5ca15e512`; publication-record commits do not move it. The two APKs and two proof assets match remote SHA256/size checks. Main README points to prerelease 10. Branch: `agent/translation-4.1-prerelease10`. No APK was installed, and no device or emulator was operated for this revision.
