@@ -7,6 +7,7 @@ def main():
     for name in ('dictionary','work','jdk','android-jar'):p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--review',type=Path,help='Optional source-reviewed current-version fixture replacements')
     p.add_argument('--ui-review',type=Path,help='Reviewed current UI fixtures, including changed recipe displays')
+    p.add_argument('--extra-fixtures',type=Path,help='Additional reviewed display fixtures, applied after current UI fixtures')
     a=p.parse_args();r=Path(__file__).resolve().parents[1];a.work.mkdir(parents=True,exist_ok=True)
     classes=a.work/'classes';classes.mkdir(exist_ok=True)
     d=json.loads(a.dictionary.read_text(encoding='utf8'))
@@ -25,6 +26,8 @@ def main():
     if a.ui_review:
         ui=json.loads(a.ui_review.read_text('utf8'))
         fixtures.update(ui['fixtures'])
+    if a.extra_fixtures:
+        fixtures.update(json.loads(a.extra_fixtures.read_text('utf8'))['fixtures'])
     rows+=['\t'.join(('C',enc(k),enc(v))) for k,v in fixtures.items()]
     fixture=a.work/'payload.tsv';fixture.write_text('\n'.join(rows)+'\n',encoding='utf8')
     sources=[r/'runtime/java/com/silvershadow/pvzf'/(s+'.java') for s in

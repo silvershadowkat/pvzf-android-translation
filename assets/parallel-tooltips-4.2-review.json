@@ -1,0 +1,15 @@
+{
+  "source": "4.2 NewPVZ.InGameUI.fusionTooltipMaterials; S26 screenshots 20261201_165954 and 165958",
+  "scope": "Render-only, known catalog ingredients; preserve route order and + versus →. No gameplay keys or recipe data changed.",
+  "fixtures": {
+    "豌豆射手 + 豌豆射手_parallel_recipe": "Peashooter + Peashooter",
+    "豌豆射手 + 双发射手_parallel_recipe": "Peashooter + Repeater",
+    "豌豆射手 → 双发射手_parallel_recipe": "Peashooter → Repeater",
+    "豌豆射手 + 豌豆射手\n豌豆射手 + 双发射手_parallel_recipe": "Peashooter + Peashooter\nPeashooter + Repeater",
+    "豌豆射手 + 豌豆射手\r\n豌豆射手 → 双发射手\r\n_parallel_recipe": "Peashooter + Peashooter\r\nPeashooter → Repeater\r\n",
+    "攻击 + 10_parallel_recipe": "攻击 + 10_parallel_recipe",
+    "未知植物 → 双发射手_parallel_recipe": "未知植物 → 双发射手_parallel_recipe",
+    "豌豆射手 + 豌豆射手\n未知植物 + 双发射手_parallel_recipe": "豌豆射手 + 豌豆射手\n未知植物 + 双发射手_parallel_recipe",
+    "Peashooter + Repeater_parallel_recipe": "Peashooter + Repeater"
+  }
+}

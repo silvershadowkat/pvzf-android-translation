@@ -191,7 +191,7 @@ static bool editorToolButton(P o){
     P args[]={window};return value<bool>(call(call(o,"get_transform"),"IsChildOf",1,args));
 }
 static P displayText(P o,P source){
-    if(source&&il2cpp_string_length(source)<180){
+    if(source&&il2cpp_string_length(source)<1024){
         const char16_t* chars=il2cpp_string_chars(source);int length=il2cpp_string_length(source);
         // This status combines a catalog label with the live unlock state.
         // Change only its displayed prefix; the shared category key stays intact.
@@ -202,12 +202,18 @@ static P displayText(P o,P source){
                 return il2cpp_string_new_utf16(status.data(),status.size());
             }
         }
-        if(std::char_traits<char16_t>::find(chars,length,u'+')&&
-           (within(o,"NewPVZ","MultipleChoiceOption")||within(o,"NewPVZ","FusionRecipeDisplay")||within(o,"NewPVZ","FusionShortcutCard"))){
-            std::u16string recipe(chars,length);
-            recipe+=u"_parallel_recipe";
-            P key=il2cpp_string_new_utf16(recipe.data(),recipe.size()),result=translated(key);
-            if(result!=key)return result;
+        if(std::char_traits<char16_t>::find(chars,length,u'+')||
+           std::char_traits<char16_t>::find(chars,length,u'→')){
+            // Floating recipe tooltips are siblings of the hovered cards. Match
+            // the live HUD's materials field, not every label under InGameUI.
+            P hud=parentComponent(o,"NewPVZ","InGameUI");
+            bool tooltip=hud&&field<P>(hud,"fusionTooltipMaterials")==o;
+            if(tooltip||within(o,"NewPVZ","MultipleChoiceOption")||within(o,"NewPVZ","FusionRecipeDisplay")||within(o,"NewPVZ","FusionShortcutCard")){
+                std::u16string recipe(chars,length);
+                recipe+=u"_parallel_recipe";
+                P key=il2cpp_string_new_utf16(recipe.data(),recipe.size()),result=translated(key);
+                if(result!=key)return result;
+            }
         }
     }
     // A general Blooms modifier label says "Upgrade: Damage". The modern

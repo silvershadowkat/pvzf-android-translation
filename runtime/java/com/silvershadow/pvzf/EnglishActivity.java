@@ -28,7 +28,7 @@ public final class EnglishActivity extends Activity {
     // retained text bytes as well as entry count, including negative matches.
     private static final BoundedTextCache cache = new BoundedTextCache(1024,1024*1024);
     private static final Pattern SLOT = Pattern.compile("\\{(\\d+)\\}");
-    private static final String RECIPE_PAIR_PATTERN="^([^+\\r\\n]{1,80})\\s*\\+\\s*([^+\\r\\n]{1,80})$";
+    private static final String RECIPE_PAIR_PATTERN="^([^+→\\r\\n]{1,80})\\s*([+→])\\s*([^+→\\r\\n]{1,80})$";
     private static final Pattern RECIPE_PAIR=Pattern.compile(RECIPE_PAIR_PATTERN);
     private static final String RECIPE_SUFFIX="_parallel_recipe";
     private static final Pattern MARKUP = Pattern.compile("</?(?:color|size|b|i|u|s|nobr|align|voffset|font|mark|alpha|cspace|mspace|indent|line-height)(?:=[^<>]*)?>",Pattern.CASE_INSENSITIVE);
@@ -158,12 +158,25 @@ public final class EnglishActivity extends Activity {
         // Only the native NewPVZ recipe display path supplies this private key.
         // Other '+' displays retain their established Almanac behavior.
         if(text.endsWith(RECIPE_SUFFIX)){
-            Matcher pair=RECIPE_PAIR.matcher(text.substring(0,text.length()-RECIPE_SUFFIX.length()));
-            if(!pair.matches())return text;
-            String a=pair.group(1).trim(),b=pair.group(2).trim();
-            if(!recipeNames.contains(a)||!recipeNames.contains(b))return text;
-            String ea=exact.get(a),eb=exact.get(b);
-            return (ea==null?a:ea)+" + "+(eb==null?b:eb);
+            String panel=text.substring(0,text.length()-RECIPE_SUFFIX.length());
+            StringBuilder result=new StringBuilder(panel.length());boolean found=false;
+            // One tooltip may list multiple valid routes. Keep their order,
+            // line endings and directional recipe operators unchanged.
+            String[] lines=panel.split("\n",-1);
+            for(int i=0;i<lines.length;i++){
+                String line=lines[i];boolean cr=line.endsWith("\r");
+                if(cr)line=line.substring(0,line.length()-1);
+                if(!line.isEmpty()){
+                    Matcher pair=RECIPE_PAIR.matcher(line);if(!pair.matches())return text;
+                    String a=pair.group(1).trim(),b=pair.group(3).trim();
+                    if(!recipeNames.contains(a)||!recipeNames.contains(b))return text;
+                    String ea=exact.get(a),eb=exact.get(b);
+                    result.append(ea==null?a:ea).append(" ").append(pair.group(2)).append(" ").append(eb==null?b:eb);
+                    found=true;
+                }
+                if(cr)result.append('\r');if(i+1<lines.length)result.append('\n');
+            }
+            return found?result.toString():text;
         }
         boolean cjk=false;for(int i=0;i<text.length();i++){char c=text.charAt(i);if(c>=0x3400&&c<=0x9fff){cjk=true;break;}}
         if(!cjk)return text;

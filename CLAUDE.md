@@ -1,3 +1,7 @@
+# Pending follow-up: Parallel Adventure fusion tooltips
+
+December 1, 2026: confirmed two S26 screenshots and corrected the separate `NewPVZ.InGameUI.fusionTooltipMaterials` render context. Known-ingredient recipes now handle multiple routes and preserve + versus directional arrows. See `docs/testing/ANDROID42-PARALLEL-TOOLTIPS.md` and `assets/parallel-tooltips-4.2-review.json`. Both ABIs compile, 115 Python tests and 576 display fixtures pass. No follow-up APK or device install; Portal visual verification pending. Next build must compile the changed Java DEX as well as native bridges. Published pre4 stays unchanged. The startup status overlay is still only a proposal, not implemented.
+
 # Current release checkpoint: 4.2 English / ENAI pre-release 4
 
 Published and remotely verified December 1, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-4. Immutable source tag: `98f605334e8721ee95bfcdc1854b3ebe62eaafce`. Main download page updated; all four remote assets match their recorded sizes and SHA256 digests. See `docs/RELEASE-NOTES-4.2-PRE4.md`, `docs/testing/ANDROID42-PRE4-AUDIT.md`, `ANDROID42-PRE4-CLEANUP.json`, and `ANDROID42-PRE4-REMAINING-TEXT.json`. Both editions update matching immutable pre3 bases, retaining game code, DEX, models and audio. Exactly 22 of 236,511 Unity objects and nine display metadata literals change; all 32 protected slots remain intact. Keep prior tags immutable.
