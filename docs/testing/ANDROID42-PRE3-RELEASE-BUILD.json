@@ -1,0 +1,163 @@
+{
+  "release": "v4.2-release-3",
+  "source_commit": "3194b151c221149a871ce55746cc0a889310130e",
+  "status": "Published and verified",
+  "assets": [
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease3.apk",
+      "sha256": "58b4a8fb01140bf3dea89a460c4837524318495cb0b835fecff7cecc6ea5a08a",
+      "bytes": 760630872,
+      "base_sha256": "0069c0a2fb68e5f2bc065475a00c3ae595decfc4f1875fa4d6b081053062eb28",
+      "version_code": 4200105,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true
+    },
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease3-AI.apk",
+      "sha256": "2e7289d5241f18ebc8950488e3294c46b87d8859b5eaf51ce32fae37d262eaec",
+      "bytes": 1026273722,
+      "base_sha256": "480fbde19259c1accd72d16d317b9acd7def85d68aa87e55dab4c131088cb0e8",
+      "version_code": 4200106,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true
+    }
+  ],
+  "artwork": {
+    "en": {
+      "source_sha256": "95d08f2780b0fcb2f851ef3227f75b06263a0813611a8b7abf818f2e5899cc03",
+      "output_sha256": "d3c800450ef5e26c8d1fb105696d97eec9c0cd8ff8a0adedf8a048b49c3596c6",
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          662
+        ],
+        [
+          "resources.assets",
+          1171
+        ],
+        [
+          "resources.assets",
+          3209
+        ]
+      ],
+      "textures": [
+        {
+          "file": "resources.assets",
+          "path_id": 662,
+          "format": 50,
+          "mips": 12,
+          "size": [
+            1024,
+            2048
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        },
+        {
+          "file": "resources.assets",
+          "path_id": 1171,
+          "format": 50,
+          "mips": 1,
+          "size": [
+            420,
+            504
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        },
+        {
+          "file": "resources.assets",
+          "path_id": 3209,
+          "format": 4,
+          "mips": 1,
+          "size": [
+            420,
+            504
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        }
+      ],
+      "sprite_geometry_unchanged": true,
+      "all_other_objects_identical": true
+    },
+    "ai": {
+      "source_sha256": "a67cebc154238a29b3ba171aa55a11a8946a7dd585cc164020280b30d2c881de",
+      "output_sha256": "d7e57c4d5aa0e896322085fa7af37c2b58262f46c0b99f70727579191e5aa343",
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          662
+        ],
+        [
+          "resources.assets",
+          1171
+        ],
+        [
+          "resources.assets",
+          3209
+        ]
+      ],
+      "textures": [
+        {
+          "file": "resources.assets",
+          "path_id": 662,
+          "format": 50,
+          "mips": 12,
+          "size": [
+            1024,
+            2048
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        },
+        {
+          "file": "resources.assets",
+          "path_id": 1171,
+          "format": 50,
+          "mips": 1,
+          "size": [
+            420,
+            504
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        },
+        {
+          "file": "resources.assets",
+          "path_id": 3209,
+          "format": 4,
+          "mips": 1,
+          "size": [
+            420,
+            504
+          ],
+          "alpha_preserved": true,
+          "outside_label_pixels_preserved": true
+        }
+      ],
+      "sprite_geometry_unchanged": true,
+      "all_other_objects_identical": true
+    }
+  },
+  "device": "AYN Odin 2 Portal / Android 13",
+  "startup": "Both editions rendered; captured startup logs contain no fatal errors",
+  "defender": "No threats found in both final APKs",
+  "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+  "release_id": 464269847,
+  "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-3",
+  "published_at": "2026-12-01T04:12:35Z",
+  "homepage_readme_commit": "ae844f1a2fe78b4852cc2bd673fc7ce7c7166310"
+}
