@@ -1,0 +1,57 @@
+{
+  "removed_unused_api_bindings": [
+    "il2cpp_thread_attach",
+    "il2cpp_thread_detach"
+  ],
+  "legacy_41_grounding_code_excluded_from_42": true,
+  "third_party_dobby_unchanged": true,
+  "own_native_audit_warnings": 0,
+  "python_tests_passed": 115,
+  "native_tests": [
+    "DisplayCacheTest",
+    "FieldAccessTest",
+    "MusicProfilesTest"
+  ],
+  "music_transitions_tested": 100,
+  "new_per_frame_scans_or_pollers": false,
+  "scene_layout_hook": "Runs only after Almanac plant selection, retains no scene pointer",
+  "pointer_lifetime_review": "Class/method/field caches retain stable IL2CPP metadata; display and music object caches use GC handles and release on eviction/retirement; pending recognizer references cancel on close",
+  "coverage": {
+    "fields": 8760,
+    "disabled_source_fields_skipped": 6,
+    "remaining_cjk_fields": 17,
+    "unique_remaining": 17,
+    "remaining_classification": {
+      "creator_or_contributor_names": 16,
+      "literal_chat_command_examples": 1
+    },
+    "unreviewed_gameplay_identifiers_changed": false
+  },
+  "native_sizes": [
+    {
+      "edition": "EN",
+      "abi": "arm64-v8a",
+      "prepared_bytes": 1447656,
+      "release_bytes": 1447560
+    },
+    {
+      "edition": "EN",
+      "abi": "armeabi-v7a",
+      "prepared_bytes": 985420,
+      "release_bytes": 985276
+    },
+    {
+      "edition": "ENAI",
+      "abi": "arm64-v8a",
+      "prepared_bytes": 1451504,
+      "release_bytes": 1451392
+    },
+    {
+      "edition": "ENAI",
+      "abi": "armeabi-v7a",
+      "prepared_bytes": 988192,
+      "release_bytes": 988112
+    }
+  ],
+  "build_reproducibility": "Public builder uses repository helpers only; no private MOD source dependency"
+}

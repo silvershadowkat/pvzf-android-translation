@@ -1,0 +1,532 @@
+{
+  "version": "4.2 English pre-release 4",
+  "ui": [
+    {
+      "file": "resources.assets",
+      "id": 227738,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Name",
+        "Background",
+        "AlmanacPlantMenu"
+      ],
+      "reason": "Single-line Almanac title with bounded auto size",
+      "before": {
+        "m_text": "图鉴——植物",
+        "m_fontSize": 70.0,
+        "m_fontSizeBase": 70.0,
+        "m_enableAutoSizing": 0,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 72.0,
+        "m_enableWordWrapping": 1
+      },
+      "after": {
+        "m_text": "The Suburban Almanac - Plants",
+        "m_fontSize": 44.0,
+        "m_fontSizeBase": 44.0,
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMin": 30.0,
+        "m_fontSizeMax": 44.0,
+        "m_enableWordWrapping": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 198867,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Use the banner width",
+      "before": {
+        "m_SizeDelta": {
+          "x": 500.0,
+          "y": 49.0
+        }
+      },
+      "after": {
+        "m_SizeDelta": {
+          "x": 1500.0,
+          "y": 49.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 219100,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Name",
+        "Background",
+        "AlmanacZombieMenu"
+      ],
+      "reason": "Single-line Almanac title with bounded auto size",
+      "before": {
+        "m_text": "图鉴——僵尸",
+        "m_fontSize": 50.0,
+        "m_fontSizeBase": 50.0,
+        "m_enableAutoSizing": 0,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 72.0,
+        "m_enableWordWrapping": 1
+      },
+      "after": {
+        "m_text": "The Suburban Almanac - Zombies",
+        "m_fontSize": 44.0,
+        "m_fontSizeBase": 44.0,
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMin": 30.0,
+        "m_fontSizeMax": 44.0,
+        "m_enableWordWrapping": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 206807,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Use the banner width",
+      "before": {
+        "m_SizeDelta": {
+          "x": 500.0,
+          "y": 49.0
+        }
+      },
+      "after": {
+        "m_SizeDelta": {
+          "x": 1500.0,
+          "y": 49.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 226349,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Shadow",
+        "Background",
+        "AlmanacZombieMenu"
+      ],
+      "reason": "Single-line Almanac title with bounded auto size",
+      "before": {
+        "m_text": "图鉴——僵尸",
+        "m_fontSize": 50.0,
+        "m_fontSizeBase": 50.0,
+        "m_enableAutoSizing": 0,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 72.0,
+        "m_enableWordWrapping": 1
+      },
+      "after": {
+        "m_text": "The Suburban Almanac - Zombies",
+        "m_fontSize": 44.0,
+        "m_fontSizeBase": 44.0,
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMin": 30.0,
+        "m_fontSizeMax": 44.0,
+        "m_enableWordWrapping": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 206108,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Use the banner width",
+      "before": {
+        "m_SizeDelta": {
+          "x": 500.0,
+          "y": 51.0
+        }
+      },
+      "after": {
+        "m_SizeDelta": {
+          "x": 1500.0,
+          "y": 51.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 221676,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Placeholder",
+        "Text Area",
+        "Search",
+        "AlmanacPlantMenu"
+      ],
+      "reason": "Translate only the search placeholder, not typed input",
+      "before": {
+        "m_text": "搜索"
+      },
+      "after": {
+        "m_text": "Search"
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 219769,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "RandomTips",
+        "AlmanacPlantMenu"
+      ],
+      "reason": "Restore the prior single-line bottom tip layout",
+      "before": {
+        "m_text": "Tips：右键植物可以直接查看融合",
+        "m_fontSize": 36.0,
+        "m_fontSizeBase": 36.0,
+        "m_enableAutoSizing": 0,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 72.0,
+        "m_enableWordWrapping": 1,
+        "m_fontAsset": {
+          "m_FileID": 0,
+          "m_PathID": 212353
+        },
+        "m_sharedMaterial": {
+          "m_FileID": 0,
+          "m_PathID": 2
+        },
+        "m_hasFontAssetChanged": 0
+      },
+      "after": {
+        "m_text": "Tip: Right-click a plant to view its fusions.",
+        "m_fontSize": 28.0,
+        "m_fontSizeBase": 28.0,
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 28.0,
+        "m_enableWordWrapping": 0,
+        "m_fontAsset": {
+          "m_FileID": 0,
+          "m_PathID": 212351
+        },
+        "m_sharedMaterial": {
+          "m_FileID": 0,
+          "m_PathID": 115
+        },
+        "m_hasFontAssetChanged": 1
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 209098,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Keep tip clear of the centered search field",
+      "before": {
+        "m_AnchoredPosition": {
+          "x": -312.0,
+          "y": -509.0
+        },
+        "m_SizeDelta": {
+          "x": 1200.0,
+          "y": 50.0
+        }
+      },
+      "after": {
+        "m_AnchoredPosition": {
+          "x": -472.0,
+          "y": -509.0
+        },
+        "m_SizeDelta": {
+          "x": 880.0,
+          "y": 50.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 230299,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "text",
+        "Goback",
+        "AlmanacShootingMenu"
+      ],
+      "reason": "Gods Almanac action closes the menu",
+      "before": {
+        "m_text": "关闭"
+      },
+      "after": {
+        "m_text": "Close"
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 214664,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Description",
+        "Details",
+        "Page",
+        "AlmanacMenu"
+      ],
+      "reason": "Fit complete English ability prose above its recipe",
+      "before": {
+        "m_fontSize": 33.0,
+        "m_fontSizeBase": 33.0,
+        "m_enableAutoSizing": 0,
+        "m_fontSizeMin": 18.0,
+        "m_fontSizeMax": 72.0,
+        "m_enableWordWrapping": 1
+      },
+      "after": {
+        "m_fontSize": 27.0,
+        "m_fontSizeBase": 27.0,
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMin": 16.0,
+        "m_fontSizeMax": 27.0,
+        "m_enableWordWrapping": 1
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 208034,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Increase ability description height",
+      "before": {
+        "m_SizeDelta": {
+          "x": 711.0,
+          "y": 108.0
+        }
+      },
+      "after": {
+        "m_SizeDelta": {
+          "x": 711.0,
+          "y": 170.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 207523,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Move recipe block below expanded description",
+      "before": {
+        "m_AnchoredPosition": {
+          "x": 30.0,
+          "y": -568.0
+        }
+      },
+      "after": {
+        "m_AnchoredPosition": {
+          "x": 30.0,
+          "y": -648.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 221315,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Text (TMP)_1",
+        "bg",
+        "Thanks"
+      ],
+      "reason": "All live hotkeys are already present on the approved parchment; remove duplicate live drawing",
+      "before": {
+        "m_Enabled": 1
+      },
+      "after": {
+        "m_Enabled": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 213951,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Text (TMP)",
+        "bg",
+        "Thanks"
+      ],
+      "reason": "Current credit roles retained on the parchment; suppress duplicate live credit drawing",
+      "before": {
+        "m_Enabled": 1
+      },
+      "after": {
+        "m_Enabled": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 217034,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Placeholder",
+        "TextArea",
+        "SearchInput",
+        "CategoryListPanel",
+        "CategoryPage",
+        "Design1920",
+        "GeneratedShootingAlmanac",
+        "AlmanacShootingMenu"
+      ],
+      "reason": "Translate the read-only Gods Almanac search placeholder; preserve typed input",
+      "before": {
+        "m_text": "搜索词条或植物"
+      },
+      "after": {
+        "m_text": "Search Modifiers or Plants"
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 217172,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Placeholder",
+        "TextArea",
+        "SearchInput",
+        "BasicPanel",
+        "PlantPage",
+        "Design1920",
+        "GeneratedShootingAlmanac",
+        "AlmanacShootingMenu"
+      ],
+      "reason": "Translate the read-only Gods Almanac search placeholder; preserve typed input",
+      "before": {
+        "m_text": "搜索基础植物"
+      },
+      "after": {
+        "m_text": "Search Basic Plants"
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 225676,
+      "type": "MonoBehaviour",
+      "hierarchy": [
+        "Placeholder",
+        "TextArea",
+        "SearchInput",
+        "GroupListPanel",
+        "GroupedPage",
+        "Design1920",
+        "GeneratedShootingAlmanac",
+        "AlmanacShootingMenu"
+      ],
+      "reason": "Translate the read-only Gods Almanac search placeholder; preserve typed input",
+      "before": {
+        "m_text": "搜索战术类型"
+      },
+      "after": {
+        "m_text": "Search Tactic Types"
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 206332,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Place related-fusion action beside Abilities, clear of recipe materials and order note",
+      "before": {
+        "m_AnchoredPosition": {
+          "x": 30.0,
+          "y": -754.0
+        }
+      },
+      "after": {
+        "m_AnchoredPosition": {
+          "x": 440.0,
+          "y": -386.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 209643,
+      "type": "RectTransform",
+      "hierarchy": [],
+      "reason": "Place functional return hint below parchment, away from the final credit line",
+      "before": {
+        "m_AnchoredPosition": {
+          "x": 3.812999963760376,
+          "y": -1.7200000286102295
+        }
+      },
+      "after": {
+        "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": -2.13
+        }
+      }
+    }
+  ],
+  "exact": {
+    "僵尸显血": "Toggle Zombie HP",
+    "Tips：主菜单设置中可以一键解锁，新玩家不推荐": "Tip: Unlock all plants in Settings (not recommended for beginners).",
+    "共 {0} 种僵尸": "{0} Zombie Types"
+  },
+  "metadata_exact": {
+    "  ·  已解锁": "  ·  Unlocked",
+    "  ·  未解锁": "  ·  Locked",
+    "{0}{1} / {2} 已解锁": "{0}{1} / {2} Unlocked",
+    "<size=80%>Tip: You can unlock all plants in the Settings menu<size=60%>\n\t(WARNING: Not recommended for beginners)": "Tip: Unlock all plants in Settings (not recommended for beginners).",
+    "<size=70%>Tip: Right click on a plant to view all of its Fusions.": "Tip: Right click on a plant to view all of its Fusions.",
+    "<size=70%>Tip: Left click on a plant to view its basic Fusions.": "Tip: Left click on a plant to view its basic Fusions.",
+    "<size=65%>Tip: Press ESC to quickly return to the main view (all plants)": "Tip: Press ESC to quickly return to the main view (all plants)",
+    "<size=57%>Tip: Try Hovering on a plant in-game and press C on your Keyboard": "Tip: Try Hovering on a plant in-game and press C on your Keyboard",
+    "共 {0} 种僵尸": "{0} Zombie Types"
+  },
+  "artwork": [
+    {
+      "file": "resources.assets",
+      "id": 2936,
+      "name": "thanks",
+      "size": [
+        1400,
+        600
+      ],
+      "source_pixel_sha256": "4dfa8c930429008a21a90b1b1f350167be2ea7042fd81fba58e43f435cc45381",
+      "image": "assets/artwork-4.2-pre4/help-current-en.png",
+      "image_sha256": "b465c610f23055ed130b9987b457be666719c07ad494d05b68a5a07c5fb883af",
+      "preserved": [
+        "parchment / border",
+        "all special thanks identities",
+        "Android port credits",
+        "Blooms translation credits",
+        "all other original shortcuts"
+      ],
+      "updated": [
+        "six current credit roles from the source text",
+        "Pause Time / Hammer / Airship Audio / Zombie Gloves labels"
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 945,
+      "field": "info",
+      "source": "能开启究极黑洞，用引力牵制僵尸，并吸收子弹化险为夷。\n<color=blue>究极超时空玉米亚种</color>\n\n<color=#3D1400>使用条件：</color><color=red>旅行模式购买配方</color>\n<color=#3D1400>转换配方：</color><color=red>玉米投手←→坚果</color>\n<color=#3D1400>韧性：</color><color=red>16000，限伤1000</color>\n<color=#3D1400>特点：①</color><color=red>能抵抗碾压</color>\n<color=#3D1400>②</color><color=red>点击会原地开启究极黑洞，或切换其生成模式为自动/手动。开启时获得1倍韧性的护盾，随后进入16秒冷却</color>\n<color=#3D1400>③</color><color=red>究极黑洞有以下额外效果：\n·使生成者获得20%减伤\n·吸收子弹时，所有开启黑洞的究极超时空坚果均分获得子弹伤害12%的护盾（最多为1倍韧性）并刷新黑洞持续时间\n·伤害半径为2.2格。坍缩会消耗生成者护盾的1/3，造成消耗量3倍的伤害，对啃咬召唤者的僵尸则造成消耗量10倍的伤害</color>\n<color=#3D1400>④</color><color=red>每次濒死或失去0.5倍韧性的护盾后，血量和护盾回溯到3秒前，再回复0.5倍韧性的血量和1倍韧性的护盾。随后该效果进入10秒冷却，冷却期间获得33%减伤</color>\n<color=#3D1400>词条1：</color><color=red>无尽贪婪：开启黑洞时获得33%减伤</color>\n<color=#3D1400>词条2：</color><color=red>万劫不复：究极黑洞的持续时间和存在时间上限翻倍</color>",
+      "before": "Astro-nut can use its time rewinding and extraordinary invulnerability abilities to stand tall even in the worst of conditions.\n\n<color=#4A2900>Usage Condition: Odyssey Mode | Unlockable with Cosmo-pult</color>\n<color=black>Toughness: </color><color=#8B0000>16000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Subspecies of Cosmo-pult, anti-crush and takes no more than 1000 damage per hit.\n<color=black>•</color> Whenever it takes lethal damage or loses a shield equal to 0.5× Toughness, rewinds its HP and shield to their values from 3s ago, then restores HP equal to 0.5× Toughness and a shield equal to 1× Toughness. Afterwards, this effect enters a 10s CD, during which it gains 33% damage reduction.\n<color=black>•</color> Click to activate an Ultimate Black Hole at its location, or switch its activation mode between Auto and Manual. When activated, gains a shield equal to 1× Toughness, then enters a 16s CD. Ultimate Black Hole has the following additional effects:\n\t·  Grants its creator 20% damage reduction.\n\t·  When absorbing projectiles, all Astro-nuts with active Black Holes evenly split a shield equal to 12% of the projectile damage (max 1× Toughness) and refresh the Black Hole's duration.\n\t·  Black hole has a damage radius of 2.2 tiles. Collapsing consumes 1/3 of the creator's shield to deal damage equal to 3× the amount consumed. Zombies currently biting the creator take 10× the consumed amount instead.</color>\n<color=black>Odyssey Modifiers:</color>\n<color=#8B0000>1. Gains 33% Damage Reduction when its Black Hole is active\n2. Ultimate Black Hole's duration and maximum duration ×2</color>",
+      "after": "Astro-nut opens an Ultimate Black Hole to hold zombies back with gravity and absorb incoming projectiles.\n\n<color=#4A2900>Usage Condition: Odyssey Mode | Unlockable with Cosmo-pult</color>\n<color=black>Toughness: </color><color=#8B0000>16000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Subspecies of Cosmo-pult, anti-crush and takes no more than 1000 damage per hit.\n<color=black>•</color> Whenever it takes lethal damage or loses a shield equal to 0.5× Toughness, rewinds its HP and shield to their values from 3s ago, then restores HP equal to 0.5× Toughness and a shield equal to 1× Toughness. Afterwards, this effect enters a 10s CD, during which it gains 33% damage reduction.\n<color=black>•</color> Click to activate an Ultimate Black Hole at its location, or switch its activation mode between Auto and Manual. When activated, gains a shield equal to 1× Toughness, then enters a 16s CD. Ultimate Black Hole has the following additional effects:\n\t·  Grants its creator 20% damage reduction.\n\t·  When absorbing projectiles, all Astro-nuts with active Black Holes evenly split a shield equal to 12% of the projectile damage (max 1× Toughness) and refresh the Black Hole's duration.\n\t·  Black hole has a damage radius of 2.2 tiles. Collapsing consumes 1/3 of the creator's shield to deal damage equal to 3× the amount consumed. Zombies currently biting the creator take 10× the consumed amount instead.</color>\n<color=black>Odyssey Modifiers:</color>\n<color=#8B0000>1. Gains 33% Damage Reduction when its Black Hole is active\n2. Ultimate Black Hole's duration and maximum duration ×2</color>",
+      "reason": "Current 4.2 Portal-family description; established names, numbers and ability behavior retained"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 986,
+      "field": "info",
+      "source": "用狙击凝滞目标时空，并在其他狙击手的协同下发动连击。\n<color=blue>究极黑橄榄机枪射手亚种</color>\n\n<color=#3D1400>使用条件：</color><color=red>旅行模式购买配方</color>\n<color=#3D1400>转换配方：</color><color=red>橄榄帽←→时空碎片</color>\n<color=#3D1400>伤害：</color><color=red>900/3秒</color>\n<color=#3D1400>特点：①</color><color=red>索敌范围、攻击范围、攻击方式同狙击射手</color>\n<color=#3D1400>②</color><color=red>攻击会施加4秒传送状态</color>\n<color=#3D1400>③</color><color=red>其他的锁定型狙击射手每攻击8次，自身立即攻击6次</color>\n<color=#3D1400>词条1：</color><color=red>极速爆发：锁定型狙击射手进行爆头后，立即攻击一次</color>\n<color=#3D1400>词条2：</color><color=red>精准射击：锁定型狙击射手进行爆头所需的攻击计数-3</color>",
+      "before": "Snipes to suspend targets in spacetime and chains attacks with other snipers.\n<color=blue>Buckshot Commando variant</color>\n\n<color=#3D1400> Conditions of use: </color><color=red>Odyssey ModeBuy formula</color>\n<color=#3D1400> conversion formula: </color><color=red>Football Helmet←→Chrono Core</color>\n<color=#3D1400>Damage: </color><color=red>900/3s</color>\n<color=#3D1400>: ① </color><color=red>Uses the same targeting range, attack range and attack method as Snipea.</color>\n<color=#3D1400>②</color><color=red>Attacks apply Teleport for 4s.</color>\n<color=#3D1400>③</color><color=red>Immediately attacks 6 times for every 8 attacks made by other lock-on snipers.</color>\n<color=#3D1400>Odyssey Modifier:</color><color=red>Rapid Burst: Immediately attacks once when a lock-on sniper lands a headshot.</color>\n<color=#3D1400> entry 2: </color><color=red>Concentration: Lock-on snipers require 3 fewer attacks to trigger a headshot.</color>",
+      "after": "Snipes to suspend targets in spacetime and chains attacks with other snipers.\n<color=blue>Buckshot Commando variant</color>\n\n<color=#3D1400>Availability: </color><color=red>Purchase its recipe in Odyssey Mode</color>\n<color=#3D1400>Conversion Recipe: </color><color=red>Football Helmet←→Chrono Core</color>\n<color=#3D1400>Damage: </color><color=red>900/3s</color>\n<color=#3D1400>Abilities: ① </color><color=red>Uses the same targeting range, attack range and attack method as Snipea.</color>\n<color=#3D1400>②</color><color=red>Attacks apply Teleport for 4s.</color>\n<color=#3D1400>③</color><color=red>Immediately attacks 6 times for every 8 attacks made by other lock-on snipers.</color>\n<color=#3D1400>Odyssey Modifier:</color><color=red>Rapid Burst: Immediately attacks once when a lock-on sniper lands a headshot.</color>\n<color=#3D1400>Odyssey Modifier 2: </color><color=red>Concentration: Lock-on snipers require 3 fewer attacks to trigger a headshot.</color>",
+      "reason": "Current 4.2 Portal-family description; established names, numbers and ability behavior retained"
+    }
+  ],
+  "map_decision": "Keep the original two-axis DragView for tall branches; no map objects or gameplay code changed",
+  "exact_before": {
+    "僵尸显血": "Toggle Zombie HP (W/R)",
+    "Tips：主菜单设置中可以一键解锁，新玩家不推荐": "Tip: You can unlock all plants in the Settings menu\n\t(WARNING: Not recommended for beginners)",
+    "共 {0} 种僵尸": "Total {0} typesZombie"
+  }
+}

@@ -84,3 +84,8 @@ __pycache__/
 !assets/artwork-4.2-pre3/
 !assets/artwork-4.2-pre3/*.png
 !assets/artwork-4.2-pre3/review.json
+
+!assets/prerelease4-4.2-regression-review.json
+
+!assets/artwork-4.2-pre4/
+!assets/artwork-4.2-pre4/*.png

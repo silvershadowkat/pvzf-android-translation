@@ -1,0 +1,256 @@
+{
+  "occurrences_checked": 8760,
+  "remaining_fields": [
+    {
+      "asset": "resources.assets",
+      "component_id": 212891,
+      "hierarchy": [
+        "name",
+        "PauseMenu_mainMenu"
+      ],
+      "field": [
+        "m_text"
+      ],
+      "chinese_segments": [
+        "机鱼",
+        "蓝飘飘",
+        "梦珞",
+        "蓝蝶"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "resources.assets",
+      "component_id": 220377,
+      "hierarchy": [
+        "Text (TMP)",
+        "OpenBLiveMenu"
+      ],
+      "field": [
+        "m_text"
+      ],
+      "chinese_segments": [
+        "加",
+        "幸运",
+        "扣",
+        "幸运",
+        "加",
+        "幸运",
+        "在",
+        "路放置",
+        "个",
+        "在",
+        "路放置",
+        "个究极黑曜石巨人"
+      ],
+      "reason": "Literal commands accepted by the game; surrounding instructions are English"
+    },
+    {
+      "asset": "resources.assets",
+      "component_id": 225685,
+      "hierarchy": [
+        "WaterPrint",
+        "background",
+        "PVPScaryPot"
+      ],
+      "field": [
+        "m_text"
+      ],
+      "chinese_segments": [
+        "蓝飘飘"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "306CustomIZ3-3",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "506CustomIZ5-3",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "小董玩得好"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "413CustomIZ4-6",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "405CustomIZ4-2",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "小董玩的好"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "507CustomIZ5-4",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "704CustomIZ3-6B",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "爱嗑猫薄荷"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "level1314-磁性西瓜投手4.1",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "冰蓝色微笑",
+        "红烧黛鱼",
+        "卡波姆",
+        "喵",
+        "裴璃",
+        "若致萝卜",
+        "零只羊",
+        "一盆游戏菌",
+        "咕咕之鸽",
+        "路人",
+        "无名",
+        "罗太",
+        "手机被占",
+        "托卡马克",
+        "窝不想取名字",
+        "弦海青鱼",
+        "心明"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "601CustomIZ特别感谢",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎",
+        "蓝飘飘",
+        "爱嗑猫薄荷",
+        "红烧黛鱼",
+        "听雨夜荷",
+        "梧萱梦汐"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "703CustomIZ2-8B",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "705CustomIZ4-7B",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "憋坏灯磁"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "315CustomIZ3-8",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "407CustomIZ4-3",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "小董玩的好"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "504CustomIZ5-2",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "树桩上的火炎"
+      ],
+      "reason": "Creator/contributor name preserved"
+    },
+    {
+      "asset": "415CustomIZ4-7",
+      "component_id": null,
+      "hierarchy": null,
+      "field": [
+        "tips"
+      ],
+      "chinese_segments": [
+        "小董玩得好"
+      ],
+      "reason": "Creator/contributor name preserved"
+    }
+  ],
+  "artwork": "Creator/contributor names on the HELP parchment are intentionally preserved",
+  "scope": "Known display census, not every progression-dependent screen"
+}

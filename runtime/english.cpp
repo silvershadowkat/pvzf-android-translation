@@ -51,8 +51,6 @@ API(uint32_t,il2cpp_gchandle_new,(P,bool));
 API(P,il2cpp_gchandle_get_target,(uint32_t));
 API(void,il2cpp_gchandle_free,(uint32_t));
 API(uintptr_t,il2cpp_array_length,(P));
-API(P,il2cpp_thread_attach,(P));
-API(void,il2cpp_thread_detach,(P));
 
 static JavaVM* vm;
 static jclass bridge;
@@ -195,6 +193,15 @@ static bool editorToolButton(P o){
 static P displayText(P o,P source){
     if(source&&il2cpp_string_length(source)<180){
         const char16_t* chars=il2cpp_string_chars(source);int length=il2cpp_string_length(source);
+        // This status combines a catalog label with the live unlock state.
+        // Change only its displayed prefix; the shared category key stays intact.
+        if(length>=4&&!memcmp(chars,u"基础植物",4*sizeof(char16_t))){
+            P menu=parentComponent(o,"NewPVZ","AlmanacMenu");
+            if(menu&&field<P>(menu,"entryStatus")==o){
+                std::u16string status=u"Basic Plants";status.append(chars+4,length-4);
+                return il2cpp_string_new_utf16(status.data(),status.size());
+            }
+        }
         if(std::char_traits<char16_t>::find(chars,length,u'+')&&
            (within(o,"NewPVZ","MultipleChoiceOption")||within(o,"NewPVZ","FusionRecipeDisplay")||within(o,"NewPVZ","FusionShortcutCard"))){
             std::u16string recipe(chars,length);
@@ -217,6 +224,14 @@ static P displayText(P o,P source){
         // button identity only for this exact label, keeping toggle wording.
         P button=parentComponent(o,"","UIButton");
         if(button&&name(call(button,"get_gameObject"))=="Goback")return str("Close");
+        // The 4.2 Gods Almanac creates its exit with Unity UI Button.
+        // Match the live exit field, including the generated layout's clone.
+        if(P gods=parentComponent(o,"GameLevel.RogueShooting","AlmanacShootingMenu")){
+            P action=parentComponent(o,"UnityEngine.UI","Button");
+            if(action&&action==field<P>(gods,"exitButton"))return str("Close");
+            P legacy=parentComponent(o,"","TheButton");
+            if(legacy&&legacy==field<P>(gods,"theButton_exit"))return str("Close");
+        }
     }
     // PC RuntimeNodeUI uses contextual _code keys for these three port labels.
     // Apply only at render time; node values, IDs and editable inputs stay intact.
@@ -277,6 +292,15 @@ static void populateText(P o,P helper,M m){
     setreffield(o,"m_Text",displayText(o,original));oldPopulate(o,helper,m);setreffield(o,"m_Text",original);
 }
 struct V2{float x,y;};
+static Event oldParallelPlantDetails=nullptr;
+static void parallelPlantDetails(P menu,P entry,M m){
+    oldParallelPlantDetails(menu,entry,m);
+    // The stock method rewrites this Y position when a recipe is present.
+    // Keep the action beside Abilities after that layout pass, above the prose.
+    P rect=call(field<P>(menu,"relatedFusions"),"get_transform");
+    V2 position={440,-386};P args[]={&position};call(rect,"set_anchoredPosition",1,args);
+}
+
 struct V3{float x,y,z;};
 static uint32_t damageButton=0,damageTemplate=0,damageOwner=0,musicButton=0;
 static unsigned damageRevision=0;
@@ -482,14 +506,16 @@ static bool bind(P lib){
     LOAD(il2cpp_field_set_value) LOAD(il2cpp_field_set_value_object) LOAD(il2cpp_field_static_get_value) LOAD(il2cpp_runtime_invoke)
     LOAD(il2cpp_object_unbox) LOAD(il2cpp_object_new) LOAD(il2cpp_string_new) LOAD(il2cpp_string_new_utf16)
     LOAD(il2cpp_string_chars) LOAD(il2cpp_string_length) LOAD(il2cpp_gchandle_new) LOAD(il2cpp_gchandle_get_target)
-    LOAD(il2cpp_gchandle_free) LOAD(il2cpp_array_length) LOAD(il2cpp_thread_attach) LOAD(il2cpp_thread_detach)
+    LOAD(il2cpp_gchandle_free) LOAD(il2cpp_array_length)
 #undef LOAD
     return true;
 }
 static bool hook(P,const char*,int,P,P*);
 #include "modifier_display.inc"
 #include "vehicle_sprites.inc"
+#ifndef PVZF_GAME_42
 #include "vehicle_grounding.inc"
+#endif
 static void initialize(){
     // Called on Unity's already-attached thread only AFTER il2cpp_init succeeds.
     // Published assemblies are not proof that the VM's thread system is ready.
@@ -503,6 +529,7 @@ static void initialize(){
         hook(cls("","OptionMenu"),"Start",0,(P)optionStart,(P*)&oldOptionStart);
     }
     hook(cls("","GameAPP"),"Update",0,(P)update,(P*)&oldUpdate);
+    hook(cls("NewPVZ","AlmanacMenu"),"ShowPlantDetails",1,(P)parallelPlantDetails,(P*)&oldParallelPlantDetails);
     initializeModifierDisplay();
     initializeVehicleSprites();
 #ifndef PVZF_GAME_42
