@@ -1,6 +1,6 @@
 # Current release checkpoint: 4.2 English / ENAI pre-release 2
 
-Prepared November 30, 2026 on `agent/translation-4.2-prerelease2`. Both public artifacts are verified; publication records will add the immutable source commit and remote asset checks. Preserve all earlier release tags.
+Published and verified November 30, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-2. Immutable source tag: `3cd2a58908b58319f94f9ad6ddcd7eafd91d4774`. All four remote assets match SHA256/size checks and the main download page points to pre-release 2. Publication records do not move earlier tags.
 
 Read `docs/RELEASE-NOTES-4.2-PRE2.md`, `docs/testing/ANDROID42-PRE2-AUDIT.md`, `ANDROID42-PRE2-RELEASE-BUILD.json`, `ANDROID42-PRE2-COMPONENTS.json` and `ANDROID42-PRE2-REMAINING-TEXT.md`. Blooms active branch is now `4.2`, still commit `9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9`; older main is not the newer translation source. Added 94 display occurrences from 43 safely decoded NewPVZ prefixes, 585 reviewed UI literals, bounded format rules and scoped known-ingredient recipe labels. Four whole-source metadata corrections remove obsolete drawing placeholders/headings. All 32 protected slots and the 245 original failed-component payloads remain intact. The 245 are offline decode failures, not all untranslated fields or missing APK resources; the pre1 audit's explanation is corrected.
 
