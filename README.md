@@ -2,11 +2,11 @@
 
 An English fan translation of Plants vs. Zombies Fusion, using Blooms community translations with Android interface improvements and new 4.2 translations.
 
-## Download 4.2 pre-release 3
+## Download 4.2 pre-release 4
 
-- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/PvZ-Fusion-4.2-English-prerelease3.apk)
-- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/PvZ-Fusion-4.2-English-prerelease3-AI.apk)
-- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-3)
+- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-4/PvZ-Fusion-4.2-English-prerelease4.apk)
+- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-4/PvZ-Fusion-4.2-English-prerelease4-AI.apk)
+- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-4)
 - [Earlier releases](https://github.com/silvershadowkat/pvzf-android-translation/releases)
 
 ## Install or update
@@ -18,6 +18,11 @@ An English fan translation of Plants vs. Zombies Fusion, using Blooms community 
 EN, ENAI and the Chinese app have separate saves. Follow the [save transfer guide](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.1-release-10/docs/PROJECT-BACKGROUND.md#moving-saves-without-restoring-old-translation-files) when moving between apps. Keep the old app until transferred saves load correctly.
 
 ## What's new
+
+- Fixed Almanac search labels, single-line Plants/Zombies headings, and the Gods Almanac Close button.
+- Improved Parallel Adventure ability and recipe spacing, unlock labels, and related-fusion controls.
+- Restored the parchment HELP layout with current instructions and a readable return hint.
+- Shortened Toggle Zombie HP and removed unused runtime bindings.
 
 - Translated the Parallel Adventure portal sign and engraved MENU heading in both artwork states.
 
@@ -39,9 +44,9 @@ Original creator names and actual Chinese chat-command examples retain their ori
 Thanks to LanPiaoPiaoFly and the Fusion team, Teyliu and the Blooms translation community, Joseph Franci, aha, and everyone who tests and reports issues. Android integration is maintained by SilverShadow with Codex. Thanks also to ClarkStacks for Projectile Info feedback and S.O.R.O.B for the music-choice suggestion.
 
 - [Full credits, translation policy and project background](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.1-release-10/docs/PROJECT-BACKGROUND.md)
-- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/RELEASE-BUILD.json)
-- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-3/docs/testing/ANDROID42-PRE3-AUDIT.md)
-- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-3/CLAUDE.md)
+- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-4/RELEASE-BUILD.json)
+- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-4/docs/testing/ANDROID42-PRE4-AUDIT.md)
+- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-4/CLAUDE.md)
 - [Third-party attribution](THIRD_PARTY.md)
 
 This is an independent, noncommercial fan project. Translation data from Teyliu's project is CC BY-NC 4.0. It is not affiliated with PopCap, Electronic Arts, or the original game team.
