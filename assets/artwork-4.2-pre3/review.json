@@ -1,0 +1,74 @@
+{
+  "translations": {
+    "平行时空": "PARALLEL ADVENTURE",
+    "菜单": "MENU"
+  },
+  "textures": [
+    {
+      "file": "resources.assets",
+      "path_id": 662,
+      "name": "进入入口",
+      "size": [
+        1024,
+        2048
+      ],
+      "image": "portal-en.png",
+      "source_pixels": "9c4dd65a5986682a1d4a5a0fd91b43fbc7613355857a72356cea084b3b0fb554",
+      "image_sha256": "02c8ffa515fa330b513f7cad1ca0d39871b9fe006e1f5f912798c9fcbf068ca2",
+      "patch_rectangles": [
+        [
+          105,
+          1044,
+          550,
+          195
+        ],
+        [
+          105,
+          1794,
+          550,
+          195
+        ]
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 1171,
+      "name": "options_menuback",
+      "size": [
+        420,
+        504
+      ],
+      "image": "menu-en.png",
+      "source_pixels": "0da792ad997649098efec3f7603f8ebd5f97aaf9e3642f444da78f91fb32af6c",
+      "image_sha256": "8237d346d844e4b4fb5e7e7cea0802c9e15fcc6a02b066a52558f275612f5c6a",
+      "patch_rectangles": [
+        [
+          140,
+          52,
+          140,
+          51
+        ]
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 3209,
+      "name": "options_menuback",
+      "size": [
+        420,
+        504
+      ],
+      "image": "menu-alt-en.png",
+      "source_pixels": "61c106be9f9700537973ced5b6a1150494b312f47ecd70dc1dcce60585732508",
+      "image_sha256": "c1e76408bfbc57bc89bc1d22270d56549e754ec866bffe6dd939233a6907ba15",
+      "patch_rectangles": [
+        [
+          140,
+          52,
+          140,
+          51
+        ]
+      ]
+    }
+  ]
+}

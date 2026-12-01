@@ -1,0 +1,120 @@
+{
+  "en": {
+    "source_sha256": "95d08f2780b0fcb2f851ef3227f75b06263a0813611a8b7abf818f2e5899cc03",
+    "output_sha256": "d3c800450ef5e26c8d1fb105696d97eec9c0cd8ff8a0adedf8a048b49c3596c6",
+    "objects_checked": 236511,
+    "changed_objects": [
+      [
+        "resources.assets",
+        662
+      ],
+      [
+        "resources.assets",
+        1171
+      ],
+      [
+        "resources.assets",
+        3209
+      ]
+    ],
+    "textures": [
+      {
+        "file": "resources.assets",
+        "path_id": 662,
+        "format": 50,
+        "mips": 12,
+        "size": [
+          1024,
+          2048
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      },
+      {
+        "file": "resources.assets",
+        "path_id": 1171,
+        "format": 50,
+        "mips": 1,
+        "size": [
+          420,
+          504
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      },
+      {
+        "file": "resources.assets",
+        "path_id": 3209,
+        "format": 4,
+        "mips": 1,
+        "size": [
+          420,
+          504
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      }
+    ],
+    "sprite_geometry_unchanged": true,
+    "all_other_objects_identical": true
+  },
+  "ai": {
+    "source_sha256": "a67cebc154238a29b3ba171aa55a11a8946a7dd585cc164020280b30d2c881de",
+    "output_sha256": "d7e57c4d5aa0e896322085fa7af37c2b58262f46c0b99f70727579191e5aa343",
+    "objects_checked": 236511,
+    "changed_objects": [
+      [
+        "resources.assets",
+        662
+      ],
+      [
+        "resources.assets",
+        1171
+      ],
+      [
+        "resources.assets",
+        3209
+      ]
+    ],
+    "textures": [
+      {
+        "file": "resources.assets",
+        "path_id": 662,
+        "format": 50,
+        "mips": 12,
+        "size": [
+          1024,
+          2048
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      },
+      {
+        "file": "resources.assets",
+        "path_id": 1171,
+        "format": 50,
+        "mips": 1,
+        "size": [
+          420,
+          504
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      },
+      {
+        "file": "resources.assets",
+        "path_id": 3209,
+        "format": 4,
+        "mips": 1,
+        "size": [
+          420,
+          504
+        ],
+        "alpha_preserved": true,
+        "outside_label_pixels_preserved": true
+      }
+    ],
+    "sprite_geometry_unchanged": true,
+    "all_other_objects_identical": true
+  }
+}

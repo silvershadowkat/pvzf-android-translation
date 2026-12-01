@@ -1,3 +1,7 @@
+# Current release checkpoint: 4.2 English / ENAI pre-release 3
+
+Artwork-only revision authorized after review. See docs/RELEASE-NOTES-4.2-PRE3.md and docs/testing/ANDROID42-PRE3-AUDIT.md. Three texture records per edition change; all other 236,508 serialized objects and sprite geometry remain identical. Both portal states and both MENU copies are covered. Preserve all prior immutable tags. EN/ENAI retain pre2 runtime, metadata, translations, audio and recognition unchanged. Release assets carry checksums and source tag records.
+
 # Current release checkpoint: 4.2 English / ENAI pre-release 2
 
 Published and verified November 30, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-2. Immutable source tag: `3cd2a58908b58319f94f9ad6ddcd7eafd91d4774`. All four remote assets match SHA256/size checks and the main download page points to pre-release 2. Publication records do not move earlier tags.
