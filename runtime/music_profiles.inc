@@ -3,12 +3,20 @@
 // music sources and the game's explicitly preloaded roof pair retain decoded
 // PCM; inactive profile data is unloaded on changes.
 // Profile selection is fixed until restart. Only the three game music sources
-// are redirected; sound effects and unknown/new tracks pass through unchanged.
+// plus the two typed Parallel Adventure loop sources are redirected; sound
+// effects and unknown/new tracks pass through unchanged.
 static void (*oldSetMusicClip)(P,P,M)=nullptr;
 static void (*oldProfilePlayMusic)(P,int,M)=nullptr;
 static bool (*oldLoadMusicData)(P,M)=nullptr;
 static P musicSources[3]={nullptr,nullptr,nullptr};
 static uint32_t musicSourceHandles[3]={0,0,0};
+#ifdef PVZF_GAME_42
+static P parallelMusicSources[2]={nullptr,nullptr};
+static uint32_t parallelMusicHandles[2]={0,0};
+static void (*oldParallelPlayMusic)(P,int,P,M)=nullptr;
+static void (*oldParallelPrepareLoop)(P,P,float,M)=nullptr;
+static void (*oldParallelStopMusic)(P,M)=nullptr;
+#endif
 // Valid only inside the native Roof_pre call. Its own LoadAudioData calls
 // should warm the selected roof stems, rather than unused factory stems.
 static P preludeWarmOriginal[2]={nullptr,nullptr};
@@ -18,11 +26,21 @@ static std::unordered_map<std::string,uint32_t> musicClipCache;
 static uint32_t musicCleanup=0;
 static bool musicCleanupNeeded=false;
 static void trimProfileAudio(){
-    P active[3]={call(musicSources[0],"get_clip"),call(musicSources[1],"get_clip"),call(musicSources[2],"get_clip")};
+    P active[3]={nullptr,nullptr,nullptr};
+    for(int i=0;i<3;++i)if(alive(musicSources[i]))
+        active[i]=call(musicSources[i],"get_clip");
+#ifdef PVZF_GAME_42
+    P parallelActive[2]={nullptr,nullptr};
+    for(int i=0;i<2;++i)if(alive(parallelMusicSources[i]))
+        parallelActive[i]=call(parallelMusicSources[i],"get_clip");
+#endif
     unsigned retired=0;
     for(auto it=musicClipCache.begin();it!=musicClipCache.end();){
         P clip=target(it->second);
         if(clip!=active[0]&&clip!=active[1]&&clip!=active[2]&&
+#ifdef PVZF_GAME_42
+           clip!=parallelActive[0]&&clip!=parallelActive[1]&&
+#endif
            clip!=preludeWarmSelected[0]&&clip!=preludeWarmSelected[1]){
             il2cpp_gchandle_free(it->second);it=musicClipCache.erase(it);++retired;
         }else ++it;
@@ -126,6 +144,43 @@ static void setMusicClip(P source,P clip,M m){
         clip=profileClip(clip);
     oldSetMusicClip(source,clip,m);
 }
+
+#ifdef PVZF_GAME_42
+// Official 4.2 NewPVZ.AudioManager has its own music/drum pair. Register only
+// those sources at a track transition, never discover AudioSources per frame.
+static void parallelPlayMusic(P manager,int id,P board,M m){
+    P sources[]={field<P>(manager,"music"),field<P>(manager,"music_drum")};
+    for(int i=0;i<2;++i)if(sources[i]!=parallelMusicSources[i]){
+        release(parallelMusicHandles[i]);parallelMusicSources[i]=sources[i];
+        if(sources[i])parallelMusicHandles[i]=il2cpp_gchandle_new(sources[i],false);
+    }
+    oldParallelPlayMusic(manager,id,board,m);
+    trimProfileAudio();
+}
+static void parallelPrepareLoop(P source,P clip,float startTime,M m){
+    // Pass the selected clip into PrepareLoop itself: its frequency/sample
+    // bounds and the later drum synchronization must use that same clip.
+    // Swapping only set_clip would leave factory sample bounds in this method.
+    // Current source assets: MainMenu starts at 1s; all others at 0s. Preserve
+    // these offsets and the game's scheduling, pause, fade and volume logic.
+    if(blooms&&source&&(source==parallelMusicSources[0]||source==parallelMusicSources[1])&&alive(clip)){
+        const std::string track=name(clip);
+        // Audited 4.2 loops only. Day and Day_drum replacements have identical
+        // frame counts/rates. Unknown tracks (including loon) stay official.
+        if(track=="Day"||track=="Day_drum"||track=="MainMenu"||
+           track=="SelectCard"||track=="UltimateBattle")clip=profileClip(clip);
+    }
+    oldParallelPrepareLoop(source,clip,startTime,m);
+}
+static void parallelStopMusic(P manager,M m){
+    oldParallelStopMusic(manager,m);
+    // A stale manager must not unregister a newer manager's active pair.
+    if(field<P>(manager,"music")==parallelMusicSources[0]){
+        for(int i=0;i<2;++i){release(parallelMusicHandles[i]);parallelMusicSources[i]=nullptr;}
+        trimProfileAudio();
+    }
+}
+#endif
 
 #ifdef PVZF_MUSIC_DIAGNOSTICS
 // Local A/B measurement only. Not installed in normal builds.

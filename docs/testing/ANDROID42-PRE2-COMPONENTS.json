@@ -1,0 +1,2222 @@
+{
+  "bundle_sha256": "95d08f2780b0fcb2f851ef3227f75b06263a0813611a8b7abf818f2e5899cc03",
+  "component_count": 245,
+  "classes": {
+    "UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings": 1,
+    "UnityEngine.Tilemaps.Tile": 4,
+    "NewPVZ.PlotDataAsset": 3,
+    "NewPVZ.PlantDataAsset": 29,
+    "NewPVZ.ZombieDataAsset": 11,
+    "HoverGardenConfig": 1,
+    "ZombieDataAsset": 175,
+    "UnresolvedBuiltin": 2,
+    "NewPVZ.ZombieEntity": 11,
+    "SimpleFileBrowser.FileBrowser": 1,
+    "NewPVZ.BulletEntity": 6,
+    "NewPVZ.RollingNutEntity": 1
+  },
+  "display_prefix_records": 43,
+  "records": [
+    {
+      "file": "globalgamemanagers.assets",
+      "id": 4303,
+      "raw_sha256": "d8c8f1d89f737cb5771e348c6ed05612427ec9bc74f1e68891592dedabcdb780",
+      "bytes": 232,
+      "namespace": "UnityEngine.Rendering.Universal",
+      "class_name": "UniversalRenderPipelineGlobalSettings",
+      "assembly": "Unity.RenderPipelines.Universal.Runtime"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211191,
+      "raw_sha256": "49e673f3d201ba1b1e4d893b6ebabdce3b1fa029b629ff931c792f0017a6f944",
+      "bytes": 160,
+      "namespace": "UnityEngine.Tilemaps",
+      "class_name": "Tile",
+      "assembly": "UnityEngine"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211192,
+      "raw_sha256": "18d6fec0a6919deb9935842d992526226e2741a15096b2f72439995494b43904",
+      "bytes": 160,
+      "namespace": "UnityEngine.Tilemaps",
+      "class_name": "Tile",
+      "assembly": "UnityEngine"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211193,
+      "raw_sha256": "70eb5e9febfba62a5ec21b98f7847c326170f669b0016f0c78fb4ac8ccdb2c55",
+      "bytes": 160,
+      "namespace": "UnityEngine.Tilemaps",
+      "class_name": "Tile",
+      "assembly": "UnityEngine"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211194,
+      "raw_sha256": "8699a9eab28a834bf94650459965e5af289d557c30a80d47ec1610f8c83a0708",
+      "bytes": 160,
+      "namespace": "UnityEngine.Tilemaps",
+      "class_name": "Tile",
+      "assembly": "UnityEngine"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211211,
+      "raw_sha256": "5980b21db3effd07a278061c7e0f866486873e23e42d8d356884a696d74b31bd",
+      "bytes": 460,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211212,
+      "raw_sha256": "c299afc7eb91a132e04f9991fc365b458013d6885039322b541a2e432be23cc0",
+      "bytes": 464,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211213,
+      "raw_sha256": "0a33cbf437483993f08a7bac442e99244bf448bc6d968253a69042c96d472dd4",
+      "bytes": 356,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211223,
+      "raw_sha256": "15427e4849292a9a06683ba492ffca25bed7b4652ed68f503ffe6b70418a6aa6",
+      "bytes": 372,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211224,
+      "raw_sha256": "49b631600184e90c3fe0de157f006459e0d87b830ab90ee907fb837f7705bcbb",
+      "bytes": 436,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211225,
+      "raw_sha256": "42ed386f528bfff256b279f58f1a5f3dab723099d54a0017336c24bea85463ee",
+      "bytes": 468,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211226,
+      "raw_sha256": "b358ccac5a9927fec6a79c3c0ba5679158bacb7084d50fba67e3dddfda11120e",
+      "bytes": 552,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211227,
+      "raw_sha256": "5f30d74f9b81e24f6822d5aba7dd5c0338aa0ddeb1b2d9df521d4df345dacedc",
+      "bytes": 452,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211228,
+      "raw_sha256": "b7d20c5e320388ab427604c0ad0f18c50d0194a655e0764974f4ef7b03a4259b",
+      "bytes": 260,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211229,
+      "raw_sha256": "dc26bd252a604cfd3227dd71e22992fe4a6736e97ca283674df61a2dcd0d9ef5",
+      "bytes": 364,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211230,
+      "raw_sha256": "8792720e78651dee06e4058ed9a8046f4026f7f6b93de489a2a4fc73d1f811f3",
+      "bytes": 296,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211231,
+      "raw_sha256": "587e6ff45042ce5b4bd61a88aa44e80ecb93b4c0707040d6c13f3ec3298926f3",
+      "bytes": 372,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211232,
+      "raw_sha256": "f7f5c72c1ddfe8566dcbe5b74af65c7c344b2948ac81100eea4adc7a2d86961f",
+      "bytes": 340,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211233,
+      "raw_sha256": "ef7d6054cbb84bd074be64ab591f4fea73deacca89a71027ac1595c656295b86",
+      "bytes": 388,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211234,
+      "raw_sha256": "f39ca0ff8896eb9b893d8b27348988deced35a2623315ddc13e93198baa21daf",
+      "bytes": 532,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211235,
+      "raw_sha256": "2774dd63242be4b43c37c08762a1b1d660d7ea6227e55c8c91b2a734783743f9",
+      "bytes": 580,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211236,
+      "raw_sha256": "2f3d8e64f2b7fad4cc24081446a7095cb3434fd521716f2ed840b9f3cdbacb96",
+      "bytes": 464,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211237,
+      "raw_sha256": "9c925cabc9d65f277397479f7840ef97f358ee65ac427794867248208660446e",
+      "bytes": 376,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211238,
+      "raw_sha256": "4e57499aa6ab2b5756fe129a6442b1eaaef28ffaf12c7fc1aee074ec757c634b",
+      "bytes": 436,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211239,
+      "raw_sha256": "80d5331e3aac381c6d73ed46956e355d2da81c261532d116976e5326d37435a3",
+      "bytes": 440,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211240,
+      "raw_sha256": "932811ff170be935926e1688986bb35801e7f22e1805d4c593ce6b1022377277",
+      "bytes": 548,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211241,
+      "raw_sha256": "d5188e77cca43776b9cc17c730e5ec137f2baa40f6100d792d1418b7ad570549",
+      "bytes": 360,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211242,
+      "raw_sha256": "ef1423859f93530c3660974a3fec75c76ebcc664e9767dc05b205ec0d3f688e2",
+      "bytes": 408,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211243,
+      "raw_sha256": "526140e365da778bc0c1a75f832f9e20f1537037ed87cabfb5d213ae9b7fae13",
+      "bytes": 352,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211244,
+      "raw_sha256": "d04ba3620bbf66fba3a7ea67eaa6d80bceeefc4f91f4ea22f81379ea41827375",
+      "bytes": 484,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211245,
+      "raw_sha256": "0d0204604b979f618b00f55e3e00ab77679c70c5c6ba0f029f69634552062803",
+      "bytes": 548,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211246,
+      "raw_sha256": "72be094d08bf263113e03038402f99dc43bf90d9b9ab0c8d4294e1793310dcc5",
+      "bytes": 300,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211247,
+      "raw_sha256": "5d3c4e2f5cb9d9e119cf63cd1c5002f4a9b1320063c02bb7b18644afcf73dc75",
+      "bytes": 856,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211248,
+      "raw_sha256": "b34b2509449a457e7742151d5efd92a5bcb191cbfcbd9deb948f8c3d54646b46",
+      "bytes": 616,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211249,
+      "raw_sha256": "0ec0d1c5e689ab3e4c5c5dbe666aa6051701212bdd2112010399c6feedcb54e0",
+      "bytes": 412,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211250,
+      "raw_sha256": "a45ea5b509291d2177f5e2172d0263c88f666175573f884d50e295d945325925",
+      "bytes": 288,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211251,
+      "raw_sha256": "3dd577917a9b97b6cec3ec0bb7d075878edfd776f924d357bb3f4c71cfd31683",
+      "bytes": 384,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211252,
+      "raw_sha256": "45419651dae5924b763a25e72aeb98565f7686e2c96907a800bc02f229c5ebac",
+      "bytes": 568,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211253,
+      "raw_sha256": "02be951807fbb1fd04dca6c0b4af0d5035535a3c64acf5ff1cdda6184a7199d7",
+      "bytes": 1296,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211254,
+      "raw_sha256": "bc534a4d8004771959a1cd68c46e84772574428b28ed6875bf615f73eb01d6a6",
+      "bytes": 564,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211255,
+      "raw_sha256": "8508f58fe245d342ec9ce6c4e73529a511be318a23ce2355f28273e66a4b65d8",
+      "bytes": 272,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211256,
+      "raw_sha256": "3ae2d9aa974a1540bf599f4f33f6183c9a74761d1e4451b18106a3deb56ee3b6",
+      "bytes": 568,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211257,
+      "raw_sha256": "479eb2448cebf7d56866e0aa87b25190042f15955b082e8a737fb6cd71ab15d6",
+      "bytes": 664,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211258,
+      "raw_sha256": "90918829c9f892ce7aa96ebf5bee7864ddfbca71387c2a68b2b51d54c47d2606",
+      "bytes": 248,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211259,
+      "raw_sha256": "83f937247d4b0084aa2bf3b51a492fd815785003eb17c81617a0e72f609b52d6",
+      "bytes": 360,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211260,
+      "raw_sha256": "24857602bab630b5cc5e6e337e0b91594c6c2c8790a8bdb429138af83291cec1",
+      "bytes": 660,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211261,
+      "raw_sha256": "6342c0f942845053d309ca0eade13fa9b7c685a844c07c47270b9f42ee096e1d",
+      "bytes": 340,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211262,
+      "raw_sha256": "19459d7d27947870f8e6dfc0cf6b66c280018b6dbc42a03a0bd5071a10a9008d",
+      "bytes": 948,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 211315,
+      "raw_sha256": "ef63dc7b831460ed187babcd73957b295f9ac9f37b0bcc36beaf8695dd56ce0b",
+      "bytes": 1216,
+      "namespace": "",
+      "class_name": "HoverGardenConfig",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212099,
+      "raw_sha256": "f62b2a7b268433fcab205cdc0a97cd59776321d9cdc06ea128af03a5609a701b",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212100,
+      "raw_sha256": "d6883d15383e8f2e21d1c7e1d193a666835756e1b10757815598544f43f2ee63",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212101,
+      "raw_sha256": "3a2639174a3c9010f39cd7ba56195d51ef27a8db24616768852fbc6792881419",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212103,
+      "raw_sha256": "643c95bd077a48fe0dfd362c3dddb5c6f2707002d97810f5a78e79d22064c483",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212104,
+      "raw_sha256": "6b858d913a5943efa97e05e5ba18554751bc6af4107f1b7646b8ca412fe9dec1",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212105,
+      "raw_sha256": "791bd76e99fbd5d4f249d619a4125ada02b18a6923e8e12b94caf1c318f0960c",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212106,
+      "raw_sha256": "b90e55f70eb5b6a332bc9c2eda28d62b6147ba393ac0fcb52616fc8923c046a5",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212107,
+      "raw_sha256": "5a8f4fcf9a3f91913913ebfb204024a19f661c5c1dab19550807bb66366efc8d",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212108,
+      "raw_sha256": "f2a55dd9b1113f9eaef33b4be3076c8a99dd9324cd6444d1cf346c4d6f04b8ae",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212109,
+      "raw_sha256": "32dc28859d26f26b644eedbd8cb63a6bc53625b82545cd99518a4d257ae11bac",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212110,
+      "raw_sha256": "3123cc48522f8a8d5d55fef88afd6ebe2bf82c9ca8558e847c90e4aec8f04148",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212111,
+      "raw_sha256": "e96d9c08e6dd371e9e37af079762c0878938b33c81cf713c152537aa736730a0",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212112,
+      "raw_sha256": "f974317e3178473febd0a21f975c0927100ac5ecbbfb6ca61bfbeb54395f24fe",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212113,
+      "raw_sha256": "7717eb638d8d7452f3d112e686b21296479666a4691b0f82d5e89d0ea2b1a6c8",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212114,
+      "raw_sha256": "58000af680fc90864de4bd3e616af80483362283651f98be9d7ab00137133c48",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212115,
+      "raw_sha256": "e346c8072a08817cb99c5cc0651b1c8b8adfdb72e0346ea57516223a01faf521",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212117,
+      "raw_sha256": "c934e9590f7ba763a328f1989a77397752827ab41bf276aadf19ad370f32e541",
+      "bytes": 212,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212119,
+      "raw_sha256": "d1e7b18cf4a03eb8be27c1f1f2eb7c8245edb6a75fefcfa3abe703e78cf84fb1",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212120,
+      "raw_sha256": "927ae691e8874891139e72627acf9032342edabc5776b559fe07f9df2f08b2ed",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212121,
+      "raw_sha256": "92918d9d41d9298a84230fa6f86a856fd98f70a6254cf0209838d559ca2eb160",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212122,
+      "raw_sha256": "95cfa157251f170f5663c20ec67829bd494299ca1a48ec6392219b1d85986f31",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212124,
+      "raw_sha256": "1eb3905d285e482623be3941ad7f7926786a20a200578fba59fe908fa7c99c5b",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212125,
+      "raw_sha256": "0b3d53a1c16db40c9c07a78d28c0dacbd7381e627cf9cfea139a518c2fb35cda",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212127,
+      "raw_sha256": "c9b9285995557392e0531bb6657732404d9fde992f4f877bb699f3cf4e4e275e",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212131,
+      "raw_sha256": "b49ef5552f329fed6f24f73f5fa0c370d2f862b414bf5ffb0253764d96d10e3e",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212132,
+      "raw_sha256": "4357b7358a7c1cfb9b506114262709717afec1b798060c4a00a4ec9f4b3947c3",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212133,
+      "raw_sha256": "26f3f04e9e6a696c9761b55f9f02d732b30c5f5effb07ccf6e2b10be49914ed0",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212134,
+      "raw_sha256": "a9922b3d5ae1fe93f86299d00911ed0035e08b20d29f63c428af22fb840825cc",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212135,
+      "raw_sha256": "59afd50034e7b756d800e26b60e3d9e7f92e89a3237e4442dab4ccb644262729",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212136,
+      "raw_sha256": "946825544520e870cba59f9d73c92e910a3bd198534198286ed02e7d68b34178",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212137,
+      "raw_sha256": "7bad63f74dd395bb76ba25682ce0298a195f579ab419e12657e1413e7f735693",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212138,
+      "raw_sha256": "e549332ac08fe6e529756039c18f78b220258ee7580ba2b2c44166a4da6d0a46",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212139,
+      "raw_sha256": "906bbebc02667f522d63e23c99530cbe668b254cb5e9e1c0f7ba395de8b44eb2",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212141,
+      "raw_sha256": "55af8165a0a6fff05593213f1ecca8fd680e23e70a2201c45a19934b1f84c3ee",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212142,
+      "raw_sha256": "472eee8da40bf10692e19c6f7d2e1d6f4f16233f82d6b569ca6a5a7daf842e4f",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212143,
+      "raw_sha256": "8014e212c252f0432f2d173b52c38911d70b36bba0a27390ed6116c3dbbead51",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212146,
+      "raw_sha256": "d4c3c67e8c0eccd84efd8e81d7cc29cebf6948fee4c6863637d8422c30e88d42",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212147,
+      "raw_sha256": "7dc67fd8f4e24250b792ba64179c64a405175de6a4a031779b67adc4c79c2456",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212148,
+      "raw_sha256": "c8190b948f4e1a244715aba63abbd17f3e5bce62f07025f65415863356f47876",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212149,
+      "raw_sha256": "eaf9ba3e0d61e7d3cbcb6fd69384cb5ccade99527f78321f5e6da91267873694",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212150,
+      "raw_sha256": "e4df33138345aaa859451538c1314a0afc47004df08d8fc77fe511fdff7199c4",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212152,
+      "raw_sha256": "c458dd34d4eef2bb8517e47ee76d552bab33166c443fff716ec0c6d68bcdd2b0",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212153,
+      "raw_sha256": "ccedac9b69c6dc3a218eacc27f7b25dd5a2d90e55271dbbab6c8ccfe52c1cfe4",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212154,
+      "raw_sha256": "2712ddca0f062973f65ca7271fe9d5eaa331b81840ba501867495d45b57318a7",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212155,
+      "raw_sha256": "d06fcdd001f804ba4b5acea25d92afd61fd862a6136fa27853afe463770de2a5",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212156,
+      "raw_sha256": "de51478b6d650bbd7d53c2177b1115733dc92ce1349a9b829606bd91ba689d90",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212157,
+      "raw_sha256": "026d167df3bc811616fb03ce151b19f3b19c68e5781328abe82c31c3989424fc",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212158,
+      "raw_sha256": "0fcb322036ec43c917ffefbd1a9f5470a351b0f7f7ffc60b9c9776f088550ec0",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212159,
+      "raw_sha256": "c04c8c6ff18ad7d1a7c309ea82e0e07e126ceecf75daef57d9e64ec836a105cf",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212160,
+      "raw_sha256": "04a0219cfa660c002aefb764813d80013882eb88e7a0e5d50af2f48823b277fd",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212161,
+      "raw_sha256": "d56b44126c15041e35aba6cee743cc190e862ddcbcc231f8d32169f007c12b37",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212162,
+      "raw_sha256": "e5e9e77499726243a8959a33c4c41ae0726ebe4ed2567faf5b222019f7608526",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212163,
+      "raw_sha256": "2dd11b731c005047a48de2039015121855b3b1a39d26d0a64ad50bd7959ef1ee",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212164,
+      "raw_sha256": "30808c456d29363662c8dd5b72f56195550357fa587acb8167cfea30603cdf42",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212165,
+      "raw_sha256": "622bc2bbd37fe0a90a8ce9a5b666209b27ed43db92e90a4bbcc29df04aebac08",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212166,
+      "raw_sha256": "98769b13b9c4dd27d053dd35417f32c8582172bff8916ad2eddcb2ce0c2d994b",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212167,
+      "raw_sha256": "df1ace95998ef3d98ab302c0dac46ab50d4af787cf6f924c836f81ec2bd285c8",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212170,
+      "raw_sha256": "84e0d6fa065dd9533dff132294043bab1aaf186ca1578b3d81f347ce94fe12b3",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212172,
+      "raw_sha256": "8ccc88e32095e38bdc8a912fb6828bd0af4a7121c44f70d9372b3cc2e7842dcb",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212174,
+      "raw_sha256": "fe6e622f43006a5de4fae20e21e495e2ef49e402166c14f5196510b8144217f9",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212175,
+      "raw_sha256": "a0a2eb48c69c4408d6eaab2f88bdadde0c3ad73b42ae3abee526238a713d441f",
+      "bytes": 240,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212176,
+      "raw_sha256": "018ad8f9df8d34fce46224d9e99d305d68df5cce09c5d2f2b10551cc96cbca16",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212178,
+      "raw_sha256": "0f427bd27b96497a11abdcd7482124fdcfb257706b0453c5c2f2461edf66c2ab",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212179,
+      "raw_sha256": "d3b33eab190ab8e9a6bb92d64f8bb74cf9df8162e8120bfa542c26726bd5a843",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212180,
+      "raw_sha256": "5fca83efca56f845bfe4d52429bb00715970cf8e43e165a9ec568d5e3cc27c3a",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212182,
+      "raw_sha256": "ed4e9824b7bccc63fe46c57c46f87403c38a75e3a33037ab416ebbfe2a2e858c",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212183,
+      "raw_sha256": "3bdb41617850b63180961464ce77e01c201bfe0f3c90b411c1f3ff3b18dcb37d",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212184,
+      "raw_sha256": "90f3563544e01a59dab993b5b86a198a2b82abd3623820882819329f54848a18",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212185,
+      "raw_sha256": "0775d40987e31abb371d78b8a410ab4147400af6587aae393b7722a46f690331",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212189,
+      "raw_sha256": "ab03efa28efdef60af281fc02139e5de35d7b5061b01c6bc4b64333a29b29eb9",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212190,
+      "raw_sha256": "5c9c21471a5fd7c73006d38b19356f9531efa5485d90d9a9c25f54efd64bc2f5",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212192,
+      "raw_sha256": "ef886245eb3dcc05f4577f9adf6009f8cf53d7d0b3f8fdfc112b30542bc100bf",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212193,
+      "raw_sha256": "15717bbab2ab2fa9a61c51219c85bc9a90066aa6a49514fe8ea8a544655934e7",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212195,
+      "raw_sha256": "40319274b4ba0490282d26180e555929d49d4250d1eab558cae2b816cfe18a76",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212197,
+      "raw_sha256": "c8bddd03e805078ccb21165ecbc14b09226b54d71811eb7b66121f2d664b373c",
+      "bytes": 164,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212198,
+      "raw_sha256": "b8e6e10531c1ae50f78456f960659c5d6a16ed9c4029bcd2db39c9bde411a786",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212199,
+      "raw_sha256": "1f0da6b2306fd779d88ed5c0588939e1bc60ea7ec1a2274afd8f70b690b02f92",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212201,
+      "raw_sha256": "9a5335eb06fafd45b77d2c70badbb0f89b742347a69ca9a4445b62183689d76e",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212202,
+      "raw_sha256": "b3a9de870768a2c31ae2b4134b30f387e8a6ffd9d1a64d2e0da7bbc1ca7e4588",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212203,
+      "raw_sha256": "98d25a967df9de2f98c545e2163c10c6995806eb88558d85ec773ba3a303695c",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212204,
+      "raw_sha256": "68afeea9c78e5800440879fc9dd96fd6e7dc7fff47d4e6d7fee1e3d4a748dd09",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212205,
+      "raw_sha256": "e51a2123d2ac7210099c0caf59bba26c1c8cff2b120d91fe0e186f415a8643c8",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212206,
+      "raw_sha256": "f2a90d2d345902cc3119a1b0fa27a22e4a527c5ddea82075b812dd918fb70db5",
+      "bytes": 232,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212207,
+      "raw_sha256": "4a3b62347e5efe4ec90d5ff4d7a153938a4d37c65691ded3a196c3c01df1beff",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212208,
+      "raw_sha256": "2733de1e045d55ddd048f8012cc24752ec0508e5a40f1fe35ff4b4f968ec850d",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212209,
+      "raw_sha256": "f8c3fd017816fe7cde267ab18b2cb28766ebf778e3ee3990052efd28104dda02",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212210,
+      "raw_sha256": "71c8e40c3036283c71b58f0e12a651e558cdb43832f107dd248b198104f566e5",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212211,
+      "raw_sha256": "4e7a31f7549f951dc4d6ba43a75715a3ac2e2401ae3fdbe46031c886ff4a1777",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212213,
+      "raw_sha256": "7e4463ea726d0bccb8d5576ab37e8f752a8e95cb2d5ef0515baff6a03e0fb77d",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212214,
+      "raw_sha256": "d5d32eb21edd6a631a181dd647390d1dc557b6c6474d5bac9f2df99cc08c9ea5",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212215,
+      "raw_sha256": "e1457e2e5da3fa6c36fd6107200442c769d76835d93dc13d6dad3ac6889dcd80",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212216,
+      "raw_sha256": "0be59d3168d116a40d1f97932224f3375c1bf73c411a3ebdab8372797e5098e8",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212218,
+      "raw_sha256": "a80516e5346bd734923d8f77f74809f9a9d74f889995849fa3da77a62d17ea90",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212219,
+      "raw_sha256": "893a5ced1c6f46c82093858dd9318cba071bfe76726a1f070e4b54e88a644d93",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212220,
+      "raw_sha256": "eb0ffaac7737a9d3555667ab404d22128128ed9cb11167cc133eb0c02643178b",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212221,
+      "raw_sha256": "d8471d1a938c78785966fb37840c277ad84687950b4defc52e20517e7b2a91f0",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212228,
+      "raw_sha256": "a81c82dc6ecbbf51e6f06217f6c78a23dda27ce0b1cf45c359f75323e001d2c3",
+      "bytes": 212,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212229,
+      "raw_sha256": "a14653628139c8d5f64bdd62d3330ad697692ceeed75f9af4b8cf9124fad774f",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212230,
+      "raw_sha256": "8e220229c39e62b4cf5612bc6165a87a55d9bb2635605faa94022d166e5c9a61",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212236,
+      "raw_sha256": "21f308f287eebac3dcef1d4a611dc3c2103c626cde65026302fc4ea974dedef6",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212237,
+      "raw_sha256": "35bcd312e4c76db9702507ff3f90cd01760c631be5b13f07f35c7ff60382f212",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212238,
+      "raw_sha256": "c2264830ee8a1e7bcb7a35412c5e236e5dae503c347440f61e86c5a1e9d21bb9",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212243,
+      "raw_sha256": "334e9aeac25b0ae631d9cef54be448b1136c7dc6abfd69a7d8b55be898c724fe",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212244,
+      "raw_sha256": "0693259258d42e80ea42c806cba9cd3c268b6be23668cd54b37c8010be1caa37",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212245,
+      "raw_sha256": "caec82e3c9708ac1f0a4739f7668513dc5ee7ceb6bd2ceba237b5e4565236a62",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212246,
+      "raw_sha256": "41d4879284ac7dfaf9f05cc128e02e0d4ad739af4962172c9d1285f11b00d9ba",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212248,
+      "raw_sha256": "abbcecc2e79be6cfebb293bd9710f7fcb76ce9a30f3097b6d445b74d9874eaa1",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212249,
+      "raw_sha256": "828eff395823818a007928ef070eb94a19f4f55d49cfee15efa64be1ce200413",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212251,
+      "raw_sha256": "4c65f0eefa4c3624663fbfaccbfd83e05b936cb166bc56b3e44ec46def95ce32",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212253,
+      "raw_sha256": "e7e93eddc23c8476dfe03fb9bc3b97e36d5811f619882c63e851294a779b672c",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212254,
+      "raw_sha256": "07b5239e5d01120d0ec90b8abc6ffc91cfc149ce76b088021930bff03dece698",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212255,
+      "raw_sha256": "4bea5d02466e3a8cb0f63068cf5004378a02a54250bb143a98d2ca25c4a7af8d",
+      "bytes": 156,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212256,
+      "raw_sha256": "d4bba28331c179234c5d6a5fe39b9b223ed7feb816c8fe77e7fd4332e13f199b",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212257,
+      "raw_sha256": "ba70f44b88cdea9e40af194dde851123aab2fed96fe821b7e99497b4ba870d5e",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212258,
+      "raw_sha256": "28c0f7827ff6c7980e616ef6226ab8a1f355807e4cbb38729c161470fbf8db52",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212261,
+      "raw_sha256": "c558669ed0967b76601ff9be2cef1cc854afa6407f43c6706c9c6d9cdd56903d",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212262,
+      "raw_sha256": "2434514fbc8f2efccefdb0153f0306f35c7eb7d9ab026bf1aa2fafb33a954034",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212267,
+      "raw_sha256": "72436f53721ceeb5eff3a05a816f7b7f366bbcfdf0c30b3d6057911aed95ae6d",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212268,
+      "raw_sha256": "21ca0140ccabac0c608798edaaa772cb0cfdb398546f03bc22cee41933648968",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212269,
+      "raw_sha256": "c899cf264d46873cd38af4ddb2832edcc6d0cc6b5316d2fba1cda40bfa472e38",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212271,
+      "raw_sha256": "5a9304914c37a29d542198dd70ec91bf969dfe5c15040f40b3611800e4c879d6",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212272,
+      "raw_sha256": "e7b50b252570a9bb17ed81115ed2aca5eee9bc5f7a1ecfcb679a2be74d65d959",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212275,
+      "raw_sha256": "cf3d4ab5c3ffebe1c6628cb71c6d797de87d69772add203167281e948655347c",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212276,
+      "raw_sha256": "aa3cc63e6dddf9e3349e4aced29d78746423271b7be94417ccaad8f581178419",
+      "bytes": 152,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212279,
+      "raw_sha256": "f696b07b33f3c8819ef0e2ecf293f4c7a647bb2db2b479a8a2f6a5ec1850d454",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212280,
+      "raw_sha256": "cd12e117a82c08410c57f7d06b39e2afff274ced3949c94942d198bd15d18a34",
+      "bytes": 176,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212281,
+      "raw_sha256": "75d6cd3b68ec2dd2da75012d19b426906f01ddf6ac1b2d41bee256d66c453183",
+      "bytes": 236,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212282,
+      "raw_sha256": "4e73534428c6501ffd65f921f97971b41a45a4ef7baa02e9de9236507317ddbb",
+      "bytes": 236,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212283,
+      "raw_sha256": "3976a212f7d611a99ef3735cd2fd5ff7a2c0394fe58981adf704ecca19ec7cd7",
+      "bytes": 236,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212284,
+      "raw_sha256": "c1df433b7ceb1ec9f5a9e78f053d5f1fb300643997fd748b4522b2bad94f4e79",
+      "bytes": 236,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212285,
+      "raw_sha256": "eb7606cbed31ed3dca48cc5a9eaefc8b9bfac69e07957f492c5ee51f292c482e",
+      "bytes": 236,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212286,
+      "raw_sha256": "d3c207d8007eeb04fcf00935739a9c7d25dd24a454d2517c8336521eaa35879e",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212288,
+      "raw_sha256": "c314790cd443083f08092cf4199831979c66f654d769c706a19acb504f7c6d43",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212289,
+      "raw_sha256": "87654e8ca88e33c27656fdbd48de7f09723caa484333e76c047467813edb4e3f",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212290,
+      "raw_sha256": "0fc59fb0a1437a1ba8ac3669a339029ec35b2645ad86face18f10e3f4194b8ce",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212292,
+      "raw_sha256": "5bf5ba1d83db62454cf7d07148bee9ad0ae8a24af73524a9070bc586bc7fd693",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212293,
+      "raw_sha256": "4e9136c6183183654880d5b9d354689cb5b77d8da1a7c4e5bb1906b77c222863",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212294,
+      "raw_sha256": "ac447ff3b4ea004be6bbb6a0a779494989f378fefeb327696f9b8473395d3807",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212295,
+      "raw_sha256": "d8c91f86df9a6e6027bd4aadc1a5670553f4770e348849bbbaf4b95cb66ae1ab",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212297,
+      "raw_sha256": "2390c76b60538db56fa2c238c3b7116d986e706ac5e9885446183318a007fbc2",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212299,
+      "raw_sha256": "f423770b2e716635cb30a4e00bb7b14d269bcaf66d7f1c7e4e7eea28a3038909",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212300,
+      "raw_sha256": "54b3d551a78ea2a5d72a19e8fa65651737ae196b8f706bec5388e4f7f2c6c970",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212302,
+      "raw_sha256": "51505edae4dc1f7001604029748f215bc0b118d8983eb38e931d0cf07847e355",
+      "bytes": 160,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212303,
+      "raw_sha256": "aa34d9899140294ad12a609f8db4cace902ea1050048c3030ca7060a11a2a449",
+      "bytes": 188,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212305,
+      "raw_sha256": "0df4f661fad03af6f1510fb9de4f16566fd0a1c4bab1fc80471ac509003a584b",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212306,
+      "raw_sha256": "154fe5ae979aca3640ff3122478cfb03f944563d36c7758340b0dd062d2163a6",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212309,
+      "raw_sha256": "c9cd0fe80725611532807726c22ec3c7e5d622266885087b068c6fa6be168d57",
+      "bytes": 180,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212310,
+      "raw_sha256": "f125415f4de9bf4e0c6e22cd623f503bd07b53eddfd533874dadb93520ed3966",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212311,
+      "raw_sha256": "f3371632e4e32b035115010d96f0fcd95d96313a8d1839e9e14f5411de5ea588",
+      "bytes": 168,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212312,
+      "raw_sha256": "8af09e8ddd8c49cae6855031031ef85770bfe22a6b709c52180b920b1743d2cd",
+      "bytes": 208,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212313,
+      "raw_sha256": "7b56c6d3129178ec3d014c5b3c9d3e57289477f50c3e2f5b96b2c90e45005870",
+      "bytes": 184,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212314,
+      "raw_sha256": "65dbf0047c19b1e6e709f173af9968bb88056395548a864263943a5b23dfcf51",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212315,
+      "raw_sha256": "1785bf9dde2003f796c10867a49aec3aec9fcc967718739a7596194fcf62038a",
+      "bytes": 240,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212316,
+      "raw_sha256": "00ad27252cd8b444e2fdc116933e37951cf4bee0793a456ff63b1e75b5beea3c",
+      "bytes": 212,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212317,
+      "raw_sha256": "9e3941bbe85399de12fcfb9c4f1d5897653cf2509cd9f698b17faa3082c8d136",
+      "bytes": 272,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212318,
+      "raw_sha256": "1fd59931bf7b00fc753e7e9ad91546f2270215768c403633b4713a0e8f6aafb9",
+      "bytes": 216,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212319,
+      "raw_sha256": "a2e050b884ce39dc45a333b531d0669e98051a1d70d00e85aaac94b4af5f47b2",
+      "bytes": 204,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212320,
+      "raw_sha256": "215a2d6c1aa028310548f1d5198b0a7b283f75dc7f7081c3cec29dc9ee3bc560",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212321,
+      "raw_sha256": "8bf387d4c5e553284ab60dc1b3536d1089dc8a677b54274ffd2aff7bdc38c205",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212322,
+      "raw_sha256": "76bc3dfe2e8bbd695318d22c8c14293b33347bf6e9aabe32b54dd488fb658067",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212323,
+      "raw_sha256": "736f6df6d2f0868976504a80e560e7cb45bb7e4a637f7d783047c5359996888e",
+      "bytes": 228,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212324,
+      "raw_sha256": "f16fdb079bcd000d69107804d8ffcf76ec1a63fd7d791a9867bb00b358105d21",
+      "bytes": 212,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212325,
+      "raw_sha256": "3a28b29cfb2aa9adc1e91d9709990c48836ca869f9e3ab8e4bb2dfd036b9597d",
+      "bytes": 244,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212326,
+      "raw_sha256": "1dfb4e6e0323d65060b5ea19f2f9c0db2d94b4372968fce565dd74ce5978c35c",
+      "bytes": 240,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212327,
+      "raw_sha256": "6521c7355cfc7f234d99228cc13f9d42cf2a1276933abe85afe74822923e1c42",
+      "bytes": 208,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212328,
+      "raw_sha256": "310e0283545f3167de47e5ffa6c1efbedd233f7e5fba9ffceb3f0a2d54c838de",
+      "bytes": 228,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212329,
+      "raw_sha256": "193cdef16a7f185960be3619c7d8cb8eb2bd1ff6bc3d69dabb1a9b9a21ec9ba6",
+      "bytes": 224,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212330,
+      "raw_sha256": "afc99df66dc28cb89c7e76ce49f30ff2a133ba08bf632bfcd5436e0b52d2507c",
+      "bytes": 200,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212331,
+      "raw_sha256": "c69a2d253fdd332fcab0df9d79840714f425f67bcf73eeab708668a05b3a8e59",
+      "bytes": 216,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212332,
+      "raw_sha256": "fab7cc54cf83a4939969e95105c510c1820c8925b4d93fd788badf88992af67a",
+      "bytes": 196,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212334,
+      "raw_sha256": "6ba618e5bb759aca1a5575c2f0a1763cccda6f6132d8bb78588bbb551fc545ff",
+      "bytes": 192,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212337,
+      "raw_sha256": "909476cec38d1eb278e9786f2135d2f7ff09545cea2c5f1c108129719a2ee52e",
+      "bytes": 172,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212339,
+      "raw_sha256": "25e9cd16588a5c765beb2daf2af858ddf98e066cd656a5b2fc2977b1e40d1ea7",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212340,
+      "raw_sha256": "e778ebe251403c2669ee27931adf3101106a616ef2ee3c697a8cf262dc2e4146",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212341,
+      "raw_sha256": "87a35903e32013540d91c4956735f5d54e8e274e0209cfa93cf9e970dc0b99dd",
+      "bytes": 148,
+      "namespace": "",
+      "class_name": "ZombieDataAsset",
+      "assembly": "Assembly-CSharp"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212395,
+      "raw_sha256": "dd19a259e6cc754dcba06e53c6a3de1313d648833223feb1f47cd02452988808",
+      "bytes": 68,
+      "unresolved_header": "KeyError"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212406,
+      "raw_sha256": "dd19a259e6cc754dcba06e53c6a3de1313d648833223feb1f47cd02452988808",
+      "bytes": 68,
+      "unresolved_header": "KeyError"
+    },
+    {
+      "file": "resources.assets",
+      "id": 212657,
+      "raw_sha256": "2a1bec003fef71da78361fa08aac5638d20e62a4cdcfc003ca54b0b17d1b0854",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 213149,
+      "raw_sha256": "3efe2c9c0073ed85337d6aa80d9ac4b92ebe0d894c770961a4f9368a262685af",
+      "bytes": 688,
+      "namespace": "SimpleFileBrowser",
+      "class_name": "FileBrowser",
+      "assembly": "SimpleFileBrowser.Runtime"
+    },
+    {
+      "file": "resources.assets",
+      "id": 213787,
+      "raw_sha256": "5dae9baa988275023f2f1c495a0f752102c98f1df41e4ab19f17cfa2231aa550",
+      "bytes": 124,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 213788,
+      "raw_sha256": "edc1063064eff2145c67ca2285a1d30b1158919fc5123d5566a2337d00da5ec4",
+      "bytes": 136,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 215354,
+      "raw_sha256": "2cdd88eb95570a11b7854debf0a4fb38879419e3b4d285f0435b9f3d2c84a639",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 215740,
+      "raw_sha256": "e2a9cec4274c0a4d90214f44b88baf4ecf9c80c05dcddef7bd46b0e2b0e32a64",
+      "bytes": 124,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 217198,
+      "raw_sha256": "5c8244a6a57021d6c96ffa9bca5bfb99d0a5c42bbfe5c90d63f9e693a6d3ceaf",
+      "bytes": 136,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 218242,
+      "raw_sha256": "efa7bab58ff7191610f773dab9651c0523f33bc0c9364bac6f77b783ebace627",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 221869,
+      "raw_sha256": "c0cd56e6ac21ec3635aaaa3bcd66db07b26cfb0fa536e9c9db5998392d77172c",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 222801,
+      "raw_sha256": "569fcd27c4b92d27503b1eac83759a824e0280cd1d0135b1510a6b89af6f5335",
+      "bytes": 124,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 223332,
+      "raw_sha256": "a8dc2722dc4752c7defe5f481b238a39dbbcd965eb2e9904aef9e68fb4d9c3a0",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 223762,
+      "raw_sha256": "0aa6d37933b956b21ef2dbf21afd2f72afff64f508582e4a5b9c6a82a7fbac59",
+      "bytes": 240,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 227050,
+      "raw_sha256": "82ac24daafe247ba9415ce80fab39f93a2a0bc340811f20e278a901570440f9c",
+      "bytes": 240,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 228771,
+      "raw_sha256": "7529be91a49d38bac1414b3f5272736214c503aa0aab5fc74e15f6642fe01f71",
+      "bytes": 240,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 228817,
+      "raw_sha256": "6bed7b5a4086f2ee5ecf4eee17d8ec9e20f51374d3399f57ce45cca4f64c6d64",
+      "bytes": 124,
+      "namespace": "NewPVZ",
+      "class_name": "BulletEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 229958,
+      "raw_sha256": "85922c2343405f7e8c9e6bf6b6a0294fcf813ebad2cdb0678dc8a874e3ce0946",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 230302,
+      "raw_sha256": "e6470a47d14f637e7a481bd966672a7d014600342f700e7223e60d14ffbd725f",
+      "bytes": 128,
+      "namespace": "NewPVZ",
+      "class_name": "RollingNutEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 230384,
+      "raw_sha256": "0f788d22443b58332f39362e7979a52f451d5e515f7eec7929308eecb98ac7bd",
+      "bytes": 264,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    },
+    {
+      "file": "resources.assets",
+      "id": 231638,
+      "raw_sha256": "a92dcdf8d043809e8e56638a5cc4f5f48a20e732cd29e53548707fb324218559",
+      "bytes": 216,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieEntity",
+      "assembly": "NewPVZ"
+    }
+  ]
+}

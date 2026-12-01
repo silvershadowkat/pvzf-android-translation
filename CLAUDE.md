@@ -1,4 +1,14 @@
-# Current release checkpoint: 4.2 English pre-release 1
+# Current release checkpoint: 4.2 English / ENAI pre-release 2
+
+Prepared November 30, 2026 on `agent/translation-4.2-prerelease2`. Both public artifacts are verified; publication records will add the immutable source commit and remote asset checks. Preserve all earlier release tags.
+
+Read `docs/RELEASE-NOTES-4.2-PRE2.md`, `docs/testing/ANDROID42-PRE2-AUDIT.md`, `ANDROID42-PRE2-RELEASE-BUILD.json`, `ANDROID42-PRE2-COMPONENTS.json` and `ANDROID42-PRE2-REMAINING-TEXT.md`. Blooms active branch is now `4.2`, still commit `9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9`; older main is not the newer translation source. Added 94 display occurrences from 43 safely decoded NewPVZ prefixes, 585 reviewed UI literals, bounded format rules and scoped known-ingredient recipe labels. Four whole-source metadata corrections remove obsolete drawing placeholders/headings. All 32 protected slots and the 245 original failed-component payloads remain intact. The 245 are offline decode failures, not all untranslated fields or missing APK resources; the pre1 audit's explanation is corrected.
+
+Parallel Adventure uses separate typed music hooks. PrepareLoop receives the reviewed replacement clip before native sample-bound calculations. Original/unknown clips pass through; Day/drum frame counts match. Retain active clips across both controllers and check Unity liveness before querying retired sources. No sound-effect redirect or new per-frame reflection is introduced. 4.2 retains its own movement fix; keep the legacy vertical patch disabled.
+
+ENAI uses the verified previous public identity and pinned Android ONNX runtime, with 718 existing plant classes checked against 4.2 enums. New 4.2 classes are not added to the recognition model. Portal Android 13 verifies fresh installations, rendering, reward labels/recipes/Confirm, music routing, native CPU warmup and six reference-image results. Temporary access/reward test saves are restored. Final APK hashes match installed artifacts. 115 Python checks, 564 inherited/current Java fixtures, 848 reviewed/dynamic examples, 1585 native title aliases, the 8766-occurrence census and 16 restoration checks per edition pass. Known Chinese artwork and preserved creator/command fields are listed explicitly; do not claim exhaustive translation/gameplay/device coverage.
+
+# Prior release checkpoint: 4.2 English pre-release 1
 
 Published and verified November 29, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-1. Immutable source tag: `24bb341fef7aa65521e118172a2e7198fbafbb2f`. Publication records do not move the tag. All three remote assets match SHA256/size checks, and the main download page points to this release.
 

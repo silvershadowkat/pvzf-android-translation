@@ -10,9 +10,11 @@
 #include <unordered_map>
 #include <vector>
 using P=void*;using M=const void*;
+#define PVZF_GAME_42 1
 #define LOG(...) ((void)0)
 struct Object {std::string name;P clip=nullptr;};
 static Object mainSource{"main"},drumSource{"drum"},introSource{"intro"},prelude{"prelude"},manager{"manager"},musics{"musics"};
+static Object parallelMain{"parallel-main"},parallelDrum{"parallel-drum"};
 static std::map<int,Object> originals;
 static std::map<std::string,Object> bank;
 static std::map<uint32_t,P> handles;
@@ -21,7 +23,7 @@ static bool blooms=true;
 static unsigned resourceLoads=0,audioLoads=0,reflections=0,cleanups=0;
 static std::vector<P> decoded;
 static P stat(const char*,const char* f){++reflections;std::string n=f;return n=="music"?&mainSource:n=="musicDrum"?&drumSource:n=="prelude"?&prelude:&manager;}
-template<class T>static T field(P,const char* f){++reflections;return reinterpret_cast<T>(std::string(f)=="audioSource"?&introSource:&musics);}
+template<class T>static T field(P,const char* f){++reflections;std::string n=f;return reinterpret_cast<T>(n=="audioSource"?&introSource:n=="music"?&parallelMain:n=="music_drum"?&parallelDrum:&musics);}
 static uint32_t il2cpp_gchandle_new(P o,bool){handles[++nextHandle]=o;return nextHandle;}
 static void il2cpp_gchandle_free(uint32_t h){assert(handles.erase(h)==1);}
 static P target(uint32_t h){return h?handles.at(h):nullptr;}
@@ -58,6 +60,10 @@ static void nativePlay(P,int id,M){
         if(id==10)setMusicClip(&drumSource,&originals.at(11),nullptr);
     }
 }
+static float preparedStart=-1;
+static void nativePrepare(P source,P clip,float start,M){nativeSet(source,clip,nullptr);preparedStart=start;}
+static void nativeParallelPlay(P,int id,P,M){parallelPrepareLoop(&parallelMain,&originals.at(id),1.0f,nullptr);}
+static void nativeParallelStop(P,M){parallelMain.clip=parallelDrum.clip=nullptr;}
 int main(){
     for(auto row:std::map<int,std::string>{{0,"MainMenu"},{10,"Roof"},{11,"Roof_drum"},{12,"Roof_pre"},{26,"HorseBoss"},{27,"Unreviewed_New_Track"}}){
         originals.emplace(row.first,Object{row.second});
@@ -89,5 +95,16 @@ int main(){
     assert(cleanups>0&&handles.size()<=6);
     before=reflections;setMusicClip(&sfx,&originals.at(10),nullptr);
     assert(sfx.clip==&originals.at(10)&&reflections==before);
+    oldParallelPlayMusic=nativeParallelPlay;oldParallelPrepareLoop=nativePrepare;oldParallelStopMusic=nativeParallelStop;
+    blooms=true;parallelPlayMusic(&manager,0,nullptr,nullptr);
+    assert(name(parallelMain.clip)=="Blooms MainMenu"&&preparedStart==1.0f);
+    auto active=parallelMain.clip;profilePlayMusic(nullptr,10,nullptr);
+    assert(parallelMain.clip==active); // Classic cleanup retains the other active controller.
+    assert(std::any_of(musicClipCache.begin(),musicClipCache.end(),[&](const auto& row){return target(row.second)==active;}));
+    parallelPrepareLoop(&sfx,&originals.at(0),0.0f,nullptr);assert(sfx.clip==&originals.at(0));
+    parallelPlayMusic(&manager,27,nullptr,nullptr);assert(parallelMain.clip==&originals.at(27));
+    blooms=false;parallelPlayMusic(&manager,0,nullptr,nullptr);assert(parallelMain.clip==&originals.at(0));
+    parallelStopMusic(&manager,nullptr);assert(!parallelMusicSources[0]&&!parallelMusicSources[1]);
+    assert(!parallelMusicHandles[0]&&!parallelMusicHandles[1]);
     std::cout<<"Music profiles: prelude, native preloads, reuse, fallback, SFX isolation and 100 transitions passed\n";
 }

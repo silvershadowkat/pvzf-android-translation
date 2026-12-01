@@ -1,0 +1,30 @@
+{
+  "original_metadata_sha256": "85ca5c20edd1dcdcf288ce5b6a8ccb284845a0c670c7188f0ae826d5c82adcda",
+  "candidate_metadata_sha256": "d2df325c39ce1882781956fec2816f819f8866d03c69256d05edd6376dcaf1a2",
+  "metadata_display_corrections": [
+    {
+      "index": 16736,
+      "source": "以你的画作代替画出的植物或魅惑僵尸贴图",
+      "before": "I repeat this level is not translated and it won't work without a third-party AI image recognition tool.",
+      "english": "Use your drawing as the appearance of the drawn plant or hypnotized zombie."
+    },
+    {
+      "index": 19715,
+      "source": "点击神笔作画，可以画出植物或魅惑僵尸\n画作看起来越强，画出的单位就会越强\n高级画笔画出的数值上限更高",
+      "before": "This level is left untranslated due to it requiring\na third-party image recognition software to play.",
+      "english": "Tap a brush to draw plants or hypnotized zombies.\nThe stronger the drawing looks, the stronger the unit becomes.\nHigher-tier brushes allow higher stat limits."
+    },
+    {
+      "index": 19993,
+      "source": "神笔马良",
+      "before": "Magic Plantbrush\n(Untranslated)",
+      "english": "Magic Plantbrush"
+    },
+    {
+      "index": 21082,
+      "source": "超级叠叠乐",
+      "before": "Stack-o-Fusion\n(Untranslated)",
+      "english": "Super Stacking"
+    }
+  ]
+}

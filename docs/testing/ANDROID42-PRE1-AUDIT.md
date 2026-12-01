@@ -39,7 +39,9 @@ Disassembly shows that 4.2's grounded-driver method now supplies zero vertical v
 - Defender reports no threats; the APK hash is unchanged by scanning.
 - Emulator startup confirms the typed modifier hook, rendering and the stock 4.2 movement path. Restored 4.1 metadata and all three managed Almanacs refresh to the exact 4.2 manifest hashes. Installed APK identity is checked by SHA256.
 
-The serialized inventory cannot decode 245 components referencing unavailable Unity default resources; they are left untouched. Some baked artwork, including the Parallel Adventure portal lettering, retains its original lettering. Creator names are intentionally preserved. Emulator checks do not constitute physical-device or exhaustive gameplay testing of every new mode.
+Correction from the pre-release 2 investigation: the serialized inventory's 245 decode failures are not all missing-resource failures. Only six report missing offline built-in-resource dependencies; the APK itself includes those resources. The other failures involve unsupported or mismatched offline type trees, including managed references. All 245 component payloads remain byte-identical to the original 4.2 APK. The bounded-prefix audit subsequently recovered 94 display occurrences from 43 NewPVZ assets without rewriting their gameplay data. See `scripts/inspect_42_unity_failures.py` and `assets/parallel-adventure-4.2-review.json`.
+
+Some baked artwork, including the Parallel Adventure portal lettering, retains its original lettering. Creator names are intentionally preserved. Emulator checks do not constitute physical-device or exhaustive gameplay testing of every new mode.
 
 ## Reproduction
 

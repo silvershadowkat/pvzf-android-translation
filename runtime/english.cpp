@@ -193,6 +193,16 @@ static bool editorToolButton(P o){
     P args[]={window};return value<bool>(call(call(o,"get_transform"),"IsChildOf",1,args));
 }
 static P displayText(P o,P source){
+    if(source&&il2cpp_string_length(source)<180){
+        const char16_t* chars=il2cpp_string_chars(source);int length=il2cpp_string_length(source);
+        if(std::char_traits<char16_t>::find(chars,length,u'+')&&
+           (within(o,"NewPVZ","MultipleChoiceOption")||within(o,"NewPVZ","FusionRecipeDisplay")||within(o,"NewPVZ","FusionShortcutCard"))){
+            std::u16string recipe(chars,length);
+            recipe+=u"_parallel_recipe";
+            P key=il2cpp_string_new_utf16(recipe.data(),recipe.size()),result=translated(key);
+            if(result!=key)return result;
+        }
+    }
     // A general Blooms modifier label says "Upgrade: Damage". The modern
     // Plant Info card instead displays a numeric damage bonus. Resolve only
     // this colliding label and only within that menu, after its stat parser.
@@ -506,6 +516,14 @@ static void initialize(){
     hook(cls("UnityEngine","AudioSource"),"set_clip",1,(P)setMusicClip,(P*)&oldSetMusicClip);
     hook(cls("UnityEngine","AudioClip"),"LoadAudioData",0,(P)loadMusicData,(P*)&oldLoadMusicData);
     hook(cls("","GameAPP"),"PlayMusic",1,(P)profilePlayMusic,(P*)&oldProfilePlayMusic);
+#ifdef PVZF_GAME_42
+    // Install the entry point last: never register Parallel sources unless the
+    // loop and lifecycle hooks are available for this exact game version.
+    P parallelAudio=cls("NewPVZ","AudioManager");
+    if(hook(parallelAudio,"PrepareLoop",3,(P)parallelPrepareLoop,(P*)&oldParallelPrepareLoop)&&
+       hook(parallelAudio,"StopMusic",0,(P)parallelStopMusic,(P*)&oldParallelStopMusic))
+        hook(parallelAudio,"PlayMusic",2,(P)parallelPlayMusic,(P*)&oldParallelPlayMusic);
+#endif
 #ifdef PVZF_MUSIC_DIAGNOSTICS
     hook(cls("UnityEngine","AudioSource"),"set_time",1,(P)auditSetTime,(P*)&oldAuditSetTime);
 #endif

@@ -1,0 +1,77 @@
+{
+  "status": "Prepared and verified; immutable source commit added at publication",
+  "source_commit": null,
+  "official_apk_sha256": "cb7e35e60fe3261a7b5dac1b9d9d45db2745098f0bc396b71664f5a9ab8f65db",
+  "pc_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "pc_branch": "4.2",
+  "assets": [
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease2.apk",
+      "sha256": "0069c0a2fb68e5f2bc065475a00c3ae595decfc4f1875fa4d6b081053062eb28",
+      "bytes": 760720984,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4200103,
+      "version_name": "4.2-English-pre2",
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6"
+    },
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease2-AI.apk",
+      "sha256": "480fbde19259c1accd72d16d317b9acd7def85d68aa87e55dab4c131088cb0e8",
+      "bytes": 1030013370,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4200104,
+      "version_name": "4.2-English-pre2-ENAI",
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6"
+    }
+  ],
+  "tests": {
+    "python": 115,
+    "java_reviewed_dynamic": 848,
+    "java_legacy_current": 564,
+    "managed_refresh": 8,
+    "actual_apk_restore_per_variant": 16,
+    "native_modifier_titles": 1585,
+    "display_census_occurrences": 8766,
+    "retained_creator_command_occurrences": 18,
+    "android_ai_reference_cases": 6,
+    "defender": "No threats found"
+  },
+  "device": {
+    "device": "Odin 2 Portal",
+    "android": "13",
+    "abi": "arm64-v8a",
+    "artifacts": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "apk_sha256": "0069c0a2fb68e5f2bc065475a00c3ae595decfc4f1875fa4d6b081053062eb28",
+        "installation": "Success",
+        "startup_rendered": true,
+        "fatal_errors": []
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "apk_sha256": "480fbde19259c1accd72d16d317b9acd7def85d68aa87e55dab4c131088cb0e8",
+        "installation": "Success",
+        "startup_rendered": true,
+        "fatal_errors": []
+      }
+    ],
+    "ai_reference_cases": 6,
+    "ai_native_warmup": true,
+    "reward_fixture_display_verified": true,
+    "test_save_files_restored": true
+  },
+  "safety": {
+    "protected_parser_slots": 32,
+    "original_game_native_libraries_unchanged": true,
+    "default_resources_unchanged": true,
+    "all_245_failed_component_payloads_unchanged": true,
+    "zip_alignment_16kb": true,
+    "all_native_load_segments_at_least_16kb": true
+  },
+  "limits": [
+    "Not exhaustive gameplay or every-device compatibility testing",
+    "718 existing AI recognition classes; 20 new 4.2 plants have no new recognition classes",
+    "Known remaining Chinese artwork and preserved creator/command strings are documented"
+  ]
+}

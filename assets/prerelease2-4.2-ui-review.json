@@ -1,0 +1,2955 @@
+{
+  "version": "4.2-pre2",
+  "base_apk_sha256": "0854221f0cd4bf44f7bd371d105e0be334efde36eae4b548652fb34f78b74797",
+  "metadata_sha256": "d2df325c39ce1882781956fec2816f819f8866d03c69256d05edd6376dcaf1a2",
+  "display_only": true,
+  "records": [
+    {
+      "index": 236,
+      "source": "  ·  加入黑名单",
+      "english": "  ·  Blacklist"
+    },
+    {
+      "index": 239,
+      "source": "  ·  移出黑名单",
+      "english": "  ·  Remove from Blacklist"
+    },
+    {
+      "index": 284,
+      "source": " (找不到映射)",
+      "english": " (No mapping found)"
+    },
+    {
+      "index": 498,
+      "source": " 与 ",
+      "english": " and "
+    },
+    {
+      "index": 509,
+      "source": " 无效：",
+      "english": " Invalid: "
+    },
+    {
+      "index": 514,
+      "source": " 的 ",
+      "english": "'s "
+    },
+    {
+      "index": 1958,
+      "source": "<size=20>排查时可使用节点编号：",
+      "english": "<size=20>Use node IDs when troubleshooting:"
+    },
+    {
+      "index": 2086,
+      "source": "ASCII码",
+      "english": "ASCII Code"
+    },
+    {
+      "index": 2087,
+      "source": "ASCII码转字符",
+      "english": "ASCII Code to Character"
+    },
+    {
+      "index": 4426,
+      "source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "english": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history"
+    },
+    {
+      "index": 6672,
+      "source": "OOTD-金",
+      "english": "OOTD - Gold"
+    },
+    {
+      "index": 10887,
+      "source": "While循环",
+      "english": "While Loop"
+    },
+    {
+      "index": 16165,
+      "source": "{0} 个变量",
+      "english": "{0} variables"
+    },
+    {
+      "index": 16526,
+      "source": "一般物品对象。旧多选菜单也使用此类型传选项列表，搭配时请看下方例子，不要混接。",
+      "english": "A general item object. The legacy multi-choice menu also uses this type for option lists; see the examples below and avoid incompatible connections."
+    },
+    {
+      "index": 16529,
+      "source": "一键测试礼包",
+      "english": "Test Supply Bundle"
+    },
+    {
+      "index": 16595,
+      "source": "不等价交换",
+      "english": "Unequal Exchange"
+    },
+    {
+      "index": 16660,
+      "source": "买断制",
+      "english": "Buyout"
+    },
+    {
+      "index": 16661,
+      "source": "乱成一锅粥",
+      "english": "Total Chaos"
+    },
+    {
+      "index": 16662,
+      "source": "乱成一锅粥+",
+      "english": "Total Chaos+"
+    },
+    {
+      "index": 16666,
+      "source": "事件对象",
+      "english": "Event Object"
+    },
+    {
+      "index": 16667,
+      "source": "事件工具窗口",
+      "english": "Event Tools"
+    },
+    {
+      "index": 16680,
+      "source": "五个商品已替换，可测试真实购买与三合一",
+      "english": "Replaced all 5 shop offers. Real purchases and three-way merges can now be tested."
+    },
+    {
+      "index": 16681,
+      "source": "交换后小队生命值归零",
+      "english": "Squad HP falls to zero after the exchange."
+    },
+    {
+      "index": 16685,
+      "source": "产光",
+      "english": "Sun Production"
+    },
+    {
+      "index": 16690,
+      "source": "人才激励",
+      "english": "Talent Incentive"
+    },
+    {
+      "index": 16691,
+      "source": "人才激励+",
+      "english": "Talent Incentive+"
+    },
+    {
+      "index": 16726,
+      "source": "令",
+      "english": "Token"
+    },
+    {
+      "index": 16738,
+      "source": "以战养战",
+      "english": "War Sustains War"
+    },
+    {
+      "index": 16740,
+      "source": "价值补给-金",
+      "english": "Value Supply - Gold"
+    },
+    {
+      "index": 16741,
+      "source": "价值补给•彩",
+      "english": "Value Supply - Prismatic"
+    },
+    {
+      "index": 16750,
+      "source": "优势火力论",
+      "english": "Superior Firepower"
+    },
+    {
+      "index": 16752,
+      "source": "伟大征服",
+      "english": "Grand Conquest"
+    },
+    {
+      "index": 16799,
+      "source": "你开到了南瓜箱子，爆出了一个好运礼盒",
+      "english": "The Pumpkin Crate contained a Lucky Giftbox."
+    },
+    {
+      "index": 16851,
+      "source": "使用了超级肥料",
+      "english": "Used Super Fertilizer"
+    },
+    {
+      "index": 16886,
+      "source": "保险",
+      "english": "Insurance"
+    },
+    {
+      "index": 16896,
+      "source": "修复",
+      "english": "Repair"
+    },
+    {
+      "index": 16914,
+      "source": "倍速范围0～10，0为暂停",
+      "english": "Speed range: 0–10. Set 0 to pause."
+    },
+    {
+      "index": 16920,
+      "source": "假",
+      "english": "False"
+    },
+    {
+      "index": 16926,
+      "source": "傲雪残梅",
+      "english": "Plum Blossoms in Snow"
+    },
+    {
+      "index": 16942,
+      "source": "僵尸对象",
+      "english": "Zombie Object"
+    },
+    {
+      "index": 16996,
+      "source": "元",
+      "english": "Coins"
+    },
+    {
+      "index": 17001,
+      "source": "先亏后盈",
+      "english": "Loss Before Profit"
+    },
+    {
+      "index": 17013,
+      "source": "光明之剑",
+      "english": "Sword of Light"
+    },
+    {
+      "index": 17014,
+      "source": "光明手枪",
+      "english": "Pistol of Light"
+    },
+    {
+      "index": 17030,
+      "source": "免费午餐",
+      "english": "Free Lunch"
+    },
+    {
+      "index": 17031,
+      "source": "免费重抽",
+      "english": "Free Reroll"
+    },
+    {
+      "index": 17042,
+      "source": "全员晋升",
+      "english": "Promote Everyone"
+    },
+    {
+      "index": 17045,
+      "source": "全域封禁",
+      "english": "Total Embargo"
+    },
+    {
+      "index": 17055,
+      "source": "全部开启",
+      "english": "Open All"
+    },
+    {
+      "index": 17057,
+      "source": "全都要",
+      "english": "Take Them All"
+    },
+    {
+      "index": 17058,
+      "source": "全都要-金",
+      "english": "Take Them All - Gold"
+    },
+    {
+      "index": 17059,
+      "source": "全都要-银",
+      "english": "Take Them All - Silver"
+    },
+    {
+      "index": 17061,
+      "source": "公司",
+      "english": "Company"
+    },
+    {
+      "index": 17064,
+      "source": "共{0}项 · 第{1}/{2}页",
+      "english": "{0} entries · Page {1}/{2}"
+    },
+    {
+      "index": 17069,
+      "source": "关",
+      "english": "Off"
+    },
+    {
+      "index": 17115,
+      "source": "内容面板",
+      "english": "Content Panel"
+    },
+    {
+      "index": 17117,
+      "source": "内鬼交易",
+      "english": "Insider Trading"
+    },
+    {
+      "index": 17123,
+      "source": "军备供应链",
+      "english": "Arms Supply Chain"
+    },
+    {
+      "index": 17124,
+      "source": "军火贸易",
+      "english": "Arms Trade"
+    },
+    {
+      "index": 17125,
+      "source": "军火贸易+",
+      "english": "Arms Trade+"
+    },
+    {
+      "index": 17141,
+      "source": "冰雪",
+      "english": "Ice and Snow"
+    },
+    {
+      "index": 17142,
+      "source": "冰雪之志",
+      "english": "Will of Ice"
+    },
+    {
+      "index": 17147,
+      "source": "冷却时间-{0:P0}",
+      "english": "Cooldown -{0:P0}"
+    },
+    {
+      "index": 17154,
+      "source": "冷月寒光",
+      "english": "Cold Moonlight"
+    },
+    {
+      "index": 17190,
+      "source": "出战",
+      "english": "Deploy"
+    },
+    {
+      "index": 17191,
+      "source": "出战 · ",
+      "english": "Deploy · "
+    },
+    {
+      "index": 17192,
+      "source": "出战卡",
+      "english": "Deployment Card"
+    },
+    {
+      "index": 17194,
+      "source": "出战卡：",
+      "english": "Deployment Card: "
+    },
+    {
+      "index": 17199,
+      "source": "击杀并发奖励",
+      "english": "Concurrent Kill Rewards"
+    },
+    {
+      "index": 17201,
+      "source": "击破·快速射击",
+      "english": "Break: Rapid Fire"
+    },
+    {
+      "index": 17206,
+      "source": "分",
+      "english": "Points"
+    },
+    {
+      "index": 17258,
+      "source": "列表元素{0}",
+      "english": "List Element {0}"
+    },
+    {
+      "index": 17259,
+      "source": "列表初值 · ",
+      "english": "Initial List · "
+    },
+    {
+      "index": 17263,
+      "source": "列车同行",
+      "english": "Traveling Together"
+    },
+    {
+      "index": 17282,
+      "source": "创建完成",
+      "english": "Created"
+    },
+    {
+      "index": 17297,
+      "source": "初始解锁",
+      "english": "Initially Unlocked"
+    },
+    {
+      "index": 17310,
+      "source": "删除存档失败，请重新选择有效存档",
+      "english": "Save deletion failed. Select a valid save again."
+    },
+    {
+      "index": 17326,
+      "source": "利息上调",
+      "english": "Higher Interest"
+    },
+    {
+      "index": 17327,
+      "source": "利益交换",
+      "english": "Exchange of Interests"
+    },
+    {
+      "index": 17344,
+      "source": "刷新（1次）",
+      "english": "Reroll (1)"
+    },
+    {
+      "index": 17373,
+      "source": "加油站",
+      "english": "Refueling Station"
+    },
+    {
+      "index": 17384,
+      "source": "动物",
+      "english": "Animal"
+    },
+    {
+      "index": 17410,
+      "source": "十选一",
+      "english": "Choose 1 of 10"
+    },
+    {
+      "index": 17427,
+      "source": "升至目标等级",
+      "english": "Upgrade to Target Level"
+    },
+    {
+      "index": 17435,
+      "source": "博弈论",
+      "english": "Game Theory"
+    },
+    {
+      "index": 17438,
+      "source": "卡牌",
+      "english": "Card"
+    },
+    {
+      "index": 17442,
+      "source": "卡牌免等待：",
+      "english": "Instant Card Recharge: "
+    },
+    {
+      "index": 17445,
+      "source": "卡牌对象",
+      "english": "Card Object"
+    },
+    {
+      "index": 17464,
+      "source": "双子奇兵",
+      "english": "Twin Tactics"
+    },
+    {
+      "index": 17473,
+      "source": "发放",
+      "english": "Grant"
+    },
+    {
+      "index": 17474,
+      "source": "发放卡牌",
+      "english": "Grant Card"
+    },
+    {
+      "index": 17475,
+      "source": "发放品质",
+      "english": "Grant Quality"
+    },
+    {
+      "index": 17476,
+      "source": "发放数量",
+      "english": "Grant Quantity"
+    },
+    {
+      "index": 17478,
+      "source": "发放礼盒",
+      "english": "Grant Giftbox"
+    },
+    {
+      "index": 17480,
+      "source": "发生错误",
+      "english": "An error occurred."
+    },
+    {
+      "index": 17490,
+      "source": "变量创建网格",
+      "english": "Create Grid Variable"
+    },
+    {
+      "index": 17491,
+      "source": "变量引用",
+      "english": "Variable Reference"
+    },
+    {
+      "index": 17501,
+      "source": "只能和其他",
+      "english": "Can only combine with other "
+    },
+    {
+      "index": 17505,
+      "source": "召唤友军僵尸",
+      "english": "Summon Allied Zombie"
+    },
+    {
+      "index": 17529,
+      "source": "史诗",
+      "english": "Epic"
+    },
+    {
+      "index": 17537,
+      "source": "合并同类项",
+      "english": "Combine Like Terms"
+    },
+    {
+      "index": 17541,
+      "source": "合成",
+      "english": "Combine"
+    },
+    {
+      "index": 17561,
+      "source": "名称不存在或不唯一，请使用完整名称或英文枚举",
+      "english": "Name missing or ambiguous. Use the full name or English enum."
+    },
+    {
+      "index": 17593,
+      "source": "命令 / 记录",
+      "english": "Commands / History"
+    },
+    {
+      "index": 17612,
+      "source": "品质",
+      "english": "Quality"
+    },
+    {
+      "index": 17614,
+      "source": "品质卡×",
+      "english": "Quality Card ×"
+    },
+    {
+      "index": 17633,
+      "source": "嗜血镰刀",
+      "english": "Bloodthirsty Scythe"
+    },
+    {
+      "index": 17634,
+      "source": "嘴硬",
+      "english": "Tough Talk"
+    },
+    {
+      "index": 17635,
+      "source": "四选一",
+      "english": "Choose 1 of 4"
+    },
+    {
+      "index": 17640,
+      "source": "回收计划+",
+      "english": "Recycling Plan+"
+    },
+    {
+      "index": 17666,
+      "source": "在下个奖励节点额外获取一个棱彩晶矿，里面装满了丰厚的战利品。",
+      "english": "At the next reward node, gain an additional Prismatic Crystal Mine filled with loot."
+    },
+    {
+      "index": 17678,
+      "source": "在回溯时被超时空豌豆射手击中了",
+      "english": "Hit by Synchronizer Snipea while rewinding"
+    },
+    {
+      "index": 17747,
+      "source": "坚果防线\n{0:0.#}工作秒",
+      "english": "Wall-nut Defense\n{0:0.#} work seconds"
+    },
+    {
+      "index": 17751,
+      "source": "基地受伤，剩余 {0} 点耐久",
+      "english": "Base damaged: {0} durability remaining"
+    },
+    {
+      "index": 17752,
+      "source": "基地耐久耗尽",
+      "english": "Base durability exhausted"
+    },
+    {
+      "index": 17753,
+      "source": "基本保障",
+      "english": "Basic Coverage"
+    },
+    {
+      "index": 17772,
+      "source": "增加",
+      "english": "Increase"
+    },
+    {
+      "index": 17773,
+      "source": "增加商店经验",
+      "english": "Add Shop XP"
+    },
+    {
+      "index": 17777,
+      "source": "备战",
+      "english": "Reserve"
+    },
+    {
+      "index": 17780,
+      "source": "复制",
+      "english": "Copy"
+    },
+    {
+      "index": 17781,
+      "source": "复制Run快照",
+      "english": "Copy Run Snapshot"
+    },
+    {
+      "index": 17787,
+      "source": "复制执行记录",
+      "english": "Copy Execution History"
+    },
+    {
+      "index": 17788,
+      "source": "复制状态JSON",
+      "english": "Copy State JSON"
+    },
+    {
+      "index": 17795,
+      "source": "多功能盾牌",
+      "english": "Versatile Shield"
+    },
+    {
+      "index": 17799,
+      "source": "夜之半神",
+      "english": "Demigod of Night"
+    },
+    {
+      "index": 17801,
+      "source": "大",
+      "english": "Large"
+    },
+    {
+      "index": 17808,
+      "source": "大嘴一咬，福祸自招",
+      "english": "One Bite, Fortune or Blight"
+    },
+    {
+      "index": 17827,
+      "source": "大扩招",
+      "english": "Mass Recruitment"
+    },
+    {
+      "index": 17840,
+      "source": "大裁员",
+      "english": "Mass Layoffs"
+    },
+    {
+      "index": 17845,
+      "source": "天河本怒涛",
+      "english": "Heavenly River's Fury"
+    },
+    {
+      "index": 17849,
+      "source": "太阳能电池",
+      "english": "Solar Battery"
+    },
+    {
+      "index": 17863,
+      "source": "好运令牌-金",
+      "english": "Lucky Token - Gold"
+    },
+    {
+      "index": 17864,
+      "source": "好运令牌-银",
+      "english": "Lucky Token - Silver"
+    },
+    {
+      "index": 17865,
+      "source": "好运令牌·彩",
+      "english": "Lucky Token - Prismatic"
+    },
+    {
+      "index": 17866,
+      "source": "好运来",
+      "english": "Good Fortune"
+    },
+    {
+      "index": 17877,
+      "source": "子弹对象",
+      "english": "Projectile Object"
+    },
+    {
+      "index": 17909,
+      "source": "存档 ",
+      "english": "Save "
+    },
+    {
+      "index": 17912,
+      "source": "存档为空。",
+      "english": "The save is empty."
+    },
+    {
+      "index": 17913,
+      "source": "存档名称不能为空或包含路径字符",
+      "english": "Save names cannot be empty or contain path characters."
+    },
+    {
+      "index": 17916,
+      "source": "存档已移除，但清理暂存文件失败：{0}\n{1}",
+      "english": "The save was removed, but temporary-file cleanup failed: {0}\n{1}"
+    },
+    {
+      "index": 17922,
+      "source": "存款回报",
+      "english": "Deposit Returns"
+    },
+    {
+      "index": 17934,
+      "source": "守护目标",
+      "english": "Protect Target"
+    },
+    {
+      "index": 17935,
+      "source": "安装{0:0.0}s",
+      "english": "Install: {0:0.0}s"
+    },
+    {
+      "index": 17940,
+      "source": "完成绘画",
+      "english": "Finish Drawing"
+    },
+    {
+      "index": 17942,
+      "source": "完整数值 · ",
+      "english": "Full Stats · "
+    },
+    {
+      "index": 17947,
+      "source": "定期福利",
+      "english": "Regular Benefits"
+    },
+    {
+      "index": 17976,
+      "source": "对象",
+      "english": "Object"
+    },
+    {
+      "index": 17984,
+      "source": "对象操作",
+      "english": "Object Actions"
+    },
+    {
+      "index": 17985,
+      "source": "对象绑定",
+      "english": "Object Binding"
+    },
+    {
+      "index": 18046,
+      "source": "小复制+",
+      "english": "Small Copy+"
+    },
+    {
+      "index": 18049,
+      "source": "小心",
+      "english": "Careful"
+    },
+    {
+      "index": 18071,
+      "source": "小队生命 / 上限",
+      "english": "Squad HP / Maximum"
+    },
+    {
+      "index": 18072,
+      "source": "小队生命 {0}/{1}",
+      "english": "Squad HP {0}/{1}"
+    },
+    {
+      "index": 18073,
+      "source": "小队生命已耗尽",
+      "english": "Squad HP exhausted"
+    },
+    {
+      "index": 18081,
+      "source": "尚未进入战场",
+      "english": "Not on the battlefield yet"
+    },
+    {
+      "index": 18090,
+      "source": "尾款交付",
+      "english": "Final Payment"
+    },
+    {
+      "index": 18104,
+      "source": "巡海游侠",
+      "english": "Sea Ranger"
+    },
+    {
+      "index": 18119,
+      "source": "已从开局商店进入1-1",
+      "english": "Entered 1-1 through the starting shop."
+    },
+    {
+      "index": 18125,
+      "source": "已击杀所有敌人，正常触发击杀与掉落",
+      "english": "Defeated all enemies, triggering normal kill rewards and drops."
+    },
+    {
+      "index": 18130,
+      "source": "已刷新",
+      "english": "Rerolled"
+    },
+    {
+      "index": 18132,
+      "source": "已发放{0}{1}×{2}，参与真实三合一",
+      "english": "Granted {0}{1} ×{2}; eligible for normal three-way merges."
+    },
+    {
+      "index": 18133,
+      "source": "已合成",
+      "english": "Combined"
+    },
+    {
+      "index": 18137,
+      "source": "已增加{0}经验（每点抵100积分升级费用）",
+      "english": "Added {0} XP (each point offsets 100 points of upgrade cost)."
+    },
+    {
+      "index": 18138,
+      "source": "已复制当前Run快照JSON",
+      "english": "Copied the current Run snapshot JSON."
+    },
+    {
+      "index": 18139,
+      "source": "已完成",
+      "english": "Completed"
+    },
+    {
+      "index": 18142,
+      "source": "已恢复编辑记录 {0}/{1}",
+      "english": "Restored edit history {0}/{1}"
+    },
+    {
+      "index": 18148,
+      "source": "已替换贴图：{0}\n强度 = {1:F2}\n相似度 = {2:P1}",
+      "english": "Texture replaced: {0}\nStrength = {1:F2}\nSimilarity = {2:P1}"
+    },
+    {
+      "index": 18155,
+      "source": "已清除所有敌人，不触发奖励关掉落",
+      "english": "Cleared all enemies without triggering reward-stage drops."
+    },
+    {
+      "index": 18157,
+      "source": "已生成{0}个{1}礼盒，内容按真实奖励表固定",
+      "english": "Created {0} {1} giftboxes with contents fixed by the actual reward table."
+    },
+    {
+      "index": 18160,
+      "source": "已直接发放{0}{1}×{2}",
+      "english": "Directly granted {0}{1} ×{2}"
+    },
+    {
+      "index": 18163,
+      "source": "已种植",
+      "english": "Planted"
+    },
+    {
+      "index": 18164,
+      "source": "已种装备",
+      "english": "Equipment Planted"
+    },
+    {
+      "index": 18166,
+      "source": "已移除指定库存物品",
+      "english": "Removed the selected inventory item."
+    },
+    {
+      "index": 18173,
+      "source": "已结束当前波次等待，按原出怪器推进",
+      "english": "Ended the wave wait; advancing through the original spawner."
+    },
+    {
+      "index": 18174,
+      "source": "已获得",
+      "english": "Obtained"
+    },
+    {
+      "index": 18175,
+      "source": "已获得 {0} / {1}",
+      "english": "Obtained {0} / {1}"
+    },
+    {
+      "index": 18176,
+      "source": "已获得好运令牌",
+      "english": "Obtained Lucky Token"
+    },
+    {
+      "index": 18178,
+      "source": "已获得究极装备盒",
+      "english": "Obtained Ultimate Equipment Crate"
+    },
+    {
+      "index": 18179,
+      "source": "已获得该海克斯，避免重复发放一次性奖励",
+      "english": "This Hex was already obtained; its one-time reward was not granted again."
+    },
+    {
+      "index": 18182,
+      "source": "已解锁 · 当前",
+      "english": "Unlocked · Current"
+    },
+    {
+      "index": 18184,
+      "source": "已解除锁定",
+      "english": "Unlocked"
+    },
+    {
+      "index": 18189,
+      "source": "已走真实胜利结算流程",
+      "english": "Completed the normal victory settlement."
+    },
+    {
+      "index": 18190,
+      "source": "已跳转到",
+      "english": "Jumped to "
+    },
+    {
+      "index": 18191,
+      "source": "已转化为",
+      "english": "Converted to "
+    },
+    {
+      "index": 18194,
+      "source": "已达最高品质",
+      "english": "Already at maximum quality"
+    },
+    {
+      "index": 18196,
+      "source": "已进入下一轮",
+      "english": "Entered the next round"
+    },
+    {
+      "index": 18197,
+      "source": "已进入商店（未领取战斗结算）",
+      "english": "Entered the shop without claiming battle settlement."
+    },
+    {
+      "index": 18202,
+      "source": "已通过真实装备合成入口合成",
+      "english": "Combined through the normal equipment-combination system."
+    },
+    {
+      "index": 18205,
+      "source": "已重置全部推车与本轮推车统计基线",
+      "english": "Reset all mowers and this round's mower-stat baseline."
+    },
+    {
+      "index": 18206,
+      "source": "已重置当前奖励关礼盒掉落额度",
+      "english": "Reset this reward stage's giftbox drop allowance."
+    },
+    {
+      "index": 18207,
+      "source": "已锁定商店",
+      "english": "Shop locked"
+    },
+    {
+      "index": 18209,
+      "source": "已领取",
+      "english": "Claimed"
+    },
+    {
+      "index": 18226,
+      "source": "平",
+      "english": "Draw"
+    },
+    {
+      "index": 18251,
+      "source": "幻想崩坏",
+      "english": "Fantasy Collapse"
+    },
+    {
+      "index": 18263,
+      "source": "开",
+      "english": "On"
+    },
+    {
+      "index": 18266,
+      "source": "开启{0}个礼盒\n{1}",
+      "english": "Open {0} giftboxes\n{1}"
+    },
+    {
+      "index": 18269,
+      "source": "开启晶矿可以获得强化",
+      "english": "Open a Crystal Mine to gain upgrades."
+    },
+    {
+      "index": 18270,
+      "source": "开启礼盒",
+      "english": "Open Giftbox"
+    },
+    {
+      "index": 18277,
+      "source": "开源节流",
+      "english": "Earn More, Spend Less"
+    },
+    {
+      "index": 18365,
+      "source": "当前品质已满",
+      "english": "Already at maximum quality"
+    },
+    {
+      "index": 18399,
+      "source": "当前等级",
+      "english": "Current Level"
+    },
+    {
+      "index": 18420,
+      "source": "彩虹期货",
+      "english": "Rainbow Futures"
+    },
+    {
+      "index": 18421,
+      "source": "彩虹期货+",
+      "english": "Rainbow Futures+"
+    },
+    {
+      "index": 18423,
+      "source": "待入库",
+      "english": "Awaiting Storage"
+    },
+    {
+      "index": 18424,
+      "source": "待挑战",
+      "english": "Awaiting Challenge"
+    },
+    {
+      "index": 18437,
+      "source": "快速开局",
+      "english": "Quick Start"
+    },
+    {
+      "index": 18472,
+      "source": "恶魔契约",
+      "english": "Demonic Contract"
+    },
+    {
+      "index": 18492,
+      "source": "成长基金",
+      "english": "Growth Fund"
+    },
+    {
+      "index": 18518,
+      "source": "我的模板 {0}/{1} 页",
+      "english": "My Templates: Page {0}/{1}"
+    },
+    {
+      "index": 18525,
+      "source": "战争进化史",
+      "english": "History of Warfare"
+    },
+    {
+      "index": 18527,
+      "source": "战场",
+      "english": "Battlefield"
+    },
+    {
+      "index": 18530,
+      "source": "战技点·吞咽",
+      "english": "Skill Point: Swallow"
+    },
+    {
+      "index": 18531,
+      "source": "战斗",
+      "english": "Battle"
+    },
+    {
+      "index": 18537,
+      "source": "战斗倍速",
+      "english": "Battle Speed"
+    },
+    {
+      "index": 18543,
+      "source": "战术小刀Ⅱ",
+      "english": "Tactical Knife II"
+    },
+    {
+      "index": 18544,
+      "source": "战术小刀祝福",
+      "english": "Tactical Knife Blessing"
+    },
+    {
+      "index": 18546,
+      "source": "战术手炮Ⅱ",
+      "english": "Tactical Handcannon II"
+    },
+    {
+      "index": 18547,
+      "source": "战术手炮祝福",
+      "english": "Tactical Handcannon Blessing"
+    },
+    {
+      "index": 18549,
+      "source": "战术护盾Ⅱ",
+      "english": "Tactical Shield II"
+    },
+    {
+      "index": 18550,
+      "source": "战术护盾祝福",
+      "english": "Tactical Shield Blessing"
+    },
+    {
+      "index": 18557,
+      "source": "战神护盾",
+      "english": "War God Shield"
+    },
+    {
+      "index": 18558,
+      "source": "战胜后领取积分奖励",
+      "english": "Claim point rewards after victory."
+    },
+    {
+      "index": 18561,
+      "source": "戴夫保险",
+      "english": "Dave's Insurance"
+    },
+    {
+      "index": 18582,
+      "source": "手炮发烧友",
+      "english": "Handcannon Enthusiast"
+    },
+    {
+      "index": 18585,
+      "source": "打捞种子库",
+      "english": "Salvaged Seed Bank"
+    },
+    {
+      "index": 18586,
+      "source": "打捞种子库+",
+      "english": "Salvaged Seed Bank+"
+    },
+    {
+      "index": 18596,
+      "source": "扩充团队",
+      "english": "Expand the Team"
+    },
+    {
+      "index": 18597,
+      "source": "扩充当前阵容",
+      "english": "Expand Current Formation"
+    },
+    {
+      "index": 18599,
+      "source": "扳手",
+      "english": "Wrench"
+    },
+    {
+      "index": 18610,
+      "source": "投资回报：海克斯三选一",
+      "english": "Investment Return: Choose 1 of 3 Hexes"
+    },
+    {
+      "index": 18615,
+      "source": "护你左右",
+      "english": "By Your Side"
+    },
+    {
+      "index": 18646,
+      "source": "拖到种子卡；读卡器可拖回底栏",
+      "english": "Drag onto a seed card; drag the reader back to the bottom bar."
+    },
+    {
+      "index": 18649,
+      "source": "招聘资金",
+      "english": "Recruitment Funds"
+    },
+    {
+      "index": 18650,
+      "source": "招聘资金+",
+      "english": "Recruitment Funds+"
+    },
+    {
+      "index": 18661,
+      "source": "指定库存装备已升级为究极",
+      "english": "The selected inventory equipment became Ultimate."
+    },
+    {
+      "index": 18675,
+      "source": "按名称读取本局绑定的僵尸；对象销毁后存在输出为假",
+      "english": "Find the zombie bound to this run by name. Existence returns False after the object is destroyed."
+    },
+    {
+      "index": 18676,
+      "source": "按名称读取本局绑定的植物；对象销毁后存在输出为假",
+      "english": "Find the plant bound to this run by name. Existence returns False after the object is destroyed."
+    },
+    {
+      "index": 18707,
+      "source": "推进下一波",
+      "english": "Advance Next Wave"
+    },
+    {
+      "index": 18719,
+      "source": "搜索中文 / 英文 / 编号",
+      "english": "Search Chinese / English / ID"
+    },
+    {
+      "index": 18720,
+      "source": "搜索中文名称或英文枚举",
+      "english": "Search Chinese name or English enum"
+    },
+    {
+      "index": 18723,
+      "source": "携带装备",
+      "english": "Equipped Items"
+    },
+    {
+      "index": 18726,
+      "source": "携带装备（{0}/3）",
+      "english": "Equipped Items ({0}/3)"
+    },
+    {
+      "index": 18748,
+      "source": "支援手炮",
+      "english": "Support Handcannon"
+    },
+    {
+      "index": 18757,
+      "source": "改为",
+      "english": "Change to "
+    },
+    {
+      "index": 18760,
+      "source": "攻击",
+      "english": "Attack"
+    },
+    {
+      "index": 18762,
+      "source": "攻击+{0:P0}",
+      "english": "Attack +{0:P0}"
+    },
+    {
+      "index": 18769,
+      "source": "攻击力增加{0:P0}",
+      "english": "Attack +{0:P0}"
+    },
+    {
+      "index": 18788,
+      "source": "攻速+{0:P0}",
+      "english": "Attack Speed +{0:P0}"
+    },
+    {
+      "index": 18790,
+      "source": "攻速增加{0:P0}",
+      "english": "Attack Speed +{0:P0}"
+    },
+    {
+      "index": 18791,
+      "source": "放在同一列",
+      "english": "Place in the same column"
+    },
+    {
+      "index": 18875,
+      "source": "旅行进化 · 测试控制台",
+      "english": "Odyssey Evolved - Test Console"
+    },
+    {
+      "index": 18922,
+      "source": "无装备",
+      "english": "No Equipment"
+    },
+    {
+      "index": 18943,
+      "source": "星核猎手",
+      "english": "Stellaron Hunter"
+    },
+    {
+      "index": 18947,
+      "source": "星辉体验：究极投手",
+      "english": "Stellar Trial: Wither-pult"
+    },
+    {
+      "index": 19033,
+      "source": "星间旅人",
+      "english": "Starfarer"
+    },
+    {
+      "index": 19047,
+      "source": "昼之半神",
+      "english": "Demigod of Day"
+    },
+    {
+      "index": 19049,
+      "source": "显示全部",
+      "english": "Show All"
+    },
+    {
+      "index": 19053,
+      "source": "显示植物目录",
+      "english": "Show Plant Catalog"
+    },
+    {
+      "index": 19055,
+      "source": "晋升名额",
+      "english": "Promotion Quota"
+    },
+    {
+      "index": 19065,
+      "source": "暂不可同步",
+      "english": "Cannot sync yet"
+    },
+    {
+      "index": 19072,
+      "source": "暂无可刷新项",
+      "english": "Nothing to reroll"
+    },
+    {
+      "index": 19073,
+      "source": "暂无可复制的自动存档",
+      "english": "No autosave available to copy"
+    },
+    {
+      "index": 19075,
+      "source": "暂无对应出战卡",
+      "english": "No matching deployment card"
+    },
+    {
+      "index": 19078,
+      "source": "暂无素材记录",
+      "english": "No material records"
+    },
+    {
+      "index": 19119,
+      "source": "木头植物礼盒",
+      "english": "Bronze Plant Giftbox"
+    },
+    {
+      "index": 19185,
+      "source": "本金充裕",
+      "english": "Ample Capital"
+    },
+    {
+      "index": 19189,
+      "source": "机械",
+      "english": "Mechanical"
+    },
+    {
+      "index": 19193,
+      "source": "杀虫、音乐",
+      "english": "Pest Control, Music"
+    },
+    {
+      "index": 19217,
+      "source": "枪在手",
+      "english": "Gun in Hand"
+    },
+    {
+      "index": 19218,
+      "source": "枪在手+",
+      "english": "Gun in Hand+"
+    },
+    {
+      "index": 19223,
+      "source": "查看卡牌",
+      "english": "View Card"
+    },
+    {
+      "index": 19224,
+      "source": "查看发放目录",
+      "english": "View Grant Catalog"
+    },
+    {
+      "index": 19237,
+      "source": "核能电池",
+      "english": "Nuclear Battery"
+    },
+    {
+      "index": 19251,
+      "source": "棱彩矿+",
+      "english": "Prismatic Mine+"
+    },
+    {
+      "index": 19252,
+      "source": "棱彩礼盒",
+      "english": "Prismatic Giftbox"
+    },
+    {
+      "index": 19262,
+      "source": "植物对象",
+      "english": "Plant Object"
+    },
+    {
+      "index": 19302,
+      "source": "植物重组",
+      "english": "Plant Reshuffle"
+    },
+    {
+      "index": 19305,
+      "source": "概率事件",
+      "english": "Random Event"
+    },
+    {
+      "index": 19307,
+      "source": "概览 / 资源",
+      "english": "Overview / Resources"
+    },
+    {
+      "index": 19327,
+      "source": "次",
+      "english": "Times"
+    },
+    {
+      "index": 19332,
+      "source": "欧拉！",
+      "english": "Ora!"
+    },
+    {
+      "index": 19348,
+      "source": "武力刷新",
+      "english": "Forceful Reroll"
+    },
+    {
+      "index": 19351,
+      "source": "武装支援",
+      "english": "Armed Support"
+    },
+    {
+      "index": 19352,
+      "source": "武装支援+",
+      "english": "Armed Support+"
+    },
+    {
+      "index": 19423,
+      "source": "每格额外",
+      "english": "Extra per tile"
+    },
+    {
+      "index": 19519,
+      "source": "沐浴神血",
+      "english": "Bathed in Divine Blood"
+    },
+    {
+      "index": 19526,
+      "source": "没有卡牌 #{0}",
+      "english": "No card #{0}"
+    },
+    {
+      "index": 19529,
+      "source": "没有可转换的其他同等级装备",
+      "english": "No other equipment of the same tier available for conversion."
+    },
+    {
+      "index": 19530,
+      "source": "没有可转换的其他装备",
+      "english": "No other equipment available for conversion."
+    },
+    {
+      "index": 19561,
+      "source": "治疗之花",
+      "english": "Healing Flower"
+    },
+    {
+      "index": 19564,
+      "source": "沼泽",
+      "english": "Swamp"
+    },
+    {
+      "index": 19584,
+      "source": "流量为王",
+      "english": "Traffic Is King"
+    },
+    {
+      "index": 19589,
+      "source": "浓墨的喷",
+      "english": "Heavy Ink Spray"
+    },
+    {
+      "index": 19612,
+      "source": "淘金客",
+      "english": "Gold Prospector"
+    },
+    {
+      "index": 19615,
+      "source": "深海回响",
+      "english": "Echoes of the Deep"
+    },
+    {
+      "index": 19633,
+      "source": "清场上植物",
+      "english": "Clear Plants"
+    },
+    {
+      "index": 19635,
+      "source": "清怪无掉落",
+      "english": "Clear Enemies Without Drops"
+    },
+    {
+      "index": 19639,
+      "source": "清空",
+      "english": "Clear"
+    },
+    {
+      "index": 19642,
+      "source": "清空记录",
+      "english": "Clear History"
+    },
+    {
+      "index": 19643,
+      "source": "清除",
+      "english": "Remove"
+    },
+    {
+      "index": 19644,
+      "source": "渊海",
+      "english": "Abyssal Sea"
+    },
+    {
+      "index": 19654,
+      "source": "滑块",
+      "english": "Slider"
+    },
+    {
+      "index": 19656,
+      "source": "滚动阅读区",
+      "english": "Scrollable Reading Area"
+    },
+    {
+      "index": 19687,
+      "source": "火箭发射",
+      "english": "Rocket Launch"
+    },
+    {
+      "index": 19697,
+      "source": "点击僵尸时",
+      "english": "On Zombie Click"
+    },
+    {
+      "index": 19704,
+      "source": "点击后，从4张随机",
+      "english": "After clicking, choose from 4 random "
+    },
+    {
+      "index": 19723,
+      "source": "点燃大海",
+      "english": "Set the Sea Ablaze"
+    },
+    {
+      "index": 19744,
+      "source": "燃血",
+      "english": "Burning Blood"
+    },
+    {
+      "index": 19745,
+      "source": "燎烟古方",
+      "english": "Ancient Smoke Remedy"
+    },
+    {
+      "index": 19762,
+      "source": "爱与黄金",
+      "english": "Love and Gold"
+    },
+    {
+      "index": 19763,
+      "source": "爱的礼物",
+      "english": "Gift of Love"
+    },
+    {
+      "index": 19765,
+      "source": "物品对象",
+      "english": "Item Object"
+    },
+    {
+      "index": 19768,
+      "source": "特战资金",
+      "english": "Special Operations Funds"
+    },
+    {
+      "index": 19769,
+      "source": "特战资金+",
+      "english": "Special Operations Funds+"
+    },
+    {
+      "index": 19780,
+      "source": "独家代言",
+      "english": "Exclusive Endorsement"
+    },
+    {
+      "index": 19781,
+      "source": "独家代言：装备三选一",
+      "english": "Exclusive Endorsement: Choose 1 of 3 Equipment Items"
+    },
+    {
+      "index": 19784,
+      "source": "狼狩",
+      "english": "Wolf Hunt"
+    },
+    {
+      "index": 19786,
+      "source": "猪市",
+      "english": "Pig Market"
+    },
+    {
+      "index": 19788,
+      "source": "猫瓜严选",
+      "english": "Nyan Squash Select"
+    },
+    {
+      "index": 19789,
+      "source": "猫瓜干预",
+      "english": "Nyan Squash Intervention"
+    },
+    {
+      "index": 19793,
+      "source": "玉石俱焚",
+      "english": "Mutual Destruction"
+    },
+    {
+      "index": 19831,
+      "source": "生命之光",
+      "english": "Light of Life"
+    },
+    {
+      "index": 19833,
+      "source": "生命之花Ⅱ",
+      "english": "Flower of Life II"
+    },
+    {
+      "index": 19834,
+      "source": "生命之花祝福",
+      "english": "Flower of Life Blessing"
+    },
+    {
+      "index": 19839,
+      "source": "生命值已耗尽",
+      "english": "HP exhausted"
+    },
+    {
+      "index": 19845,
+      "source": "生存存档保存失败，请检查存档目录后继续",
+      "english": "Could not save Survival progress. Check the save folder before continuing."
+    },
+    {
+      "index": 19846,
+      "source": "生存存档删除失败，请检查存档目录后继续",
+      "english": "Could not delete Survival progress. Check the save folder before continuing."
+    },
+    {
+      "index": 19847,
+      "source": "生存模式存档数据无效。",
+      "english": "Invalid Survival save data."
+    },
+    {
+      "index": 19869,
+      "source": "生成",
+      "english": "Spawn"
+    },
+    {
+      "index": 19881,
+      "source": "生瓜蛋子",
+      "english": "Unripe Melon"
+    },
+    {
+      "index": 19890,
+      "source": "电磁之刃",
+      "english": "Electromagnetic Blade"
+    },
+    {
+      "index": 19901,
+      "source": "白银投资",
+      "english": "Silver Investment"
+    },
+    {
+      "index": 19902,
+      "source": "白银援军",
+      "english": "Silver Reinforcements"
+    },
+    {
+      "index": 19904,
+      "source": "白银晋升",
+      "english": "Silver Promotion"
+    },
+    {
+      "index": 19905,
+      "source": "白银植物礼盒",
+      "english": "Silver Plant Giftbox"
+    },
+    {
+      "index": 19913,
+      "source": "的普攻子弹数+2，龙炎子弹数+4",
+      "english": " normal attack projectiles +2; Dragon Flame projectiles +4"
+    },
+    {
+      "index": 19922,
+      "source": "盛会之星",
+      "english": "Star of the Celebration"
+    },
+    {
+      "index": 19924,
+      "source": "目标不存在",
+      "english": "Target does not exist"
+    },
+    {
+      "index": 19944,
+      "source": "真",
+      "english": "True"
+    },
+    {
+      "index": 19953,
+      "source": "石破天惊",
+      "english": "Earth-shattering"
+    },
+    {
+      "index": 19957,
+      "source": "破甲尖刺",
+      "english": "Armor-piercing Spikes"
+    },
+    {
+      "index": 19979,
+      "source": "礼盒品质 / 数量（按实际奖励表预生成内容）",
+      "english": "Giftbox Quality / Quantity (contents generated from the actual reward table)"
+    },
+    {
+      "index": 19981,
+      "source": "礼盒：",
+      "english": "Giftbox: "
+    },
+    {
+      "index": 19986,
+      "source": "神威",
+      "english": "Divine Might"
+    },
+    {
+      "index": 19994,
+      "source": "神笔马良画作",
+      "english": "Magic Plantbrush Drawing"
+    },
+    {
+      "index": 19995,
+      "source": "神笔马良画作贴图",
+      "english": "Magic Plantbrush Drawing Texture"
+    },
+    {
+      "index": 19999,
+      "source": "禁忌之力",
+      "english": "Forbidden Power"
+    },
+    {
+      "index": 20010,
+      "source": "种植卡牌",
+      "english": "Plant Card"
+    },
+    {
+      "index": 20019,
+      "source": "种植：卡牌ID / 行 / 列",
+      "english": "Plant: Card ID / Row / Column"
+    },
+    {
+      "index": 20020,
+      "source": "秒",
+      "english": "Seconds"
+    },
+    {
+      "index": 20023,
+      "source": "积分",
+      "english": "Points"
+    },
+    {
+      "index": 20026,
+      "source": "积分已设为{0:0}",
+      "english": "Points set to {0:0}"
+    },
+    {
+      "index": 20035,
+      "source": "移除",
+      "english": "Remove"
+    },
+    {
+      "index": 20042,
+      "source": "稀有",
+      "english": "Rare"
+    },
+    {
+      "index": 20045,
+      "source": "究极·",
+      "english": "Ultimate: "
+    },
+    {
+      "index": 20047,
+      "source": "究极发放：",
+      "english": "Grant Ultimate: "
+    },
+    {
+      "index": 20076,
+      "source": "窥视奥纪",
+      "english": "Glimpse of an Ancient Era"
+    },
+    {
+      "index": 20176,
+      "source": "管理现有库存",
+      "english": "Manage Inventory"
+    },
+    {
+      "index": 20178,
+      "source": "类型",
+      "english": "Type"
+    },
+    {
+      "index": 20192,
+      "source": "精挑细选：高一品质概率提高至{0:P0}",
+      "english": "Careful Selection: Chance of higher quality increases to {0:P0}"
+    },
+    {
+      "index": 20193,
+      "source": "精良",
+      "english": "Fine"
+    },
+    {
+      "index": 20203,
+      "source": "素材 {0:00}",
+      "english": "Material {0:00}"
+    },
+    {
+      "index": 20232,
+      "source": "经验到账",
+      "english": "XP Received"
+    },
+    {
+      "index": 20250,
+      "source": "绝对热量",
+      "english": "Absolute Heat"
+    },
+    {
+      "index": 20256,
+      "source": "编辑{0}列表 · {1}项",
+      "english": "Edit {0} List · {1} Items"
+    },
+    {
+      "index": 20260,
+      "source": "编辑选项",
+      "english": "Edit Options"
+    },
+    {
+      "index": 20280,
+      "source": "群攻",
+      "english": "Area Attack"
+    },
+    {
+      "index": 20302,
+      "source": "育种",
+      "english": "Breeding"
+    },
+    {
+      "index": 20307,
+      "source": "胜利，还是胜利",
+      "english": "Victory, Then More Victory"
+    },
+    {
+      "index": 20311,
+      "source": "能量护盾",
+      "english": "Energy Shield"
+    },
+    {
+      "index": 20316,
+      "source": "脱颖而出",
+      "english": "Stand Out"
+    },
+    {
+      "index": 20352,
+      "source": "自由市场",
+      "english": "Free Market"
+    },
+    {
+      "index": 20360,
+      "source": "至尊红卡",
+      "english": "Supreme Red Card"
+    },
+    {
+      "index": 20372,
+      "source": "节假日礼盒",
+      "english": "Holiday Giftbox"
+    },
+    {
+      "index": 20384,
+      "source": "节省工位",
+      "english": "Save a Workstation"
+    },
+    {
+      "index": 20411,
+      "source": "草坪军火更新",
+      "english": "Lawn Arsenal Update"
+    },
+    {
+      "index": 20412,
+      "source": "草坪军火更新-金",
+      "english": "Lawn Arsenal Update - Gold"
+    },
+    {
+      "index": 20413,
+      "source": "草坪军火更新-银",
+      "english": "Lawn Arsenal Update - Silver"
+    },
+    {
+      "index": 20414,
+      "source": "草坪植物流动",
+      "english": "Lawn Plant Circulation"
+    },
+    {
+      "index": 20421,
+      "source": "荒芜流淌",
+      "english": "Flowing Desolation"
+    },
+    {
+      "index": 20444,
+      "source": "获取火红莲币",
+      "english": "Obtain Endoflame Coins"
+    },
+    {
+      "index": 20450,
+      "source": "获得",
+      "english": "Gain"
+    },
+    {
+      "index": 20571,
+      "source": "菜菜与共",
+      "english": "Together with Cabbage"
+    },
+    {
+      "index": 20590,
+      "source": "融合召唤：好运来将究极成品转为究极装备盒",
+      "english": "Fusion Summon: Good Fortune converts Ultimate plants into Ultimate Equipment Crates"
+    },
+    {
+      "index": 20591,
+      "source": "融合召唤：获得究极·",
+      "english": "Fusion Summon: Obtained Ultimate: "
+    },
+    {
+      "index": 20611,
+      "source": "被",
+      "english": "by "
+    },
+    {
+      "index": 20631,
+      "source": "裁剪区",
+      "english": "Crop Area"
+    },
+    {
+      "index": 20654,
+      "source": "要就给",
+      "english": "Give When Asked"
+    },
+    {
+      "index": 20660,
+      "source": "规格",
+      "english": "Specification"
+    },
+    {
+      "index": 20710,
+      "source": "许诺究极",
+      "english": "Promise of an Ultimate"
+    },
+    {
+      "index": 20711,
+      "source": "设为五件商品",
+      "english": "Set Five Shop Offers"
+    },
+    {
+      "index": 20719,
+      "source": "设置场景对象位置和大小",
+      "english": "Set Scene Object Position and Size"
+    },
+    {
+      "index": 20759,
+      "source": "词条供给",
+      "english": "Modifier Supply"
+    },
+    {
+      "index": 20760,
+      "source": "词条供给-彩",
+      "english": "Modifier Supply - Prismatic"
+    },
+    {
+      "index": 20762,
+      "source": "词条名称 / 英文枚举",
+      "english": "Modifier Name / English Enum"
+    },
+    {
+      "index": 20787,
+      "source": "该模式下，",
+      "english": "In this mode, "
+    },
+    {
+      "index": 20907,
+      "source": "读取对象位置和大小",
+      "english": "Read Object Position and Size"
+    },
+    {
+      "index": 20927,
+      "source": "豌豆",
+      "english": "Pea"
+    },
+    {
+      "index": 20940,
+      "source": "贝洛伯格",
+      "english": "Belobog"
+    },
+    {
+      "index": 20941,
+      "source": "货币战争",
+      "english": "Currency Wars"
+    },
+    {
+      "index": 21043,
+      "source": "贪婪之手",
+      "english": "Greedy Hand"
+    },
+    {
+      "index": 21063,
+      "source": "赌神-银",
+      "english": "Master Gambler - Silver"
+    },
+    {
+      "index": 21070,
+      "source": "超发积分",
+      "english": "Excess Points"
+    },
+    {
+      "index": 21093,
+      "source": "超级小推车保护",
+      "english": "Super Mower Protection"
+    },
+    {
+      "index": 21119,
+      "source": "超绝刷新",
+      "english": "Super Reroll"
+    },
+    {
+      "index": 21142,
+      "source": "跳转",
+      "english": "Jump"
+    },
+    {
+      "index": 21146,
+      "source": "躺平",
+      "english": "Lie Low"
+    },
+    {
+      "index": 21174,
+      "source": "迅射叠伤",
+      "english": "Rapid-fire Damage Stacking"
+    },
+    {
+      "index": 21183,
+      "source": "运行日志（返回编辑后仍保留最近256条）",
+      "english": "Run Log (last 256 entries retained after returning to editing)"
+    },
+    {
+      "index": 21245,
+      "source": "远程豌豆",
+      "english": "Remote Pea"
+    },
+    {
+      "index": 21266,
+      "source": "连续移动模式已",
+      "english": "Continuous movement mode: "
+    },
+    {
+      "index": 21274,
+      "source": "迷你阳光Ⅱ",
+      "english": "Mini Sun II"
+    },
+    {
+      "index": 21277,
+      "source": "追击·追踪子弹",
+      "english": "Follow-up: Homing Projectile"
+    },
+    {
+      "index": 21349,
+      "source": "采购专员-金",
+      "english": "Purchasing Specialist - Gold"
+    },
+    {
+      "index": 21364,
+      "source": "重置",
+      "english": "Reset"
+    },
+    {
+      "index": 21370,
+      "source": "量子同频·冷却",
+      "english": "Quantum Synchronization: Cooldown"
+    },
+    {
+      "index": 21381,
+      "source": "金瓜如梦",
+      "english": "Golden Melon Dream"
+    },
+    {
+      "index": 21395,
+      "source": "钻石援军",
+      "english": "Diamond Reinforcements"
+    },
+    {
+      "index": 21419,
+      "source": "银河学者",
+      "english": "Galactic Scholar"
+    },
+    {
+      "index": 21440,
+      "source": "长期主义",
+      "english": "Long-term Thinking"
+    },
+    {
+      "index": 21441,
+      "source": "长期主义+",
+      "english": "Long-term Thinking+"
+    },
+    {
+      "index": 21446,
+      "source": "阅读滚动条",
+      "english": "Reading Scrollbar"
+    },
+    {
+      "index": 21467,
+      "source": "阳光护盾",
+      "english": "Sun Shield"
+    },
+    {
+      "index": 21483,
+      "source": "降本增效",
+      "english": "Cut Costs, Boost Efficiency"
+    },
+    {
+      "index": 21566,
+      "source": "面板",
+      "english": "Panel"
+    },
+    {
+      "index": 21594,
+      "source": "飘飘严选",
+      "english": "LanPiaoPiao's Picks"
+    },
+    {
+      "index": 21597,
+      "source": "飞行",
+      "english": "Flying"
+    },
+    {
+      "index": 21600,
+      "source": "飞雷紫",
+      "english": "Flying Thunder Violet"
+    },
+    {
+      "index": 21601,
+      "source": "饱和式提问",
+      "english": "Saturation Questioning"
+    },
+    {
+      "index": 21607,
+      "source": "首领",
+      "english": "Leader"
+    },
+    {
+      "index": 21644,
+      "source": "黄油投手",
+      "english": "Butter-pult"
+    },
+    {
+      "index": 21650,
+      "source": "黄金投资",
+      "english": "Gold Investment"
+    },
+    {
+      "index": 21651,
+      "source": "黄金援军",
+      "english": "Gold Reinforcements"
+    },
+    {
+      "index": 21652,
+      "source": "黄金期货",
+      "english": "Gold Futures"
+    },
+    {
+      "index": 21653,
+      "source": "黄金期货+",
+      "english": "Gold Futures+"
+    },
+    {
+      "index": 21655,
+      "source": "黄金矿工",
+      "english": "Gold Miner"
+    },
+    {
+      "index": 21668,
+      "source": "黑洞领域",
+      "english": "Black Hole Domain"
+    },
+    {
+      "index": 21673,
+      "source": "默认玩家切换失败。",
+      "english": "Could not switch the default player."
+    },
+    {
+      "index": 21674,
+      "source": "默认玩家存档为空。",
+      "english": "The default player save is empty."
+    },
+    {
+      "index": 21689,
+      "source": "龙灵在天",
+      "english": "Dragon Spirit in the Sky"
+    },
+    {
+      "index": 21781,
+      "source": "，触发真实选择效果（测试允许跨大关获取）",
+      "english": ", triggers the actual choice effect (testing permits access across chapters)"
+    },
+    {
+      "index": 1439,
+      "source": "1原金币=100积分；原经验作为升级抵扣；费用对应卡品质，2星再升1档，3星再升2档。",
+      "english": "1 original Coin = 100 points. Original XP offsets upgrade costs. Cost corresponds to card quality; 2-star raises it by 1 tier and 3-star by 2 tiers."
+    },
+    {
+      "index": 1440,
+      "source": "1原金币=100积分；原经验作为升级抵扣；费用对应卡品质，2星再升1档，3星再升2档。原配置位面列表为空，含义未证实；本作显式开放第1～3大关。",
+      "english": "1 original Coin = 100 points. Original XP offsets upgrade costs. Cost corresponds to card quality; 2-star raises it by 1 tier and 3-star by 2 tiers. The original plane list is empty and its meaning is unconfirmed; this adaptation explicitly permits chapters 1–3."
+    },
+    {
+      "index": 1554,
+      "source": "4个节点后，进行一次不能刷新的棱彩投资策略三选一。",
+      "english": "After 4 nodes, choose 1 of 3 Prismatic investment strategies. This choice cannot be rerolled."
+    },
+    {
+      "index": 1555,
+      "source": "4个节点后，进行一次不能刷新的黄金投资策略三选一。",
+      "english": "After 4 nodes, choose 1 of 3 Gold investment strategies. This choice cannot be rerolled."
+    },
+    {
+      "index": 1556,
+      "source": "4个节点后，进行一次棱彩海克斯三选一，每个选项可免费刷新1次。",
+      "english": "After 4 nodes, choose 1 of 3 Prismatic Hexes. Each option has 1 free reroll."
+    },
+    {
+      "index": 1557,
+      "source": "4个节点后，进行一次黄金海克斯三选一，每个选项可免费刷新1次。",
+      "english": "After 4 nodes, choose 1 of 3 Gold Hexes. Each option has 1 free reroll."
+    },
+    {
+      "index": 1566,
+      "source": "5个节点后，进行一次不能刷新的棱彩投资策略三选一。",
+      "english": "After 5 nodes, choose 1 of 3 Prismatic investment strategies. This choice cannot be rerolled."
+    },
+    {
+      "index": 1567,
+      "source": "5个节点后，进行一次不能刷新的黄金投资策略三选一。",
+      "english": "After 5 nodes, choose 1 of 3 Gold investment strategies. This choice cannot be rerolled."
+    },
+    {
+      "index": 1568,
+      "source": "5个节点后，进行一次棱彩海克斯三选一，每个选项可免费刷新1次。",
+      "english": "After 5 nodes, choose 1 of 3 Prismatic Hexes. Each option has 1 free reroll."
+    },
+    {
+      "index": 1569,
+      "source": "5个节点后，进行一次黄金海克斯三选一，每个选项可免费刷新1次。",
+      "english": "After 5 nodes, choose 1 of 3 Gold Hexes. Each option has 1 free reroll."
+    },
+    {
+      "index": 1570,
+      "source": "5费聘用书适配为究极邀请函，四选一获得黄金品质究极植物；金币1:100积分，保留明确位面限制。",
+      "english": "A 5-cost Recruitment Letter becomes an Ultimate Invitation: choose 1 of 4 Gold-quality Ultimate plants. Coins convert to points at 1:100. Explicit plane restrictions are retained."
+    },
+    {
+      "index": 16564,
+      "source": "下一个奖励节点额外获得钻石聘用书、进阶装备盒和黄金礼盒各1个。",
+      "english": "At the next reward node, gain 1 additional Diamond Recruitment Letter, Advanced Equipment Crate, and Gold Giftbox."
+    },
+    {
+      "index": 16806,
+      "source": "你无法在商店购买角色和刷新，持续3个节点。在此之后，获得20金币。",
+      "english": "You cannot buy characters or reroll the shop for 3 nodes. Afterwards, gain 20 Coins."
+    },
+    {
+      "index": 16847,
+      "source": "使当前连胜数变为4。获得4金币。",
+      "english": "Sets your current win streak to 4. Gain 4 Coins."
+    },
+    {
+      "index": 17542,
+      "source": "合成与获得进阶装备时，改为获得一个【好运令牌】。获得2件随机简易装备。",
+      "english": "When combining equipment or obtaining Advanced Equipment, receive a Lucky Token instead. Gain 2 random Basic Equipment items."
+    },
+    {
+      "index": 17667,
+      "source": "在你到达9级时，提供40金币。",
+      "english": "Gain 40 Coins when you reach level 9."
+    },
+    {
+      "index": 17707,
+      "source": "在进入7个节点后，获得1个【特权武装箱】。",
+      "english": "After entering 7 nodes, gain 1 Privileged Armament Crate."
+    },
+    {
+      "index": 17709,
+      "source": "在遭遇节点战斗后，获得1个【简易武装箱】。获得6金币。",
+      "english": "After an encounter-node battle, gain 1 Basic Armament Crate. Gain 6 Coins."
+    },
+    {
+      "index": 17727,
+      "source": "场上的所有角色会永久升级成比自身高1费的随机角色(最大5费)。获得2个【拆装扳手】。",
+      "english": "All characters on the lawn permanently become random characters costing 1 more, up to 5-cost. Gain 2 Disassembly Wrenches."
+    },
+    {
+      "index": 17975,
+      "source": "对简易装备使用冶金炉会使其变为随机进阶装备，获得2个【冶金炉】。",
+      "english": "Using a Metallurgical Furnace on Basic Equipment converts it into random Advanced Equipment. Gain 2 Metallurgical Furnaces."
+    },
+    {
+      "index": 18498,
+      "source": "我方小队每穿戴一件不同的装备，获得3%生命提高，6%前/后台强度。",
+      "english": "For each different equipment item your squad wears, gain 3% HP and 6% active/reserve power."
+    },
+    {
+      "index": 18592,
+      "source": "扣除你的金币，每损失4金币，获得一个随机4费角色，最多扣除40金币。获得1个【完美投影仪】和16金币。",
+      "english": "Lose Coins. For every 4 Coins lost, gain a random 4-cost character; at most 40 Coins are deducted. Gain 1 Perfect Projector and 16 Coins."
+    },
+    {
+      "index": 18657,
+      "source": "持续回血每帧补满存活植物，不阻挡秒杀；开关不会写入存档。测试倍速只影响本次运行。",
+      "english": "Continuous healing refills living plants every frame and does not prevent instant kills. This toggle is not written to the save. Test speed applies only to this run."
+    },
+    {
+      "index": 18690,
+      "source": "损失20点小队生命值，4个节点后获得2个【简易武装箱】。",
+      "english": "Lose 20 squad HP. After 4 nodes, gain 2 Basic Armament Crates."
+    },
+    {
+      "index": 18711,
+      "source": "提交5个究极投手可以获得1个星辉投手",
+      "english": "Submit 5 Wither-pults to obtain 1 Wither-pult (Stellar)."
+    },
+    {
+      "index": 19371,
+      "source": "毁灭魅惑菇 + 毁灭菇\n使用金盏花、魅惑菇进行亚种切换\n<color=red>亚种在非旅行模式不推荐使用</color>",
+      "english": "Curse-shroom + Doom-shroom\nUse Marigold or Hypno-shroom to switch subspecies.\n<color=red>Subspecies are not recommended outside Odyssey Mode.</color>"
+    },
+    {
+      "index": 19416,
+      "source": "每当你将要获得一件简易装备时，改为获得1个【简易武装箱】。获得1个随机的简易装备。",
+      "english": "Whenever you would receive Basic Equipment, receive 1 Basic Armament Crate instead. Gain 1 random Basic Equipment item."
+    },
+    {
+      "index": 19587,
+      "source": "测试礼包：99999阳光、100000积分、满血、100次刷新、六基础装备及全种类道具",
+      "english": "Test bundle: 99999 Sun, 100000 points, full HP, 100 rerolls, all 6 basic equipment types, and every item type."
+    },
+    {
+      "index": 19875,
+      "source": "生成的魅惑僵尸变为魅惑黑橄榄副将，继承原本将生成的魅惑僵尸血量；对领袖和Boss无效",
+      "english": "Summoned hypnotized zombies become hypnotized Giga Football-nut Leader Zombies and inherit the HP of the zombie that would have been summoned. Does not affect leaders or bosses."
+    },
+    {
+      "index": 19936,
+      "source": "直接发放指定装备，不受随机奖励替换影响；究极保留逐件来源。装配、卸下仍要求商店阶段。",
+      "english": "Directly grant the selected equipment without random-reward replacements. Ultimate equipment retains each item's provenance. Equipping and unequipping still require the shop phase."
+    },
+    {
+      "index": 20065,
+      "source": "穿戴3件装备的角色在进入战斗时，会将其中随机一件变为特权装备，持续到战斗结束。",
+      "english": "When a character wearing 3 equipment items enters battle, 1 random equipped item becomes Privileged Equipment until the battle ends."
+    },
+    {
+      "index": 20083,
+      "source": "立刻进行一次白银投资策略三选一，选择有3次刷新机会。3个节点后，再获得一个。",
+      "english": "Immediately choose 1 of 3 Silver investment strategies, with 3 rerolls for the choice. Gain another after 3 nodes."
+    },
+    {
+      "index": 20084,
+      "source": "立刻进行一次白银海克斯三选一，每个选项可免费刷新1次。3个节点后，再获得一个。",
+      "english": "Immediately choose 1 of 3 Silver Hexes. Each option has 1 free reroll. Gain another after 3 nodes."
+    },
+    {
+      "index": 20085,
+      "source": "立刻进行一次黄金品质投资策略三选一，选择有3次刷新机会。3个节点后，再获得一个。",
+      "english": "Immediately choose 1 of 3 Gold investment strategies, with 3 rerolls for the choice. Gain another after 3 nodes."
+    },
+    {
+      "index": 20105,
+      "source": "立即进行一次黄金海克斯三选一，每个选项可免费刷新1次；进入3个新节点后，再进行一次相同选择。",
+      "english": "Immediately choose 1 of 3 Gold Hexes. Each option has 1 free reroll. After entering 3 new nodes, make the same choice again."
+    },
+    {
+      "index": 20247,
+      "source": "给角色穿戴2件相同进阶装备时，它们会合成为对应的特权装备。获得1个【简易武装箱】。",
+      "english": "When a character equips 2 identical Advanced Equipment items, they combine into the corresponding Privileged Equipment. Gain 1 Basic Armament Crate."
+    },
+    {
+      "index": 20459,
+      "source": "获得1个【员工投影仪】，3个节点后，获得1个【员工投影仪】。",
+      "english": "Gain 1 Employee Projector. After 3 nodes, gain 1 more Employee Projector."
+    },
+    {
+      "index": 20460,
+      "source": "获得1个【员工投影仪】，4个节点后，获得1个【员工投影仪】。",
+      "english": "Gain 1 Employee Projector. After 4 nodes, gain 1 more Employee Projector."
+    },
+    {
+      "index": 20461,
+      "source": "获得1个【和平手枪】。我方小队获得30%后台强度和15初始能量。",
+      "english": "Gain 1 Peace Pistol. Your squad gains 30% reserve power and 15 starting energy."
+    },
+    {
+      "index": 20467,
+      "source": "获得1个【折叠小刀】。我方小队获得30%前台强度和5%伤害增幅。",
+      "english": "Gain 1 Folding Knife. Your squad gains 30% active power and 5% damage amplification."
+    },
+    {
+      "index": 20470,
+      "source": "获得1个【特权赋予卡】和1个【简易武装箱】。",
+      "english": "Gain 1 Privilege Grant Card and 1 Basic Armament Crate."
+    },
+    {
+      "index": 20471,
+      "source": "获得1个【生命之花】。我方小队获得15%生命增幅和5%治疗强度。",
+      "english": "Gain 1 Flower of Life. Your squad gains 15% HP amplification and 5% healing power."
+    },
+    {
+      "index": 20472,
+      "source": "获得1个【简易武装箱】，获得4金币。",
+      "english": "Gain 1 Basic Armament Crate and 4 Coins."
+    },
+    {
+      "index": 20473,
+      "source": "获得1个【简易武装箱】，获得8金币。",
+      "english": "Gain 1 Basic Armament Crate and 8 Coins."
+    },
+    {
+      "index": 20474,
+      "source": "获得1个【量产型装甲】。我方小队获得15%伤害减免和5%护盾强度。",
+      "english": "Gain 1 Mass-produced Armor. Your squad gains 15% damage reduction and 5% shield power."
+    },
+    {
+      "index": 20477,
+      "source": "获得1个随机的2星1费角色。每次进入新节点时，获得1星的该角色，补给后额外获得2个，持续至本局游戏结束。",
+      "english": "Gain 1 random 2-star, 1-cost character. Whenever you enter a new node, gain a 1-star copy of that character, plus 2 additional copies after supply nodes, until the run ends."
+    },
+    {
+      "index": 20478,
+      "source": "获得1个随机的2星2费角色。每次进入新节点时，获得1星的该角色，补给后额外获得2个，持续至本局游戏结束。",
+      "english": "Gain 1 random 2-star, 2-cost character. Whenever you enter a new node, gain a 1-star copy of that character, plus 2 additional copies after supply nodes, until the run ends."
+    },
+    {
+      "index": 20493,
+      "source": "获得2个5费聘用书，获得12金币。",
+      "english": "Gain 2 5-cost Recruitment Letters and 12 Coins."
+    },
+    {
+      "index": 20494,
+      "source": "获得2个5费聘用书，获得4金币。",
+      "english": "Gain 2 5-cost Recruitment Letters and 4 Coins."
+    },
+    {
+      "index": 20495,
+      "source": "获得2个【员工投影仪】。获得13金币。",
+      "english": "Gain 2 Employee Projectors and 13 Coins."
+    },
+    {
+      "index": 20496,
+      "source": "获得2个【员工投影仪】。获得7金币。",
+      "english": "Gain 2 Employee Projectors and 7 Coins."
+    },
+    {
+      "index": 20503,
+      "source": "获得2张3费聘用书，获得4金币。",
+      "english": "Gain 2 3-cost Recruitment Letters and 4 Coins."
+    },
+    {
+      "index": 20504,
+      "source": "获得2张4费聘用书，获得5金币。",
+      "english": "Gain 2 4-cost Recruitment Letters and 5 Coins."
+    },
+    {
+      "index": 20508,
+      "source": "获得4个随机2费角色。",
+      "english": "Gain 4 random 2-cost characters."
+    },
+    {
+      "index": 20509,
+      "source": "获得4个随机3费角色。",
+      "english": "Gain 4 random 3-cost characters."
+    },
+    {
+      "index": 20510,
+      "source": "获得4个随机4费角色。",
+      "english": "Gain 4 random 4-cost characters."
+    },
+    {
+      "index": 20518,
+      "source": "获得5个【和平手枪】。【和平手枪】提供5%幸运一击率。",
+      "english": "Gain 5 Peace Pistols. Each Peace Pistol grants 5% Crit Chance."
+    },
+    {
+      "index": 20519,
+      "source": "获得5件战术手炮；佩戴者每把战术手炮额外增加5%伤害",
+      "english": "Gain 5 Tactical Handcannons. Each Tactical Handcannon grants its wearer an additional 5% damage."
+    },
+    {
+      "index": 20793,
+      "source": "该视频仅在中国哔哩哔哩发布\r\n其他均为假冒\r\n认准UP主：蓝飘飘fly",
+      "english": "This video is published only on Bilibili in China.\nAll other uploads are impersonations.\nVerify the creator: LanPiaoPiaoFly."
+    },
+    {
+      "index": 20794,
+      "source": "该视频仅在中国抖音发布\r\n其他均为假冒\r\n认准UP主：蓝飘飘fly",
+      "english": "This video is published only on Douyin in China.\nAll other uploads are impersonations.\nVerify the creator: LanPiaoPiaoFly."
+    },
+    {
+      "index": 21054,
+      "source": "购买经验时，使商店中的一个随机角色变为高1费的另一个随机角色。",
+      "english": "When buying XP, a random shop character becomes a different random character costing 1 more."
+    },
+    {
+      "index": 21268,
+      "source": "连胜奖励变为3倍，敌人难度+N，N为你的当前连胜数。获得12经验。",
+      "english": "Win-streak rewards triple. Enemy difficulty increases by N, where N is your current win streak. Gain 12 XP."
+    },
+    {
+      "index": 21295,
+      "source": "选择本局独家代言装备\n以后获得它的任一种基础材料时，改为获得此装备。",
+      "english": "Choose this run's Exclusive Endorsement equipment. Whenever you would later obtain one of its basic materials, obtain the chosen equipment instead."
+    },
+    {
+      "index": 21375,
+      "source": "金币1:100积分；经验为100积分/点的升级抵扣，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。保留明确位面限制。",
+      "english": "Coins convert to points at 1:100. Each XP offsets 100 points of upgrade cost. Cost corresponds to quality; 2-star raises quality by 1 tier. System-specific resources use this adaptation's corresponding items. Explicit plane restrictions are retained."
+    },
+    {
+      "index": 21376,
+      "source": "金币1:100积分；经验为100积分/点的升级抵扣，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。原始位面列表为空且语义未知，本作明确适配为大关1至3。",
+      "english": "Coins convert to points at 1:100. Each XP offsets 100 points of upgrade cost. Cost corresponds to quality; 2-star raises quality by 1 tier. System-specific resources use this adaptation's corresponding items. The original plane list is empty and its meaning is unknown; this adaptation explicitly uses chapters 1–3."
+    },
+    {
+      "index": 21377,
+      "source": "金币1:100积分；经验每点抵扣100积分升级费用，抵至0自动升级且溢出继续抵扣后续等级，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。保留明确位面限制。",
+      "english": "Coins convert to points at 1:100. Each XP offsets 100 points of upgrade cost. Reaching 0 upgrades automatically; excess XP offsets subsequent levels. Cost corresponds to quality; 2-star raises quality by 1 tier. System-specific resources use this adaptation's corresponding items. Explicit plane restrictions are retained."
+    },
+    {
+      "index": 21549,
+      "source": "需要一次提交5个究极投手",
+      "english": "Submit 5 Wither-pults at once."
+    },
+    {
+      "index": 21579,
+      "source": "领取执行真实选择效果，允许跨大关获取；同一海克斯只能领取一次。部分海克斯会追加选择，请关闭面板完成。",
+      "english": "Claiming applies the actual choice effect and permits access across chapters. Each Hex can be claimed only once. Some Hexes open another choice; close this panel to complete it."
+    },
+    {
+      "index": 21609,
+      "source": "香蒲 + 猫瓜\n使用闪电洋葱、香蒲进行亚种切换",
+      "english": "Cattail + Nyan Squash\nUse Amp-nion or Cattail to switch subspecies."
+    },
+    {
+      "index": 17222,
+      "source": "分裂的子弹只有原来1/3的伤害",
+      "english": "Split projectiles deal only 1/3 of the original damage."
+    },
+    {
+      "index": 12283,
+      "source": "add 名称 [次数]｜remove 名称 [次数]｜set 名称 等级｜list [关键字]｜cooldown｜reset。名称支持中文或英文枚举，新增品质由上方按钮选择。",
+      "english": "add name [count] | remove name [count] | set name level | list [keyword] | cooldown | reset. Names accept Chinese names or English enums. Choose the quality for new entries with the buttons above."
+    },
+    {
+      "index": 12633,
+      "source": "card add 植物 品质 数量 / card quality 卡牌ID 品质 / card clone 卡牌ID 数量 / card remove 卡牌ID",
+      "english": "card add plant quality count / card quality cardID quality / card clone cardID count / card remove cardID"
+    },
+    {
+      "index": 12638,
+      "source": "card支持add / quality / clone / remove",
+      "english": "card supports add / quality / clone / remove"
+    },
+    {
+      "index": 13261,
+      "source": "equipment 编号 数量 究极0或1",
+      "english": "equipment ID count ultimate(0 or 1)"
+    },
+    {
+      "index": 13627,
+      "source": "hex 编号或名称",
+      "english": "hex ID or name"
+    },
+    {
+      "index": 13960,
+      "source": "item 编号 数量",
+      "english": "item ID count"
+    },
+    {
+      "index": 14520,
+      "source": "offers 植物 品质",
+      "english": "offers plant quality"
+    },
+    {
+      "index": 14711,
+      "source": "plant 卡牌ID 行 列",
+      "english": "plant cardID row column"
+    },
+    {
+      "index": 15169,
+      "source": "spawn 僵尸 行 数量，行从1开始",
+      "english": "spawn zombie row count; rows start at 1"
+    },
+    {
+      "index": 17563,
+      "source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "english": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time."
+    },
+    {
+      "index": 19965,
+      "source": "确认 {0}/{1}",
+      "english": "Confirm {0}/{1}"
+    },
+    {
+      "index": 20670,
+      "source": "解锁{0}项你喜欢的植物",
+      "english": "Unlock {0} plants of your choice"
+    },
+    {
+      "index": 16525,
+      "source": "一类防具组件",
+      "english": "Type 1 Armor Component"
+    },
+    {
+      "index": 16673,
+      "source": "二类防具组件",
+      "english": "Type 2 Armor Component"
+    },
+    {
+      "index": 16766,
+      "source": "伤害组件",
+      "english": "Damage Component"
+    },
+    {
+      "index": 17385,
+      "source": "动画组件",
+      "english": "Animation Component"
+    },
+    {
+      "index": 17484,
+      "source": "受伤掉阳光组件",
+      "english": "Sun on Damage Component"
+    },
+    {
+      "index": 17485,
+      "source": "受伤爆炸组件",
+      "english": "Explosion on Damage Component"
+    },
+    {
+      "index": 17578,
+      "source": "吞咬爆炸组件",
+      "english": "Bite Explosion Component"
+    },
+    {
+      "index": 17603,
+      "source": "咀嚼回血组件",
+      "english": "Chewing Healing Component"
+    },
+    {
+      "index": 17619,
+      "source": "啃咬组件",
+      "english": "Bite Component"
+    },
+    {
+      "index": 17658,
+      "source": "土豆大嘴花组件",
+      "english": "Chomp-mine Component"
+    },
+    {
+      "index": 17660,
+      "source": "土豆雷组件",
+      "english": "Potato Mine Component"
+    },
+    {
+      "index": 17737,
+      "source": "坚果保龄球组件",
+      "english": "Wall-nut Bowling Component"
+    },
+    {
+      "index": 17811,
+      "source": "大嘴花组件",
+      "english": "Chomper Component"
+    },
+    {
+      "index": 17990,
+      "source": "射击组件",
+      "english": "Shooting Component"
+    },
+    {
+      "index": 18688,
+      "source": "损伤贴图组件",
+      "english": "Damage Texture Component"
+    },
+    {
+      "index": 18729,
+      "source": "撑杆跳组件",
+      "english": "Pole Vaulting Component"
+    },
+    {
+      "index": 19753,
+      "source": "爆炸掉阳光组件",
+      "english": "Explosion Sun Component"
+    },
+    {
+      "index": 19755,
+      "source": "爆炸种植组件",
+      "english": "Explosion Planting Component"
+    },
+    {
+      "index": 19756,
+      "source": "爆炸组件",
+      "english": "Explosion Component"
+    },
+    {
+      "index": 19822,
+      "source": "生产组件",
+      "english": "Production Component"
+    },
+    {
+      "index": 19844,
+      "source": "生命组件",
+      "english": "Health Component"
+    },
+    {
+      "index": 20033,
+      "source": "移动组件",
+      "english": "Movement Component"
+    },
+    {
+      "index": 20209,
+      "source": "索敌组件",
+      "english": "Targeting Component"
+    },
+    {
+      "index": 20924,
+      "source": "读报僵尸激怒组件",
+      "english": "Newspaper Rage Component"
+    },
+    {
+      "index": 20932,
+      "source": "豌豆大嘴花组件",
+      "english": "Chomp-shooter Component"
+    },
+    {
+      "index": 21090,
+      "source": "超级大嘴花组件",
+      "english": "Chompzilla Component"
+    },
+    {
+      "index": 21092,
+      "source": "超级射击组件",
+      "english": "Super Shooting Component"
+    },
+    {
+      "index": 21131,
+      "source": "距离射速组件",
+      "english": "Distance-based Fire Rate Component"
+    },
+    {
+      "index": 21473,
+      "source": "阳光爆炸组件",
+      "english": "Sun Explosion Component"
+    },
+    {
+      "index": 16864,
+      "source": "保存 NewPVZ 存档失败：",
+      "english": "Could not save Parallel Adventure progress: "
+    },
+    {
+      "index": 16867,
+      "source": "保存失败，原文件保留：",
+      "english": "Save failed; the original file was kept: "
+    },
+    {
+      "index": 17321,
+      "source": "删除生存模式存档失败：",
+      "english": "Could not delete Survival progress: "
+    },
+    {
+      "index": 18460,
+      "source": "恢复 NewPVZ 存档失败：{0}\n{1}",
+      "english": "Could not restore Parallel Adventure progress: {0}\n{1}"
+    },
+    {
+      "index": 18461,
+      "source": "恢复原玩家状态失败，已暂停自动保存：{0}",
+      "english": "Could not restore the original player state. Autosave is paused: {0}"
+    },
+    {
+      "index": 18464,
+      "source": "恢复玩家存档失败：{0}\n{1}",
+      "english": "Could not restore the player save: {0}\n{1}"
+    },
+    {
+      "index": 19636,
+      "source": "清理 NewPVZ 临时存档失败：",
+      "english": "Could not remove temporary Parallel Adventure save files: "
+    },
+    {
+      "index": 19848,
+      "source": "生存模式存档数据无效：",
+      "english": "Invalid Survival save data: "
+    },
+    {
+      "index": 20864,
+      "source": "诸神战斗记录仓库读取失败：",
+      "english": "Could not read the Gods battle-record archive: "
+    },
+    {
+      "index": 20865,
+      "source": "诸神战斗记录保存失败：",
+      "english": "Could not save the Gods battle record: "
+    },
+    {
+      "index": 20866,
+      "source": "诸神战斗记录删除失败：",
+      "english": "Could not delete the Gods battle record: "
+    },
+    {
+      "index": 20872,
+      "source": "诸神老玩家补偿保存失败，将在下次读档时重试：",
+      "english": "Could not save veteran-player compensation. It will be retried on the next load: "
+    },
+    {
+      "index": 20895,
+      "source": "读取 NewPVZ 存档失败：",
+      "english": "Could not read Parallel Adventure progress: "
+    },
+    {
+      "index": 20919,
+      "source": "读取生存模式存档失败：",
+      "english": "Could not read Survival progress: "
+    },
+    {
+      "index": 20921,
+      "source": "读取轮起点失败：",
+      "english": "Could not read the round checkpoint: "
+    },
+    {
+      "index": 17070,
+      "source": "关卡{0}缺少关卡数据",
+      "english": "Level {0} is missing its level data."
+    },
+    {
+      "index": 17095,
+      "source": "关卡数据为空。",
+      "english": "Level data is empty."
+    },
+    {
+      "index": 17097,
+      "source": "关卡数据版本不匹配。",
+      "english": "Level data version mismatch."
+    },
+    {
+      "index": 17246,
+      "source": "切换默认玩家失败，已取消删除：{0}",
+      "english": "Could not switch the default player; deletion was canceled: {0}"
+    },
+    {
+      "index": 17465,
+      "source": "反序列化失败，数据为空",
+      "english": "Deserialization failed: data is empty."
+    },
+    {
+      "index": 17714,
+      "source": "地图资源未加载",
+      "english": "Map resources are not loaded."
+    },
+    {
+      "index": 18273,
+      "source": "开始过场发生错误, ",
+      "english": "Could not start the cutscene: "
+    },
+    {
+      "index": 18900,
+      "source": "无法加载卡片预制体",
+      "english": "Could not load the card prefab."
+    },
+    {
+      "index": 18912,
+      "source": "无法解析JSON文件！",
+      "english": "Could not parse the JSON file."
+    },
+    {
+      "index": 19135,
+      "source": "未找到小推车预制体。",
+      "english": "Mower prefab not found."
+    },
+    {
+      "index": 19142,
+      "source": "未找到通关奖杯预制体。",
+      "english": "Victory trophy prefab not found."
+    },
+    {
+      "index": 19535,
+      "source": "没有找到{0}的剧情文件",
+      "english": "No plot file found for {0}."
+    },
+    {
+      "index": 20179,
+      "source": "类型为{0}的植物没有第{1}种皮肤",
+      "english": "Plant type {0} has no skin {1}."
+    },
+    {
+      "index": 21167,
+      "source": "输入默认值无效：",
+      "english": "Invalid input default value: "
+    },
+    {
+      "index": 21567,
+      "source": "面板 {0} 的输入框数量不足",
+      "english": "Panel {0} does not have enough input fields."
+    },
+    {
+      "index": 16084,
+      "source": "{0:1}秒",
+      "english": "{0:1}s"
+    },
+    {
+      "index": 16091,
+      "source": "{0:F1}秒",
+      "english": "{0:F1}s"
+    },
+    {
+      "index": 16264,
+      "source": "{0}秒",
+      "english": "{0}s"
+    }
+  ],
+  "name_provenance": {
+    "Wither-pult": "LawnStrings plant 914 / 究极投手",
+    "Stellar": "existing exact translation for 星辉; used as a qualifier, not an invented plant identity",
+    "Nyan Squash": "LawnStrings plant 248 / 猫瓜",
+    "Amp-nion": "existing exact translation for 闪电洋葱",
+    "Curse-shroom": "existing exact translation for 毁灭魅惑菇",
+    "Endoflame": "existing exact translation for 火红莲"
+  },
+  "fixtures": {
+    "解锁2项你喜欢的植物": "Unlock 2 plants of your choice",
+    "解锁1项你喜欢的植物": "Unlock 1 plants of your choice",
+    "解锁12项你喜欢的植物": "Unlock 12 plants of your choice",
+    "确认 2/2": "Confirm 2/2",
+    "确认2/2": "Confirm 2/2",
+    "确认 0/3": "Confirm 0/3",
+    "向日葵+向日葵_parallel_recipe": "Sunflower + Sunflower",
+    "豌豆射手+向日葵_parallel_recipe": "Peashooter + Sunflower",
+    "向日葵 + 向日葵_parallel_recipe": "Sunflower + Sunflower",
+    "坚果墙+土豆地雷_parallel_recipe": "Wall-nut + Potato Mine",
+    "攻击+10_parallel_recipe": "攻击+10_parallel_recipe",
+    "未知植物+向日葵_parallel_recipe": "未知植物+向日葵_parallel_recipe"
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "version": "4.2",
+  "blooms_branch": "4.2",
+  "blooms_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "records": [
+    {
+      "file": "resources.assets",
+      "id": 211211,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "name": "Day1",
+      "enum": 0,
+      "source": {
+        "startPolts": [
+          "这里是植物大战僵尸融合版的平行时空",
+          "在这里，融合原版的特性均不生效，许多植物与僵尸的特性均得到了调整",
+          "但我建议你最好不要一上来就把游戏难度调到最高"
+        ],
+        "endPolts": [
+          "在这个时空里，植物配方不再全部解锁",
+          "你需要通关主线关卡才能获取新植物的配方",
+          "你也不希望打一关就多几十种新植物可以用吧"
+        ]
+      },
+      "english": {
+        "startPolts": [
+          "Welcome to the parallel timeline of Plants vs. Zombies Fusion.",
+          "The original Fusion mechanics do not apply here. Many plant and zombie abilities have been adjusted.",
+          "Still, I suggest you avoid setting the difficulty to maximum right away."
+        ],
+        "endPolts": [
+          "In this timeline, plant recipes are no longer all unlocked from the start.",
+          "Complete main-story levels to unlock recipes for new plants.",
+          "You would not want dozens of new plants after just one level, would you?"
+        ]
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211212,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "name": "Day2",
+      "enum": 1,
+      "source": {
+        "startPolts": [
+          "热知识：融合原版手持植物时，可以融合的植物会发光",
+          "但在这个平行时空里，植物右下角会直接显示融合产物的图标"
+        ],
+        "endPolts": [
+          "这个时空的樱桃射手可能和你想的不一样",
+          "他登场就会发射3发威力强大的樱桃子弹，并且普攻附带了溅射效果",
+          "但不幸的是，他的溅射是范围内僵尸均摊的，所以别想着拿他当超樱使"
+        ]
+      },
+      "english": {
+        "startPolts": [
+          "Tip: In the original Fusion game, compatible plants glow while you hold a plant.",
+          "In this parallel timeline, the fusion result icon appears at the bottom right of the plant instead."
+        ],
+        "endPolts": [
+          "Cherryshooter may work differently here than you expect.",
+          "It fires 3 powerful Cherry projectiles on arrival, and its normal attacks deal splash damage.",
+          "However, that splash damage is shared among zombies in range, so do not expect it to act like a Super Cherryshooter."
+        ]
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211213,
+      "namespace": "NewPVZ",
+      "class_name": "PlotDataAsset",
+      "name": "Day3",
+      "enum": 2,
+      "source": {
+        "startPolts": [
+          "你可能发现了屏幕左边的快捷融合按钮",
+          "曾经你想融合比如阳光炸弹这种植物，是不是得先按时停，然后很快的速度放下向日葵和坚果？",
+          "现在不需要了，点击阳光炸弹，直接种植，并立即消耗向日葵和樱桃炸弹的阳光和冷却"
+        ],
+        "endPolts": []
+      },
+      "english": {
+        "startPolts": [
+          "You may have noticed the quick-fusion buttons on the left.",
+          "Previously, to fuse something like a Solar Bomb, did you pause time and quickly place a Sunflower and Wall-nut?",
+          "Now you can select Solar Bomb and plant it directly. This immediately consumes the Sun cost and recharge of both Sunflower and Cherry Bomb."
+        ],
+        "endPolts": []
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211223,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "CherryBomb",
+      "enum": 2,
+      "source": {
+        "displayName": "樱桃炸弹",
+        "almanacDescription": "种植后立即生效，对3x3范围内僵尸造成灰烬伤害"
+      },
+      "english": {
+        "displayName": "Cherry Bomb",
+        "almanacDescription": "Activates immediately after planting, dealing ash damage to zombies in a 3×3 area."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211224,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "CherryChomper",
+      "enum": 1012,
+      "source": {
+        "displayName": "樱桃大嘴花",
+        "almanacDescription": "吃掉僵尸后，在前方一格释放樱桃爆炸效果"
+      },
+      "english": {
+        "displayName": "Cherry Chomper",
+        "almanacDescription": "After eating a zombie, triggers a Cherry explosion 1 tile ahead."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211225,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "CherryMine",
+      "enum": 1011,
+      "source": {
+        "displayName": "樱桃土豆雷",
+        "almanacDescription": "种植后释放樱桃爆炸效果，随后在3x3范围内生成9个土豆雷"
+      },
+      "english": {
+        "displayName": "Cluster Mine",
+        "almanacDescription": "Triggers a Cherry explosion when planted, then creates 9 Potato Mines in a 3×3 area."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211226,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "CherryNut",
+      "enum": 1010,
+      "source": {
+        "displayName": "樱桃坚果",
+        "almanacDescription": "每损失1000点生命值，释放樱桃爆炸效果"
+      },
+      "english": {
+        "displayName": "Cherry-nut",
+        "almanacDescription": "Triggers a Cherry explosion for every 1000 HP lost."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211227,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "CherryShooter",
+      "enum": 1002,
+      "source": {
+        "displayName": "樱桃射手",
+        "almanacDescription": "子弹击中僵尸后会爆炸，伤害由范围内僵尸均摊\n登场后立即发射3发威力600的爆炸樱桃子弹"
+      },
+      "english": {
+        "displayName": "Cherryshooter",
+        "almanacDescription": "Projectiles explode on impact; damage is shared among zombies in range.\nOn arrival, immediately fires 3 explosive Cherry projectiles dealing 600 damage each."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211228,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Chomper",
+      "enum": 5,
+      "source": {
+        "displayName": "大嘴花",
+        "almanacDescription": "大嘴花可以吞下前方的僵尸"
+      },
+      "english": {
+        "displayName": "Chomper",
+        "almanacDescription": "Swallows zombies in front of it."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211229,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "GatlingPea",
+      "enum": 1019,
+      "source": {
+        "displayName": "机枪射手",
+        "almanacDescription": "一轮射击可以发射4发豌豆"
+      },
+      "english": {
+        "displayName": "Gatling Pea",
+        "almanacDescription": "Fires 4 peas per volley."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211230,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "LoonNut",
+      "enum": 5000,
+      "source": {
+        "displayName": "坚果保龄球",
+        "almanacDescription": "经典的保龄球，命中僵尸后会换行。"
+      },
+      "english": {
+        "displayName": "Wall-nut Bowling",
+        "almanacDescription": "Classic bowling: changes lanes after hitting a zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211231,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "LoonNut_explode",
+      "enum": 5001,
+      "source": {
+        "displayName": "爆炸坚果",
+        "almanacDescription": "命中僵尸后释放樱桃爆炸。"
+      },
+      "english": {
+        "displayName": "Explode-o-nut",
+        "almanacDescription": "Triggers a Cherry explosion on hitting a zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211232,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "NutChomper",
+      "enum": 1014,
+      "source": {
+        "displayName": "坚果大嘴",
+        "almanacDescription": "咀嚼期间每秒恢复50生命值"
+      },
+      "english": {
+        "displayName": "Chomp-nut",
+        "almanacDescription": "Restores 50 HP per second while chewing."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211233,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PeaChomper",
+      "enum": 1005,
+      "source": {
+        "displayName": "豌豆大嘴花",
+        "almanacDescription": "可以远程啃咬僵尸，咀嚼期间会持续射击"
+      },
+      "english": {
+        "displayName": "Chomp-shooter",
+        "almanacDescription": "Can bite zombies from a distance and keeps firing while chewing."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211234,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PeaMine",
+      "enum": 1004,
+      "source": {
+        "displayName": "豌豆土豆雷",
+        "almanacDescription": "僵尸距离越近射速越快"
+      },
+      "english": {
+        "displayName": "Peatato Mine",
+        "almanacDescription": "Fires faster as zombies get closer."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211235,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PeaNut",
+      "enum": 1003,
+      "source": {
+        "displayName": "豌豆坚果",
+        "almanacDescription": "子弹击中僵尸后可停留在原地阻挡僵尸，子弹生命值300"
+      },
+      "english": {
+        "displayName": "Pea-nut",
+        "almanacDescription": "Projectiles remain in place after hitting a zombie and block zombies. Each projectile has 300 HP."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211236,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PeaSunFlower",
+      "enum": 1000,
+      "source": {
+        "displayName": "豌豆向日葵",
+        "almanacDescription": "发射的子弹命中僵尸后掉落1点阳光"
+      },
+      "english": {
+        "displayName": "Solar-shooter",
+        "almanacDescription": "Projectiles drop 1 Sun when they hit a zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211237,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Peashooter",
+      "enum": 0,
+      "source": {
+        "displayName": "豌豆射手",
+        "almanacDescription": "向前发射豌豆，攻击同一行的僵尸。"
+      },
+      "english": {
+        "displayName": "Peashooter",
+        "almanacDescription": "Fires peas at zombies in its lane."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211238,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PotatoChomper",
+      "enum": 1015,
+      "source": {
+        "displayName": "土豆大嘴花",
+        "almanacDescription": "种植时返还50阳光，吞咽后在前方1格处生成土豆雷"
+      },
+      "english": {
+        "displayName": "Chomp-mine",
+        "almanacDescription": "Refunds 50 Sun when planted. After swallowing, creates a Potato Mine 1 tile ahead."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211239,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PotatoMine",
+      "enum": 4,
+      "source": {
+        "displayName": "土豆地雷",
+        "almanacDescription": "种植后等待15秒后工作，可以炸死靠近的僵尸"
+      },
+      "english": {
+        "displayName": "Potato Mine",
+        "almanacDescription": "Arms 15s after planting and explodes when zombies approach."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211240,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "PotatoNut",
+      "enum": 1013,
+      "source": {
+        "displayName": "土豆坚果",
+        "almanacDescription": "每损失1000生命值，在本格释放土豆爆炸"
+      },
+      "english": {
+        "displayName": "Mine-nut",
+        "almanacDescription": "Triggers a Potato Mine explosion on its tile for every 1000 HP lost."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211241,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Repeater",
+      "enum": 1018,
+      "source": {
+        "displayName": "双发射手",
+        "almanacDescription": "一轮射击可以发射2发豌豆"
+      },
+      "english": {
+        "displayName": "Repeater",
+        "almanacDescription": "Fires 2 peas per volley."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211242,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SunBomb",
+      "enum": 1006,
+      "source": {
+        "displayName": "阳光炸弹",
+        "almanacDescription": "爆炸每伤到一只僵尸掉落25阳光，炸死则50阳光。单次最多掉落 600 阳光。"
+      },
+      "english": {
+        "displayName": "Solar Bomb",
+        "almanacDescription": "Drops 25 Sun per zombie damaged by the explosion, or 50 Sun if killed. Drops at most 600 Sun per explosion."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211243,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SunChomper",
+      "enum": 1009,
+      "source": {
+        "displayName": "阳光大嘴花",
+        "almanacDescription": "咀嚼期间获得2倍阳光产量"
+      },
+      "english": {
+        "displayName": "Solar Chomper",
+        "almanacDescription": "Produces twice as much Sun while chewing."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211244,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SunMine",
+      "enum": 1008,
+      "source": {
+        "displayName": "阳光土豆雷",
+        "almanacDescription": "爆炸后掉落100阳光"
+      },
+      "english": {
+        "displayName": "Solar Mine",
+        "almanacDescription": "Drops 100 Sun after exploding."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211245,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SunNut",
+      "enum": 1007,
+      "source": {
+        "displayName": "阳光坚果",
+        "almanacDescription": "每损失500生命值，掉落25阳光"
+      },
+      "english": {
+        "displayName": "Solar-nut",
+        "almanacDescription": "Drops 25 Sun for every 500 HP lost."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211246,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Sunflower",
+      "enum": 1,
+      "source": {
+        "displayName": "向日葵",
+        "almanacDescription": "定期生产阳光，为种植和融合提供资源。"
+      },
+      "english": {
+        "displayName": "Sunflower",
+        "almanacDescription": "Produces Sun periodically to fund planting and fusions."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211247,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SuperChomper",
+      "enum": 1017,
+      "source": {
+        "displayName": "超级大嘴花",
+        "almanacDescription": "啃咬前方僵尸造成100伤害并回复100生命，随后吐出一枚造成40伤害的子弹。每40秒获得一次吞噬次数"
+      },
+      "english": {
+        "displayName": "Chompzilla",
+        "almanacDescription": "Bites zombies ahead for 100 damage and restores 100 HP, then spits a projectile dealing 40 damage. Gains 1 swallow charge every 40s."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211248,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "SuperGatling",
+      "enum": 1016,
+      "source": {
+        "displayName": "超级机枪射手",
+        "almanacDescription": "一轮射击可以发射6发豌豆\n通关支线-机枪超进化后，每次射击有1%概率触发大招，立即发射大量豌豆"
+      },
+      "english": {
+        "displayName": "Pea-storm Commando",
+        "almanacDescription": "Fires 6 peas per volley.\nAfter completing the Gatling evolution side level, each attack has a 1% chance to activate its ultimate and immediately fire a barrage of peas."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211249,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Tallnut",
+      "enum": 1020,
+      "source": {
+        "displayName": "高坚果",
+        "almanacDescription": "拥有更高的生命值，能够阻挡撑杆僵尸的跳跃。"
+      },
+      "english": {
+        "displayName": "Tall-nut",
+        "almanacDescription": "Has more HP and blocks Pole Vaulting Zombies from jumping over it."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211250,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "TwinSunflower",
+      "enum": 1001,
+      "source": {
+        "displayName": "双子向日葵",
+        "almanacDescription": "产量是普通向日葵的两倍"
+      },
+      "english": {
+        "displayName": "Twin Sunflower",
+        "almanacDescription": "Produces twice as much Sun as a normal Sunflower."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211251,
+      "namespace": "NewPVZ",
+      "class_name": "PlantDataAsset",
+      "name": "Wallnut",
+      "enum": 3,
+      "source": {
+        "displayName": "坚果墙",
+        "almanacDescription": "用较高的生命值拖住僵尸"
+      },
+      "english": {
+        "displayName": "Wall-nut",
+        "almanacDescription": "Uses its high HP to hold back zombies."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211252,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_bucket",
+      "enum": 3,
+      "source": {
+        "displayName": "铁桶僵尸",
+        "almanacDescription": "铁桶可以承受大量伤害。"
+      },
+      "english": {
+        "displayName": "Buckethead Zombie",
+        "almanacDescription": "Its bucket absorbs a large amount of damage."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211253,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_bucket_screendoor",
+      "enum": 10,
+      "source": {
+        "displayName": "铁桶门僵尸",
+        "almanacDescription": "铁门和铁桶可以承受大量伤害。"
+      },
+      "english": {
+        "displayName": "Buckethead Screen Door Zombie",
+        "almanacDescription": "Its screen door and bucket absorb a large amount of damage."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211254,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_cone",
+      "enum": 2,
+      "source": {
+        "displayName": "路障僵尸",
+        "almanacDescription": "路障可以承受少量伤害。"
+      },
+      "english": {
+        "displayName": "Conehead Zombie",
+        "almanacDescription": "Its cone absorbs a small amount of damage."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211255,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_flag",
+      "enum": 1,
+      "source": {
+        "displayName": "旗帜僵尸",
+        "almanacDescription": "只在旗帜波登场，移速比普通僵尸快。"
+      },
+      "english": {
+        "displayName": "Flag Zombie",
+        "almanacDescription": "Appears only on flag waves and moves faster than a normal zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211256,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_ironcone",
+      "enum": 5,
+      "source": {
+        "displayName": "铁路障僵尸",
+        "almanacDescription": "铁路障可以承受大量伤害。"
+      },
+      "english": {
+        "displayName": "Iron Conehead Zombie",
+        "almanacDescription": "Its iron cone absorbs a large amount of damage."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211257,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_newspaper",
+      "enum": 9,
+      "source": {
+        "displayName": "读报僵尸",
+        "almanacDescription": "报纸可以承受少量伤害，报纸被打掉后，移动速度大幅增加。"
+      },
+      "english": {
+        "displayName": "Newspaper Zombie",
+        "almanacDescription": "Its newspaper absorbs a small amount of damage. Movement speed greatly increases when the newspaper is destroyed."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211258,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_normal",
+      "enum": 0,
+      "source": {
+        "displayName": "普通僵尸",
+        "almanacDescription": "最普通的僵尸。"
+      },
+      "english": {
+        "displayName": "Normal Zombie",
+        "almanacDescription": "The most ordinary zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211259,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_polevaulter",
+      "enum": 4,
+      "source": {
+        "displayName": "撑杆跳僵尸",
+        "almanacDescription": "可以跳过遇到的第一株植物，随后缓慢前行。"
+      },
+      "english": {
+        "displayName": "Pole Vaulting Zombie",
+        "almanacDescription": "Vaults over the first plant it encounters, then moves slowly."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211260,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_polevaulter_bucket",
+      "enum": 7,
+      "source": {
+        "displayName": "铁桶撑杆僵尸",
+        "almanacDescription": "可以跳过遇到的第一株植物，随后缓慢前行。"
+      },
+      "english": {
+        "displayName": "Buckethead Pole Vaulter",
+        "almanacDescription": "Vaults over the first plant it encounters, then moves slowly."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211261,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_polevaulter_super",
+      "enum": 6,
+      "source": {
+        "displayName": "冠军撑杆僵尸",
+        "almanacDescription": "比普通撑杆跳得更远。"
+      },
+      "english": {
+        "displayName": "Olympic Pole Vaulting Zombie",
+        "almanacDescription": "Vaults farther than a normal Pole Vaulting Zombie."
+      }
+    },
+    {
+      "file": "resources.assets",
+      "id": 211262,
+      "namespace": "NewPVZ",
+      "class_name": "ZombieDataAsset",
+      "name": "Zombie_screendoor",
+      "enum": 8,
+      "source": {
+        "displayName": "铁门僵尸",
+        "almanacDescription": "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。"
+      },
+      "english": {
+        "displayName": "Screen Door Zombie",
+        "almanacDescription": "Its screen door absorbs a large amount of damage, but is vulnerable to splash and piercing attacks."
+      }
+    }
+  ]
+}

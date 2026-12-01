@@ -28,11 +28,15 @@ public final class EnglishActivity extends Activity {
     // retained text bytes as well as entry count, including negative matches.
     private static final BoundedTextCache cache = new BoundedTextCache(1024,1024*1024);
     private static final Pattern SLOT = Pattern.compile("\\{(\\d+)\\}");
+    private static final String RECIPE_PAIR_PATTERN="^([^+\\r\\n]{1,80})\\s*\\+\\s*([^+\\r\\n]{1,80})$";
+    private static final Pattern RECIPE_PAIR=Pattern.compile(RECIPE_PAIR_PATTERN);
+    private static final String RECIPE_SUFFIX="_parallel_recipe";
     private static final Pattern MARKUP = Pattern.compile("</?(?:color|size|b|i|u|s|nobr|align|voffset|font|mark|alpha|cspace|mspace|indent|line-height)(?:=[^<>]*)?>",Pattern.CASE_INSENSITIVE);
     private static final class Rule {
-        final Pattern pattern; final String replacement,prefix; final boolean recipe;
+        final Pattern pattern; final String replacement,prefix; final boolean recipe,reviewedTemplate;
         Rule(String p,String r) {pattern=Pattern.compile(p);replacement=r;prefix=RegexPrefix.of(p);
-            recipe=r.startsWith("You haven't discovered this plant yet!");}
+            recipe=r.startsWith("You haven't discovered this plant yet!");
+            reviewedTemplate=p.contains("([^\\r\\n]{1,160})");}
     }
     private static native void startRuntime(boolean blooms);
     private static final ProcessStartGate processStart = new ProcessStartGate();
@@ -151,6 +155,16 @@ public final class EnglishActivity extends Activity {
     }
     public static synchronized String translate(String text) {
         if(text==null||text.length()>16384)return text;
+        // Only the native NewPVZ recipe display path supplies this private key.
+        // Other '+' displays retain their established Almanac behavior.
+        if(text.endsWith(RECIPE_SUFFIX)){
+            Matcher pair=RECIPE_PAIR.matcher(text.substring(0,text.length()-RECIPE_SUFFIX.length()));
+            if(!pair.matches())return text;
+            String a=pair.group(1).trim(),b=pair.group(2).trim();
+            if(!recipeNames.contains(a)||!recipeNames.contains(b))return text;
+            String ea=exact.get(a),eb=exact.get(b);
+            return (ea==null?a:ea)+" + "+(eb==null?b:eb);
+        }
         boolean cjk=false;for(int i=0;i<text.length();i++){char c=text.charAt(i);if(c>=0x3400&&c<=0x9fff){cjk=true;break;}}
         if(!cjk)return text;
         String result=cache.get(text);if(result!=null)return result;
@@ -164,13 +178,25 @@ public final class EnglishActivity extends Activity {
             Matcher m=rule.pattern.matcher(text);
             // Complete display match only; never rewrite a partial gameplay identifier.
             if(!m.matches())continue;
+            if(rule.reviewedTemplate){
+                // A generic numeric/unit template must not consume another
+                // untranslated display, e.g. "11 damage/22 seconds" as one value.
+                boolean validCaptures=true;
+                for(int n=1;n<=m.groupCount();n++){
+                    String value=m.group(n);if(value==null)continue;
+                    boolean chinese=false;for(int j=0;j<value.length();j++)if(value.charAt(j)>=0x3400&&value.charAt(j)<=0x9fff){chinese=true;break;}
+                    if(chinese&&!exact.containsKey(value)){validCaptures=false;break;}
+                }
+                if(!validCaptures)continue;
+            }
             // This recipe rule describes named fusion ingredients. A global
             // '+' rule also matched research counters and modifier bonuses.
             if(rule.recipe&&(m.groupCount()!=2||!recipeNames.contains(m.group(1).trim())||!recipeNames.contains(m.group(2).trim())))continue;
             Matcher slots=SLOT.matcher(rule.replacement);StringBuffer b=new StringBuffer();boolean valid=true;
             while(slots.find()) {
                 int n=Integer.parseInt(slots.group(1))+1;if(n>m.groupCount()){valid=false;break;}
-                String value=m.group(n);String translated=exact.get(value);
+                String value=m.group(n);if(rule.recipe&&value!=null)value=value.trim();
+                String translated=exact.get(value);
                 slots.appendReplacement(b,Matcher.quoteReplacement(translated!=null?translated:(value==null?"":value)));
             }
             if(valid){slots.appendTail(b);result=b.toString();break;}
