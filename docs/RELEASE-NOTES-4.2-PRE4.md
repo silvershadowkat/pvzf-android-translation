@@ -1,4 +1,4 @@
-# PvZ Fusion 4.2 English / ENAI — pre-release 4
+# PvZ Fusion 4.2 English / ENAI - pre-release 4
 
 - Fixed Chinese Almanac search placeholders and unlocked-state labels.
 - Kept Plants/Zombies headings on one line and separated rotating tips from Search.
