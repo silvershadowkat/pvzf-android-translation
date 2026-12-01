@@ -2,11 +2,11 @@
 
 An English fan translation of Plants vs. Zombies Fusion, using Blooms community translations with Android interface improvements and new 4.2 translations.
 
-## Download 4.2 pre-release 2
+## Download 4.2 pre-release 3
 
-- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-2/PvZ-Fusion-4.2-English-prerelease2.apk)
-- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-2/PvZ-Fusion-4.2-English-prerelease2-AI.apk)
-- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-2)
+- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/PvZ-Fusion-4.2-English-prerelease3.apk)
+- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/PvZ-Fusion-4.2-English-prerelease3-AI.apk)
+- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-3)
 - [Earlier releases](https://github.com/silvershadowkat/pvzf-android-translation/releases)
 
 ## Install or update
@@ -19,6 +19,8 @@ EN, ENAI and the Chinese app have separate saves. Follow the [save transfer guid
 
 ## What's new
 
+- Translated the Parallel Adventure portal sign and engraved MENU heading in both artwork states.
+
 - Updated to Android 4.2, retaining its gameplay and new audio.
 - Added new fusion, zombie, Gods Evolved, minigame and Parallel Adventure translations.
 - Fixed long Modifier Almanac captions, Chinese headings, Vanguard tiers and English typography.
@@ -30,16 +32,16 @@ Original and Blooms music remain available in Settings; restart the game after s
 
 Offline AI retains its verified 718-class plant catalog. The 20 new 4.2 plants do not yet have recognition classes.
 
-Some artwork labels and original creator names retain their original lettering. [Report issues](https://github.com/silvershadowkat/pvzf-android-translation/issues) with your device model, mode and a screenshot.
+Original creator names and actual Chinese chat-command examples retain their original lettering. Other unvisited artwork may still contain Chinese. [Report issues](https://github.com/silvershadowkat/pvzf-android-translation/issues) with your device model, mode and a screenshot.
 
 ## Credits and project details
 
 Thanks to LanPiaoPiaoFly and the Fusion team, Teyliu and the Blooms translation community, Joseph Franci, aha, and everyone who tests and reports issues. Android integration is maintained by SilverShadow with Codex. Thanks also to ClarkStacks for Projectile Info feedback and S.O.R.O.B for the music-choice suggestion.
 
 - [Full credits, translation policy and project background](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.1-release-10/docs/PROJECT-BACKGROUND.md)
-- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-2/RELEASE-BUILD.json)
-- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-2/docs/testing/ANDROID42-PRE2-AUDIT.md)
-- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-2/CLAUDE.md)
+- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-3/RELEASE-BUILD.json)
+- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-3/docs/testing/ANDROID42-PRE3-AUDIT.md)
+- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-3/CLAUDE.md)
 - [Third-party attribution](THIRD_PARTY.md)
 
 This is an independent, noncommercial fan project. Translation data from Teyliu's project is CC BY-NC 4.0. It is not affiliated with PopCap, Electronic Arts, or the original game team.
