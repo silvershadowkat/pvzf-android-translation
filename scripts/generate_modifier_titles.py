@@ -19,7 +19,11 @@ def main():
     root=Path(__file__).resolve().parents[1]
     fallback=json.loads((root/'assets/prerelease10-4.1-review.json').read_text('utf8'))['native_fallbacks'][0]['source']
     asset='prerelease1-4.2-modifier-titles.json' if a.version=='4.2' else 'prerelease10-modifier-titles.json'
-    output=render(json.loads((root/'assets'/asset).read_text('utf8')),fallback)
+    records=json.loads((root/'assets'/asset).read_text('utf8'))
+    if a.version=='4.2':
+        review=json.loads((root/'assets/odyssey-4.2-rework-review.json').read_text('utf8'))
+        records.update(review['modifier_titles'])
+    output=render(records,fallback)
     target=root/'runtime/modifier_titles.h'
     if a.check:assert target.read_text('utf8')==output,'Regenerate modifier_titles.h'
     else:target.write_text(output,'utf8')

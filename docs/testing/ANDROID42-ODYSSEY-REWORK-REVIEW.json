@@ -1,0 +1,116 @@
+{
+  "status": "unreleased_verified_review",
+  "date": "2026-12-02",
+  "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+  "blooms_english_changes": false,
+  "review_sha256": "ef32bd264d740704d05dd0ee0481808a99977705aed5646e2900e45489117c45",
+  "original_android_sha256": "cb7e35e60fe3261a7b5dac1b9d9d45db2745098f0bc396b71664f5a9ab8f65db",
+  "coverage": {
+    "catalog_source_records_matched": 762,
+    "odyssey_forms_reviewed": 111,
+    "modifier_unlock_investment_records": 525,
+    "plant_description_fields": 105,
+    "recipe_caption_fields": 110,
+    "modifier_description_fields": 89,
+    "title_aliases_added": 92
+  },
+  "checks": {
+    "python_tests": 125,
+    "java_display_fixtures": 4707,
+    "managed_refresh_checks": 8,
+    "native_title_aliases": 1677,
+    "full_unity_comparison_per_edition": 236511,
+    "changed_unity_objects_per_edition": 1,
+    "english_fast_path_unchanged": true,
+    "protected_metadata_slots_preserved": true,
+    "edition_text_payloads_identical": true,
+    "native_abi_builds": 4,
+    "signed_metadata_repairs_per_edition": 4,
+    "signed_almanac_repairs_per_edition": 12,
+    "changed_non_signature_apk_entries_per_edition": 8
+  },
+  "editions": {
+    "EN": {
+      "edition": "EN",
+      "base_sha256": "9177f73239f2dd07c62d79b41f90496b335d156ee09cac67f3c4f946088a0fe4",
+      "base_bundle_sha256": "6f4e317c8198b09cbc22307937c83c57309e95c5caa734f23f90972c861d528d",
+      "metadata_sha256": "ef5ea8720f8d10bc5a51e3dd801ab9f707c7ef04c7b6f1fafa10aea230d2eee8",
+      "dictionary_sha256": "76bcf923641fe21c6316d9e20f089fb95cdcb2758e593af2226096de42cfacd6",
+      "catalog_sha256": "bcaef45931bd9000b58ccee7560eaeaf8e306336b0d289678bcef7b130fce7f1",
+      "plant_fields": 215,
+      "modifier_fields": 89,
+      "protected_slots_verified": true,
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+      "published": false,
+      "installed": false,
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          4671
+        ]
+      ],
+      "candidate_bundle_sha256": "e604d895a1fc50d37ec050071d373850e58bc6da343c3a560900bcd2beac8968",
+      "verification_apk": {
+        "file": "PvZ-Fusion-4.2-EN-Odyssey-review.apk",
+        "sha256": "0e164085438d4434b2a952939af00547cab4839b97a80af8e0d1e3fbe34df548",
+        "bytes": 760602524,
+        "version_code": 4200111,
+        "version_name": "4.2-English-odyssey-review"
+      },
+      "temporarily_tested_on_portal": true
+    },
+    "ENAI": {
+      "edition": "ENAI",
+      "base_sha256": "1023a3bdc7406679acbc99002bb1623f7b5769c8c5aae4d1e8eb312d34d0660b",
+      "base_bundle_sha256": "c0aea4991e2bde4b07909d4941ad3e0b2afdbaaf234144d8f00df3e1ed9da10f",
+      "metadata_sha256": "ef5ea8720f8d10bc5a51e3dd801ab9f707c7ef04c7b6f1fafa10aea230d2eee8",
+      "dictionary_sha256": "76bcf923641fe21c6316d9e20f089fb95cdcb2758e593af2226096de42cfacd6",
+      "catalog_sha256": "bcaef45931bd9000b58ccee7560eaeaf8e306336b0d289678bcef7b130fce7f1",
+      "plant_fields": 215,
+      "modifier_fields": 89,
+      "protected_slots_verified": true,
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+      "published": false,
+      "installed": false,
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          4671
+        ]
+      ],
+      "candidate_bundle_sha256": "0bf98ed87565217db0a6a2a549b33e10128dee0020228bc2278945a7c74c47a9",
+      "verification_apk": {
+        "file": "PvZ-Fusion-4.2-ENAI-Odyssey-review.apk",
+        "sha256": "b64b8a5ee5ddc2f7d94cc3d63aebe1c7a9cd20a352327d895a824a5d3877b93a",
+        "bytes": 1026224894,
+        "version_code": 4200112,
+        "version_name": "4.2-English-odyssey-review-ENAI"
+      },
+      "temporarily_tested_on_portal": true
+    }
+  },
+  "published": false,
+  "apk_built": true,
+  "device_tested": true,
+  "installed": false,
+  "portal": {
+    "device": "AYN Odin 2 Portal",
+    "en_startup": true,
+    "enai_startup": true,
+    "representative_panels_verified": [
+      "Cherry Skystrike",
+      "Tidal Force",
+      "Obsidian Formation",
+      "Ember Spirit including scroll end",
+      "plant descriptions and recipe text"
+    ],
+    "captured_fatal_or_null_reference_errors": 0,
+    "original_apks_restored": true,
+    "accessible_files_restored": true,
+    "install_identities_preserved": true,
+    "stay_awake_restored": true,
+    "s26_operated": false
+  }
+}
