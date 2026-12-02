@@ -1,3 +1,9 @@
+# Delivered in pre-release 5
+
+The historical initial fix below was superseded by known-ingredient render validation without ancestry dependence. Both EN and ENAI were verified on Portal and published in pre-release 5. See [the final audit](ANDROID42-PRE5-AUDIT.md) and [publication proof](ANDROID42-PRE5-RELEASE-BUILD.json).
+
+## Initial investigation record
+
 # Parallel Adventure fusion tooltip follow-up
 
 Confirmed December 1, 2026 from S26 screenshots `Screenshot_20261201_165954.jpg` and `Screenshot_20261201_165958.jpg`.
