@@ -1,0 +1,2407 @@
+{
+  "version": "4.2-pre6",
+  "blooms_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "exact": {
+    "旅行：进化\n全新升级": "<size=80%>Odyssey: Evolved\nOverhauled</size>",
+    "危机显现": "Incoming Dangers",
+    "保存花园存档失败": "Garden data failed to save!",
+    "奖励2：": "Reward B:",
+    "点击箭头让它指向其他箭头，僵尸将按这个方向移动": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+    "切换场景": "Change Background",
+    "文件中level键值重复": "Duplicate level key in the file!",
+    "文件内容为空或格式错误": "Empty file or incorrect format!",
+    "文件加载错误": "Error loading the file!",
+    "定位：": "Role:",
+    "尚未拥有这个词条": "This Modifier has not been upgraded yet.",
+    "同时解锁首条进化路线：": "Also unlocks the first evolution path:",
+    "当前版本：": "Current version:",
+    "待审核": "Pending review",
+    "点击中栏此词条，可永久解锁该组的满阶战术。": "Select this modifier in the middle panel to permanently unlock the maximum tier for this group.",
+    "版本：": "Version:",
+    "获得植物：": "Obtained plant:",
+    "请检查设备权限是否开启": "Please check that storage permission is enabled.",
+    "路径:": "Path:",
+    "追踪：": "Tracking:",
+    "个词条 · 前三级免费": "modifiers · First three levels free",
+    "子弹弹射数量+1": "Projectile Bounces + 1",
+    "当前up植物：": "Current Featured Plant:",
+    "当前数据：": "Current Stats:",
+    "融合树统计:": "Fusion tree statistics:",
+    "请按左中右的顺序放置以下植物": "Please place the following plants in order",
+    "通关后随机刷新本关场景和僵尸": "After clearing the level, randomly reroll its scene and zombies",
+    "随机到的僵尸词条：": "Random zombie modifiers:",
+    "音频文件加载错误，请检查文件是否在正确的位置": "Failed to load audio. Check that the file is in the correct location.",
+    "（无激活羁绊）": "(No active synergies)",
+    "位置：出战卡槽": "Location: Active Slot",
+    "装备：": "Equipment:",
+    "波次中途的操作不保存，重进从此处继续": "Mid-wave actions are not saved. Reopening resumes here.",
+    "位置：备战席": "Location: Bench",
+    "特种黄金巨人将会出现": "Celestial Gargantuar will appear",
+    "毁灭机枪读报僵尸将会出现": "Gatling Doom Newspaper Zombie will appear",
+    "特种机械飞碟将会出现": "D.A.M.P. Disc will appear",
+    "阿尔法狙击手将会出现": "Alpha Assassin Hitman will appear",
+    "机枪黑橄榄骑兵团长将会出现": "Buckshot Knight Captain Zombie will appear",
+    "黑橄榄高坚果武士团长将会出现": "Giga Football-nut Acrobat Zombie will appear",
+    "冰封三叉戟僵尸将会出现": "Harpooneer Frost Tall-nut Zombie will appear",
+    "究极黑曜石巨人将会出现": "Abyssal Gargantuar will appear as a Mini-boss",
+    "究极小鬼国王将会出现": "Imperor's Ark of the Duck will appear as a Mini-boss",
+    "究极舞台巡演车将会出现": "Jackson Worldwide will appear as a Mini-boss",
+    "究极黑橄榄将军将会出现": "Giga Football Striker will appear as a Mini-boss",
+    "究极渊海三叉戟将会出现": "Pozeidon will appear as a Mini-boss",
+    "究极机械保龄球将会出现": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+    "究极鱼型裂空机甲将会出现": "Skystrider Mecha will appear as a Mini-boss",
+    "究极Z教授将会出现": "Professor Cherryz will appear as a Mini-boss",
+    "究极玩偶匣皇后将会出现": "Queen Jill-in-the-Box will appear as a Mini-boss",
+    "究极阿尔法小队将会出现": "Omega Assassin Squad will appear as a Mini-boss",
+    "究极黑橄榄大帅将会出现": "Archduke Deathrider will appear as a Mini-boss",
+    "究极万年不化骨将会出现": "Millennium Dragon & Warden will appear as a Mini-boss",
+    "究极古鲸骑士将会出现": "Cerasocetus Rider will appear as a Mini-boss",
+    "究极僵尸火红莲将会出现": "King Necroflame will appear as a Mini-boss",
+    "究极黑曜石巨人在场时额外为全场僵尸提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "究极小鬼国王在场时额外为全场僵尸提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "究极黑橄榄将军在场时额外为全场僵尸提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "究极舞台巡演车在场时额外为全场僵尸提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "究极黑橄榄大帅在场时额外为全场僵尸提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "[空]": "[Empty]",
+    "点击箭头让它指向其他箭头，Zombie将按这个方向移动": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+    "通关后随机刷新本关场景和Zombie": "After clearing the level, randomly reroll its scene and zombies",
+    "随机到的Zombie词条：": "Random zombie modifiers:",
+    "Celestial Gargantuar将会出现": "Celestial Gargantuar will appear",
+    "Gatling Doom Newspaper Zombie将会出现": "Gatling Doom Newspaper Zombie will appear",
+    "D.A.M.P. Disc将会出现": "D.A.M.P. Disc will appear",
+    "Alpha Assassin Hitman将会出现": "Alpha Assassin Hitman will appear",
+    "Buckshot Knight Captain Zombie将会出现": "Buckshot Knight Captain Zombie will appear",
+    "Giga Football-nut Acrobat Zombie将会出现": "Giga Football-nut Acrobat Zombie will appear",
+    "Harpooneer Frost Tall-nut Zombie将会出现": "Harpooneer Frost Tall-nut Zombie will appear",
+    "Abyssal Gargantuar将会出现": "Abyssal Gargantuar will appear as a Mini-boss",
+    "Imperor's Ark of the Duck将会出现": "Imperor's Ark of the Duck will appear as a Mini-boss",
+    "Jackson Worldwide将会出现": "Jackson Worldwide will appear as a Mini-boss",
+    "Giga Football Striker将会出现": "Giga Football Striker will appear as a Mini-boss",
+    "Pozeidon将会出现": "Pozeidon will appear as a Mini-boss",
+    "Ultra Mecha-nut Zombie将会出现": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+    "Skystrider Mecha将会出现": "Skystrider Mecha will appear as a Mini-boss",
+    "Professor Cherryz将会出现": "Professor Cherryz will appear as a Mini-boss",
+    "Queen Jill-in-the-Box将会出现": "Queen Jill-in-the-Box will appear as a Mini-boss",
+    "Omega Assassin Squad将会出现": "Omega Assassin Squad will appear as a Mini-boss",
+    "Archduke Deathrider将会出现": "Archduke Deathrider will appear as a Mini-boss",
+    "Millennium Dragon & Warden将会出现": "Millennium Dragon & Warden will appear as a Mini-boss",
+    "Cerasocetus Rider将会出现": "Cerasocetus Rider will appear as a Mini-boss",
+    "King Necroflame将会出现": "King Necroflame will appear as a Mini-boss",
+    "Abyssal Gargantuar在场时额外为全场僵尸提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "究极黑曜石巨人在场时额外为全场Zombie提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "Abyssal Gargantuar在场时额外为全场Zombie提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "Imperor's Ark of the Duck在场时额外为全场僵尸提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "究极小鬼国王在场时额外为全场Zombie提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "Imperor's Ark of the Duck在场时额外为全场Zombie提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "Giga Football Striker在场时额外为全场僵尸提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "究极黑橄榄将军在场时额外为全场Zombie提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "Giga Football Striker在场时额外为全场Zombie提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "Jackson Worldwide在场时额外为全场僵尸提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "究极舞台巡演车在场时额外为全场Zombie提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "Jackson Worldwide在场时额外为全场Zombie提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "Archduke Deathrider在场时额外为全场僵尸提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "究极黑橄榄大帅在场时额外为全场Zombie提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "Archduke Deathrider在场时额外为全场Zombie提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "期货奖励：不增加海克斯品质难度。": "Futures reward: does not increase modifier-quality difficulty.",
+    "点击开启，随机获得一项": "Tap to open and receive one random",
+    "但也开到了一些僵尸": "But you also found some zombies.",
+    "位置：溢出区": "Location: Overflow",
+    "免费种植": "Free planting",
+    "新奖励：": "New reward:",
+    "点击选择，在草坪上种植": "Tap to select, then plant on the lawn.",
+    "解锁": "Unlock",
+    "· 当前": "· Current",
+    "<nobr>解锁<color=red>究极流光射手</color></nobr>": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>",
+    "流光中继射手+超时空豌豆射手": "Split Beam+Chrono Pea",
+    "<nobr>解锁<color=red>究极影蚀射手   </color></nobr>": "<nobr> Unlock<color=red>Axion Orbiter </color></nobr>",
+    "路灯花←→大蒜": "Plantern←→Garlic",
+    "F8随时开关": "F8 toggles this panel",
+    "打开时暂停战斗": "Opening pauses combat",
+    "修改自动保存": "Changes save automatically",
+    "持续选项仅本次运行": "Persistent options apply only to this run",
+    "命令↑↓查历史": "Use Up/Down to browse command history",
+    "三位一体：": "Trinity:",
+    "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半": "◆<nobr><color=red>Laser Pumpkin</color></nobr>: The number of wingmen is increased to 3, and the Laser Drone generation interval is halved.",
+    "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个": "◆<nobr><color=red>Blast Pumpkin</color></nobr>: Wingmen increased to 3",
+    "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.",
+    "·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点": "·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points",
+    "·刷新时，消耗50幸运": "·When refreshing, consume 50 luck",
+    "·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运": "·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+    "以暴制暴：": "Fighting violence with violence:",
+    "◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%": "◆<nobr><color=red>Shroomageddon</color></nobr>: When subjected to the destructive explosion effect, a 10% speed bonus lasting 10 seconds is obtained, with an upper limit of 300%",
+    "◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3": "◆<nobr><color=red>Atomheart Plantern</color></nobr>: damagex3",
+    "余烬之灵：": "Embers SPIRIT:",
+    "<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>": "<nobr>·Unlock<color=red>Doomise-weed</color></nobr>",
+    "◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒": "◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.",
+    "◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长": "◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+    "凛风刺骨：": "Biting wind:",
+    "◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3": "◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3",
+    "◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3": "◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit",
+    "◆雪爪僵尸伤害x3": "◆Snow clawZombiedamagex3",
+    "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.",
+    "sun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10": "sun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10",
+    "card add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID": "card add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID",
+    "equipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID": "equipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID",
+    "equipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2": "equipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2",
+    "hex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1": "hex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1",
+    "start | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列": "start | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column",
+    "clear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit": "clear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit",
+    "preset（测试礼包）| save | copy（复制Run JSON）| status | help": "preset (test bundle) | save | copy (Run JSON) | status | help",
+    "示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。": "Examples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+    "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍": "Treasure - Double Luck: Instantly double your current luck and luck value limit",
+    "若为负数则取绝对值后翻倍，如-50幸运时：-50→100": "If it is a negative number, take the absolute value and double it, such as -50. When you are lucky: -50→100",
+    "开启{0}个礼盒": "Open {0} giftboxes",
+    "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路": "Be careful - this road is blocked: when each wave of Zombie is refreshed, Zombie will only be refreshed on the 3 road.",
+    "非boss类僵尸出现在第3路以外会被瞬间抹除": "Non-boss Zombie will be instantly erased if it appears outside the 3 road.",
+    "拖到装备上：随机变为其他同等级装备": "Drag onto equipment: Reroll it into another item of the same tier.",
+    "拖到卡牌上：全部装备随机变为其他同等级装备并卸下": "Drag onto a card: Reroll all equipment into other items of the same tier and unequip them.",
+    "基础变基础，进阶变进阶，保留究极身份": "Basic stays Basic and Advanced stays Advanced; Odyssey status is preserved.",
+    "拥有升级锅炉时，大麦将基础装备改为随机进阶装备": "With an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.",
+    "消耗品，成功使用后消耗1个": "Consumable: Uses 1 item on success.",
+    "樱击长空：": "Sakura hits the sky:",
+    "◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%": "◆<nobr><color=red>Gatling Cherrybomber</color></nobr>:attack power+200%",
+    "◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果": "◆<nobr><color=red>Cherrybomber Drone</color></nobr>: Share the above effects",
+    "永动机：": "Perpetual motion machine:",
+    "◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级": "◆<nobr><color=red>Charmatron</color></nobr>: You can manually consume iron to unlock the 3 level of charge, which lasts for 5 minutes. The charge will not be lower than the 2 level",
+    "◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级": "◆<nobr><color=red>Pumpkaptivator</color></nobr>: Unlock the 3 level charge, the charge will not be lower than the 2 level",
+    "沉淀-全能：全体伤害增幅提高10%": "Precipitation - Almighty: All damage increase rate increases 10%",
+    "幸运提高25": "Luck boost25",
+    "获得1次刷新机会": "Get 1 refresh opportunities",
+    "复活时间降低10%": "Resurrection time reduced by 10%",
+    "沉淀-全能：全体伤害增幅提高20%": "Precipitation - Almighty: All damage increase rate increases 20%",
+    "幸运提高50": "Luck boost50",
+    "获得2次刷新机会": "Get 2 refresh opportunities",
+    "复活时间降低20%": "Resurrection time reduced by 20%",
+    "沉淀-全能：全体伤害增幅提高30%": "Precipitation - Almighty: All damage increase rate increases 30%",
+    "幸运提高75": "Luck boost75",
+    "获得3次刷新机会": "Get 3 refresh opportunities",
+    "复活时间降低30%": "Resurrection time reduced by 30%",
+    "涌潮之力：": "Tidal Force:",
+    "◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除": "◆<nobr><color=red>Doominator</color></nobr>: Gains +20% speed each second while attacking, up to +200%; clears after 5s without attacking.",
+    "◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%": "◆<nobr><color=red>Thornminator</color></nobr>: Gains +100% speed; hypnosis chance against flying targets is at least 1%.",
+    "玄锁连营：": "<nobr>Obsidian Formation</nobr>：",
+    "<nobr><color=red>究极堡垒坚果</color></nobr>：在场时根据场上黑曜石植物的种类数，使所有黑曜石植物受到的最终伤害降低": "Obsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present",
+    "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹": "Hardened - Indestructible: The damage received by all plants is reduced by 90%. When the health value is reduced, a pea bullet equal to its own maximum health value is fired in place.",
+    "若拥有僵尸词条正当防卫则改为受到的伤害降低99%": "If you have the Zombie entry for legitimate defense, the damage you receive will be reduced by 99%.",
+    "确定要购买该词条吗？": "Are you sure you want to buy this entry?",
+    "其他昂贵词条将会涨价": "Other expensive terms will increase in price",
+    "磁力护盾：": "Magnetic Shield:",
+    "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾": "◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When appearing on the field, the plants in the magnetic system gain a shield that is 30 times the magnetic count.",
+    "◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成": "◆<color=red>Quasar</color>: When appearing on the field, the plants in the magnetic system have a attack power bonus of magnetic count 0.5%",
+    "磁能科技：": "Magnetic energy technology:",
+    "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次": "◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When counted in the number of magnetic plants, they will be counted once additionally.",
+    "◆<color=red>多功能杨桃</color>：共享以上效果": "◆<color=red>Quasar</color>: Share the above effects",
+    "第二大关选择时获得2600积分，第三大关选择时获得4500积分。": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.",
+    "进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。": "When entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+    "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置": "Group Attack - Wooden Stake: Generate a Dummy Zombie on the field, which will evenly distribute the 60% received by damage to all Zombie. You can use Zombie gloves to move its position.",
+    "木桩僵尸会秒杀接触到的魅惑僵尸": "Dummy Zombie will instantly kill the charm Zombie it comes into contact with.",
+    "自爆兵工厂：": "War Machine:",
+    "◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸": "◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.",
+    "◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000": "◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.",
+    "◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤": "◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+    "超质量体：": "Supermassive body:",
+    "◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半": "◆<color=red>Doomise-nut</color>: damage doubled, injuries halved",
+    "◆<color=red>泰坦毁灭地刺</color>：共享以上效果": "◆<color=red>Doomise-weed</color>: Share the above effects",
+    "镭射激光：": "Laser:",
+    "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200": "◆<nobr><color=red>Laser Pumpkin</color></nobr>: The wingman and Laser Droneattack power×3, the armor value of enemies hit by the wingman will be reduced200",
+    "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃": "◆<nobr><color=red>Blast Pumpkin</color></nobr>: When the wingman self-destructs, mount a half-ripe cherry for the Zombie whose 1 name is not mounted within the range.",
+    "免疫一次致命进家伤害。": "Prevent 1 lethal instance of house-entry damage.",
+    "触发后恢复至40点生命，并获得6000积分，每局只能触发一次。": "When triggered, restore HP to 40 and gain 6000 points. Triggers only once per run.",
+    "品质卡牌中选择1张": "Choose 1 card of this quality.",
+    "消耗品，选取成功后消耗1个": "Consumable: uses 1 after a successful selection.",
+    "商店升级改为消耗生命，每100积分升级费用折合1点生命。": "Shop upgrades cost HP instead of points, at 1 HP per 100 points of upgrade cost.",
+    "每次Boss战后恢复50点生命。": "Restore 50 HP after each Boss battle.",
+    "商店升级费用降低25%。": "Shop upgrade costs -25%.",
+    "每次升级商店后，刷新商品并直接获得其中最贵的3张卡牌。": "Each shop upgrade refreshes the stock and grants the 3 most expensive cards.",
+    "复制卡": "Copy a card.",
+    "不复制装备，参与自动合成": "Equipment is not copied. The copy participates in automatic combining.",
+    "战斗中每10秒，攻击力加成增加8%": "During battle, attack bonus increases by 8% every 10s.",
+    "加算，本场战斗结束后重置": "Adds together and resets after this battle.",
+    "战斗中每10秒，攻速加成增加5%": "During battle, attack speed bonus increases by 5% every 10s.",
+    "最高提高200%攻速加成": "Up to +200% attack speed bonus.",
+    "战斗中每5秒，攻击力加成增加16%": "During battle, attack bonus increases by 16% every 5s.",
+    "战斗中每5秒，攻速加成增加5%": "During battle, attack speed bonus increases by 5% every 5s.",
+    "最高提高400%攻速加成": "Up to +400% attack speed bonus.",
+    "拖到卡牌上卸下该卡的全部装备": "Drag onto a card to remove all its equipment.",
+    "无限耐久，不消耗": "Unlimited uses; not consumed.",
+    "拖到卡牌上，自选1个该植物尚未拥有的旅行词条": "Drag onto a card to choose 1 Odyssey modifier it does not own.",
+    "主形态与亚种共用对应词条": "Main forms and subspecies share their corresponding modifiers.",
+    "没有可选词条时不消耗，选取成功后消耗1个": "Not consumed if none are available; uses 1 after a successful selection.",
+    "拖到物品栏的基础装备上，将其随机锻造成1件进阶装备": "Drag onto basic equipment in the inventory to randomly forge it into advanced equipment.",
+    "拖到物品栏的普通进阶装备上，变为对应究极装备": "Drag onto ordinary advanced equipment in the inventory to turn it into its corresponding Ultimate equipment.",
+    "基础装备或已是究极装备时不消耗；成功后消耗1张": "Basic or already Ultimate equipment does not consume it. Uses 1 after successful use.",
+    "每只敌方僵尸死亡时，有1%概率获得随机品质礼盒。": "Each defeated enemy zombie has a 1% chance to drop a random-quality Giftbox.",
+    "每个节点最多触发3次。": "Triggers at most 3 times per node.",
+    "每次受到攻击时，消耗25阳光": "Whenever attacked, spend 25 sun.",
+    "将该次攻击伤害降低至1": "Reduce that attack to 1 damage.",
+    "每次受到攻击时，消耗50阳光": "Whenever attacked, spend 50 sun.",
+    "每第5次刷新商店时，生成5张与备战席最左侧卡牌相同品质的商品，最高钻石。": "Every 5th shop refresh stocks 5 cards matching the quality of the leftmost bench card, up to Diamond.",
+    "备战席为空时按木头品质生成。": "An empty bench uses Bronze quality.",
+    "每级品质额外获得16%攻击力和冷却减免": "Each quality tier grants an extra 16% attack and cooldown reduction.",
+    "木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算": "Bronze counts as tier 1, Prismatic as tier 5, and the highest red quality as tier 6. Extra cooldown reduction multiplies the panel value.",
+    "每级品质额外获得8%攻击力和冷却减免": "Each quality tier grants an extra 8% attack and cooldown reduction.",
+    "点击后，从10件不重复的随机进阶装备中选择1件": "Tap to choose 1 of 10 distinct random advanced equipment items.",
+    "可翻页查看，选取成功后消耗1个": "Browse the pages to see all choices. Uses 1 after a successful selection.",
+    "点击后，从4件不同究极进阶装备中选择1件": "Tap to choose 1 of 4 distinct Ultimate advanced equipment items.",
+    "选取成功后消耗1个": "Uses 1 after a successful selection.",
+    "点击后，从4件随机基础装备中选择1件": "Tap to choose 1 of 4 random basic equipment items.",
+    "点击后，从4件随机进阶装备中选择1件": "Tap to choose 1 of 4 random advanced equipment items.",
+    "点击后，从4种随机黄金品质究极植物中选择1张": "Tap to choose 1 of 4 random Gold-quality Ultimate plants.",
+    "立即获得1000积分，利息上限提高至900积分。": "Immediately gain 1000 points and raise the interest cap to 900 points.",
+    "进入商店时，如果自上次入店后没有花费积分，额外获得900积分。": "Upon entering a shop, gain 900 extra points if none were spent since your previous shop visit.",
+    "立即获得1437次免费刷新，持续30秒。": "Immediately gain 1437 free refreshes for 30s.",
+    "时间结束时清空全部剩余免费刷新次数。": "All remaining free refreshes are removed when time runs out.",
+    "立即获得1个基础装备盒。": "Gain 1 Basic Equipment Box now.",
+    "接下来5次进入新节点时，每次再获得1个基础装备盒。": "Gain another each time you enter a new node for the next 5 nodes.",
+    "立即获得1个黄金礼盒。": "Immediately gain 1 Gold Giftbox.",
+    "开启礼盒时，有50%概率获得低一级礼盒；木头礼盒不会生成更低品质礼盒。": "Opening a Giftbox has a 50% chance to grant a Giftbox 1 quality tier lower. Bronze Giftboxes cannot grant a lower-quality Giftbox.",
+    "立即获得2件随机进阶装备。": "Immediately gain 2 pieces of random advanced equipment.",
+    "每次进入新节点时，库存中的装备变为其他同等级装备。": "Whenever you enter a new node, inventory equipment changes into other equipment of the same tier.",
+    "立即获得已损失生命值×100的积分。": "Immediately gain points equal to lost HP x100.",
+    "每次战斗结束后恢复10点生命。": "Restore 10 HP after each battle.",
+    "第1至第10列线性插值：": "Values change linearly from columns 1 to 10:",
+    "额外攻速100%→0%，额外减伤0%→100%": "Extra attack speed: 100% to 0%. Extra damage reduction: 0% to 100%.",
+    "额外攻速50%→0%，额外减伤0%→50%": "Extra attack speed: 50% to 0%. Extra damage reduction: 0% to 50%.",
+    "自身每5秒直接获得100阳光": "Gain 100 sun every 5s.",
+    "并回复10%最大生命值，单次不超过4000": "Also restore 10% maximum HP, up to 4000 per heal.",
+    "自身每5秒直接获得50阳光": "Gain 50 sun every 5s.",
+    "并回复5%最大生命值，单次不超过2000": "Also restore 5% maximum HP, up to 2000 per heal.",
+    "自身治疗量增加100%": "Healing received +100%.",
+    "受到治疗后本行额外减伤60%，持续3秒，重复治疗刷新持续时间": "After being healed, this lane gains an extra 60% damage reduction for 3s. Repeated healing refreshes the duration.",
+    "自身治疗量增加50%": "Healing received +50%.",
+    "受到治疗后本行额外减伤30%，持续3秒，重复治疗刷新持续时间": "After being healed, this lane gains an extra 30% damage reduction for 3s. Repeated healing refreshes the duration.",
+    "自身生命值降低后，攻击力加成增加300%": "After losing HP, attack bonus increases by 300%.",
+    "持续3秒，重复降低刷新持续时间": "Lasts 3s. Repeated HP loss refreshes the duration.",
+    "自身生命值降低后，攻击力加成提高150%": "After losing HP, attack bonus increases by 150%.",
+    "被动技能：每3秒为全场植物回复100+1%最大生命值": "Passive: every 3s, heal all plants for 100 + 1% maximum HP.",
+    "每株单次不超过2000": "Up to 2000 per plant per heal.",
+    "被动技能：每3秒为全场植物回复200+2%最大生命值": "Passive: every 3s, heal all plants for 200 + 2% maximum HP.",
+    "每株单次不超过4000": "Up to 4000 per plant per heal.",
+    "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算": "Passive: each second, distribute 1% of the actual damage taken by zombies evenly as shields.",
+    "单次回复最多为各自最大生命值的10%": "Each recovery is capped at 10% of each plant's maximum HP.",
+    "每株护盾总量上限为1000×当前轮次": "Each plant's total shield cap is 1000 x the current round.",
+    "被动技能：每秒累计僵尸实际受到的伤害，将1%均分回血": "Passive: each second, distribute 1% of the actual damage taken by zombies evenly as healing.",
+    "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算": "Passive: each second, distribute 2% of the actual damage taken by zombies evenly as shields.",
+    "单次回复最多为各自最大生命值的20%": "Each recovery is capped at 20% of each plant's maximum HP.",
+    "被动技能：每秒累计僵尸实际受到的伤害，将2%均分回血": "Passive: each second, distribute 2% of the actual damage taken by zombies evenly as healing.",
+    "选择本局独家代言装备": "Choose the exclusive endorsed equipment for this run.",
+    "以后获得它的任一种基础材料时，改为获得此装备。": "Whenever you would receive one of its basic ingredients, receive this equipment instead.",
+    "阳光不少于10000时，每秒消耗100阳光": "With at least 10000 sun, spend 100 sun per second.",
+    "获得100%速度加成，持续1秒": "Gain +100% speed for 1s.",
+    "获得200%速度加成，持续1秒": "Gain +200% speed for 1s.",
+    "阳光消耗额外提高30%": "Sun cost increases by an extra 30%.",
+    "冷却时间额外降低30%，均与面板乘算": "Cooldown is reduced by an extra 30%. Both multiply the panel values.",
+    "冷却时间额外降低60%，均与面板乘算": "Cooldown is reduced by an extra 60%. Both multiply the panel values.",
+    "冷却时间-{0:P0}": "Cooldown-{0:P0}",
+    "减伤+{0:P0}": "Damage Reduction+{0:P0}",
+    "攻击+{0:P0}": "Attack+{0:P0}",
+    "攻速+{0:P0}": "Attack Speed+{0:P0}",
+    "生命+{0:P0}": "HP+{0:P0}",
+    "阳光消耗-{0:P0}": "Sun Cost-{0:P0}",
+    "攻击力增加{0:P0}": "Attack increased by {0:P0}",
+    "攻速增加{0:P0}": "Attack speed increased by {0:P0}"
+  },
+  "regex": [
+    [
+      "^已发放([^\\r\\n]{1,160})×(\\d{1,9})，参与真实三合一$",
+      "Granted {0} ×{1}; eligible for normal three-way merges."
+    ],
+    [
+      "^已直接发放([^\\r\\n]{1,160})×(\\d{1,9})$",
+      "Directly granted {0} ×{1}"
+    ],
+    [
+      "^开启([^\\r\\n]{1,160})个礼盒$",
+      "Open {0} giftboxes"
+    ],
+    [
+      "^冷却时间\\-([^\\r\\n]{1,160})$",
+      "Cooldown-{0}"
+    ],
+    [
+      "^减伤\\+([^\\r\\n]{1,160})$",
+      "Damage Reduction+{0}"
+    ],
+    [
+      "^攻击\\+([^\\r\\n]{1,160})$",
+      "Attack+{0}"
+    ],
+    [
+      "^攻速\\+([^\\r\\n]{1,160})$",
+      "Attack Speed+{0}"
+    ],
+    [
+      "^生命\\+([^\\r\\n]{1,160})$",
+      "HP+{0}"
+    ],
+    [
+      "^阳光消耗\\-([^\\r\\n]{1,160})$",
+      "Sun Cost-{0}"
+    ],
+    [
+      "^攻击力增加([^\\r\\n]{1,160})$",
+      "Attack increased by {0}"
+    ],
+    [
+      "^攻速增加([^\\r\\n]{1,160})$",
+      "Attack speed increased by {0}"
+    ]
+  ],
+  "expected_before": {
+    "旅行：进化\n全新升级": "<size=70%>Odyssey: Evolved\nOVERHAULED\n(Untranslated)",
+    "危机显现": null,
+    "保存花园存档失败": null,
+    "奖励2：": null,
+    "点击箭头让它指向其他箭头，僵尸将按这个方向移动": null,
+    "切换场景": null,
+    "文件中level键值重复": null,
+    "文件内容为空或格式错误": null,
+    "文件加载错误": null,
+    "定位：": null,
+    "尚未拥有这个词条": null,
+    "同时解锁首条进化路线：": null,
+    "当前版本：": null,
+    "待审核": null,
+    "点击中栏此词条，可永久解锁该组的满阶战术。": null,
+    "版本：": null,
+    "获得植物：": null,
+    "请检查设备权限是否开启": null,
+    "路径:": null,
+    "追踪：": null,
+    "个词条 · 前三级免费": null,
+    "子弹弹射数量+1": null,
+    "当前up植物：": null,
+    "当前数据：": null,
+    "融合树统计:": null,
+    "请按左中右的顺序放置以下植物": null,
+    "通关后随机刷新本关场景和僵尸": null,
+    "随机到的僵尸词条：": null,
+    "音频文件加载错误，请检查文件是否在正确的位置": null,
+    "（无激活羁绊）": null,
+    "位置：出战卡槽": null,
+    "装备：": null,
+    "波次中途的操作不保存，重进从此处继续": null,
+    "位置：备战席": null,
+    "特种黄金巨人将会出现": null,
+    "毁灭机枪读报僵尸将会出现": null,
+    "特种机械飞碟将会出现": null,
+    "阿尔法狙击手将会出现": null,
+    "机枪黑橄榄骑兵团长将会出现": null,
+    "黑橄榄高坚果武士团长将会出现": null,
+    "冰封三叉戟僵尸将会出现": null,
+    "究极黑曜石巨人将会出现": null,
+    "究极小鬼国王将会出现": null,
+    "究极舞台巡演车将会出现": null,
+    "究极黑橄榄将军将会出现": null,
+    "究极渊海三叉戟将会出现": null,
+    "究极机械保龄球将会出现": null,
+    "究极鱼型裂空机甲将会出现": null,
+    "究极Z教授将会出现": null,
+    "究极玩偶匣皇后将会出现": null,
+    "究极阿尔法小队将会出现": null,
+    "究极黑橄榄大帅将会出现": null,
+    "究极万年不化骨将会出现": null,
+    "究极古鲸骑士将会出现": null,
+    "究极僵尸火红莲将会出现": null,
+    "究极黑曜石巨人在场时额外为全场僵尸提供400点护甲": null,
+    "究极小鬼国王在场时额外为全场僵尸提供400点护甲": null,
+    "究极黑橄榄将军在场时额外为全场僵尸提供400点护甲": null,
+    "究极舞台巡演车在场时额外为全场僵尸提供400点护甲": null,
+    "究极黑橄榄大帅在场时额外为全场僵尸提供400点护甲": null,
+    "[空]": null,
+    "点击箭头让它指向其他箭头，Zombie将按这个方向移动": null,
+    "通关后随机刷新本关场景和Zombie": null,
+    "随机到的Zombie词条：": null,
+    "Celestial Gargantuar将会出现": null,
+    "Gatling Doom Newspaper Zombie将会出现": null,
+    "D.A.M.P. Disc将会出现": null,
+    "Alpha Assassin Hitman将会出现": null,
+    "Buckshot Knight Captain Zombie将会出现": null,
+    "Giga Football-nut Acrobat Zombie将会出现": null,
+    "Harpooneer Frost Tall-nut Zombie将会出现": null,
+    "Abyssal Gargantuar将会出现": null,
+    "Imperor's Ark of the Duck将会出现": null,
+    "Jackson Worldwide将会出现": null,
+    "Giga Football Striker将会出现": null,
+    "Pozeidon将会出现": null,
+    "Ultra Mecha-nut Zombie将会出现": null,
+    "Skystrider Mecha将会出现": null,
+    "Professor Cherryz将会出现": null,
+    "Queen Jill-in-the-Box将会出现": null,
+    "Omega Assassin Squad将会出现": null,
+    "Archduke Deathrider将会出现": null,
+    "Millennium Dragon & Warden将会出现": null,
+    "Cerasocetus Rider将会出现": null,
+    "King Necroflame将会出现": null,
+    "Abyssal Gargantuar在场时额外为全场僵尸提供400点护甲": null,
+    "究极黑曜石巨人在场时额外为全场Zombie提供400点护甲": null,
+    "Abyssal Gargantuar在场时额外为全场Zombie提供400点护甲": null,
+    "Imperor's Ark of the Duck在场时额外为全场僵尸提供400点护甲": null,
+    "究极小鬼国王在场时额外为全场Zombie提供400点护甲": null,
+    "Imperor's Ark of the Duck在场时额外为全场Zombie提供400点护甲": null,
+    "Giga Football Striker在场时额外为全场僵尸提供400点护甲": null,
+    "究极黑橄榄将军在场时额外为全场Zombie提供400点护甲": null,
+    "Giga Football Striker在场时额外为全场Zombie提供400点护甲": null,
+    "Jackson Worldwide在场时额外为全场僵尸提供400点护甲": null,
+    "究极舞台巡演车在场时额外为全场Zombie提供400点护甲": null,
+    "Jackson Worldwide在场时额外为全场Zombie提供400点护甲": null,
+    "Archduke Deathrider在场时额外为全场僵尸提供400点护甲": null,
+    "究极黑橄榄大帅在场时额外为全场Zombie提供400点护甲": null,
+    "Archduke Deathrider在场时额外为全场Zombie提供400点护甲": null,
+    "期货奖励：不增加海克斯品质难度。": null,
+    "点击开启，随机获得一项": null,
+    "但也开到了一些僵尸": null,
+    "位置：溢出区": null,
+    "免费种植": null,
+    "新奖励：": null,
+    "点击选择，在草坪上种植": null,
+    "解锁": null,
+    "· 当前": null,
+    "<nobr>解锁<color=red>究极流光射手</color></nobr>": null,
+    "流光中继射手+超时空豌豆射手": null,
+    "<nobr>解锁<color=red>究极影蚀射手   </color></nobr>": null,
+    "路灯花←→大蒜": null,
+    "F8随时开关": null,
+    "打开时暂停战斗": null,
+    "修改自动保存": null,
+    "持续选项仅本次运行": null,
+    "命令↑↓查历史": null,
+    "三位一体：": null,
+    "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半": null,
+    "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个": null,
+    "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条": null,
+    "·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点": null,
+    "·刷新时，消耗50幸运": null,
+    "·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运": null,
+    "以暴制暴：": null,
+    "◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%": null,
+    "◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3": null,
+    "余烬之灵：": null,
+    "<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>": null,
+    "◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒": null,
+    "◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长": null,
+    "凛风刺骨：": null,
+    "◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3": null,
+    "◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3": null,
+    "◆雪爪僵尸伤害x3": null,
+    "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。": null,
+    "sun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10": null,
+    "card add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID": null,
+    "equipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID": null,
+    "equipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2": null,
+    "hex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1": null,
+    "start | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列": null,
+    "clear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit": null,
+    "preset（测试礼包）| save | copy（复制Run JSON）| status | help": null,
+    "示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。": null,
+    "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍": null,
+    "若为负数则取绝对值后翻倍，如-50幸运时：-50→100": null,
+    "开启{0}个礼盒": null,
+    "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路": null,
+    "非boss类僵尸出现在第3路以外会被瞬间抹除": null,
+    "拖到装备上：随机变为其他同等级装备": null,
+    "拖到卡牌上：全部装备随机变为其他同等级装备并卸下": null,
+    "基础变基础，进阶变进阶，保留究极身份": null,
+    "拥有升级锅炉时，大麦将基础装备改为随机进阶装备": null,
+    "消耗品，成功使用后消耗1个": null,
+    "樱击长空：": null,
+    "◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%": null,
+    "◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果": null,
+    "永动机：": null,
+    "◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级": null,
+    "◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级": null,
+    "沉淀-全能：全体伤害增幅提高10%": null,
+    "幸运提高25": null,
+    "获得1次刷新机会": null,
+    "复活时间降低10%": null,
+    "沉淀-全能：全体伤害增幅提高20%": null,
+    "幸运提高50": null,
+    "获得2次刷新机会": null,
+    "复活时间降低20%": null,
+    "沉淀-全能：全体伤害增幅提高30%": null,
+    "幸运提高75": null,
+    "获得3次刷新机会": null,
+    "复活时间降低30%": null,
+    "涌潮之力：": null,
+    "◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除": null,
+    "◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%": null,
+    "玄锁连营：": null,
+    "<nobr><color=red>究极堡垒坚果</color></nobr>：在场时根据场上黑曜石植物的种类数，使所有黑曜石植物受到的最终伤害降低": null,
+    "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹": null,
+    "若拥有僵尸词条正当防卫则改为受到的伤害降低99%": null,
+    "确定要购买该词条吗？": null,
+    "其他昂贵词条将会涨价": null,
+    "磁力护盾：": null,
+    "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾": null,
+    "◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成": null,
+    "磁能科技：": null,
+    "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次": null,
+    "◆<color=red>多功能杨桃</color>：共享以上效果": null,
+    "第二大关选择时获得2600积分，第三大关选择时获得4500积分。": null,
+    "进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。": null,
+    "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置": null,
+    "木桩僵尸会秒杀接触到的魅惑僵尸": null,
+    "自爆兵工厂：": null,
+    "◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸": null,
+    "◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000": null,
+    "◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤": null,
+    "超质量体：": null,
+    "◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半": null,
+    "◆<color=red>泰坦毁灭地刺</color>：共享以上效果": null,
+    "镭射激光：": null,
+    "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200": null,
+    "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃": null,
+    "免疫一次致命进家伤害。": null,
+    "触发后恢复至40点生命，并获得6000积分，每局只能触发一次。": null,
+    "品质卡牌中选择1张": null,
+    "消耗品，选取成功后消耗1个": null,
+    "商店升级改为消耗生命，每100积分升级费用折合1点生命。": null,
+    "每次Boss战后恢复50点生命。": null,
+    "商店升级费用降低25%。": null,
+    "每次升级商店后，刷新商品并直接获得其中最贵的3张卡牌。": null,
+    "复制卡": null,
+    "不复制装备，参与自动合成": null,
+    "战斗中每10秒，攻击力加成增加8%": null,
+    "加算，本场战斗结束后重置": null,
+    "战斗中每10秒，攻速加成增加5%": null,
+    "最高提高200%攻速加成": null,
+    "战斗中每5秒，攻击力加成增加16%": null,
+    "战斗中每5秒，攻速加成增加5%": null,
+    "最高提高400%攻速加成": null,
+    "拖到卡牌上卸下该卡的全部装备": null,
+    "无限耐久，不消耗": null,
+    "拖到卡牌上，自选1个该植物尚未拥有的旅行词条": null,
+    "主形态与亚种共用对应词条": null,
+    "没有可选词条时不消耗，选取成功后消耗1个": null,
+    "拖到物品栏的基础装备上，将其随机锻造成1件进阶装备": null,
+    "拖到物品栏的普通进阶装备上，变为对应究极装备": null,
+    "基础装备或已是究极装备时不消耗；成功后消耗1张": null,
+    "每只敌方僵尸死亡时，有1%概率获得随机品质礼盒。": null,
+    "每个节点最多触发3次。": null,
+    "每次受到攻击时，消耗25阳光": null,
+    "将该次攻击伤害降低至1": null,
+    "每次受到攻击时，消耗50阳光": null,
+    "每第5次刷新商店时，生成5张与备战席最左侧卡牌相同品质的商品，最高钻石。": null,
+    "备战席为空时按木头品质生成。": null,
+    "每级品质额外获得16%攻击力和冷却减免": null,
+    "木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算": null,
+    "每级品质额外获得8%攻击力和冷却减免": null,
+    "点击后，从10件不重复的随机进阶装备中选择1件": null,
+    "可翻页查看，选取成功后消耗1个": null,
+    "点击后，从4件不同究极进阶装备中选择1件": null,
+    "选取成功后消耗1个": null,
+    "点击后，从4件随机基础装备中选择1件": null,
+    "点击后，从4件随机进阶装备中选择1件": null,
+    "点击后，从4种随机黄金品质究极植物中选择1张": null,
+    "立即获得1000积分，利息上限提高至900积分。": null,
+    "进入商店时，如果自上次入店后没有花费积分，额外获得900积分。": null,
+    "立即获得1437次免费刷新，持续30秒。": null,
+    "时间结束时清空全部剩余免费刷新次数。": null,
+    "立即获得1个基础装备盒。": null,
+    "接下来5次进入新节点时，每次再获得1个基础装备盒。": null,
+    "立即获得1个黄金礼盒。": null,
+    "开启礼盒时，有50%概率获得低一级礼盒；木头礼盒不会生成更低品质礼盒。": null,
+    "立即获得2件随机进阶装备。": null,
+    "每次进入新节点时，库存中的装备变为其他同等级装备。": null,
+    "立即获得已损失生命值×100的积分。": null,
+    "每次战斗结束后恢复10点生命。": null,
+    "第1至第10列线性插值：": null,
+    "额外攻速100%→0%，额外减伤0%→100%": null,
+    "额外攻速50%→0%，额外减伤0%→50%": null,
+    "自身每5秒直接获得100阳光": null,
+    "并回复10%最大生命值，单次不超过4000": null,
+    "自身每5秒直接获得50阳光": null,
+    "并回复5%最大生命值，单次不超过2000": null,
+    "自身治疗量增加100%": null,
+    "受到治疗后本行额外减伤60%，持续3秒，重复治疗刷新持续时间": null,
+    "自身治疗量增加50%": null,
+    "受到治疗后本行额外减伤30%，持续3秒，重复治疗刷新持续时间": null,
+    "自身生命值降低后，攻击力加成增加300%": null,
+    "持续3秒，重复降低刷新持续时间": null,
+    "自身生命值降低后，攻击力加成提高150%": null,
+    "被动技能：每3秒为全场植物回复100+1%最大生命值": null,
+    "每株单次不超过2000": null,
+    "被动技能：每3秒为全场植物回复200+2%最大生命值": null,
+    "每株单次不超过4000": null,
+    "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算": null,
+    "单次回复最多为各自最大生命值的10%": null,
+    "每株护盾总量上限为1000×当前轮次": null,
+    "被动技能：每秒累计僵尸实际受到的伤害，将1%均分回血": null,
+    "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算": null,
+    "单次回复最多为各自最大生命值的20%": null,
+    "被动技能：每秒累计僵尸实际受到的伤害，将2%均分回血": null,
+    "选择本局独家代言装备": null,
+    "以后获得它的任一种基础材料时，改为获得此装备。": null,
+    "阳光不少于10000时，每秒消耗100阳光": null,
+    "获得100%速度加成，持续1秒": null,
+    "获得200%速度加成，持续1秒": null,
+    "阳光消耗额外提高30%": null,
+    "冷却时间额外降低30%，均与面板乘算": null,
+    "冷却时间额外降低60%，均与面板乘算": null,
+    "冷却时间-{0:P0}": "Cooldown -{0:P0}",
+    "减伤+{0:P0}": "You haven't discovered this plant yet! You can find it by fusing:\nDefense + {0:P0}",
+    "攻击+{0:P0}": "Attack +{0:P0}",
+    "攻速+{0:P0}": "Attack Speed +{0:P0}",
+    "生命+{0:P0}": "You haven't discovered this plant yet! You can find it by fusing:\nLife + {0:P0}",
+    "阳光消耗-{0:P0}": "Sun Cost -{0:P0}",
+    "攻击力增加{0:P0}": "Attack +{0:P0}",
+    "攻速增加{0:P0}": "Attack Speed +{0:P0}"
+  },
+  "boundary_line_review": "assets/odyssey-4.2-line-review.json",
+  "line_provenance": [
+    {
+      "source": "· 当前",
+      "target": "· Current",
+      "literal": 494,
+      "full_source": " · 当前",
+      "full_target": " · Current",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "<nobr>解锁<color=red>究极流光射手</color></nobr>",
+      "target": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>",
+      "literal": 1932,
+      "full_source": "<nobr>解锁<color=red>究极流光射手</color></nobr>\n流光中继射手+超时空豌豆射手\n<nobr>解锁<color=red>究极影蚀射手   </color></nobr>\n路灯花←→大蒜",
+      "full_target": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>\nSplit Beam+Chrono Pea\n<nobr> Unlock<color=red>Axion Orbiter </color></nobr>\nPlantern←→Garlic",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "流光中继射手+超时空豌豆射手",
+      "target": "Split Beam+Chrono Pea",
+      "literal": 1932,
+      "full_source": "<nobr>解锁<color=red>究极流光射手</color></nobr>\n流光中继射手+超时空豌豆射手\n<nobr>解锁<color=red>究极影蚀射手   </color></nobr>\n路灯花←→大蒜",
+      "full_target": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>\nSplit Beam+Chrono Pea\n<nobr> Unlock<color=red>Axion Orbiter </color></nobr>\nPlantern←→Garlic",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "<nobr>解锁<color=red>究极影蚀射手   </color></nobr>",
+      "target": "<nobr> Unlock<color=red>Axion Orbiter </color></nobr>",
+      "literal": 1932,
+      "full_source": "<nobr>解锁<color=red>究极流光射手</color></nobr>\n流光中继射手+超时空豌豆射手\n<nobr>解锁<color=red>究极影蚀射手   </color></nobr>\n路灯花←→大蒜",
+      "full_target": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>\nSplit Beam+Chrono Pea\n<nobr> Unlock<color=red>Axion Orbiter </color></nobr>\nPlantern←→Garlic",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "路灯花←→大蒜",
+      "target": "Plantern←→Garlic",
+      "literal": 1932,
+      "full_source": "<nobr>解锁<color=red>究极流光射手</color></nobr>\n流光中继射手+超时空豌豆射手\n<nobr>解锁<color=red>究极影蚀射手   </color></nobr>\n路灯花←→大蒜",
+      "full_target": "<nobr>Unlock<color=red>Photon Splitter</color></nobr>\nSplit Beam+Chrono Pea\n<nobr> Unlock<color=red>Axion Orbiter </color></nobr>\nPlantern←→Garlic",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "F8随时开关",
+      "target": "F8 toggles this panel",
+      "literal": 4426,
+      "full_source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "full_target": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "打开时暂停战斗",
+      "target": "Opening pauses combat",
+      "literal": 4426,
+      "full_source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "full_target": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "修改自动保存",
+      "target": "Changes save automatically",
+      "literal": 4426,
+      "full_source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "full_target": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "持续选项仅本次运行",
+      "target": "Persistent options apply only to this run",
+      "literal": 4426,
+      "full_source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "full_target": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "命令↑↓查历史",
+      "target": "Use Up/Down to browse command history",
+      "literal": 4426,
+      "full_source": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史",
+      "full_target": "F8 toggles this panel\nOpening pauses combat\nChanges save automatically\nPersistent options apply only to this run\nUse Up/Down to browse command history",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "三位一体：",
+      "target": "Trinity:",
+      "literal": 16535,
+      "full_source": "三位一体：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个",
+      "full_target": "Trinity:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The number of wingmen is increased to 3, and the Laser Drone generation interval is halved.\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: Wingmen increased to 3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半",
+      "target": "◆<nobr><color=red>Laser Pumpkin</color></nobr>: The number of wingmen is increased to 3, and the Laser Drone generation interval is halved.",
+      "literal": 16535,
+      "full_source": "三位一体：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个",
+      "full_target": "Trinity:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The number of wingmen is increased to 3, and the Laser Drone generation interval is halved.\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: Wingmen increased to 3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个",
+      "target": "◆<nobr><color=red>Blast Pumpkin</color></nobr>: Wingmen increased to 3",
+      "literal": 16535,
+      "full_source": "三位一体：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个",
+      "full_target": "Trinity:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The number of wingmen is increased to 3, and the Laser Drone generation interval is halved.\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: Wingmen increased to 3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条",
+      "target": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.",
+      "literal": 16683,
+      "full_source": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条\n·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点\n·刷新时，消耗50幸运\n·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运",
+      "full_target": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.\n·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points\n·When refreshing, consume 50 luck\n·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点",
+      "target": "·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points",
+      "literal": 16683,
+      "full_source": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条\n·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点\n·刷新时，消耗50幸运\n·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运",
+      "full_target": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.\n·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points\n·When refreshing, consume 50 luck\n·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "·刷新时，消耗50幸运",
+      "target": "·When refreshing, consume 50 luck",
+      "literal": 16683,
+      "full_source": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条\n·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点\n·刷新时，消耗50幸运\n·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运",
+      "full_target": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.\n·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points\n·When refreshing, consume 50 luck\n·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运",
+      "target": "·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+      "literal": 16683,
+      "full_source": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条\n·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点\n·刷新时，消耗50幸运\n·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运",
+      "full_target": "Transaction - All-or-nothing: You will have 250 luck, 5 refreshes and 3 times the lucky limit, but you will no longer be able to draw lucky and reasonable investment entries.\n·When extracting entries, after gaining 25 luck, you will get [current lucky 20%, maximum 100] points\n·When refreshing, consume 50 luck\n·When selecting entries of wood, silver, gold/random, diamond/prismatic/curse quality, 20, 40, 60, 100 luck will be deducted",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "以暴制暴：",
+      "target": "Fighting violence with violence:",
+      "literal": 16739,
+      "full_source": "以暴制暴：\n◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%\n◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3",
+      "full_target": "Fighting violence with violence:\n◆<nobr><color=red>Shroomageddon</color></nobr>: When subjected to the destructive explosion effect, a 10% speed bonus lasting 10 seconds is obtained, with an upper limit of 300%\n◆<nobr><color=red>Atomheart Plantern</color></nobr>: damagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%",
+      "target": "◆<nobr><color=red>Shroomageddon</color></nobr>: When subjected to the destructive explosion effect, a 10% speed bonus lasting 10 seconds is obtained, with an upper limit of 300%",
+      "literal": 16739,
+      "full_source": "以暴制暴：\n◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%\n◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3",
+      "full_target": "Fighting violence with violence:\n◆<nobr><color=red>Shroomageddon</color></nobr>: When subjected to the destructive explosion effect, a 10% speed bonus lasting 10 seconds is obtained, with an upper limit of 300%\n◆<nobr><color=red>Atomheart Plantern</color></nobr>: damagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3",
+      "target": "◆<nobr><color=red>Atomheart Plantern</color></nobr>: damagex3",
+      "literal": 16739,
+      "full_source": "以暴制暴：\n◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%\n◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3",
+      "full_target": "Fighting violence with violence:\n◆<nobr><color=red>Shroomageddon</color></nobr>: When subjected to the destructive explosion effect, a 10% speed bonus lasting 10 seconds is obtained, with an upper limit of 300%\n◆<nobr><color=red>Atomheart Plantern</color></nobr>: damagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "余烬之灵：",
+      "target": "Embers SPIRIT:",
+      "literal": 16776,
+      "full_source": "余烬之灵：\n<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长",
+      "full_target": "Embers SPIRIT:\n<nobr>·Unlock<color=red>Doomise-weed</color></nobr>\n◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.\n◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>",
+      "target": "<nobr>·Unlock<color=red>Doomise-weed</color></nobr>",
+      "literal": 16776,
+      "full_source": "余烬之灵：\n<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长",
+      "full_target": "Embers SPIRIT:\n<nobr>·Unlock<color=red>Doomise-weed</color></nobr>\n◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.\n◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒",
+      "target": "◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.",
+      "literal": 16776,
+      "full_source": "余烬之灵：\n<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长",
+      "full_target": "Embers SPIRIT:\n<nobr>·Unlock<color=red>Doomise-weed</color></nobr>\n◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.\n◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长",
+      "target": "◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+      "literal": 16776,
+      "full_source": "余烬之灵：\n<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长",
+      "full_target": "Embers SPIRIT:\n<nobr>·Unlock<color=red>Doomise-weed</color></nobr>\n◆<color=red>Doomise-nut</color>: The rolling Doomise-nut can be stationed and multiply every 25 seconds. The Zombie with Embers status in this row will accelerate 0.5 seconds when it dies.\n◆<color=red>Doomise-weed</color>: When a Zombie with the Embers status in this bank dies, there is a 5% probability of obtaining 1 times of growth.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "凛风刺骨：",
+      "target": "Biting wind:",
+      "literal": 17169,
+      "full_source": "凛风刺骨：\n◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3\n◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3\n◆雪爪僵尸伤害x3",
+      "full_target": "Biting wind:\n◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3\n◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit\n◆Snow clawZombiedamagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3",
+      "target": "◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3",
+      "literal": 17169,
+      "full_source": "凛风刺骨：\n◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3\n◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3\n◆雪爪僵尸伤害x3",
+      "full_target": "Biting wind:\n◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3\n◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit\n◆Snow clawZombiedamagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3",
+      "target": "◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit",
+      "literal": 17169,
+      "full_source": "凛风刺骨：\n◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3\n◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3\n◆雪爪僵尸伤害x3",
+      "full_target": "Biting wind:\n◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3\n◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit\n◆Snow clawZombiedamagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆雪爪僵尸伤害x3",
+      "target": "◆Snow clawZombiedamagex3",
+      "literal": 17169,
+      "full_source": "凛风刺骨：\n◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3\n◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3\n◆雪爪僵尸伤害x3",
+      "full_target": "Biting wind:\n◆<nobr><color=red>Doominator</color></nobr>: damage frequency of smoke sporesx3\n◆<nobr><color=red>Thornminator</color></nobr>: damagex3 caused by the bullet hit\n◆Snow clawZombiedamagex3",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。",
+      "target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "sun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10",
+      "target": "sun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "card add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID",
+      "target": "card add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "equipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID",
+      "target": "equipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "equipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2",
+      "target": "equipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "hex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1",
+      "target": "hex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "start | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列",
+      "target": "start | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "clear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit",
+      "target": "clear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "preset（测试礼包）| save | copy（复制Run JSON）| status | help",
+      "target": "preset (test bundle) | save | copy (Run JSON) | status | help",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "target": "Examples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "literal": 17563,
+      "full_source": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。",
+      "full_target": "Names accept Chinese, English enums, or numeric IDs; partial matches must be unique. Default count is 1. Rows and columns start at 1.\nsun value | points value | health current [maximum] | streak value | refreshes count | xp amount | level target | speed 0–10\ncard add plant [quality1–6] [count] | card quality cardID quality | card clone cardID [count] | card remove cardID\nequipment equipment [count] [ultimate0or1] | item item [count] | equipment equip cardID inventoryIndex | equipment unequip cardID\nequipment remove index | item remove index | equipment ultimate index | equipment combine index1 index2\nhex hexName | gift quality1–4 [count] | offers plant [quality] | reroll | lock 0or1\nstart | shop | next | jump round | win | fail | wave | spawn zombie [row] [count] | plant cardID row column\nclear zombies (no drops) | clear kills (kill rewards) | clear plants | heal | cooldown | mowers | giftlimit\npreset (test bundle) | save | copy (Run JSON) | status | help\nExamples: card add Peashooter 5 1; equipment TacticalKnife 3 1; spawn NormalZombie 2 5. Run one command at a time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍",
+      "target": "Treasure - Double Luck: Instantly double your current luck and luck value limit",
+      "literal": 17952,
+      "full_source": "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍\n若为负数则取绝对值后翻倍，如-50幸运时：-50→100",
+      "full_target": "Treasure - Double Luck: Instantly double your current luck and luck value limit\nIf it is a negative number, take the absolute value and double it, such as -50. When you are lucky: -50→100",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "若为负数则取绝对值后翻倍，如-50幸运时：-50→100",
+      "target": "If it is a negative number, take the absolute value and double it, such as -50. When you are lucky: -50→100",
+      "literal": 17952,
+      "full_source": "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍\n若为负数则取绝对值后翻倍，如-50幸运时：-50→100",
+      "full_target": "Treasure - Double Luck: Instantly double your current luck and luck value limit\nIf it is a negative number, take the absolute value and double it, such as -50. When you are lucky: -50→100",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "开启{0}个礼盒",
+      "target": "Open {0} giftboxes",
+      "literal": 18266,
+      "full_source": "开启{0}个礼盒\n{1}",
+      "full_target": "Open {0} giftboxes\n{1}",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路",
+      "target": "Be careful - this road is blocked: when each wave of Zombie is refreshed, Zombie will only be refreshed on the 3 road.",
+      "literal": 18479,
+      "full_source": "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路\n非boss类僵尸出现在第3路以外会被瞬间抹除",
+      "full_target": "Be careful - this road is blocked: when each wave of Zombie is refreshed, Zombie will only be refreshed on the 3 road.\nNon-boss Zombie will be instantly erased if it appears outside the 3 road.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "非boss类僵尸出现在第3路以外会被瞬间抹除",
+      "target": "Non-boss Zombie will be instantly erased if it appears outside the 3 road.",
+      "literal": 18479,
+      "full_source": "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路\n非boss类僵尸出现在第3路以外会被瞬间抹除",
+      "full_target": "Be careful - this road is blocked: when each wave of Zombie is refreshed, Zombie will only be refreshed on the 3 road.\nNon-boss Zombie will be instantly erased if it appears outside the 3 road.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "拖到装备上：随机变为其他同等级装备",
+      "target": "Drag onto equipment: Reroll it into another item of the same tier.",
+      "literal": 18647,
+      "full_source": "拖到装备上：随机变为其他同等级装备\n拖到卡牌上：全部装备随机变为其他同等级装备并卸下\n基础变基础，进阶变进阶，保留究极身份\n拥有升级锅炉时，大麦将基础装备改为随机进阶装备\n消耗品，成功使用后消耗1个",
+      "full_target": "Drag onto equipment: Reroll it into another item of the same tier.\nDrag onto a card: Reroll all equipment into other items of the same tier and unequip them.\nBasic stays Basic and Advanced stays Advanced; Odyssey status is preserved.\nWith an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.\nConsumable: Uses 1 item on success.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "拖到卡牌上：全部装备随机变为其他同等级装备并卸下",
+      "target": "Drag onto a card: Reroll all equipment into other items of the same tier and unequip them.",
+      "literal": 18647,
+      "full_source": "拖到装备上：随机变为其他同等级装备\n拖到卡牌上：全部装备随机变为其他同等级装备并卸下\n基础变基础，进阶变进阶，保留究极身份\n拥有升级锅炉时，大麦将基础装备改为随机进阶装备\n消耗品，成功使用后消耗1个",
+      "full_target": "Drag onto equipment: Reroll it into another item of the same tier.\nDrag onto a card: Reroll all equipment into other items of the same tier and unequip them.\nBasic stays Basic and Advanced stays Advanced; Odyssey status is preserved.\nWith an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.\nConsumable: Uses 1 item on success.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "基础变基础，进阶变进阶，保留究极身份",
+      "target": "Basic stays Basic and Advanced stays Advanced; Odyssey status is preserved.",
+      "literal": 18647,
+      "full_source": "拖到装备上：随机变为其他同等级装备\n拖到卡牌上：全部装备随机变为其他同等级装备并卸下\n基础变基础，进阶变进阶，保留究极身份\n拥有升级锅炉时，大麦将基础装备改为随机进阶装备\n消耗品，成功使用后消耗1个",
+      "full_target": "Drag onto equipment: Reroll it into another item of the same tier.\nDrag onto a card: Reroll all equipment into other items of the same tier and unequip them.\nBasic stays Basic and Advanced stays Advanced; Odyssey status is preserved.\nWith an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.\nConsumable: Uses 1 item on success.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "拥有升级锅炉时，大麦将基础装备改为随机进阶装备",
+      "target": "With an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.",
+      "literal": 18647,
+      "full_source": "拖到装备上：随机变为其他同等级装备\n拖到卡牌上：全部装备随机变为其他同等级装备并卸下\n基础变基础，进阶变进阶，保留究极身份\n拥有升级锅炉时，大麦将基础装备改为随机进阶装备\n消耗品，成功使用后消耗1个",
+      "full_target": "Drag onto equipment: Reroll it into another item of the same tier.\nDrag onto a card: Reroll all equipment into other items of the same tier and unequip them.\nBasic stays Basic and Advanced stays Advanced; Odyssey status is preserved.\nWith an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.\nConsumable: Uses 1 item on success.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "消耗品，成功使用后消耗1个",
+      "target": "Consumable: Uses 1 item on success.",
+      "literal": 18647,
+      "full_source": "拖到装备上：随机变为其他同等级装备\n拖到卡牌上：全部装备随机变为其他同等级装备并卸下\n基础变基础，进阶变进阶，保留究极身份\n拥有升级锅炉时，大麦将基础装备改为随机进阶装备\n消耗品，成功使用后消耗1个",
+      "full_target": "Drag onto equipment: Reroll it into another item of the same tier.\nDrag onto a card: Reroll all equipment into other items of the same tier and unequip them.\nBasic stays Basic and Advanced stays Advanced; Odyssey status is preserved.\nWith an Upgrade Boiler, Barley converts Basic equipment into random Advanced equipment.\nConsumable: Uses 1 item on success.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "樱击长空：",
+      "target": "Sakura hits the sky:",
+      "literal": 19321,
+      "full_source": "樱击长空：\n◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%\n◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果",
+      "full_target": "Sakura hits the sky:\n◆<nobr><color=red>Gatling Cherrybomber</color></nobr>:attack power+200%\n◆<nobr><color=red>Cherrybomber Drone</color></nobr>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%",
+      "target": "◆<nobr><color=red>Gatling Cherrybomber</color></nobr>:attack power+200%",
+      "literal": 19321,
+      "full_source": "樱击长空：\n◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%\n◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果",
+      "full_target": "Sakura hits the sky:\n◆<nobr><color=red>Gatling Cherrybomber</color></nobr>:attack power+200%\n◆<nobr><color=red>Cherrybomber Drone</color></nobr>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果",
+      "target": "◆<nobr><color=red>Cherrybomber Drone</color></nobr>: Share the above effects",
+      "literal": 19321,
+      "full_source": "樱击长空：\n◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%\n◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果",
+      "full_target": "Sakura hits the sky:\n◆<nobr><color=red>Gatling Cherrybomber</color></nobr>:attack power+200%\n◆<nobr><color=red>Cherrybomber Drone</color></nobr>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "永动机：",
+      "target": "Perpetual motion machine:",
+      "literal": 19505,
+      "full_source": "永动机：\n◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级\n◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级",
+      "full_target": "Perpetual motion machine:\n◆<nobr><color=red>Charmatron</color></nobr>: You can manually consume iron to unlock the 3 level of charge, which lasts for 5 minutes. The charge will not be lower than the 2 level\n◆<nobr><color=red>Pumpkaptivator</color></nobr>: Unlock the 3 level charge, the charge will not be lower than the 2 level",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级",
+      "target": "◆<nobr><color=red>Charmatron</color></nobr>: You can manually consume iron to unlock the 3 level of charge, which lasts for 5 minutes. The charge will not be lower than the 2 level",
+      "literal": 19505,
+      "full_source": "永动机：\n◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级\n◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级",
+      "full_target": "Perpetual motion machine:\n◆<nobr><color=red>Charmatron</color></nobr>: You can manually consume iron to unlock the 3 level of charge, which lasts for 5 minutes. The charge will not be lower than the 2 level\n◆<nobr><color=red>Pumpkaptivator</color></nobr>: Unlock the 3 level charge, the charge will not be lower than the 2 level",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级",
+      "target": "◆<nobr><color=red>Pumpkaptivator</color></nobr>: Unlock the 3 level charge, the charge will not be lower than the 2 level",
+      "literal": 19505,
+      "full_source": "永动机：\n◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级\n◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级",
+      "full_target": "Perpetual motion machine:\n◆<nobr><color=red>Charmatron</color></nobr>: You can manually consume iron to unlock the 3 level of charge, which lasts for 5 minutes. The charge will not be lower than the 2 level\n◆<nobr><color=red>Pumpkaptivator</color></nobr>: Unlock the 3 level charge, the charge will not be lower than the 2 level",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "沉淀-全能：全体伤害增幅提高10%",
+      "target": "Precipitation - Almighty: All damage increase rate increases 10%",
+      "literal": 19511,
+      "full_source": "沉淀-全能：全体伤害增幅提高10%\n幸运提高25\n获得1次刷新机会\n复活时间降低10%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 10%\nLuck boost25\nGet 1 refresh opportunities\nResurrection time reduced by 10%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "幸运提高25",
+      "target": "Luck boost25",
+      "literal": 19511,
+      "full_source": "沉淀-全能：全体伤害增幅提高10%\n幸运提高25\n获得1次刷新机会\n复活时间降低10%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 10%\nLuck boost25\nGet 1 refresh opportunities\nResurrection time reduced by 10%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "获得1次刷新机会",
+      "target": "Get 1 refresh opportunities",
+      "literal": 19511,
+      "full_source": "沉淀-全能：全体伤害增幅提高10%\n幸运提高25\n获得1次刷新机会\n复活时间降低10%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 10%\nLuck boost25\nGet 1 refresh opportunities\nResurrection time reduced by 10%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "复活时间降低10%",
+      "target": "Resurrection time reduced by 10%",
+      "literal": 19511,
+      "full_source": "沉淀-全能：全体伤害增幅提高10%\n幸运提高25\n获得1次刷新机会\n复活时间降低10%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 10%\nLuck boost25\nGet 1 refresh opportunities\nResurrection time reduced by 10%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "沉淀-全能：全体伤害增幅提高20%",
+      "target": "Precipitation - Almighty: All damage increase rate increases 20%",
+      "literal": 19512,
+      "full_source": "沉淀-全能：全体伤害增幅提高20%\n幸运提高50\n获得2次刷新机会\n复活时间降低20%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 20%\nLuck boost50\nGet 2 refresh opportunities\nResurrection time reduced by 20%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "幸运提高50",
+      "target": "Luck boost50",
+      "literal": 19512,
+      "full_source": "沉淀-全能：全体伤害增幅提高20%\n幸运提高50\n获得2次刷新机会\n复活时间降低20%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 20%\nLuck boost50\nGet 2 refresh opportunities\nResurrection time reduced by 20%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "获得2次刷新机会",
+      "target": "Get 2 refresh opportunities",
+      "literal": 19512,
+      "full_source": "沉淀-全能：全体伤害增幅提高20%\n幸运提高50\n获得2次刷新机会\n复活时间降低20%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 20%\nLuck boost50\nGet 2 refresh opportunities\nResurrection time reduced by 20%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "复活时间降低20%",
+      "target": "Resurrection time reduced by 20%",
+      "literal": 19512,
+      "full_source": "沉淀-全能：全体伤害增幅提高20%\n幸运提高50\n获得2次刷新机会\n复活时间降低20%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 20%\nLuck boost50\nGet 2 refresh opportunities\nResurrection time reduced by 20%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "沉淀-全能：全体伤害增幅提高30%",
+      "target": "Precipitation - Almighty: All damage increase rate increases 30%",
+      "literal": 19513,
+      "full_source": "沉淀-全能：全体伤害增幅提高30%\n幸运提高75\n获得3次刷新机会\n复活时间降低30%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 30%\nLuck boost75\nGet 3 refresh opportunities\nResurrection time reduced by 30%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "幸运提高75",
+      "target": "Luck boost75",
+      "literal": 19513,
+      "full_source": "沉淀-全能：全体伤害增幅提高30%\n幸运提高75\n获得3次刷新机会\n复活时间降低30%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 30%\nLuck boost75\nGet 3 refresh opportunities\nResurrection time reduced by 30%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "获得3次刷新机会",
+      "target": "Get 3 refresh opportunities",
+      "literal": 19513,
+      "full_source": "沉淀-全能：全体伤害增幅提高30%\n幸运提高75\n获得3次刷新机会\n复活时间降低30%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 30%\nLuck boost75\nGet 3 refresh opportunities\nResurrection time reduced by 30%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "复活时间降低30%",
+      "target": "Resurrection time reduced by 30%",
+      "literal": 19513,
+      "full_source": "沉淀-全能：全体伤害增幅提高30%\n幸运提高75\n获得3次刷新机会\n复活时间降低30%",
+      "full_target": "Precipitation - Almighty: All damage increase rate increases 30%\nLuck boost75\nGet 3 refresh opportunities\nResurrection time reduced by 30%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "涌潮之力：",
+      "target": "Tidal Force:",
+      "literal": 19611,
+      "full_source": "涌潮之力：\n◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除\n◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%",
+      "full_target": "Tidal Force:\n◆<nobr><color=red>Doominator</color></nobr>: Gains +20% speed each second while attacking, up to +200%; clears after 5s without attacking.\n◆<nobr><color=red>Thornminator</color></nobr>: Gains +100% speed; hypnosis chance against flying targets is at least 1%.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除",
+      "target": "◆<nobr><color=red>Doominator</color></nobr>: Gains +20% speed each second while attacking, up to +200%; clears after 5s without attacking.",
+      "literal": 19611,
+      "full_source": "涌潮之力：\n◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除\n◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%",
+      "full_target": "Tidal Force:\n◆<nobr><color=red>Doominator</color></nobr>: Gains +20% speed each second while attacking, up to +200%; clears after 5s without attacking.\n◆<nobr><color=red>Thornminator</color></nobr>: Gains +100% speed; hypnosis chance against flying targets is at least 1%.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%",
+      "target": "◆<nobr><color=red>Thornminator</color></nobr>: Gains +100% speed; hypnosis chance against flying targets is at least 1%.",
+      "literal": 19611,
+      "full_source": "涌潮之力：\n◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除\n◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%",
+      "full_target": "Tidal Force:\n◆<nobr><color=red>Doominator</color></nobr>: Gains +20% speed each second while attacking, up to +200%; clears after 5s without attacking.\n◆<nobr><color=red>Thornminator</color></nobr>: Gains +100% speed; hypnosis chance against flying targets is at least 1%.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "玄锁连营：",
+      "target": "<nobr>Obsidian Formation</nobr>：",
+      "literal": 19792,
+      "full_source": "玄锁连营：\n<nobr><color=red>究极堡垒坚果</color></nobr>：在场时根据场上黑曜石植物的种类数，使所有黑曜石植物受到的最终伤害降低",
+      "full_target": "<nobr>Obsidian Formation</nobr>：\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "<nobr><color=red>究极堡垒坚果</color></nobr>：在场时根据场上黑曜石植物的种类数，使所有黑曜石植物受到的最终伤害降低",
+      "target": "Obsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present",
+      "literal": 19792,
+      "full_source": "玄锁连营：\n<nobr><color=red>究极堡垒坚果</color></nobr>：在场时根据场上黑曜石植物的种类数，使所有黑曜石植物受到的最终伤害降低",
+      "full_target": "<nobr>Obsidian Formation</nobr>：\nObsidian Jugger-nut: While on the lawn, all Obsidian plants take reduced final damage based on the number of different Obsidian plants present",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹",
+      "target": "Hardened - Indestructible: The damage received by all plants is reduced by 90%. When the health value is reduced, a pea bullet equal to its own maximum health value is fired in place.",
+      "literal": 19962,
+      "full_source": "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹\n若拥有僵尸词条正当防卫则改为受到的伤害降低99%",
+      "full_target": "Hardened - Indestructible: The damage received by all plants is reduced by 90%. When the health value is reduced, a pea bullet equal to its own maximum health value is fired in place.\nIf you have the Zombie entry for legitimate defense, the damage you receive will be reduced by 99%.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "若拥有僵尸词条正当防卫则改为受到的伤害降低99%",
+      "target": "If you have the Zombie entry for legitimate defense, the damage you receive will be reduced by 99%.",
+      "literal": 19962,
+      "full_source": "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹\n若拥有僵尸词条正当防卫则改为受到的伤害降低99%",
+      "full_target": "Hardened - Indestructible: The damage received by all plants is reduced by 90%. When the health value is reduced, a pea bullet equal to its own maximum health value is fired in place.\nIf you have the Zombie entry for legitimate defense, the damage you receive will be reduced by 99%.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "确定要购买该词条吗？",
+      "target": "Are you sure you want to buy this entry?",
+      "literal": 19964,
+      "full_source": "确定要购买该词条吗？\n其他昂贵词条将会涨价",
+      "full_target": "Are you sure you want to buy this entry?\nOther expensive terms will increase in price",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "其他昂贵词条将会涨价",
+      "target": "Other expensive terms will increase in price",
+      "literal": 19964,
+      "full_source": "确定要购买该词条吗？\n其他昂贵词条将会涨价",
+      "full_target": "Are you sure you want to buy this entry?\nOther expensive terms will increase in price",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "磁力护盾：",
+      "target": "Magnetic Shield:",
+      "literal": 19975,
+      "full_source": "磁力护盾：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾\n◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成",
+      "full_target": "Magnetic Shield:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When appearing on the field, the plants in the magnetic system gain a shield that is 30 times the magnetic count.\n◆<color=red>Quasar</color>: When appearing on the field, the plants in the magnetic system have a attack power bonus of magnetic count 0.5%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾",
+      "target": "◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When appearing on the field, the plants in the magnetic system gain a shield that is 30 times the magnetic count.",
+      "literal": 19975,
+      "full_source": "磁力护盾：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾\n◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成",
+      "full_target": "Magnetic Shield:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When appearing on the field, the plants in the magnetic system gain a shield that is 30 times the magnetic count.\n◆<color=red>Quasar</color>: When appearing on the field, the plants in the magnetic system have a attack power bonus of magnetic count 0.5%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成",
+      "target": "◆<color=red>Quasar</color>: When appearing on the field, the plants in the magnetic system have a attack power bonus of magnetic count 0.5%",
+      "literal": 19975,
+      "full_source": "磁力护盾：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾\n◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成",
+      "full_target": "Magnetic Shield:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When appearing on the field, the plants in the magnetic system gain a shield that is 30 times the magnetic count.\n◆<color=red>Quasar</color>: When appearing on the field, the plants in the magnetic system have a attack power bonus of magnetic count 0.5%",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "磁能科技：",
+      "target": "Magnetic energy technology:",
+      "literal": 19977,
+      "full_source": "磁能科技：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次\n◆<color=red>多功能杨桃</color>：共享以上效果",
+      "full_target": "Magnetic energy technology:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When counted in the number of magnetic plants, they will be counted once additionally.\n◆<color=red>Quasar</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次",
+      "target": "◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When counted in the number of magnetic plants, they will be counted once additionally.",
+      "literal": 19977,
+      "full_source": "磁能科技：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次\n◆<color=red>多功能杨桃</color>：共享以上效果",
+      "full_target": "Magnetic energy technology:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When counted in the number of magnetic plants, they will be counted once additionally.\n◆<color=red>Quasar</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>多功能杨桃</color>：共享以上效果",
+      "target": "◆<color=red>Quasar</color>: Share the above effects",
+      "literal": 19977,
+      "full_source": "磁能科技：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次\n◆<color=red>多功能杨桃</color>：共享以上效果",
+      "full_target": "Magnetic energy technology:\n◆<color=red>Omni Pumpkin<color=black>, </color>Laser Pumpkin<color=black>, </color>Blast Pumpkin</color>: When counted in the number of magnetic plants, they will be counted once additionally.\n◆<color=red>Quasar</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "第二大关选择时获得2600积分，第三大关选择时获得4500积分。",
+      "target": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.",
+      "literal": 20154,
+      "full_source": "第二大关选择时获得2600积分，第三大关选择时获得4500积分。\n进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。",
+      "full_target": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.\nWhen entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。",
+      "target": "When entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+      "literal": 20154,
+      "full_source": "第二大关选择时获得2600积分，第三大关选择时获得4500积分。\n进入商店时，超过5000积分的部分每满1000积分获得1次免费刷新，每次最多3次。",
+      "full_target": "Gain 2600 points when selected in Chapter 2, or 4500 points in Chapter 3.\nWhen entering the shop, gain 1 free reroll per full 1000 points above 5000, up to 3 each time.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置",
+      "target": "Group Attack - Wooden Stake: Generate a Dummy Zombie on the field, which will evenly distribute the 60% received by damage to all Zombie. You can use Zombie gloves to move its position.",
+      "literal": 20282,
+      "full_source": "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置\n木桩僵尸会秒杀接触到的魅惑僵尸",
+      "full_target": "Group Attack - Wooden Stake: Generate a Dummy Zombie on the field, which will evenly distribute the 60% received by damage to all Zombie. You can use Zombie gloves to move its position.\nDummy Zombie will instantly kill the charm Zombie it comes into contact with.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "木桩僵尸会秒杀接触到的魅惑僵尸",
+      "target": "Dummy Zombie will instantly kill the charm Zombie it comes into contact with.",
+      "literal": 20282,
+      "full_source": "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置\n木桩僵尸会秒杀接触到的魅惑僵尸",
+      "full_target": "Group Attack - Wooden Stake: Generate a Dummy Zombie on the field, which will evenly distribute the 60% received by damage to all Zombie. You can use Zombie gloves to move its position.\nDummy Zombie will instantly kill the charm Zombie it comes into contact with.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "自爆兵工厂：",
+      "target": "War Machine:",
+      "literal": 20350,
+      "full_source": "自爆兵工厂：\n◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸\n◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000\n◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤",
+      "full_target": "War Machine:\n◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.\n◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.\n◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸",
+      "target": "◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.",
+      "literal": 20350,
+      "full_source": "自爆兵工厂：\n◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸\n◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000\n◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤",
+      "full_target": "War Machine:\n◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.\n◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.\n◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000",
+      "target": "◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.",
+      "literal": 20350,
+      "full_source": "自爆兵工厂：\n◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸\n◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000\n◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤",
+      "full_target": "War Machine:\n◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.\n◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.\n◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤",
+      "target": "◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+      "literal": 20350,
+      "full_source": "自爆兵工厂：\n◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸\n◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000\n◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤",
+      "full_target": "War Machine:\n◆<color=red>Calamity-shroom</color>: Summoned Gargantuars spend HP when smashing to summon Imps that cause Doom explosions.\n◆<color=red>Avarice-shroom</color>: Defeating a Frenzy Curse leader awards 1000 additional total points.\n◆Advanced forms share these effects. Obsidian Imp explosions ignore damage reduction.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "超质量体：",
+      "target": "Supermassive body:",
+      "literal": 21126,
+      "full_source": "超质量体：\n◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果",
+      "full_target": "Supermassive body:\n◆<color=red>Doomise-nut</color>: damage doubled, injuries halved\n◆<color=red>Doomise-weed</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半",
+      "target": "◆<color=red>Doomise-nut</color>: damage doubled, injuries halved",
+      "literal": 21126,
+      "full_source": "超质量体：\n◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果",
+      "full_target": "Supermassive body:\n◆<color=red>Doomise-nut</color>: damage doubled, injuries halved\n◆<color=red>Doomise-weed</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<color=red>泰坦毁灭地刺</color>：共享以上效果",
+      "target": "◆<color=red>Doomise-weed</color>: Share the above effects",
+      "literal": 21126,
+      "full_source": "超质量体：\n◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果",
+      "full_target": "Supermassive body:\n◆<color=red>Doomise-nut</color>: damage doubled, injuries halved\n◆<color=red>Doomise-weed</color>: Share the above effects",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "镭射激光：",
+      "target": "Laser:",
+      "literal": 21438,
+      "full_source": "镭射激光：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃",
+      "full_target": "Laser:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The wingman and Laser Droneattack power×3, the armor value of enemies hit by the wingman will be reduced200\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: When the wingman self-destructs, mount a half-ripe cherry for the Zombie whose 1 name is not mounted within the range.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200",
+      "target": "◆<nobr><color=red>Laser Pumpkin</color></nobr>: The wingman and Laser Droneattack power×3, the armor value of enemies hit by the wingman will be reduced200",
+      "literal": 21438,
+      "full_source": "镭射激光：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃",
+      "full_target": "Laser:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The wingman and Laser Droneattack power×3, the armor value of enemies hit by the wingman will be reduced200\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: When the wingman self-destructs, mount a half-ripe cherry for the Zombie whose 1 name is not mounted within the range.",
+      "derivation": "Corresponding complete lines of existing translation"
+    },
+    {
+      "source": "◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃",
+      "target": "◆<nobr><color=red>Blast Pumpkin</color></nobr>: When the wingman self-destructs, mount a half-ripe cherry for the Zombie whose 1 name is not mounted within the range.",
+      "literal": 21438,
+      "full_source": "镭射激光：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃",
+      "full_target": "Laser:\n◆<nobr><color=red>Laser Pumpkin</color></nobr>: The wingman and Laser Droneattack power×3, the armor value of enemies hit by the wingman will be reduced200\n◆<nobr><color=red>Blast Pumpkin</color></nobr>: When the wingman self-destructs, mount a half-ripe cherry for the Zombie whose 1 name is not mounted within the range.",
+      "derivation": "Corresponding complete lines of existing translation"
+    }
+  ],
+  "manual_line_evidence": [
+    {
+      "index": 17023,
+      "source": "免疫一次致命进家伤害。",
+      "target": "Prevent 1 lethal instance of house-entry damage.",
+      "full_source": "免疫一次致命进家伤害。\n触发后恢复至40点生命，并获得6000积分，每局只能触发一次。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17023,
+      "source": "触发后恢复至40点生命，并获得6000积分，每局只能触发一次。",
+      "target": "When triggered, restore HP to 40 and gain 6000 points. Triggers only once per run.",
+      "full_source": "免疫一次致命进家伤害。\n触发后恢复至40点生命，并获得6000积分，每局只能触发一次。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17615,
+      "source": "品质卡牌中选择1张",
+      "target": "Choose 1 card of this quality.",
+      "full_source": "品质卡牌中选择1张\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 17615,
+      "source": "消耗品，选取成功后消耗1个",
+      "target": "Consumable: uses 1 after a successful selection.",
+      "full_source": "品质卡牌中选择1张\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 17626,
+      "source": "商店升级改为消耗生命，每100积分升级费用折合1点生命。",
+      "target": "Shop upgrades cost HP instead of points, at 1 HP per 100 points of upgrade cost.",
+      "full_source": "商店升级改为消耗生命，每100积分升级费用折合1点生命。\n每次Boss战后恢复50点生命。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17626,
+      "source": "每次Boss战后恢复50点生命。",
+      "target": "Restore 50 HP after each Boss battle.",
+      "full_source": "商店升级改为消耗生命，每100积分升级费用折合1点生命。\n每次Boss战后恢复50点生命。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17627,
+      "source": "商店升级费用降低25%。",
+      "target": "Shop upgrade costs -25%.",
+      "full_source": "商店升级费用降低25%。\n每次升级商店后，刷新商品并直接获得其中最贵的3张卡牌。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17627,
+      "source": "每次升级商店后，刷新商品并直接获得其中最贵的3张卡牌。",
+      "target": "Each shop upgrade refreshes the stock and grants the 3 most expensive cards.",
+      "full_source": "商店升级费用降低25%。\n每次升级商店后，刷新商品并直接获得其中最贵的3张卡牌。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 17785,
+      "source": "复制卡",
+      "target": "Copy a card.",
+      "full_source": "复制卡\n不复制装备，参与自动合成\n消耗品，成功使用后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 17785,
+      "source": "不复制装备，参与自动合成",
+      "target": "Equipment is not copied. The copy participates in automatic combining.",
+      "full_source": "复制卡\n不复制装备，参与自动合成\n消耗品，成功使用后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 17785,
+      "source": "消耗品，成功使用后消耗1个",
+      "target": "Consumable: Uses 1 item on success.",
+      "full_source": "复制卡\n不复制装备，参与自动合成\n消耗品，成功使用后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18533,
+      "source": "战斗中每10秒，攻击力加成增加8%",
+      "target": "During battle, attack bonus increases by 8% every 10s.",
+      "full_source": "战斗中每10秒，攻击力加成增加8%\n加算，本场战斗结束后重置",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18533,
+      "source": "加算，本场战斗结束后重置",
+      "target": "Adds together and resets after this battle.",
+      "full_source": "战斗中每10秒，攻击力加成增加8%\n加算，本场战斗结束后重置",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18534,
+      "source": "战斗中每10秒，攻速加成增加5%",
+      "target": "During battle, attack speed bonus increases by 5% every 10s.",
+      "full_source": "战斗中每10秒，攻速加成增加5%\n最高提高200%攻速加成",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18534,
+      "source": "最高提高200%攻速加成",
+      "target": "Up to +200% attack speed bonus.",
+      "full_source": "战斗中每10秒，攻速加成增加5%\n最高提高200%攻速加成",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18535,
+      "source": "战斗中每5秒，攻击力加成增加16%",
+      "target": "During battle, attack bonus increases by 16% every 5s.",
+      "full_source": "战斗中每5秒，攻击力加成增加16%\n加算，本场战斗结束后重置",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18535,
+      "source": "加算，本场战斗结束后重置",
+      "target": "Adds together and resets after this battle.",
+      "full_source": "战斗中每5秒，攻击力加成增加16%\n加算，本场战斗结束后重置",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18536,
+      "source": "战斗中每5秒，攻速加成增加5%",
+      "target": "During battle, attack speed bonus increases by 5% every 5s.",
+      "full_source": "战斗中每5秒，攻速加成增加5%\n最高提高400%攻速加成",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18536,
+      "source": "最高提高400%攻速加成",
+      "target": "Up to +400% attack speed bonus.",
+      "full_source": "战斗中每5秒，攻速加成增加5%\n最高提高400%攻速加成",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 18640,
+      "source": "拖到卡牌上卸下该卡的全部装备",
+      "target": "Drag onto a card to remove all its equipment.",
+      "full_source": "拖到卡牌上卸下该卡的全部装备\n无限耐久，不消耗",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18640,
+      "source": "无限耐久，不消耗",
+      "target": "Unlimited uses; not consumed.",
+      "full_source": "拖到卡牌上卸下该卡的全部装备\n无限耐久，不消耗",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18641,
+      "source": "拖到卡牌上，自选1个该植物尚未拥有的旅行词条",
+      "target": "Drag onto a card to choose 1 Odyssey modifier it does not own.",
+      "full_source": "拖到卡牌上，自选1个该植物尚未拥有的旅行词条\n主形态与亚种共用对应词条\n没有可选词条时不消耗，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18641,
+      "source": "主形态与亚种共用对应词条",
+      "target": "Main forms and subspecies share their corresponding modifiers.",
+      "full_source": "拖到卡牌上，自选1个该植物尚未拥有的旅行词条\n主形态与亚种共用对应词条\n没有可选词条时不消耗，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18641,
+      "source": "没有可选词条时不消耗，选取成功后消耗1个",
+      "target": "Not consumed if none are available; uses 1 after a successful selection.",
+      "full_source": "拖到卡牌上，自选1个该植物尚未拥有的旅行词条\n主形态与亚种共用对应词条\n没有可选词条时不消耗，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18644,
+      "source": "拖到物品栏的基础装备上，将其随机锻造成1件进阶装备",
+      "target": "Drag onto basic equipment in the inventory to randomly forge it into advanced equipment.",
+      "full_source": "拖到物品栏的基础装备上，将其随机锻造成1件进阶装备\n消耗品，成功使用后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18644,
+      "source": "消耗品，成功使用后消耗1个",
+      "target": "Consumable: Uses 1 item on success.",
+      "full_source": "拖到物品栏的基础装备上，将其随机锻造成1件进阶装备\n消耗品，成功使用后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18645,
+      "source": "拖到物品栏的普通进阶装备上，变为对应究极装备",
+      "target": "Drag onto ordinary advanced equipment in the inventory to turn it into its corresponding Ultimate equipment.",
+      "full_source": "拖到物品栏的普通进阶装备上，变为对应究极装备\n基础装备或已是究极装备时不消耗；成功后消耗1张",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 18645,
+      "source": "基础装备或已是究极装备时不消耗；成功后消耗1张",
+      "target": "Basic or already Ultimate equipment does not consume it. Uses 1 after successful use.",
+      "full_source": "拖到物品栏的普通进阶装备上，变为对应究极装备\n基础装备或已是究极装备时不消耗；成功后消耗1张",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19406,
+      "source": "每只敌方僵尸死亡时，有1%概率获得随机品质礼盒。",
+      "target": "Each defeated enemy zombie has a 1% chance to drop a random-quality Giftbox.",
+      "full_source": "每只敌方僵尸死亡时，有1%概率获得随机品质礼盒。\n每个节点最多触发3次。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19406,
+      "source": "每个节点最多触发3次。",
+      "target": "Triggers at most 3 times per node.",
+      "full_source": "每只敌方僵尸死亡时，有1%概率获得随机品质礼盒。\n每个节点最多触发3次。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19432,
+      "source": "每次受到攻击时，消耗25阳光",
+      "target": "Whenever attacked, spend 25 sun.",
+      "full_source": "每次受到攻击时，消耗25阳光\n将该次攻击伤害降低至1",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19432,
+      "source": "将该次攻击伤害降低至1",
+      "target": "Reduce that attack to 1 damage.",
+      "full_source": "每次受到攻击时，消耗25阳光\n将该次攻击伤害降低至1",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19433,
+      "source": "每次受到攻击时，消耗50阳光",
+      "target": "Whenever attacked, spend 50 sun.",
+      "full_source": "每次受到攻击时，消耗50阳光\n将该次攻击伤害降低至1",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19433,
+      "source": "将该次攻击伤害降低至1",
+      "target": "Reduce that attack to 1 damage.",
+      "full_source": "每次受到攻击时，消耗50阳光\n将该次攻击伤害降低至1",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19467,
+      "source": "每第5次刷新商店时，生成5张与备战席最左侧卡牌相同品质的商品，最高钻石。",
+      "target": "Every 5th shop refresh stocks 5 cards matching the quality of the leftmost bench card, up to Diamond.",
+      "full_source": "每第5次刷新商店时，生成5张与备战席最左侧卡牌相同品质的商品，最高钻石。\n备战席为空时按木头品质生成。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19467,
+      "source": "备战席为空时按木头品质生成。",
+      "target": "An empty bench uses Bronze quality.",
+      "full_source": "每第5次刷新商店时，生成5张与备战席最左侧卡牌相同品质的商品，最高钻石。\n备战席为空时按木头品质生成。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19470,
+      "source": "每级品质额外获得16%攻击力和冷却减免",
+      "target": "Each quality tier grants an extra 16% attack and cooldown reduction.",
+      "full_source": "每级品质额外获得16%攻击力和冷却减免\n木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19470,
+      "source": "木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "target": "Bronze counts as tier 1, Prismatic as tier 5, and the highest red quality as tier 6. Extra cooldown reduction multiplies the panel value.",
+      "full_source": "每级品质额外获得16%攻击力和冷却减免\n木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19471,
+      "source": "每级品质额外获得8%攻击力和冷却减免",
+      "target": "Each quality tier grants an extra 8% attack and cooldown reduction.",
+      "full_source": "每级品质额外获得8%攻击力和冷却减免\n木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19471,
+      "source": "木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "target": "Bronze counts as tier 1, Prismatic as tier 5, and the highest red quality as tier 6. Extra cooldown reduction multiplies the panel value.",
+      "full_source": "每级品质额外获得8%攻击力和冷却减免\n木头按1级、棱彩按5级、至尊红卡按6级；额外冷却与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 19700,
+      "source": "点击后，从10件不重复的随机进阶装备中选择1件",
+      "target": "Tap to choose 1 of 10 distinct random advanced equipment items.",
+      "full_source": "点击后，从10件不重复的随机进阶装备中选择1件\n可翻页查看，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19700,
+      "source": "可翻页查看，选取成功后消耗1个",
+      "target": "Browse the pages to see all choices. Uses 1 after a successful selection.",
+      "full_source": "点击后，从10件不重复的随机进阶装备中选择1件\n可翻页查看，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19701,
+      "source": "点击后，从4件不同究极进阶装备中选择1件",
+      "target": "Tap to choose 1 of 4 distinct Ultimate advanced equipment items.",
+      "full_source": "点击后，从4件不同究极进阶装备中选择1件\n选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19701,
+      "source": "选取成功后消耗1个",
+      "target": "Uses 1 after a successful selection.",
+      "full_source": "点击后，从4件不同究极进阶装备中选择1件\n选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19702,
+      "source": "点击后，从4件随机基础装备中选择1件",
+      "target": "Tap to choose 1 of 4 random basic equipment items.",
+      "full_source": "点击后，从4件随机基础装备中选择1件\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19702,
+      "source": "消耗品，选取成功后消耗1个",
+      "target": "Consumable: uses 1 after a successful selection.",
+      "full_source": "点击后，从4件随机基础装备中选择1件\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19703,
+      "source": "点击后，从4件随机进阶装备中选择1件",
+      "target": "Tap to choose 1 of 4 random advanced equipment items.",
+      "full_source": "点击后，从4件随机进阶装备中选择1件\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19703,
+      "source": "消耗品，选取成功后消耗1个",
+      "target": "Consumable: uses 1 after a successful selection.",
+      "full_source": "点击后，从4件随机进阶装备中选择1件\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19705,
+      "source": "点击后，从4种随机黄金品质究极植物中选择1张",
+      "target": "Tap to choose 1 of 4 random Gold-quality Ultimate plants.",
+      "full_source": "点击后，从4种随机黄金品质究极植物中选择1张\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 19705,
+      "source": "消耗品，选取成功后消耗1个",
+      "target": "Consumable: uses 1 after a successful selection.",
+      "full_source": "点击后，从4种随机黄金品质究极植物中选择1张\n消耗品，选取成功后消耗1个",
+      "methods": [
+        "TravelRogueManager::public static string ItemDescription(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 20090,
+      "source": "立即获得1000积分，利息上限提高至900积分。",
+      "target": "Immediately gain 1000 points and raise the interest cap to 900 points.",
+      "full_source": "立即获得1000积分，利息上限提高至900积分。\n进入商店时，如果自上次入店后没有花费积分，额外获得900积分。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20090,
+      "source": "进入商店时，如果自上次入店后没有花费积分，额外获得900积分。",
+      "target": "Upon entering a shop, gain 900 extra points if none were spent since your previous shop visit.",
+      "full_source": "立即获得1000积分，利息上限提高至900积分。\n进入商店时，如果自上次入店后没有花费积分，额外获得900积分。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20091,
+      "source": "立即获得1437次免费刷新，持续30秒。",
+      "target": "Immediately gain 1437 free refreshes for 30s.",
+      "full_source": "立即获得1437次免费刷新，持续30秒。\n时间结束时清空全部剩余免费刷新次数。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20091,
+      "source": "时间结束时清空全部剩余免费刷新次数。",
+      "target": "All remaining free refreshes are removed when time runs out.",
+      "full_source": "立即获得1437次免费刷新，持续30秒。\n时间结束时清空全部剩余免费刷新次数。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20093,
+      "source": "立即获得1个基础装备盒。",
+      "target": "Gain 1 Basic Equipment Box now.",
+      "full_source": "立即获得1个基础装备盒。\n接下来5次进入新节点时，每次再获得1个基础装备盒。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20093,
+      "source": "接下来5次进入新节点时，每次再获得1个基础装备盒。",
+      "target": "Gain another each time you enter a new node for the next 5 nodes.",
+      "full_source": "立即获得1个基础装备盒。\n接下来5次进入新节点时，每次再获得1个基础装备盒。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20094,
+      "source": "立即获得1个黄金礼盒。",
+      "target": "Immediately gain 1 Gold Giftbox.",
+      "full_source": "立即获得1个黄金礼盒。\n开启礼盒时，有50%概率获得低一级礼盒；木头礼盒不会生成更低品质礼盒。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20094,
+      "source": "开启礼盒时，有50%概率获得低一级礼盒；木头礼盒不会生成更低品质礼盒。",
+      "target": "Opening a Giftbox has a 50% chance to grant a Giftbox 1 quality tier lower. Bronze Giftboxes cannot grant a lower-quality Giftbox.",
+      "full_source": "立即获得1个黄金礼盒。\n开启礼盒时，有50%概率获得低一级礼盒；木头礼盒不会生成更低品质礼盒。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20097,
+      "source": "立即获得2件随机进阶装备。",
+      "target": "Immediately gain 2 pieces of random advanced equipment.",
+      "full_source": "立即获得2件随机进阶装备。\n每次进入新节点时，库存中的装备变为其他同等级装备。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20097,
+      "source": "每次进入新节点时，库存中的装备变为其他同等级装备。",
+      "target": "Whenever you enter a new node, inventory equipment changes into other equipment of the same tier.",
+      "full_source": "立即获得2件随机进阶装备。\n每次进入新节点时，库存中的装备变为其他同等级装备。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20103,
+      "source": "立即获得已损失生命值×100的积分。",
+      "target": "Immediately gain points equal to lost HP x100.",
+      "full_source": "立即获得已损失生命值×100的积分。\n每次战斗结束后恢复10点生命。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20103,
+      "source": "每次战斗结束后恢复10点生命。",
+      "target": "Restore 10 HP after each battle.",
+      "full_source": "立即获得已损失生命值×100的积分。\n每次战斗结束后恢复10点生命。",
+      "methods": [
+        "TravelRogueHexCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20118,
+      "source": "第1至第10列线性插值：",
+      "target": "Values change linearly from columns 1 to 10:",
+      "full_source": "第1至第10列线性插值：\n额外攻速100%→0%，额外减伤0%→100%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20118,
+      "source": "额外攻速100%→0%，额外减伤0%→100%",
+      "target": "Extra attack speed: 100% to 0%. Extra damage reduction: 0% to 100%.",
+      "full_source": "第1至第10列线性插值：\n额外攻速100%→0%，额外减伤0%→100%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20119,
+      "source": "第1至第10列线性插值：",
+      "target": "Values change linearly from columns 1 to 10:",
+      "full_source": "第1至第10列线性插值：\n额外攻速50%→0%，额外减伤0%→50%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20119,
+      "source": "额外攻速50%→0%，额外减伤0%→50%",
+      "target": "Extra attack speed: 50% to 0%. Extra damage reduction: 0% to 50%.",
+      "full_source": "第1至第10列线性插值：\n额外攻速50%→0%，额外减伤0%→50%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20353,
+      "source": "自身每5秒直接获得100阳光",
+      "target": "Gain 100 sun every 5s.",
+      "full_source": "自身每5秒直接获得100阳光\n并回复10%最大生命值，单次不超过4000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20353,
+      "source": "并回复10%最大生命值，单次不超过4000",
+      "target": "Also restore 10% maximum HP, up to 4000 per heal.",
+      "full_source": "自身每5秒直接获得100阳光\n并回复10%最大生命值，单次不超过4000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20354,
+      "source": "自身每5秒直接获得50阳光",
+      "target": "Gain 50 sun every 5s.",
+      "full_source": "自身每5秒直接获得50阳光\n并回复5%最大生命值，单次不超过2000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20354,
+      "source": "并回复5%最大生命值，单次不超过2000",
+      "target": "Also restore 5% maximum HP, up to 2000 per heal.",
+      "full_source": "自身每5秒直接获得50阳光\n并回复5%最大生命值，单次不超过2000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20355,
+      "source": "自身治疗量增加100%",
+      "target": "Healing received +100%.",
+      "full_source": "自身治疗量增加100%\n受到治疗后本行额外减伤60%，持续3秒，重复治疗刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20355,
+      "source": "受到治疗后本行额外减伤60%，持续3秒，重复治疗刷新持续时间",
+      "target": "After being healed, this lane gains an extra 60% damage reduction for 3s. Repeated healing refreshes the duration.",
+      "full_source": "自身治疗量增加100%\n受到治疗后本行额外减伤60%，持续3秒，重复治疗刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20356,
+      "source": "自身治疗量增加50%",
+      "target": "Healing received +50%.",
+      "full_source": "自身治疗量增加50%\n受到治疗后本行额外减伤30%，持续3秒，重复治疗刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20356,
+      "source": "受到治疗后本行额外减伤30%，持续3秒，重复治疗刷新持续时间",
+      "target": "After being healed, this lane gains an extra 30% damage reduction for 3s. Repeated healing refreshes the duration.",
+      "full_source": "自身治疗量增加50%\n受到治疗后本行额外减伤30%，持续3秒，重复治疗刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20357,
+      "source": "自身生命值降低后，攻击力加成增加300%",
+      "target": "After losing HP, attack bonus increases by 300%.",
+      "full_source": "自身生命值降低后，攻击力加成增加300%\n持续3秒，重复降低刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20357,
+      "source": "持续3秒，重复降低刷新持续时间",
+      "target": "Lasts 3s. Repeated HP loss refreshes the duration.",
+      "full_source": "自身生命值降低后，攻击力加成增加300%\n持续3秒，重复降低刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20358,
+      "source": "自身生命值降低后，攻击力加成提高150%",
+      "target": "After losing HP, attack bonus increases by 150%.",
+      "full_source": "自身生命值降低后，攻击力加成提高150%\n持续3秒，重复降低刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20358,
+      "source": "持续3秒，重复降低刷新持续时间",
+      "target": "Lasts 3s. Repeated HP loss refreshes the duration.",
+      "full_source": "自身生命值降低后，攻击力加成提高150%\n持续3秒，重复降低刷新持续时间",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20623,
+      "source": "被动技能：每3秒为全场植物回复100+1%最大生命值",
+      "target": "Passive: every 3s, heal all plants for 100 + 1% maximum HP.",
+      "full_source": "被动技能：每3秒为全场植物回复100+1%最大生命值\n每株单次不超过2000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20623,
+      "source": "每株单次不超过2000",
+      "target": "Up to 2000 per plant per heal.",
+      "full_source": "被动技能：每3秒为全场植物回复100+1%最大生命值\n每株单次不超过2000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20624,
+      "source": "被动技能：每3秒为全场植物回复200+2%最大生命值",
+      "target": "Passive: every 3s, heal all plants for 200 + 2% maximum HP.",
+      "full_source": "被动技能：每3秒为全场植物回复200+2%最大生命值\n每株单次不超过4000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20624,
+      "source": "每株单次不超过4000",
+      "target": "Up to 4000 per plant per heal.",
+      "full_source": "被动技能：每3秒为全场植物回复200+2%最大生命值\n每株单次不超过4000",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20625,
+      "source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算",
+      "target": "Passive: each second, distribute 1% of the actual damage taken by zombies evenly as shields.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算\n单次回复最多为各自最大生命值的10%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20625,
+      "source": "单次回复最多为各自最大生命值的10%",
+      "target": "Each recovery is capped at 10% of each plant's maximum HP.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算\n单次回复最多为各自最大生命值的10%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20625,
+      "source": "每株护盾总量上限为1000×当前轮次",
+      "target": "Each plant's total shield cap is 1000 x the current round.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分为护盾算\n单次回复最多为各自最大生命值的10%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20626,
+      "source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分回血",
+      "target": "Passive: each second, distribute 1% of the actual damage taken by zombies evenly as healing.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分回血\n单次回复最多为各自最大生命值的10%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20626,
+      "source": "单次回复最多为各自最大生命值的10%",
+      "target": "Each recovery is capped at 10% of each plant's maximum HP.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将1%均分回血\n单次回复最多为各自最大生命值的10%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20627,
+      "source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算",
+      "target": "Passive: each second, distribute 2% of the actual damage taken by zombies evenly as shields.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算\n单次回复最多为各自最大生命值的20%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20627,
+      "source": "单次回复最多为各自最大生命值的20%",
+      "target": "Each recovery is capped at 20% of each plant's maximum HP.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算\n单次回复最多为各自最大生命值的20%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20627,
+      "source": "每株护盾总量上限为1000×当前轮次",
+      "target": "Each plant's total shield cap is 1000 x the current round.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分为护盾算\n单次回复最多为各自最大生命值的20%\n每株护盾总量上限为1000×当前轮次",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20628,
+      "source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分回血",
+      "target": "Passive: each second, distribute 2% of the actual damage taken by zombies evenly as healing.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分回血\n单次回复最多为各自最大生命值的20%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 20628,
+      "source": "单次回复最多为各自最大生命值的20%",
+      "target": "Each recovery is capped at 20% of each plant's maximum HP.",
+      "full_source": "被动技能：每秒累计僵尸实际受到的伤害，将2%均分回血\n单次回复最多为各自最大生命值的20%",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21295,
+      "source": "选择本局独家代言装备",
+      "target": "Choose the exclusive endorsed equipment for this run.",
+      "full_source": "选择本局独家代言装备\n以后获得它的任一种基础材料时，改为获得此装备。",
+      "methods": [
+        "TravelRogueManager.<>c__DisplayClass305_0::internal MultipleChoiceMenu3.Option <ShowPrismaticEquipmentChoice>b__0(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 21295,
+      "source": "以后获得它的任一种基础材料时，改为获得此装备。",
+      "target": "Whenever you would receive one of its basic ingredients, receive this equipment instead.",
+      "full_source": "选择本局独家代言装备\n以后获得它的任一种基础材料时，改为获得此装备。",
+      "methods": [
+        "TravelRogueManager.<>c__DisplayClass305_0::internal MultipleChoiceMenu3.Option <ShowPrismaticEquipmentChoice>b__0(TravelRogueEquipmentId id) { }"
+      ]
+    },
+    {
+      "index": 21457,
+      "source": "阳光不少于10000时，每秒消耗100阳光",
+      "target": "With at least 10000 sun, spend 100 sun per second.",
+      "full_source": "阳光不少于10000时，每秒消耗100阳光\n获得100%速度加成，持续1秒",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21457,
+      "source": "获得100%速度加成，持续1秒",
+      "target": "Gain +100% speed for 1s.",
+      "full_source": "阳光不少于10000时，每秒消耗100阳光\n获得100%速度加成，持续1秒",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21458,
+      "source": "阳光不少于10000时，每秒消耗100阳光",
+      "target": "With at least 10000 sun, spend 100 sun per second.",
+      "full_source": "阳光不少于10000时，每秒消耗100阳光\n获得200%速度加成，持续1秒",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21458,
+      "source": "获得200%速度加成，持续1秒",
+      "target": "Gain +200% speed for 1s.",
+      "full_source": "阳光不少于10000时，每秒消耗100阳光\n获得200%速度加成，持续1秒",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21470,
+      "source": "阳光消耗额外提高30%",
+      "target": "Sun cost increases by an extra 30%.",
+      "full_source": "阳光消耗额外提高30%\n冷却时间额外降低30%，均与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21470,
+      "source": "冷却时间额外降低30%，均与面板乘算",
+      "target": "Cooldown is reduced by an extra 30%. Both multiply the panel values.",
+      "full_source": "阳光消耗额外提高30%\n冷却时间额外降低30%，均与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21471,
+      "source": "阳光消耗额外提高30%",
+      "target": "Sun cost increases by an extra 30%.",
+      "full_source": "阳光消耗额外提高30%\n冷却时间额外降低60%，均与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    },
+    {
+      "index": 21471,
+      "source": "冷却时间额外降低60%，均与面板乘算",
+      "target": "Cooldown is reduced by an extra 60%. Both multiply the panel values.",
+      "full_source": "阳光消耗额外提高30%\n冷却时间额外降低60%，均与面板乘算",
+      "methods": [
+        "TravelRogueEquipmentCatalog::private static void .cctor() { }"
+      ]
+    }
+  ],
+  "metadata_display_corrections": [
+    {
+      "index": 17147,
+      "source": "冷却时间-{0:P0}",
+      "before": "冷却时间-{0:P0}",
+      "english": "Cooldown-{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 17162,
+      "source": "减伤+{0:P0}",
+      "before": "<size=90%>You haven't discovered this plant yet! You can find it by fusing:\nDefense + {0:P0}",
+      "english": "Damage Reduction+{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 18762,
+      "source": "攻击+{0:P0}",
+      "before": "攻击+{0:P0}",
+      "english": "Attack+{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 18788,
+      "source": "攻速+{0:P0}",
+      "before": "攻速+{0:P0}",
+      "english": "Attack Speed+{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 19830,
+      "source": "生命+{0:P0}",
+      "before": "<size=90%>You haven't discovered this plant yet! You can find it by fusing:\nLife + {0:P0}",
+      "english": "HP+{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 21469,
+      "source": "阳光消耗-{0:P0}",
+      "before": "阳光消耗-{0:P0}",
+      "english": "Sun Cost-{0:P0}",
+      "methods": [
+        "TravelRogueManager::public static string StatLine(TravelRogueEquipmentData item, float scale = 1) { }"
+      ]
+    },
+    {
+      "index": 18769,
+      "source": "攻击力增加{0:P0}",
+      "before": "攻击力增加{0:P0}",
+      "english": "Attack increased by {0:P0}",
+      "methods": [
+        "TravelRogueEquipmentData::public string get_Description() { }"
+      ]
+    },
+    {
+      "index": 18790,
+      "source": "攻速增加{0:P0}",
+      "before": "攻速增加{0:P0}",
+      "english": "Attack speed increased by {0:P0}",
+      "methods": [
+        "TravelRogueEquipmentData::public string get_Description() { }"
+      ]
+    }
+  ]
+}

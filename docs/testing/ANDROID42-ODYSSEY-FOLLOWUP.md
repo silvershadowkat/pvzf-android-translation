@@ -1,3 +1,7 @@
+# Superseded by the pre-release 6 audit
+
+The initial findings below led to the wider source/pattern audit and stat-template corrections. See [the final pre6 audit](ANDROID42-PRE6-AUDIT.md).
+
 # Odyssey Evolved follow-up, December 1, 2026
 
 ## Confirmed on Portal

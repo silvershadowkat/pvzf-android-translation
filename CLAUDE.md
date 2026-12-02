@@ -1,6 +1,6 @@
-# Pending Odyssey Evolved follow-up
+# Ready for publication: 4.2 English / ENAI pre-release 6
 
-Portal confirmed composed card-location Chinese despite translated metadata fragments. Added107 source-guarded complete-line aliases reusing existing English. 2668 Java display fixtures and managed refresh checks pass. See docs/testing/ANDROID42-ODYSSEY-FOLLOWUP.md. Not packaged, published or installed; preserve pre5. Portal original saves/settings restored; no S26 operations. Remaining mode panels are listed in the follow-up document.
+December 1, 2026: source/pattern Odyssey audit follows 1621 methods / 234 classes / 1586 literals; 5208 composition probes. 298 display edits (289 aliases, eight stat/effect templates, one tile annotation), 11 bounded rules. Only eight metadata display literals change; metadata-tail compaction saves 2198768 bytes while other active sections/protected keys remain intact. Compiled runtime, Unity bundle, audio/fonts/models unchanged. 3274 Java fixtures, eight managed checks and 115 Python tests pass. Final Portal card/stat check English; original saves/settings restored. See docs/testing/ANDROID42-PRE6-AUDIT.md and the source-guarded review/staging/build helpers. Preserve immutable previous tags. Private derivative remains outside public Git/releases. Publication and S26 install proof are pending.
 
 # Published: 4.2 English / ENAI pre-release 5
 
