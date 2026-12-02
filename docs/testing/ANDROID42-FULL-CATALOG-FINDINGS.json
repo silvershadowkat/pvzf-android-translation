@@ -1,0 +1,1818 @@
+[
+  {
+    "system": "Plants",
+    "id": 2,
+    "name": "Cherry Bomb",
+    "field": "info",
+    "issue": "Blast radius is 1.5 tiles in current source; English says 1.375.",
+    "source": "樱桃炸弹可以造成爆炸，消灭周围的僵尸。\n\n<color=#3D1400>伤害：</color><color=red>1800（灰烬）</color>\n<color=#3D1400>范围：</color><color=red>3×3（半径1.5格的圆）</color>",
+    "current": "Cherry Bombs can blow up all zombies in an area. They have a short fuse, so plant them near zombies.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Cremator)</color>\n<color=black>Range: </color><color=#8B0000>3×3 (A circle with a radius of 1.375 tiles)</color>",
+    "source_sha256": "e4c62a11d924404c2137a680937683febd38f6653d69e4dfbc633153f2388822",
+    "current_sha256": "248aa522a1ade6b03afc4a976310f1c6391da456a4f786993277b822d41e9872"
+  },
+  {
+    "system": "Plants",
+    "id": 4,
+    "name": "Potato Mine",
+    "field": "info",
+    "issue": "Blast radius is 0.74 tiles, restricted to one lane; English says 0.68.",
+    "source": "土豆雷蕴藏着强大威力，但需要时间来武装自己。出土后，接触僵尸时造成爆炸。\n\n<color=#3D1400>伤害：</color><color=red>1800</color>\n<color=#3D1400>范围：</color><color=red>半径0.74格（限1行）</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：①</color><color=red>出场后，需要等待15~17秒才会出土（作为底座进行融合时，融合后的土豆雷类植物会继承已等待时间）</color>\n<color=#3D1400>②</color><color=red>出土后，接触僵尸时造成范围爆炸伤害</color>",
+    "current": "Potato Mines pack a powerful punch, but they need a while to arm themselves. You should plant them ahead of zombies. They will explode on contact.\n\n<color=black>Arming Time: </color><color=#8B0000>15~17s</color>\n<color=black>Damage: </color><color=#8B0000>1800</color>\n<color=black>Range: </color><color=#8B0000>Single tile (A circle with a radius of 0.68 tiles)</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles). </color>",
+    "source_sha256": "b7587245c9272c489926c330671b6c0afc06a6a3c81f04d03884f7ff3742a617",
+    "current_sha256": "7df74afd625317e87074e1deaa28ae532311763a73f8f9dde7dc05a8cf2a905c"
+  },
+  {
+    "system": "Plants",
+    "id": 7,
+    "name": "Fume-shroom",
+    "field": "info",
+    "issue": "Fume range is 4.5 tiles; English says 4.",
+    "source": "大喷菇喷射可以穿透铁门的烟雾。\n\n<color=#3D1400>伤害：</color><color=red>20/1.5秒</color>\n<color=#3D1400>特点：</color><color=red>射程4.5格，无限穿透，能穿透二类防具</color>",
+    "current": "Fume-shrooms shoot fumes that can pass through screen doors.\n\n<color=black>Damage: </color><color=#8B0000>20/1.5s (Piercing)</color>\n<color=black>Range: </color><color=#8B0000>4 tiles ahead</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Has infinite pierce, ignores handheld armor (Type 2).\n<color=black>•</color> Puff-shroom spreader.</color>",
+    "source_sha256": "a2353eaaccbbdcbc7ce37c470537ee6683e71faa621ade1d21623fb065a79c63",
+    "current_sha256": "1c12b6a6fc4ed6bd28eb11cb8b29d05f2b71626c3195d8761b65566cbfd30858"
+  },
+  {
+    "system": "Plants",
+    "id": 15,
+    "name": "Tangle Kelp",
+    "field": "cost",
+    "issue": "Recharge is 30s; English says 50s.",
+    "source": "花费：<color=red>25</color>\n冷却时间：<color=red>30秒</color>",
+    "current": "Cost: <color=#8B0000>25</color>\nRecharge: <color=#8B0000>50s</color>",
+    "source_sha256": "b945a577f8a550c12a2f6df38d609057a6451e9483416f2abffd96da1dd0a33f",
+    "current_sha256": "e1895dc3cdc1dfdd3df99b56855a3b8e7349352b225bc3144ef4936c14ab8fde"
+  },
+  {
+    "system": "Plants",
+    "id": 233,
+    "name": "Frozen Giftbox",
+    "field": "cost",
+    "issue": "Recharge is 30s; English says 15s.",
+    "source": "花费：<color=red>50</color>\n冷却时间：<color=red>30秒</color>",
+    "current": "Cost: <color=#8B0000>50</color>\nRecharge: <color=#8B0000>15s</color>",
+    "source_sha256": "f56dc285d4984ec41cfd89a13511fdc00eaee5ea3ff0791304e21b020c09567b",
+    "current_sha256": "4fa18dbe4357d43e660694ca01cacc0923c70f2c5f5cbdac80da5c8f380480c7"
+  },
+  {
+    "system": "Plants",
+    "id": 235,
+    "name": "Doubleblast Passionfruit",
+    "field": "info",
+    "issue": "Normal attack interval is 3s, not 1.5s. Both attacks add damage equal to 20% of current Type I armor HP. The giant seed deals 40 damage and shrinks size and HP to 0.7 times. Existing prose describes different armor mechanics and omits shrinking.",
+    "source": "发射可以腐蚀头戴防具的酸性果籽，大招发射的果籽更可缩小僵尸。\n<color=blue>SHUTTLE版联动植物</color>\n\n<color=#3D1400>伤害：</color><color=red>40/3秒</color>\n<color=#3D1400>特性：</color><color=red>飞行</color>\n<color=#3D1400>特点：</color><color=red>普通攻击和大招发射的百香果籽均会附加目标一类防具当前血量0.2倍的伤害</color>\n<color=#3D1400>大招：</color><color=red>消耗3000金钱，冷却2秒。发射一颗伤害40的巨型百香果籽，造成伤害后，使目标缩小（体型和血量变为0.7倍）</color>",
+    "current": "Doubleblast Passionfruit is a floating passionfruit that fires seeds at enemies.\n\n<color=blue>SHUTTLE Collab Plant</color>\n<color=black>Damage: </color><color=#8B0000>40/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Flying plant.\n<color=black>•</color> Each hit deals an extra damage equal to 10% of the zombie's max Toughness to the zombie's headgear armor (Type 1).\n<color=black>Ultimate: </color>Costs 3000 Coins, Cooldown: 2s; launches a giant passionfruit seed that deals damage to armor equivalent to 20% of current HP.</color>",
+    "source_sha256": "0b236b4f149f4b5a88baf8677e03157e26ffaf531520e1b194b536f60890c52e",
+    "current_sha256": "dec97410306a5c85f22ea30c221f488e7d777a1d40e6f9061956ddb54632ed1a"
+  },
+  {
+    "system": "Plants",
+    "id": 240,
+    "name": "Obsidian Barley",
+    "field": "cost",
+    "issue": "Recharge is 70s; English says 60s.",
+    "source": "花费：<color=red>500</color>\n冷却时间：<color=red>70秒</color>",
+    "current": "Cost: <color=#8B0000>500</color>\nRecharge: <color=#8B0000>60s</color>",
+    "source_sha256": "8e08dc675e9f76412c481ffba2938a49edd30da8afbb5c6330dc31fb518c67bc",
+    "current_sha256": "60d4116836b2984044536a0d33ee0f4ffd43ec16f8250b2a2dabe6c6ea81f44f"
+  },
+  {
+    "system": "Plants",
+    "id": 242,
+    "name": "Queen Endoflame",
+    "field": "cost",
+    "issue": "Recharge is 90s; English says 30s.",
+    "source": "花费：<color=red>200</color>\n冷却时间：<color=red>90秒</color>",
+    "current": "Cost: <color=#8B0000>200</color>\nRecharge: <color=#8B0000>30s</color>",
+    "source_sha256": "5fd449f934bc802a63e1362a8c246cf3bbb78ae8577eddba9f2bcc274abf41fc",
+    "current_sha256": "e50ef00540eed6651dadc4260be4ffd4faa36b73fb8fef54895a35629526a685"
+  },
+  {
+    "system": "Plants",
+    "id": 300,
+    "name": "Swordsage Starfruit",
+    "field": "cost",
+    "issue": "Recharge is 50s; English says 30s.",
+    "source": "花费：<color=red>750</color>\n冷却时间：<color=red>50秒</color>",
+    "current": "Cost: <color=#8B0000>750</color>\nRecharge: <color=#8B0000>30s</color>",
+    "source_sha256": "524584c5c5c5ba2f5ebb3c5510b1c28a1bc4aabdb66d051e559af5a54fc23460",
+    "current_sha256": "24bc2571f2334c1c0a63d81bac45cb44dbe923071bc39d00158aa9c4767051af"
+  },
+  {
+    "system": "Plants",
+    "id": 310,
+    "name": "Ultra Mecha-nut",
+    "field": "info",
+    "issue": "Source says healing by other plant types heals this plant equally, with 10 times healing from non-defensive plants. English instead describes 10 times healing from metal objects compared to Giga Mecha-nut.",
+    "source": "庞大的身躯会为全场承伤，而植物回血时，也会反哺自身。\n\n<color=#3D1400>使用条件：</color><color=red>神秘模式</color>\n<color=#3D1400>韧性：</color><color=red>64000，限伤1000</color>\n<color=#3D1400>特性：</color><color=red>巨型，高大</color>\n<color=#3D1400>特点：①</color><color=red>能抵抗碾压</color>\n<color=#3D1400>②</color><color=red>血量可以超过韧性</color>\n<color=#3D1400>③</color><color=red>为全场植物承伤</color>\n<color=#3D1400>④</color><color=red>其他种类的植物回血时，为自身提供等额回血，其中非坚实植物提供的回血量×10</color>",
+    "current": "Possesses a massive body that absorbs damage for all plants on the lawn, and heals itself when other plants are healed.\n\n<color=#4A2900>Usage Condition: Harvest Mode</color>\n<color=black>Toughness: </color><color=#8B0000>64000</color>\n<color=black>Damage Cap: </color><color=#8B0000>1000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Titan and tall plant, anti-crush.\n<color=black>•</color> Max HP can exceed toughness.\n<color=black>•</color> Absorbs damage for all plants across the field. Heals itself by the same amount whenever other plants on the field heal, and heals ×10 the amount from metal objects compared to Giga Mecha-nut.</color>",
+    "source_sha256": "3b25c437f414f4a8a871cd033327db77fa02e262f648c6d3ddec878a9ba7745f",
+    "current_sha256": "3f5868775385be761385dedd180b0a6bc1743c8a885b5058107cd3ce4b2a91da"
+  },
+  {
+    "system": "Plants",
+    "id": 355,
+    "name": "Frost Gloom-shroom (TD)",
+    "field": "info",
+    "issue": "Source describes four fume pulses within a 1.5-tile radius per attack. English damage omits the four-pulse factor and its ability description omits pulse count and range.",
+    "source": "向周围喷射施加寒冷状态的烟雾。\n\n<color=#3D1400>伤害：</color><color=red>5×4/3.8秒</color>\n<color=#3D1400>特点：</color><color=red>攻击时，向自身周围半径1.5格范围喷射四次烟雾，每次都会施加1秒寒冷状态</color>\n\n<color=#3D1400>基础强化(80阳光)：</color><color=red>攻速+50%</color>\n<color=#3D1400>分支一(200阳光)：</color><color=red>烟雾会赋予10点冻结值</color>\n<color=#3D1400>分支二(200阳光)：</color><color=red>烟雾施加的寒冷状态时间×2</color>",
+    "current": "Frost Gloom-shroom releases chilling fumes around that can freeze zombies.\n\n<color=black>Damage: </color><color=#8B0000>5/3.8s (Piercing)</color>\n<color=black>Special: </color><color=#8B0000>Attacks apply Chill.</color>\n<color=black>Upgrades: </color><color=#8B0000>\n<color=black>• Basic Upgrade: </color>(80 Sun) Attack Speed +50%\n<color=black>• Elite Upgrade Path 1: </color>(200 Sun) Attacks add 10 Cryo points\n<color=black>• Elite Upgrade Path 2: </color>(200 Sun) Chill Duration ×2</color>",
+    "source_sha256": "7af5f89f5cd71eac6a139e1c67ab8d28b7f50cccf12fa1acb2d9e4d8c0c232d8",
+    "current_sha256": "26f85b3c988ebb027f7312abfafa4c78f8a06c876fd8b1d460c0904e8c79d12e"
+  },
+  {
+    "system": "Plants",
+    "id": 362,
+    "name": "Gutsy-shroom (TD)",
+    "field": "info",
+    "issue": "Fume range is 4.5 tiles; English says 4.",
+    "source": "喷射近程的烟雾或发射远程的孢子。\n\n<color=#3D1400>伤害：</color><color=red>20/1.5秒（烟雾）\n20×2/1.5秒（孢子）</color>\n<color=#3D1400>特性：</color><color=red>可转向</color>\n<color=#3D1400>特点：①</color><color=red>烟雾射程4.5格，无限穿透</color>\n<color=#3D1400>②</color><color=red>射程内没有目标则改为发射孢子</color>\n\n<color=#3D1400>基础强化(80阳光)：</color><color=red>伤害、攻速+20%</color>\n<color=#3D1400>分支一(200阳光)：</color><color=red>伤害+200%，永远发射孢子</color>\n<color=#3D1400>分支二(200阳光)：</color><color=red>伤害+100%，烟雾射程翻倍</color>",
+    "current": "Gutsy-shroom can switch between a double spore shot or a quick short range fume based on its situation!\n\n<color=blue>Reversible by pressing R</color>\n<color=black>Damage: </color><color=#8B0000>20×2/1.5s (Long range); 20/1.5s (Short range, piercing)</color>\n<color=black>Special: </color><color=#8B0000>Shoots 2 spores at once. When zombies get within 4 tiles in range, sprays piercing fumes instead.</color>\n<color=black>Upgrades: </color><color=#8B0000>\n<color=black>• Basic Upgrade: </color>(80 Sun) Attack Damage & Speed +20%\n<color=black>• Elite Upgrade Path 1: </color>(200 Sun) Attack Damage +200%, now permanently shoots spores\n<color=black>• Elite Upgrade Path 2: </color>(200 Sun) Attack Damage +100%, range for spraying fumes ×2</color>",
+    "source_sha256": "3757d14a4d2a893ce20b88bfe058d9495e74d2e1299311d6129d59950ecdfd7b",
+    "current_sha256": "199f0612cb0fc880d07574304999ff9c38bfbcb4a8fbdd71867ff562d65dcb06"
+  },
+  {
+    "system": "Plants",
+    "id": 368,
+    "name": "Threetato Mine (TD)",
+    "field": "info",
+    "issue": "Source says vehicle contact does not make it burrow. English instead states immediate disappearance on vehicle contact; needs source-aligned wording rather than inventing a replacement behavior.",
+    "source": "出土后可以向三行发射子弹的土豆雷，爆炸后稍作休整便可重新出土。\n\n<color=#3D1400>伤害：</color><color=red>20/1.5秒</color>\n<color=#3D1400>特性：</color><color=red>低矮，可转向</color>\n<color=#3D1400>特点：</color><color=red>出土后接触僵尸时造成5400伤害的土豆雷爆炸并击退1格，然后入土15秒，接触载具时不会入土</color>\n\n<color=#3D1400>基础强化(160阳光)：</color><color=red>子弹伤害+50%</color>\n<color=#3D1400>分支一(400阳光)：</color><color=red>子弹伤害+200%</color>\n<color=#3D1400>分支二(400阳光)：</color><color=red>每60秒释放一次大招，5秒内对前方一行发射250发子弹，同时向0-45°的扇形散射500发子弹</color>",
+    "current": "Threetato Mine resurfaces after exploding and fires potatoes across three lanes.\n\n<color=blue>Reversible by pressing R</color>\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> When armed, explodes on contact, dealing 5400 damage, knocks back for 1 tile and retreats into the ground.\n<color=black>•</color> Re-emerges 15s after exploding. Explodes and disappears immediately upon contact with vehicles.</color>\n<color=black>Upgrades: </color><color=#8B0000>\n<color=black>• Basic Upgrade: </color>(160 Sun) Projectile Damage +50%\n<color=black>• Elite Upgrade Path 1: </color>(400 Sun) Projectile Damage +200%\n<color=black>• Elite Upgrade Path 2: </color>(400 Sun) Now unleashes an Ultimate move every 60s, firing 250 shots straight ahead over 5s, plus 500 more in a 0-45° spread</color>",
+    "source_sha256": "87cb87dd09b55e1c0c32470fceacea5d81c7f5dea6569aaf5e102a4329b5af34",
+    "current_sha256": "1f4773b21132908264037a700e2dfdf5d7be6c528ab66de7bb9802087fa44696"
+  },
+  {
+    "system": "Plants",
+    "id": 1258,
+    "name": "Bamblotus",
+    "field": "info",
+    "issue": "HP and the separate barricade firmness multiplier both use the English heading Toughness. Recipe is incorrectly labeled Tangled Debuff.",
+    "source": "能自我疗愈的冬笋路障，与同类植物成阵时会更加坚韧。\n\n<color=#3D1400>融合配方：</color><color=red>寒冰莲花+冬笋路障</color>\n<color=#3D1400>韧性：</color><color=red>1500</color>\n<color=#3D1400>特点：①</color><color=red>免疫冻结和冰封</color>\n<color=#3D1400>②</color><color=red>受到充能时，回血50</color>\n<color=#3D1400>③</color><color=red>每1.5秒回血40，上下左右每有1株路障类植物，此回血量增加1倍，自身坚韧度增加0.3</color>\n<color=#3D1400>坚韧度：</color><color=red>默认为1。冬笋对抗僵尸时，自身血量视作(坚韧度)倍，受到伤害则为(1/坚韧度)倍</color>",
+    "current": "A self-healing Winter Bamboo barricade that grows tougher in formation.\n\n<color=#3D1400>Tangled Debuff: </color><color=red>Snow Lotus+Bamblock</color>\n<color=#3D1400>Toughness: </color><color=red>1500</color>\n<color=#3D1400>: ① </color><color=red>Immune to freezing and ice-blocking</color>\n<color=#3D1400>②</color><color=red>Receiving a charge restores 50 HP.</color>\n<color=#3D1400>③</color><color=red>Restores 40 HP every 1.5s. Each adjacent barricade above, below, left or right adds another base healing amount and 0.3 toughness.</color>\n<color=#3D1400>Toughness:</color><color=red>Defaults to 1. In zombie collisions, effective HP is multiplied by toughness and damage received is divided by toughness.</color>",
+    "source_sha256": "47508f22415af5f66770c60ef5ede95b64269542c985ff0d9599ac9d1bb2dbc1",
+    "current_sha256": "fe39628aa0f609602a627262e1dd340685817fe7e64e1eca5904789585915367"
+  },
+  {
+    "system": "Plants",
+    "id": 212,
+    "name": "Jack-in-the-Box",
+    "field": "info",
+    "issue": "HP is 1000 in current source; English says 2000. This is HP, not Coins.",
+    "source": "能与部分植物融合，使其能产生或防御玩偶匣爆炸。\n\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>可以像普通植物一样放置（种植）在地面上</color>\n<color=#3D1400>能融合的植物：</color><color=red>磁性南瓜、磁性杨桃、磁性毁灭菇</color>",
+    "current": "The Jack-in-the-Box can fuse with certain plants, allowing them to generate or defend against Jack-in-the-Box explosions.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Can be placed (planted) on the ground like a normal plant, or used as a fusion ingredient.</color>",
+    "source_sha256": "ef6500cd40444ebe32f96fda255923bd69b25697675a641fbbf44a1966fc600b",
+    "current_sha256": "76f71d3ed13773dc2cd54f6d395d0d42e25a035ff1e28921aca9c9d9cd13d6a5"
+  },
+  {
+    "system": "Plants",
+    "id": 213,
+    "name": "Pickaxe",
+    "field": "info",
+    "issue": "HP is 1000 in current source; English says 2000. This is HP, not Coins.",
+    "source": "能与部分植物融合，使其能阻挡矿工挖掘或藏在地下攻击。\n\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>可以像普通植物一样放置（种植）在地面上</color>\n<color=#3D1400>能融合的植物：</color><color=red>磁性南瓜、磁性杨桃</color>",
+    "current": "The Pickaxe can fuse with certain plants, enabling them to block Digger Zombies from progressing or attack zombies while being concealed underground.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Can be placed (planted) on the ground like a normal plant, or used as a fusion ingredient.</color>",
+    "source_sha256": "abd2087414af0287a8f95f18d716cb2c6048214f15db666a2a8847bb6a2419ff",
+    "current_sha256": "1544fccdc0950f5ad2d7df3248a37102519773a777a6c7204b559707bfeb6fb7"
+  },
+  {
+    "system": "Plants",
+    "id": 214,
+    "name": "Chrono Core",
+    "field": "info",
+    "issue": "HP is 1000 in current source; English says 2000. This is HP, not Coins.",
+    "source": "能与部分植物融合，使其获得“传送”的力量。\n\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>可以像普通植物一样放置（种植）在地面上</color>\n<color=#3D1400>能融合的植物：</color><color=red>豌豆射手、坚果、磁性玉米投手、磁性西瓜投手、磁性毁灭菇</color>",
+    "current": "The Chrono Core can fuse with certain plants, letting them inherit the powers of chronoshift.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Can be placed (planted) on the ground like a normal plant, or used as a fusion ingredient.</color>",
+    "source_sha256": "421b78c0f8c4d9597c64d410ecbfe756f6fd5774b1385436a691b458a20f759d",
+    "current_sha256": "faa9132e6c401f1d6e41f33fa22e8c5feb5332bead050af0f1c2818c9c339ff3"
+  },
+  {
+    "system": "Plants",
+    "id": 215,
+    "name": "Mecha Fragment",
+    "field": "info",
+    "issue": "HP is 1000 in current source; English says 2000. This is HP, not Coins.",
+    "source": "能与坚果融合，使其为周围植物承伤。\n\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>可以像普通植物一样放置（种植）在地面上</color>",
+    "current": "The Mecha Fragment can fuse with Wall-nut, allowing it to absorb damage for nearby plants.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Can be placed (planted) on the ground like a normal plant, or used as a fusion ingredient.</color>",
+    "source_sha256": "d7557863234f889aabf97c4a1027dd2f79ec36f51e396d4a51698758f2fea7d3",
+    "current_sha256": "c1002b8ca603c0a8a07ca7a2bec6a603c5181e36812465abf56bb6db892be385"
+  },
+  {
+    "system": "Plants",
+    "id": 216,
+    "name": "Giga Mecha Fragment",
+    "field": "info",
+    "issue": "HP is 1000 in current source; English says 2000. This is HP, not Coins.",
+    "source": "能与坚果融合，使其获得大量血量，并为周围植物承伤。\n\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>可以像普通植物一样放置（种植）在地面上</color>",
+    "current": "The Giga Mecha Fragment can fuse with Wall-nut, granting it a massive amount of HP and allowing it to absorb damage for nearby plants.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Can be placed (planted) on the ground like a normal plant, or used as a fusion ingredient.</color>",
+    "source_sha256": "b7350250b60cd998ffbee14818d9cc3fb87ea6477d002485ca6726ca904176ac",
+    "current_sha256": "d6f3f29fdc0309de11de23085fa285dd26e79225f568eb8b2ba913734cb7ff0a"
+  },
+  {
+    "system": "Zombies",
+    "id": 15,
+    "name": "Scholar Zombie",
+    "field": "info",
+    "issue": "Current source describes body invulnerability and protection against Chill from Freeze buildup while holding a book, then brief invulnerability against new control effects after losing it. English omits the book-held protections.",
+    "source": "有学问的僵尸，最讨厌别人打断他阅读。\n\n<color=#3D1400>啃咬伤害：</color><color=red>400</color>\n<color=#3D1400>韧性：</color><color=red>720+1100<sup>[二类]</sup></color>\n<color=#3D1400>特点：</color><color=red>持有书籍时本体无敌，不会因冻结值增加进入寒冷状态。失去书籍后短暂无敌（免疫新的控制效果），然后移速x10，攻速x3</color>",
+    "current": "Deals huge damage alongside his sturdy books.\n\n<color=black>Damage: </color><color=#4B0082>400</color>\n<color=black>Toughness: </color><color=#4B0082>720 +1100 (Type 2)</color>\n<color=black>Traits: </color><color=#4B0082>Short-term invincibility and increased speed (movement speed ×10, attack speed ×3) after his book is broken.</color>",
+    "source_sha256": "af5f91977b4e5c88a6df87d1a146dbe3b92c18862b532a7ccb8a8930c8c612c4",
+    "current_sha256": "88a7924956520ef881ffc9c8ddc95161704299c0a224d9693f142c2ed627e3a8"
+  },
+  {
+    "system": "Zombies",
+    "id": 24,
+    "name": "Jack-in-the-Box Zombie",
+    "field": "info",
+    "issue": "Explosion radius is 1.5 tiles; English says 1.375.",
+    "source": "玩偶匣在转动中发出美妙的音乐，啊？！\n\n<color=#3D1400>爆炸范围：</color><color=red>3x3（半径1.5格的圆）</color>\n<color=#3D1400>韧性：</color><color=red>720</color>\n<color=#3D1400>特点：</color><color=red>行动一段时间<sup>[1]</sup>后自爆，释放玩偶匣爆炸，对范围内的植物造成100万伤害</color>\n<color=#3D1400>[1]：</color><color=red>5%概率为4.4~7.5秒，否则为13.2~22.7秒</color>\n",
+    "current": "This zombie carries an explosive surprise.\n\n<color=#3D1400>Blast radius:</color><color=red>1.375 Tiles (≈ 3×3)</color>\n<color=#3D1400>Toughness: </color><color=red>720</color>\n<color=#3D1400>Special: </color><color=red>After acting for a while, <sup>[1]</sup>self-destructs in a Jack-in-the-Box explosion dealing 1000000 damage to plants in range.</color>\n<color=#3D1400>[1]：</color><color=red>5% chance of 4.4–7.5s; otherwise 13.2–22.7s</color>\n",
+    "source_sha256": "29ce0c3fd539ee1c08b2550aac3f5119f88841c10377c0c375aa98aafc99de54",
+    "current_sha256": "4f7ec728a8cf6389ce2548deca47f781917474f8d646cd266c359b3c21c9a454"
+  },
+  {
+    "system": "Zombies",
+    "id": 38,
+    "name": "Mecha Gargantuar",
+    "field": "info",
+    "issue": "Source specifies the mechanical head represents the first two thirds of HP, continues after head loss, and lists status immunities explicitly. English omits the head proportion and continuation behavior.",
+    "source": "以沉重而迟缓的步伐碾压植物。即使摧毁了它的脑袋，也别掉以轻心！\n<color=blue>《植物娘大战僵尸》联动僵尸</color>\n\n<color=#3D1400>韧性：</color><color=red>3000（前2/3属于机械头颅）</color>\n<color=#3D1400>移速：</color><color=red>极慢</color>\n<color=#3D1400>特性：</color><color=red>巨型，碾压</color>\n<color=#3D1400>特点：</color><color=red>免疫魅惑、寒冷、冻结、红温、蒜毒、定身、余烬。可以碾压地刺类植物，或对地刺王类植物造成一次性的150伤害。失去机械头颅不会死亡</color>\n<color=#3D1400>弱点：</color><color=red>磁力菇类植物（机械头颅会被其吸取）</color>",
+    "current": "Another invention by Dr. Gargantuar, full-metal and will stomp on your defenses without hesitation.\n\n<color=black>Toughness: </color><color=#4B0082>3000</color>\n<color=black>Traits: </color><color=#4B0082>\n<color=black>•</color> Giant zombie. Immune to most status effects.\n<color=black>•</color> Crushes plants, deals 500 Damage to anti-crush plants and 150 Damage to Spike Rocks. Deals 1000 Damage to hypnotized zombies every second.\n<color=black>Weakness: </color><color=#4B0082>Magnet-shroom</color></color>",
+    "source_sha256": "f8a7f627b9c1ced0c6f13ba0ab786c5123c425106b8044ac712621f820442d39",
+    "current_sha256": "f03adeb5953196d46a6f5920b168a5c1bf915aeaae66c2cb50f06c1f6105dde2"
+  },
+  {
+    "system": "Zombies",
+    "id": 39,
+    "name": "Giga Mecha Gargantuar",
+    "field": "info",
+    "issue": "Source specifies the mechanical head represents the first two thirds of HP. English omits it.",
+    "source": "更坚韧的机械巨人僵尸。\n<color=blue>《植物娘大战僵尸》联动僵尸</color>\n\n<color=#3D1400>韧性：</color><color=red>6000（前2/3属于机械头颅）</color>\n<color=#3D1400>移速：</color><color=red>极慢</color>\n<color=#3D1400>特性：</color><color=red>巨型，碾压</color>\n<color=#3D1400>特点：</color><color=red>拥有机械巨人僵尸的所有特点</color>\n<color=#3D1400>弱点：</color><color=red>磁力菇类植物（机械头颅会被其吸取）</color>",
+    "current": "A latest creation by Dr. Gargantuar, this machinery of doom slowly approaches with steady steps.\n\n<color=black>Toughness: </color><color=#4B0082>6000</color>\n<color=black>Traits: </color><color=#4B0082>Inherits all Traits from regular Mecha Gargantuars.</color>",
+    "source_sha256": "861d2909791a723c7348abdc3572c261ee5298e68e54fb8d0df85276bae94e7c",
+    "current_sha256": "4e011f4786b94f260a95a94dcf0fc1235440056fd3cafe38986379653838cba5"
+  },
+  {
+    "system": "Zombies",
+    "id": 44,
+    "name": "<u><i>Dr. Zomboss</i></u><i></i>",
+    "field": "info",
+    "issue": "HP is 45000; English says 60000. Current source explicitly restricts targeting and damage to the leaning phase; English also retains unsupported source-absent old claims.",
+    "source": "僵王博士驾驶无畏者机甲，统御着所有的僵尸。\n\n<color=#3D1400>韧性：</color><color=red>45000</color>\n<color=#3D1400>特点：</color><color=red>通常状态下无法被选中，仅在俯身时会被攻击或受到伤害。死亡时，使场上其他僵尸死亡，结束本轮关卡</color>\n<color=#3D1400>[站立模式]\n①</color><color=red>会抬脚踩扁最右侧4列2×4范围的地面植物</color>\n<color=#3D1400>②</color><color=red>在右半场随机位置放置随机僵尸，放置4~7次。结束后，切换为俯身模式</color>\n<color=#3D1400>[俯身模式]</color>\n<color=red>等待数秒后，吐出一颗冰球/火球。冰球/火球会向左滚动，秒杀接触的植物，只能被火爆辣椒效果/寒冰菇效果消除。结束后，切换为站立模式，并进行一次特殊攻击</color>\n<color=#3D1400>[特殊攻击]\n①</color><color=red>在第2~4列随机位置空降3只蹦极僵尸</color>\n<color=#3D1400>②</color><color=red>血量低于50%时，改为砸下车辆，秒杀2×3范围的植物</color>",
+    "current": "Dr. Zomboss rules them all.\n\n<color=black>Toughness: </color><color=#4B0082>60000</color>\n<color=black>Traits: </color><color=#4B0082>Drops a trophy upon defeat. Incoming damage is capped at 5000 before reduction. Immune to most status effects, except Chill, Freeze, and Enflamed. Has multiple attack modes:\n<color=black>•</color> Deploys regular zombies on the right half of the lawn.\n<color=black>•</color> Stomps on plants in the rightmost 4 columns.\n<color=black>•</color> Releases rolling ice and fireballs that crush plants in a lane.\n<color=black>•</color> Drops 3 Bungee Zombies on the left half of the lawn.\n<color=black>•</color> At half health, starts to throw campers that crush all plants in a 2x3 area.</color>",
+    "source_sha256": "23b3acf1efac88c89b9fb1a006e4b1cf2180ce2c13d89dd409d5810484530f7a",
+    "current_sha256": "ffabe5f8538115473ede2a345c6a9ef4652bf921edcd92ffe2d2bcf0d8278908"
+  },
+  {
+    "system": "Zombies",
+    "id": 46,
+    "name": "<u><i>Dr. Zomboss Auric Prime</i></u><i></i>",
+    "field": "info",
+    "issue": "HP is 45000; English says 60000.",
+    "source": "击败奖杯僵王博士，夺回一切！\n\n<color=#3D1400>韧性：</color><color=red>45000</color>\n<color=#3D1400>特点：</color><color=red>拥有僵王博士的特点。血量低于50%时，砸下的车辆还会清空传送带</color>\n<color=#3D1400>融合要素及场景：</color><color=red>僵王博士+奖杯。在关卡[僵王博士的复仇]中，击败<BOSS>僵王博士，拾取奖杯时，两者会产生融合\n*在这种场景中，你的锤子和手套会被封印。奖杯僵王博士血量首次低于2/3时，解锁锤子；血量首次低于1/3时，解锁手套</color>",
+    "current": "I'm watching you every step of the way.\n\n<color=black>Toughness: </color><color=#4B0082>60000</color>\n<color=black>Traits: </color><color=#4B0082>Inherits all traits from Dr. Zomboss. Additionally, disables player's gloves and mallet on appearance. Mallet is unlocked at 2/3 health. Gloves are unlocked at 1/3 health. Thrown campers also clears the conveyor belt.</color>\nFusion Recipe: <color=#4B0082>Dr. Zomboss + Trophy</color>",
+    "source_sha256": "9af2e4c34f53892b3e70c529247eb3906518557f0de8fd1a819310cbd9c236fb",
+    "current_sha256": "00e2d9f329b31f1e2113da06b1adb9ce956c23ad3258ad0ad04082550de6fa26"
+  },
+  {
+    "system": "Zombies",
+    "id": 235,
+    "name": "Imperor",
+    "field": "info",
+    "issue": "HP is 12000; English says 18000. Source reduction scales per other leader TYPE, whereas English says per other leader present.",
+    "source": "败退的小鬼国王。但若逃出生天，便会卷土重来。\n\n<color=#3D1400>韧性：</color><color=red>12000</color>\n<color=#3D1400>特性：</color><color=red>领袖</color>\n<color=#3D1400>特点：</color><color=red>免疫定身、击退。场上每有1种其他领袖，自身受伤额外降低20%。落地后，调转方向，无视植物向右移动。移动至最右侧离场后，会获得一艘新的金鸡豪艇，以究极小鬼国王的姿态重新入场</color>",
+    "current": "Imperor in retreat, but once he escapes, he'll surely return.\n\n<color=black>Damage: </color><color=#4B0082>80/0.1s; 100 (bite)</color>\n<color=black>Toughness: </color><color=#4B0082>18000</color>\n<color=black>Traits: </color><color=#4B0082>\n<color=black>•</color> Mini-boss. Immune to stun and knockback.\n<color=black>•</color> For every other mini-boss present, gains a 20% incoming damage reduction for himself.\n<color=black>•</color> Upon landing, turns around and retreats, ignoring plants.\n<color=black>•</color> Upon exiting the lawn, he re-enters on a new Ark of the Duck.</color>",
+    "source_sha256": "eeca6336df02a5355116476e418afe6460ad72cccb750312018f1ea972d3fecd",
+    "current_sha256": "cbadd71129edaa7f05d325dd47eaf5c4f3fd7322883143906ea67fc73e7915d0"
+  },
+  {
+    "system": "Zombies",
+    "id": 332,
+    "name": "Eternal Wraith",
+    "field": "info",
+    "issue": "Attack damage is 1000, non-biting; English damage is 300/1.5s.",
+    "source": "穿雷掠影，伏尸现而鬼将避。\n\n<color=#3D1400>伤害：</color><color=red>1000（非啃咬）</color>\n<color=#3D1400>韧性：</color><color=red>12000</color>\n<color=#3D1400>特点：</color><color=red>3级僵尸。在右半场时每4~8秒，可以无视至多4格植物以尽可能穿梭至本行植物最后方，且对沿途造成伤害，若没有可无视的植物则穿梭1格。在左半场尝试穿梭时会封印此技能。被击杀时，对3×3范围造成500伤害</color>",
+    "current": "A wraith that phases through plants and strikes with imperial wrath.\n\n<color=black>Damage: </color><color=#4B0082>300/1.5s</color>\n<color=black>Toughness: </color><color=#4B0082>12000</color>\n<color=black>Traits: </color><color=#4B0082>\n<color=black>•</color> Tier 3 Evolved Zombie.\n<color=black>•</color> On the right side of the lawn, every 4-8 seconds, phases through up to 4 tiles ignoring plants, reaching as far into the row as possible and dealing damage along the way. If no bypassable plants are present, dashes forward 1 tile instead.\n<color=black>•</color> On the left side, attempting to phase disables this skill.\n<color=black>•</color> When killed by damage, deals 500 damage to all plants in a 3×3 area.</color>",
+    "source_sha256": "96b596e1a068a75b1d1d1e0054b1930b8bfcd0c7b9d56190885cb0c5d5f81157",
+    "current_sha256": "4e453bdfed30f0f619f03fc904da4762f1f609e8ce68a0d65dccf125a0fdec99"
+  },
+  {
+    "system": "Plants",
+    "kind": "repeated_recipe_heading_regression",
+    "issue": "Fusion Recipe is mistranslated as Tangled Debuff inside plant info.",
+    "affected_records": 218,
+    "records": [
+      {
+        "id": 1005,
+        "name": "Explode-o-shooter",
+        "source_sha256": "0a1d686cb184c710039fc451158187fdd977f7bde89e7a2d3023cc76dc52ba59",
+        "current_sha256": "613fd29a2e66a17c1333850688c8259c2a5adda1f6518e61ade3699eac5c65c1"
+      },
+      {
+        "id": 1006,
+        "name": "Solar-nut",
+        "source_sha256": "e47e4a51767f7c62542412f674c9b47e6f8acbab79246b6651663a9e3a916699",
+        "current_sha256": "9f3733ba08f52af8b0c97feeb3006ea30e908dd8c2e05d556fd73da29fb7cc34"
+      },
+      {
+        "id": 1007,
+        "name": "Peatato Mine",
+        "source_sha256": "d81ab186d4dec135786c26ced6420caa5871a6ec5e6a0bea6cd4b35d840b0807",
+        "current_sha256": "bdb05c1994d2cf802962300b4696ca7cdc7ab0c230fee7f54f51cd7d60ebef24"
+      },
+      {
+        "id": 1009,
+        "name": "Solar Mine",
+        "source_sha256": "378dd827f9e4cf3c5840c3b6691890ec0b260e58cc1cc9af0a224d24075e212d",
+        "current_sha256": "0bb7eac7ec44085f0dca77f0a6190cb032acf2b4bed456c85ec13aa464a84298"
+      },
+      {
+        "id": 1010,
+        "name": "Mine-nut",
+        "source_sha256": "6ecc121d37faf532c11f750160da49c18da5fbfdb3bb6cc4755ec4c9d2e2b34c",
+        "current_sha256": "444b82e6396f09e0e329975eb06009b6bef4247eefea007b63b772a59b6c025b"
+      },
+      {
+        "id": 1012,
+        "name": "Chomp-nut",
+        "source_sha256": "54c300add717cd84a7a700b67e77ae949e0089f0e9cb5150a64f0268c5d56965",
+        "current_sha256": "e8e99d44b937bb68fe5057b1bb7f12c5bb23b3e761bdeda85df360bdc5b52643"
+      },
+      {
+        "id": 1013,
+        "name": "Chompzilla",
+        "source_sha256": "659f92fd0e288686c925276ba852e368c55c42c11229d293cb337876639a8a1c",
+        "current_sha256": "07efb8a0eb6cf0a2c58acbcd8e2ec5a70f75fd7bafab445ffe1b0386484a6763"
+      },
+      {
+        "id": 1015,
+        "name": "Chomp-mine",
+        "source_sha256": "fe441a9d58345d1632a352f53f95abf1856105ccc3077400ff7d2ba57196a530",
+        "current_sha256": "7fb739496f6e85d9ccad8b7315a52eee2a0708a05fd5d8b6567bb0f4f4a1122f"
+      },
+      {
+        "id": 1016,
+        "name": "Cherry Chomper",
+        "source_sha256": "3ce7d95c46550e132cd16e9dd56d1bd2610fe96d19c20c37ec5aaa63227b26c6",
+        "current_sha256": "e7e45ed7e03f4c6c5a0d913b5dc229a6b92bcc06380dba9d7265cf8832441310"
+      },
+      {
+        "id": 1020,
+        "name": "Buckshooter",
+        "source_sha256": "85ec1e684452ae827de229d8b0e3fc63a5b875ffd2ec56c5344c2daf87476da0",
+        "current_sha256": "0765be8033ccd821ba0cfb8981077a681ef7cd502234aabeb8432fc7a431e91b"
+      },
+      {
+        "id": 1023,
+        "name": "Perfume-shroom",
+        "source_sha256": "35151c8700b4c7b11d9b856232fabc1082ec61a7d164900a7db61798d76aeb9e",
+        "current_sha256": "8eca19b7b793b8fd71fa4c8b4cf0bee6e5b3fc038803cc329202058fed3651f7"
+      },
+      {
+        "id": 1024,
+        "name": "Trippy-shroom",
+        "source_sha256": "bfb0ac5e54496f7dc27c91f89e099efcca4471e46dbd28494a382441be014880",
+        "current_sha256": "0b5aab74af04baf00aaeef04d40ebba5c66437d7fe765f4102af2d73651d6afd"
+      },
+      {
+        "id": 1026,
+        "name": "Charm-shroom",
+        "source_sha256": "d333eb77f8dc85c2558443777a2c483b640c38a65adf0ed5518172370e382949",
+        "current_sha256": "372ba9d9253c5e6749bbe6d603cb52e4bfbc70dd1dfd83d4e6d02e35a85ca949"
+      },
+      {
+        "id": 1027,
+        "name": "Tall-nut",
+        "source_sha256": "69e7fe783cf3bd08b42270e08fe2637b559f519734249df70e9f7a1476ac05fc",
+        "current_sha256": "6a1f8113f7e61ef56c32f3f45b44eef473a5225d52af4a1437a7eed14b42a10f"
+      },
+      {
+        "id": 1035,
+        "name": "Icicle-shroom",
+        "source_sha256": "3522972e44238759513088ec01618173b281405565ea736f844d6dd7dab3408e",
+        "current_sha256": "db3f2ec11d94248f13acbb80d257cbde7f24f4e1180f0cf420c3e16d27045eb2"
+      },
+      {
+        "id": 1038,
+        "name": "Shivery-shroom",
+        "source_sha256": "74ac9f34cf9f5b8d85edeaceb942dbcd82ef74aae8e421190140fda5056ae78d",
+        "current_sha256": "468ef7cfef1d8c59e6d2c41289883065fa3d4740610b35ece454e90768007ec5"
+      },
+      {
+        "id": 1039,
+        "name": "Frost Tall-nut",
+        "source_sha256": "c26666a050c7158acdc9eb80f243090f4992562c566364df59327734d83f11dd",
+        "current_sha256": "865b553940deaf24d40f0c9503427525e63550594e259eb5fa94221b4ca18845"
+      },
+      {
+        "id": 1042,
+        "name": "Frenzy-shroom",
+        "source_sha256": "ca959b8d1d0a185c79d3773de4fe34e321240e1c2f712ec6c92f01b1524af61f",
+        "current_sha256": "2391d1ee0e14c5ec56209b5521161c1e155a1c16153de99e8b32020502645446"
+      },
+      {
+        "id": 1044,
+        "name": "Boom-shroom",
+        "source_sha256": "f33f4e91101c237bbd030b796bb17337c6004af4a326675da3c03c0c809b7b8d",
+        "current_sha256": "7d76b46d831abce1e629a2ac957beeea16db69b352f4c4f0aa5a74ff5e5b572f"
+      },
+      {
+        "id": 1045,
+        "name": "Curse-shroom",
+        "source_sha256": "0e48ec71eed8deecdb7d897ef69ba9cd15d51389a4f2492dd547133a08c7170a",
+        "current_sha256": "aaaa9c2c08d95f4628a1050820f945c9fc0a046d634b36ff8340b69505b9efc2"
+      },
+      {
+        "id": 1047,
+        "name": "Squash-spreader",
+        "source_sha256": "f8185ceff81dda6d3c6db413fb943a77df0c025638565de83020b714ac77d15a",
+        "current_sha256": "5eb074383a12ef0b978db542fbf576735939e13a70dcec018cc96b0bc5d86d02"
+      },
+      {
+        "id": 1052,
+        "name": "Infernowood",
+        "source_sha256": "4fd14e8abe13c3168d1017dea66edbb8612ad4a26e8781ef193c67ce5866bc56",
+        "current_sha256": "1fcc1a04340f5109eb2c8187c8f6028112277a83a8b1459f534aed89cc4e7ff3"
+      },
+      {
+        "id": 1055,
+        "name": "Torchthree",
+        "source_sha256": "e41c076a239a1cc89f3d522377d5b726c0e41531fd5354d03516391fa648ce78",
+        "current_sha256": "67dd0c4ad37d5f125dc6a2670352ffd26040e56182fe0fb222c4809841612870"
+      },
+      {
+        "id": 1056,
+        "name": "Torch-kelp",
+        "source_sha256": "36fde32ed58dc0d332fe209500edaafbf599def07feca4a48f53c3e4bca1b22b",
+        "current_sha256": "6aface0c1dc9ce9717a4c8a214aa7298370a990125d9f65b67beaf4159d4ff5f"
+      },
+      {
+        "id": 1060,
+        "name": "Spikerock",
+        "source_sha256": "32a225ba637a315388bbd72b81c5cdbbe8d84e81d13c688bdfd67ea87bc566bb",
+        "current_sha256": "4d7a2e7d7148e87be1c9c89f5f3870119e5d9feeb4b3a7f1f4993e038be63983"
+      },
+      {
+        "id": 1061,
+        "name": "Torchweed",
+        "source_sha256": "610a684648198cd52d60607d2efafce92112f274c3a6111482e2bf51f548aa2c",
+        "current_sha256": "234b282cc3b3272375315eee3b8eecf0bed2035606123b3eac28a5499cbadcd6"
+      },
+      {
+        "id": 1068,
+        "name": "Frost Cattail",
+        "source_sha256": "a900f2cd124aa4cd5dd3773d6cbb94789861a8aa95f1d80e0926093019e4ae3a",
+        "current_sha256": "2e9605fd41d475fec1ed23a8984257c568bf5f118e698e22b9bb3aa56bf7351f"
+      },
+      {
+        "id": 1069,
+        "name": "Flame Cattail",
+        "source_sha256": "4ff2a57f91d627c27b6213b0911c59a02fccb3c00b4bb0364688ff59e9b9c429",
+        "current_sha256": "4045af4375f56a9bea6e0bed7ce57a9c4e4f10668981f55e3e8cfb6643e83d22"
+      },
+      {
+        "id": 1070,
+        "name": "Gloom-shroom",
+        "source_sha256": "7cf0aab0c88cbeb1118a6864d21923d7a892ff1ae6cdb4fc8512b4d0f20d740d",
+        "current_sha256": "d2e8edac87ad22337cceb6d5f146d3f8c164bf162b1cc1ac494826db2e4f93a3"
+      },
+      {
+        "id": 1073,
+        "name": "Flame Tall-nut",
+        "source_sha256": "bf5e160c7cdeef6f2d4ee2a91809227b51f2f850b5eded0e2dc8829001e59c90",
+        "current_sha256": "758732359640fb95b15a3c70d89adc07337dc3e9dde5a8d91378e888ba3f948c"
+      },
+      {
+        "id": 1074,
+        "name": "Icerock",
+        "source_sha256": "327d1f95606cfa7a00ff5c8921028906b0e3bf6ba7172e01632a082866661f5b",
+        "current_sha256": "0762a892d47e6629ba2f9a5d623c508c8d4b7e3e09b3fde29474bd428abecdae"
+      },
+      {
+        "id": 1075,
+        "name": "Hearthrock",
+        "source_sha256": "4a24801ac8c763dbc91dfe151064cf6779a5eb57f9699a192f89f927cecfe2f2",
+        "current_sha256": "add88c725f1db274429f14134083c1517b352be79c39935de408c73bd3b37ea4"
+      },
+      {
+        "id": 1076,
+        "name": "Urchin-shroom",
+        "source_sha256": "db32a6a811ec717c87707d815e12a008fc2abf69282ea8c8878442cf8397c24f",
+        "current_sha256": "ed8ee0fbdad12d2d439e1396d0ad47255bd3feeb0321645e47656322b20e352f"
+      },
+      {
+        "id": 1079,
+        "name": "Lumos Cactus",
+        "source_sha256": "6056075009db6e90afff29804c278977986a118b81df0c64b59f10b2ad183779",
+        "current_sha256": "e149bc166d769eda03f8b4f2f4e684c34f21ac7c801579b29cbff72db6f2ae6a"
+      },
+      {
+        "id": 1087,
+        "name": "Jack O' Plantern",
+        "source_sha256": "3fe019e439a2685034edf12edd56f0cec9776ac6c4492f748512701fbd0cb45f",
+        "current_sha256": "3126af065ea28368aaba8d5c302228af35130015bd16d13681a5c8115257c73c"
+      },
+      {
+        "id": 1089,
+        "name": "Starry Pumpkin",
+        "source_sha256": "50c66c5ca5ca1f3388023b83c1665428f1db5cc42623ae045d50f503a5ffec27",
+        "current_sha256": "6e3f715c22e42715bc795c76b5defeb8da8ab870f215d17c0e6abb62ced38463"
+      },
+      {
+        "id": 1092,
+        "name": "Pumpkin Morph",
+        "source_sha256": "5737f080979ab0bcf38fabcfaf45e2d1635b28f5046095787b092daab3b5545b",
+        "current_sha256": "a31a80cbdd4b8222948afcaec26ee4c8715f7a67ebfd7d6af22dc7f5cf070cf4"
+      },
+      {
+        "id": 1095,
+        "name": "Starpick",
+        "source_sha256": "8d2588e645fefb83fa413386724c4fa0c6360580bf0199d599b522408dca0342",
+        "current_sha256": "278789113ac65bb373c7cba86914eb5f54f885eeca3c4fd3377fb2e3994b5bd9"
+      },
+      {
+        "id": 1096,
+        "name": "Iron Star",
+        "source_sha256": "c70e439d213000a6e00b395386bf1eb7149d1cda1e33f542ba3bc0cb57713f46",
+        "current_sha256": "4f09f6a9cb303490a7aff88a4268ab6f62be99aad2575253cc776b74e67deab7"
+      },
+      {
+        "id": 1097,
+        "name": "Steel Pumpkin",
+        "source_sha256": "9c3b0b672cc44333de4800c88e531f06362205d98d64a95acde3da6df9e44634",
+        "current_sha256": "2c4f74340246cc7fef743e42450d658c0c05486f5080072ad125922487918791"
+      },
+      {
+        "id": 1102,
+        "name": "Magnet Blover",
+        "source_sha256": "402a2decdfbb7b842159b29fe33eef048d94ed880a77f912405d929b794a5d18",
+        "current_sha256": "2e5c3088459c4cb47e5c859d1b320ad9fa0f059740c856617ce93fd6e901c48c"
+      },
+      {
+        "id": 1103,
+        "name": "Magnet Cactus",
+        "source_sha256": "4c5309f8616cf49e08e9f0a5a178063b0c3a15d0a04565741c1900c2fbb2a3c1",
+        "current_sha256": "7154b9a48c034ed629df23a2187b576d20ab1ed09f8c4ddcf9591158a5ca9c6b"
+      },
+      {
+        "id": 1110,
+        "name": "Pumpkarrier",
+        "source_sha256": "3838bab3c756ec35a8eeb2278aa408f0950c1c67de61eecddfa884c9e05be279",
+        "current_sha256": "c7d42e5bb2810c26ee22cf3ef03759d35b4680caf826802d7209771d200cbc2a"
+      },
+      {
+        "id": 1114,
+        "name": "Butter Pot",
+        "source_sha256": "a729a867c3c1c1ce68e7c84823731758d5cba4ecddb62277c0ecad18459ea074",
+        "current_sha256": "869134fc0e896a901c390e399b113d74c13231828d651e58fb0eef026f3e6302"
+      },
+      {
+        "id": 1117,
+        "name": "Clove-pult",
+        "source_sha256": "9cc4227dff930b9b5be134255bbf7c45b85f72e93250d77a9269582bd60dfbd7",
+        "current_sha256": "ea6575f1a83dbe7d447804d65f1dcc19d9be949351d6d8cdaed313e3eaab0e43"
+      },
+      {
+        "id": 1120,
+        "name": "Cob Cannon",
+        "source_sha256": "ca6098480dcef989dcaedd7527d32f252c78540d98ff0a5f74c305451f55d5e8",
+        "current_sha256": "1779a708cb5b0907c9dd1224d75416be906398a7257957be72b64d05ad0e1363"
+      },
+      {
+        "id": 1122,
+        "name": "Pyro Cannon",
+        "source_sha256": "942d3c5c92a513375b659676ffb7c33b7dde1120f1c8633263082a7161a7a13a",
+        "current_sha256": "0f5f22a984fe665e585fb5261311d1364a04e67fd1bf3575bee044c0c792345f"
+      },
+      {
+        "id": 1123,
+        "name": "Cryo Cannon",
+        "source_sha256": "a10f4d645c8945429b45ada0ad39cde80f97e434890b147bdaa76dcd448c67dc",
+        "current_sha256": "7ce88b38ce89938d829f8a2d17114b0ff7455862916b988f68de29312a132e3c"
+      },
+      {
+        "id": 1125,
+        "name": "Melon Pot",
+        "source_sha256": "f7e5e3a26f65c50a496c80f8023eb4190210e909137b53a70a3b8ec3607a9664",
+        "current_sha256": "3e4e57f4fc29eb284e75df7b1cc09c324101d87b601226a602f327d66fa7afde"
+      },
+      {
+        "id": 1129,
+        "name": "Mecha-nut",
+        "source_sha256": "228281ec9a8f40855a665e82009642fd472a3038868aa6ec946984e9a81f002d",
+        "current_sha256": "f95f2794c18ba2c2674046463eed16ba70409aae4b533d34383bb9781f4055cd"
+      },
+      {
+        "id": 1131,
+        "name": "Umbrella Rind",
+        "source_sha256": "7074f1c815e4af42acfb77d21ab4096349edaa3bf0de4d6b9e89fc7a6649645b",
+        "current_sha256": "55e82ba4c21f2160045b0f9c097c12a35532f7edb33a8f4a14d360adc086c303"
+      },
+      {
+        "id": 1132,
+        "name": "Melon Mortar",
+        "source_sha256": "bfa4cf3807dc824bb44316aae23148901a71bbcea1cf474bd72d89d909dc0314",
+        "current_sha256": "b499a805b40afaa29f7f328e69837c35c1add261f1839001222b796d5203986c"
+      },
+      {
+        "id": 1133,
+        "name": "Umbrella Pot",
+        "source_sha256": "c932d9f279cdc6f18e52ae8cb0f8cb4233f782baf7d0700b1a98385e99f9a2ac",
+        "current_sha256": "2dd22877749380d17e843c3579a0dd0d3bc28a2c85e26949b963beb80e0454b4"
+      },
+      {
+        "id": 1140,
+        "name": "Twin Marigold",
+        "source_sha256": "4f1b7f65e046dfac37179252a97d52145bb9ddc074849920e6e08a3f120f27c8",
+        "current_sha256": "d03e414141eab71829bff6eb74f1e7936866015f46ab42e039a138ab10b0fc20"
+      },
+      {
+        "id": 1143,
+        "name": "Silver Umbrella",
+        "source_sha256": "00d894f57ee993ce54a76fb95faa8963259af8801a3c5be42022cdaf3ad289d1",
+        "current_sha256": "beea35f097797f89aeb906c6c643769916e6ab9760255e796110a7c7a8005366"
+      },
+      {
+        "id": 1147,
+        "name": "Hypno-nut",
+        "source_sha256": "2d5f07c270442774dc53150527f85863ba6b99e9a056b8e7352b7fc7c2ef5d03",
+        "current_sha256": "8ab2995b903ea33ab6e1b3f87a69b26e4a11f0b03efc45ca0f33452152916455"
+      },
+      {
+        "id": 1148,
+        "name": "Alchemist Umbrella",
+        "source_sha256": "a669095be6e246f6478a1db3b0517f8f54c3b1f5874ed6ce4c16c3f432f46a1f",
+        "current_sha256": "6e10ab390e9442bff9abc5111fdf48864c850da21a1680ba6b325901b2fa5338"
+      },
+      {
+        "id": 1151,
+        "name": "Giga Mecha-nut",
+        "source_sha256": "0f26c207a8eb335af49f5fa6b34f8b975ce7e2f0bbb5a1d863071e89373a49ae",
+        "current_sha256": "15eaee6130d3d708003c08b8752d7a18f99034d7206a9c1e59d87adf6b94539a"
+      },
+      {
+        "id": 1152,
+        "name": "Buck-shroom",
+        "source_sha256": "89b0703442d67ca7c0d6f389e7994f2d9c5ab09188db9290b323f8505d794013",
+        "current_sha256": "531adecda2961a97361f7af3e6c29ec860910692b4bf537b9f837a13827e434b"
+      },
+      {
+        "id": 1159,
+        "name": "Rust-shroom",
+        "source_sha256": "bb1e38ae563381bf17cdb2af333c4bd8ffcb5c12383cb48610a8d06cfa8aea5d",
+        "current_sha256": "a0d123e0a3a0e2fcfd18072149db432817b2ddd43c32aa0f9ec62b71550dd619"
+      },
+      {
+        "id": 1160,
+        "name": "Football-shroom",
+        "source_sha256": "387a1a09858da9244bbccb2a29ecbc5f878a6cb4e6ae3428d5ed2c1f6d091cac",
+        "current_sha256": "e99f9efdcf70455b7f2233b244eb966b6df6fe7d4aa4b0d8b889bf8dbce8021c"
+      },
+      {
+        "id": 1161,
+        "name": "Titan Pea Turret",
+        "source_sha256": "83e21a7650baeae5d11b6d267845f62e75ac62eae8c34344d57c6adf3c5f8041",
+        "current_sha256": "2632d29f7c67ed7f1e8ef8c4562404d951da874bcee9b7070cb3f8ee666528c3"
+      },
+      {
+        "id": 1163,
+        "name": "Chip Mine",
+        "source_sha256": "838cd3346d94d588d7f9e8bca5d03f04151541b9f488f862ea23faf6c89bc9b0",
+        "current_sha256": "f616acf404abfb4ecc6a47f7871e956566d8daa6a9c3074fe3988c8870c17ab3"
+      },
+      {
+        "id": 1165,
+        "name": "Blizzard Commando",
+        "source_sha256": "60d23ba9c5f6c14f72b08e2ff6e1241607a2ad9c729e8336464443c1305988d3",
+        "current_sha256": "6b378ec84bfdff38fb789b45d215c7dcc07ba8b298ebb52ffbadcaf5517757ab"
+      },
+      {
+        "id": 1167,
+        "name": "Blazer Snipea",
+        "source_sha256": "187cdb92fcc215483a29b98a7bee1d8bf71c891befec1a7bd6989a245e4890f1",
+        "current_sha256": "f24dd4aed9532aaf9cd568f6ea1963d865c9be9f376dd7b68bff764a0ff5d537"
+      },
+      {
+        "id": 1169,
+        "name": "Pumpkin Bunker",
+        "source_sha256": "19c4b7a058d74aaad43d5090e432dceab0f3c264e5f2e196e46d1a890dc1814f",
+        "current_sha256": "9e4fa87532a035468fabf6de97887ee167cf484825ef888f21313187258e545f"
+      },
+      {
+        "id": 1170,
+        "name": "Nugget-shroom",
+        "source_sha256": "1691c137630d13d1a2b03bd3a59af16f8c9c3ac08e40621185dff513dc5c4ebd",
+        "current_sha256": "685cf0887ff81f6be05c0bb898b6285b28507f745ce4c05ac7e6c777ad36e4f5"
+      },
+      {
+        "id": 1173,
+        "name": "Spicicle",
+        "source_sha256": "fbc29b54d0284cd2e74ed8ee78f439460d630867a6ba4957fa0424fb06ce8baa",
+        "current_sha256": "1c8c5dc0b297e2c0519cd1b5987a5f5f491fd3577078b71ec1112c55c056d605"
+      },
+      {
+        "id": 1174,
+        "name": "Chomper Maw",
+        "source_sha256": "0f84d0eb895e9d7d54b45ddaf258be4fce1caba9217518d9c34f7e4febfbbf2c",
+        "current_sha256": "ee413e23544e2e44412ec20c7039bfbea8f611fd88dcdb46b98f32cb5b9c65af"
+      },
+      {
+        "id": 1175,
+        "name": "Kraken-shroom",
+        "source_sha256": "cd619b905f7ba6b0c0bc3365b5f88da5eae51ae891e320c8904ee9059e9bda25",
+        "current_sha256": "f593b1c035aa19cad46c5b10dff51ba3622c10f31a1ff9938dee932d49724ff7"
+      },
+      {
+        "id": 1179,
+        "name": "Pepper Popper",
+        "source_sha256": "c9c0bf3b49c82646c9db2c6f12ad4b4f0f65634ccc252d6b04918bc3e5f7eb73",
+        "current_sha256": "440aef7ac7fcc8d7ae01aac12095ec7656f863848f8ba1016f639c887ec05dc8"
+      },
+      {
+        "id": 1182,
+        "name": "Frostburn-wood",
+        "source_sha256": "985e308c4b411ab1d8e0fc7082d7dfd7e26f894f738cfb9cacef5afcd1d75281",
+        "current_sha256": "1742102b80af6c0fe9e479feefaaf48d5629042fc891158a0bb7697e08209b0b"
+      },
+      {
+        "id": 1185,
+        "name": "Lumos Umbrella",
+        "source_sha256": "a8732bec0fb8ebc4fe77c007590698dd861399dc970936715bbb3c54ccc61cce",
+        "current_sha256": "f21113337e5a6e58f2c0a11205688cb5af539d2c691d803f91b68a7f8d2bbfea"
+      },
+      {
+        "id": 1190,
+        "name": "Pumpkin Mine",
+        "source_sha256": "73e0f7429d15a4ca6ca960dcdf92aa9cce3b931e7504d50ae80d83a37a72a373",
+        "current_sha256": "d0eb81a1fd3c767c2ba0362dd82fb112c3d95a7fddc9f57782aefd1dc7d74bea"
+      },
+      {
+        "id": 1191,
+        "name": "Doom Cactus",
+        "source_sha256": "42ce3ac96c55f59fd3c70b09b47e4cd8328402c67554909e6e505703f370460b",
+        "current_sha256": "db7daee445b7b2aee24a9d7738c3c5c2636dcaa967e3771a2e77729904b0cc08"
+      },
+      {
+        "id": 1192,
+        "name": "Doom Chomper",
+        "source_sha256": "c4228f014e02f488041b38666aec01809f905381ff1970a8c8110e2660893cd5",
+        "current_sha256": "08f6520ffc5d6fdcf69cf2c3f2e8932531451c876689184d092209d078c1aab9"
+      },
+      {
+        "id": 1194,
+        "name": "Doom Pea",
+        "source_sha256": "fb58a309b7c4a9d5669f011a56d58b888815da0b25528ec37864c2ca16c1dbf3",
+        "current_sha256": "790ea936ff56c1ecc521ea45177342acdb779afb9a08120cbe9d7e9a6131a65c"
+      },
+      {
+        "id": 1199,
+        "name": "Doomwood",
+        "source_sha256": "c920865c064e5c872249bb033a3b381cad3cb4d4988e2e2e1d3d8da9f401253b",
+        "current_sha256": "68660dd919da557ac2b09b92b4a1ee016fe4d6ec22e5d9da8536119ba2840b2d"
+      },
+      {
+        "id": 1203,
+        "name": "Baby Corn",
+        "source_sha256": "1ba683a76b6e61a5f5ee5fcca3555d4fce8bd0dc130e415080d1c6309221b668",
+        "current_sha256": "9d0662d5fef6eaf24582805514cf58d1580a3e208be32066145bf692901dc6f6"
+      },
+      {
+        "id": 1207,
+        "name": "Bombrella",
+        "source_sha256": "5c77a870efd267969243d11af830ffeadae332ef47d7a09f2cab74436e7e5dc3",
+        "current_sha256": "0c18ccefce2f2ccde2977b82ae927424b727005dd08caf9ed796dfad732b5d3f"
+      },
+      {
+        "id": 1208,
+        "name": "Chrono Pea",
+        "source_sha256": "c1655da0f1ac729f91b9bb38599b122ad24efe75f40cbb413ac2c19a8cfc162c",
+        "current_sha256": "ac7e89af290f693516af57d331c907d94667bf5af5c13499ee0a48da5340a07d"
+      },
+      {
+        "id": 1211,
+        "name": "Bolt-pult",
+        "source_sha256": "4edbad8c2c3cd54c5b1d41461329528e3dbcf6e7ec2eff6b8f24aa793e96cc66",
+        "current_sha256": "ae24c03836998fd2573965ef55b280754cb00901d5a6e1773a1964f94399fc23"
+      },
+      {
+        "id": 1212,
+        "name": "Frozen Cherry",
+        "source_sha256": "1e0d7515a37c92847115092617b6fa7c05f1b4053222c5ebd97165987516ef3e",
+        "current_sha256": "11914b5f371ca94b715463b4a1358d9352b8877a33b1770ccf197ccd014ce0d3"
+      },
+      {
+        "id": 1215,
+        "name": "Chrono-nut",
+        "source_sha256": "0dbb5049a68654c32e4d1b93326adbf140ccd59aaa260f456f304feba292ae9f",
+        "current_sha256": "0f8207fc1a2f5b83e9bd0f0e6f798ca5001918c467bd55d7d9b2b55612f2f211"
+      },
+      {
+        "id": 1216,
+        "name": "Pea Drone",
+        "source_sha256": "7ca519bfcdaaaa130c5880ea455a477b9f737c84e549a185ca8ed417fecd6a0d",
+        "current_sha256": "1df0f42c0d3583b1edb14c8ef5d50128409174622766a62e94f53762c347b326"
+      },
+      {
+        "id": 1219,
+        "name": "Spruce Sprayshooter",
+        "source_sha256": "f187d9322e87469323a136c052b27597482625de09f327a2db414d22735b84d5",
+        "current_sha256": "c4f31e9317ae7a3b9e6db5c08632fad6aed6e3b50737975a13f72b5af5b827c2"
+      },
+      {
+        "id": 1220,
+        "name": "Spruce Supershooter",
+        "source_sha256": "c07e7547bd56feca39a53df2036567b1e592910fb2eaa0de2cd923d469a01e22",
+        "current_sha256": "9fb7f85fadbcdcf43e7bf43af4a6bcf0fc55aa013d7292c07b882d67d98dd536"
+      },
+      {
+        "id": 1221,
+        "name": "Snowbloom Spruce",
+        "source_sha256": "1a1501fcf790e68326847e8b86f092f32823629f443cd7e98074d1fb60774a6d",
+        "current_sha256": "74e4a4ebc0380501f46f5f1ce95ff89918f8160505049cf7626e29d4dc7c862c"
+      },
+      {
+        "id": 1223,
+        "name": "Spruce Firnace",
+        "source_sha256": "b418a2885341f2b5a20e80890ba1084e43158c3eb3e4ed7d14c42abc5b3fd94f",
+        "current_sha256": "08503520d90723a1f1307c5f84b30bf78401d8263788c3b94b5fac4ebcc8057b"
+      },
+      {
+        "id": 1224,
+        "name": "Saw Firnace",
+        "source_sha256": "dff63390246214e122bde38117d10187c8892a268b327fa7861a174da96c0377",
+        "current_sha256": "c01d5d862345cc9a7fc637cc80da76d0ae9af7f92a0eadf6884ddd8572d44ad9"
+      },
+      {
+        "id": 1225,
+        "name": "Lotus Firnace",
+        "source_sha256": "6c3383b57d5d4abedfd5c58e4fe95082f622eff4141b61d151239949075c8999",
+        "current_sha256": "d27b1572181afbff631955dadb5b52de5232bf6a73bad9632ba959ecd75395b0"
+      },
+      {
+        "id": 1226,
+        "name": "Aloe Firnace",
+        "source_sha256": "aef3c31d22aa3c5454e2922fa610905ac6fcac346e5e573715a05640bb5ec921",
+        "current_sha256": "0c950285acaf810fcc2d1185acc56bfa7918b686ec1d8ab44610aae30fd63fa0"
+      },
+      {
+        "id": 1227,
+        "name": "Aloe Alba",
+        "source_sha256": "1b2a4103646c7c58590492dda063016bf50f7eee95b580ddc8893efce5c0b80b",
+        "current_sha256": "e4ffef6cc8b631e27f02f8094c3a88887c4506453383f479b2d9abe77f862432"
+      },
+      {
+        "id": 1228,
+        "name": "Icy Squash",
+        "source_sha256": "22295e741f723d32d527c58044ea4bc25f5cecb224831104b397b572f6d528d1",
+        "current_sha256": "3770692b524c4ba1ef1d07f3a27bdb97b29a15763fe491b02de13955d77540de"
+      },
+      {
+        "id": 1234,
+        "name": "Firnurse",
+        "source_sha256": "9cc201f76b84a83f1b3ba6e70a98136cdd5c5b8b00bfc0069481c1ccb4b1351e",
+        "current_sha256": "b2c6d5bb737c483ac053ce944ee2319bf8b4cf1a6c9f5b76452a6cb5f4a1633f"
+      },
+      {
+        "id": 1240,
+        "name": "Threetato Mine",
+        "source_sha256": "180e5829a30dbdb6fa15d52e4a557d3943e919ceb8b3bf3990ca83e775c1d07f",
+        "current_sha256": "5ad28711c329f6db454825c7255c28ae6099b4a240a7edf4d037acb29e25b6e9"
+      },
+      {
+        "id": 1242,
+        "name": "Doombox-shroom",
+        "source_sha256": "7b1af966be485f28579304b73bfe58537f88c52e42b0454724efb04b22bfaa80",
+        "current_sha256": "7ef4dcea6f6f62325ce54d1c8b39c039a5a744a5f1d716e117669eb01ffa6874"
+      },
+      {
+        "id": 1243,
+        "name": "Cherry Pot",
+        "source_sha256": "fdf59c0fd8ab1165a1b9ad1c0fc0bb0a7d3250e7ceba286e026553cbdc3f72bb",
+        "current_sha256": "f4e0c2950950fb13ad980df4f2c6e6a0c8d51348f6e55522dbfa77d578ac1537"
+      },
+      {
+        "id": 1247,
+        "name": "Spruce Ballista",
+        "source_sha256": "e7d2e91969a44f1008ab2e8a90910d6aaf540a2e24b346ac72ea499733a2ce4b",
+        "current_sha256": "15eecc88ff59d70875650e600ab58ae15e240b7cb0a21845dbf741796534c1d0"
+      },
+      {
+        "id": 1250,
+        "name": "Squash-nut",
+        "source_sha256": "05f67c667f3c36fdfa29a794cf51e2487845458a1ec166ad8474f078931451d6",
+        "current_sha256": "9ae8ceab34fbf693dfffd31dc73b65cacb267521f5ac9f0d8172db3978fb076e"
+      },
+      {
+        "id": 1254,
+        "name": "Atlantis Ballista",
+        "source_sha256": "cd4f86f2a45025250750af22e249a9c7daa0f33fd484274565ed273ce1989246",
+        "current_sha256": "5946f76c443e6bda65453a3d3a3713e7bd806e17a7917b671d5a770bc39a1f63"
+      },
+      {
+        "id": 1258,
+        "name": "Bamblotus",
+        "source_sha256": "47508f22415af5f66770c60ef5ede95b64269542c985ff0d9599ac9d1bb2dbc1",
+        "current_sha256": "fe39628aa0f609602a627262e1dd340685817fe7e64e1eca5904789585915367"
+      },
+      {
+        "id": 1259,
+        "name": "Bambloe",
+        "source_sha256": "d22b5438456627845c6e80976753bffb2d41248779bbad5b8038777374d45a49",
+        "current_sha256": "847d2f100fce9a183c2b0ce5a582798e88583e8a706285c942a4c9567debebb0"
+      },
+      {
+        "id": 1260,
+        "name": "Bamboo Shooter",
+        "source_sha256": "fc530016cfc6bf8d8e7b6e6e4c3f16e1e5e5ea88582ca724e4cffa50329e81e9",
+        "current_sha256": "5e7ce7672fe34d3dbb9033e50428307718e786253b88854f862d241f9e26e73f"
+      },
+      {
+        "id": 1261,
+        "name": "Melon-nut",
+        "source_sha256": "8352396b07ee10119960a48f2bf682a9b6f0366e496c4500f715eaa05e94cd14",
+        "current_sha256": "82cdd053a94ca11423238416a429308958eeebe118044ab59aa37a463cdc08a3"
+      },
+      {
+        "id": 1262,
+        "name": "Cabbage-nut",
+        "source_sha256": "0113684af4ab32ad69658b3e603e9e7c21aaf98444d77fc8b4f2e3f1ed2998d0",
+        "current_sha256": "17f8a5d85917af35dc7cfe18a2af74f2920303df539753ed06525a5d093ba1fe"
+      },
+      {
+        "id": 1264,
+        "name": "Bamblade",
+        "source_sha256": "a9355e1c8fe49a0268b5836671961e5f7a60808a9d794cf7b06dac5cd9c60488",
+        "current_sha256": "7cb0e2327bbd42bcdba1019def003822f45a318331358a1ffd912f42330b4792"
+      },
+      {
+        "id": 1265,
+        "name": "Bamboo Firnace",
+        "source_sha256": "99e28e0c261fe63fccde0773a9d3d8fca76d69acfa960f54a9dc3c8939b72f85",
+        "current_sha256": "ee51fd85c57ed72d96444f56bf58eafc1561be3fb76be96ec56ba2fe6b80835e"
+      },
+      {
+        "id": 1266,
+        "name": "Jugger-nut",
+        "source_sha256": "a7dee1947d1e41d26fa18e7c5f2e47289a41e524215edb3d42e14439fb357fa7",
+        "current_sha256": "7486a86a82d919d91e9d1da740b10019d0f2ece1863a52f5483c976008435eab"
+      },
+      {
+        "id": 1268,
+        "name": "Hypno Repeater",
+        "source_sha256": "ebd79cdb99e861fd515d8f874cd54d3f7d441edf23bc0b0ddaca44480be940a8",
+        "current_sha256": "da79ffd720d6ac6c9f2ad16a4c5b77271f063fb2b9836ce754e752810f8d95b4"
+      },
+      {
+        "id": 1269,
+        "name": "Split Hypno",
+        "source_sha256": "5a3037923ec283842ebe5a5f92ac0fccccc806cf08798ce301462bfc28a7d92a",
+        "current_sha256": "3186641edd5f3391d2c5d148c32e88d8679b96808ab07242b5128c136f0d1046"
+      },
+      {
+        "id": 1270,
+        "name": "Gatling Hypno",
+        "source_sha256": "c2db5409f0437c8fe7e11851ee23be5b4f6e37cb5373d7f24b685f8a5d6d6733",
+        "current_sha256": "fa178a01e78c0a5d5da5b9472c21efce4b1f853ecda1beae824a5543c80fb0a0"
+      },
+      {
+        "id": 1271,
+        "name": "Tri-phoon Commando",
+        "source_sha256": "671df1b769c061ee019d1af8e8389f1c5021e9e1d635adc80699b1ff94303d6a",
+        "current_sha256": "a06c9faf72d438140d0cc4b18008d297f0f98fd9af440eee946179635f42877f"
+      },
+      {
+        "id": 1272,
+        "name": "Berserker Snipea",
+        "source_sha256": "bf0fe236e553a79bb44390e55168a822f317f4b9277b4b3ca37f3ae6e65cc1e1",
+        "current_sha256": "0d912f11c5993627513dab6aaca6503c555f85f6784a9228c4ff39948bc42eea"
+      },
+      {
+        "id": 1273,
+        "name": "Camo-shroom",
+        "source_sha256": "8d0d8473be7733df7f8076a5bcf1f7c5bd1d0732fd5b113a9a7443c38b918196",
+        "current_sha256": "01f6e732011568a54e64f632fcc79f9e7691ab79fe000810579a9b4991eab3fb"
+      },
+      {
+        "id": 1275,
+        "name": "Fallout Blover",
+        "source_sha256": "c23d7fa8cc00217dc4b4deda0364009532b1cc0ee4291ea4b6ce2e4f4d30816b",
+        "current_sha256": "5a98079263e542927ac965852180e51767820d1b3eb4f90225a2d529e0965064"
+      },
+      {
+        "id": 1276,
+        "name": "Breeze Blover",
+        "source_sha256": "66c2905345f01d840071395736ffd8d972175fab23fa2306a445d829071747f7",
+        "current_sha256": "1b605c40bf2f107e2819ee2e423c5c665cf12800ebd8d545e04100229e5ce0af"
+      },
+      {
+        "id": 1280,
+        "name": "Slice-pult",
+        "source_sha256": "166e603cbec4d801f6ba74d281327a854907268889124d7bdbbf8ec4d7d52ae6",
+        "current_sha256": "c1ee67c04c6328a5b3376bdd91448e5e6e6205c099b3ad81155d18b61f66e615"
+      },
+      {
+        "id": 1290,
+        "name": "Snipea-shroom Squad",
+        "source_sha256": "adb9402f0c650df4eac19b9b0b7dbead0eef0de56c9440c87d6cb685edad2b25",
+        "current_sha256": "648da05d6916dde7bf288d522de9327cde34681cfd3d988e5315e62347b2ca5d"
+      },
+      {
+        "id": 1291,
+        "name": "Shark-shroom",
+        "source_sha256": "9c3d11c1897c1d57b672ac869466c5cf06fdd3a47d7a22dc36c9454ad2432b90",
+        "current_sha256": "d2d2d2a77e7a0a13e0463adcc8bbabd8540f955e16945bc7023c35938e5893ec"
+      },
+      {
+        "id": 1292,
+        "name": "Brainstorm Commando",
+        "source_sha256": "57b1d81fcab94c1a78203305ed4025380db268e9750787132c4e5cd35dbe3f17",
+        "current_sha256": "3a03eccd4be4c4961f5d3fdcef7cf5ed91befea0662b3d5c2c856bc8d515ee43"
+      },
+      {
+        "id": 1293,
+        "name": "Sea-nut",
+        "source_sha256": "5ddbd362b747c4a85b0755ab16e44b02558a1c82d69c61b38dbbd2bf3c64160b",
+        "current_sha256": "3ac8fa5765d40597c0f72025165896fc4943a6e7b6a4053d3687946465a6231a"
+      },
+      {
+        "id": 1294,
+        "name": "Hermit-shroom",
+        "source_sha256": "606ad5503321e9bd6c615f0abef64f41669d5f83a3e4a1f328ce3c549930a473",
+        "current_sha256": "2a36d48b1eca007e49eec0eeb73f21f36ce30c837c931328f87c0e3a66a6c527"
+      },
+      {
+        "id": 1295,
+        "name": "Three-nuts",
+        "source_sha256": "7c3151bd6b6105baf766f205b626c4bb4e014dc544f35c0ccbe90c786fef4fbe",
+        "current_sha256": "fbc8c15c4a38807607a5a01f6370e33746bc006429fde6093ed5b311d4da5aec"
+      },
+      {
+        "id": 1296,
+        "name": "Marigold Mine",
+        "source_sha256": "584dcc6d36c95616b60c4186565e3e42f300e86a97c77eb0f6e84e014f652972",
+        "current_sha256": "b09816344683cfad1c7c8e0da8dbfaa3a45523ee5021614b258e6fc91cf2cc7c"
+      },
+      {
+        "id": 1299,
+        "name": "Nut Shell",
+        "source_sha256": "ba3ad262ce0fbbb349c7dc697290f902563ea4a24a246153a8d6b2936998f3bf",
+        "current_sha256": "b34e622e7c1e7644bf474e74e3e3931f2931704ba0d06054b1b149138e81ac4b"
+      },
+      {
+        "id": 1300,
+        "name": "Brood-shroom",
+        "source_sha256": "1da77c20ede58e980ef04be360cfd8f950e4a3ed8a8e1d668b11d1e31b49cccc",
+        "current_sha256": "7b299e2a841ea0290b12399ebb5b4cba879c7b49d2ffcba473807346fe2feedd"
+      },
+      {
+        "id": 1302,
+        "name": "Minnow-shroom",
+        "source_sha256": "f8bd4953b063c506196966cbd4a0af3b396a8732c9a65b48821f03afb79d8263",
+        "current_sha256": "8f23c7f7fe61eb7b6ae03bc1ffc721bee1f1a9899981241241af5dcc516999b9"
+      },
+      {
+        "id": 1303,
+        "name": "Orca-shroom",
+        "source_sha256": "55525b067551518a88f419a2ef4b9098a3706124dcccaa3c737ccd58d1dc98d9",
+        "current_sha256": "7664db16a258931b370914421447bd6910ee4de81a8d66aa589b50f488df31a5"
+      },
+      {
+        "id": 1306,
+        "name": "Football Gatling",
+        "source_sha256": "f229bcf6e241819dd7553d8c9b30a1cc73c74ac88d55a16b3a857a66cd5ba295",
+        "current_sha256": "44634fc771bf6fc54b4d9e82579459ff176bd99e0f887fb6148da635613a91dc"
+      },
+      {
+        "id": 1307,
+        "name": "Solarfruit",
+        "source_sha256": "811c23587505aae20e478c4df3a15bdb1ecf71b1ef997050bf5196ccaaa4e534",
+        "current_sha256": "1a5e132a2f0b383a8e6faa8b4797161ba4160db57df1dfd8f3997bdc4f967480"
+      },
+      {
+        "id": 1308,
+        "name": "Solar Flare",
+        "source_sha256": "50f4b59d51baddb9ba4bf391b07f1a09436c1f5c9edf44808c432abf3bde3124",
+        "current_sha256": "e4fdd0ee53606a9787b3e018113b1f7a1ee729b295e2adc084ae630aa74662e3"
+      },
+      {
+        "id": 1310,
+        "name": "Sturdy-shroom",
+        "source_sha256": "4c6ba2302e4e50ee2fd3d2042a01bbeee27bcb9a8910350f0be3fe216cc89118",
+        "current_sha256": "3bdcbbeceb22df945c6aa883f52b3cd325f8a251e0b9324bf73ab20b3750a661"
+      },
+      {
+        "id": 1312,
+        "name": "Wallop-shroom",
+        "source_sha256": "f0ac14d9ab9fc4b2d29e0196c0e66056eedf48d530b724afa3cd7d9619b5496e",
+        "current_sha256": "78d29be1430303c920a0990f0163050ab40e6902fd708c2b46a0d0480b3c9faa"
+      },
+      {
+        "id": 1315,
+        "name": "Metal-pult",
+        "source_sha256": "ac096ef98c464ae4acdde744a492640e783277a50c81013a344ca1f7dd809135",
+        "current_sha256": "3e9a317065b12803a3210c8bfd8894a4c74b21adf10d04c722fd9175cbe72e9a"
+      },
+      {
+        "id": 1316,
+        "name": "Rift-pult",
+        "source_sha256": "c260992138e7bbb62bd2f19a9a2b58ff5e20a8ed3592f3a8f513d79fc8fb9f86",
+        "current_sha256": "ab93a83a3837dab7422c51532a1dbb4fc7554586e10fbc31d5a0e9d29f2898bf"
+      },
+      {
+        "id": 1318,
+        "name": "Pumpkin Pod",
+        "source_sha256": "8423b508021eac45f65bec8f7d12d361a3ebca3cf33cebabb931d9c729544bdc",
+        "current_sha256": "cefbfd641295ef312f1438a8b5dcae09421465285906bb04f4e3a22385efa816"
+      },
+      {
+        "id": 1325,
+        "name": "Sundae-shroom",
+        "source_sha256": "14851cb00f440469d0a5cbad3b8668cff0a915ebe6c0be842abafa84a21dcbe0",
+        "current_sha256": "45b9d5df859eb75f82415ca4b4ca2d5f555bb5a5bca6167632b36f847931fe48"
+      },
+      {
+        "id": 1326,
+        "name": "Comet-shroom",
+        "source_sha256": "4f292f5417d95b9b7adf908c8b046798049c4b597ce0db79baf013d0ac5a20dc",
+        "current_sha256": "76b683f060396267005074f2b6ee07cc4f3cb08499e7d923f0f548b87a88dae1"
+      },
+      {
+        "id": 1328,
+        "name": "Stench-spreader",
+        "source_sha256": "5831302e1fb7cf99b4283326e5013471c36542d37774cb963a1d372d5d281c00",
+        "current_sha256": "3f50b0b63086286160e090882c687ee7265dd04a7f8dc8157b4738852a443366"
+      },
+      {
+        "id": 1329,
+        "name": "Plaguebringer Snipea",
+        "source_sha256": "c9b5707a788184953de7de86c882feb675bc05cd70f93e7a09c469f231e38976",
+        "current_sha256": "684bd64e070991e836db90db7e4931a93395b765979e9fe01868cc6e711ac5a5"
+      },
+      {
+        "id": 1330,
+        "name": "Cherry-spreader",
+        "source_sha256": "fef81fa2c3cd04cd26712b24c4eca4fcd07cb68e81ba3e4d424fd4596e860482",
+        "current_sha256": "422cfdb2b336d20d251edfe7a3b8254b4ffd72c25d9451498bba5ab8dc16bd8a"
+      },
+      {
+        "id": 1331,
+        "name": "Dynamite Commando",
+        "source_sha256": "32b61101ad62711a018b6c36955bf43f837aa21fe8591f5c42d5075067849ee4",
+        "current_sha256": "ba56bc899ca0cf90a50e0237b6c831834a5fc16aa82a7df81b99efa7b1da8fe7"
+      },
+      {
+        "id": 1332,
+        "name": "Black Cherry",
+        "source_sha256": "6ad78f38b7fa7ba4691fcc5589fc573302715bda85114fe3f550874141b635e6",
+        "current_sha256": "7d9d59c3c35c8cac5147784dcc29df5ec5bd17993bd30fae61421ed6ba4903ac"
+      },
+      {
+        "id": 1334,
+        "name": "Sea-shell",
+        "source_sha256": "2b252ac5cf3aa1fca7e15ea0673c2d4fa92ea4d278ca3a9beeccc22ff454694b",
+        "current_sha256": "286e5500dac36d0f9085661d2d350462e545bc80c479644a31f64734aa50b049"
+      },
+      {
+        "id": 1336,
+        "name": "Hypno Pepper",
+        "source_sha256": "4afc5c2045f459d10da21d5681d8e27124bc6b1683927368ea87c826e91c7e17",
+        "current_sha256": "76be01e3abf8ee7263ba3fc19f29eb64ee60635bbe46062ba67bec20d139d7f7"
+      },
+      {
+        "id": 1338,
+        "name": "Aurora Plantern",
+        "source_sha256": "52791dc91c086884f9b2e111b223a57cbf91d13bc4f091684c880b5f0aa4d012",
+        "current_sha256": "8c150aa876e784835b4fe673053918acb52d5f5875bfaa35ff9ad8bdfab0a08b"
+      },
+      {
+        "id": 1339,
+        "name": "Land-mine",
+        "source_sha256": "aadd3a8ec816432a3bf7c549a66a42a7fc9d1d7820326365062d03649a74ddfb",
+        "current_sha256": "6067ac3c086b311db99e20de9fec0f10cd7805957b1b4749d8ebe01bf73a8580"
+      },
+      {
+        "id": 1340,
+        "name": "Sea-mine",
+        "source_sha256": "ceab439e281004fdf776a21b4a04b75b5ba25d0d55ba859f1475405985089f24",
+        "current_sha256": "893aa183172bfc025e08404506e23ed247ebc4d8b1761be4cfc9063166f0e872"
+      },
+      {
+        "id": 1341,
+        "name": "Blacklight Plantern",
+        "source_sha256": "592a2a2a2209420fb1cd4058ede19d5dbd2fc55ec4c5f5b2721216b44acfdae4",
+        "current_sha256": "1f6c719a33ec203024573e55d022c8093441c98359ef22162320a732d5d3d712"
+      },
+      {
+        "id": 1345,
+        "name": "Doom Squash",
+        "source_sha256": "0bc56313cdf554ff365109ff3ce184b22a6647a7da887a9adbc1b918e4c2c289",
+        "current_sha256": "c56c817bc2aa3ccd3a1027464b78fe6738e19ea19b2687e63039dcf7d15fbc44"
+      },
+      {
+        "id": 1347,
+        "name": "Multipeater",
+        "source_sha256": "6f8729ccbe2fabc915dd170d1c1ffb1253ffea70ec53d6296e75138c45d18115",
+        "current_sha256": "b361edd1fdc1d457792309a451d57a489fd40c1db6511bc73bbbab4af1924c56"
+      },
+      {
+        "id": 1348,
+        "name": "Solar Blover",
+        "source_sha256": "f4c3c0a169b49276d773c94e9f0e8ddfe3687f7abfc7ccac6a1c0ba595693d75",
+        "current_sha256": "d777aa34d2964462b88384861c1b977f15c2ab94347944956a287c3bb7f95500"
+      },
+      {
+        "id": 1349,
+        "name": "Puff-kin",
+        "source_sha256": "888725b9379c7adf4cb61cf5618c0066d6e2b0853c414943ea39f3353c5bea62",
+        "current_sha256": "e1c3187b99b8e5bd4229196a4a5bc930491a5372b5d8b01583d8a36792255dfb"
+      },
+      {
+        "id": 1350,
+        "name": "Fuming Pumpkin",
+        "source_sha256": "330200329e153a6046a2b46ca6940f0b4fd0bdd6419a370c100f3719f2d52838",
+        "current_sha256": "80417aa767987d5a2f796c21800b8abc208d628d3ed10d813926063e25813cd5"
+      },
+      {
+        "id": 1351,
+        "name": "Solar Squash",
+        "source_sha256": "2c5f172dbc6329788e25d0bfebbc8505f6bb0edcd2db8e7bfde4845144b052f5",
+        "current_sha256": "0a28c9f4f43750c4466933751db438d9ec5db19e70ff2f6cf842837a63bc432e"
+      },
+      {
+        "id": 1353,
+        "name": "Potato Masher",
+        "source_sha256": "34f9d59241e4f011c5ddf4f7844a6bf04ab7ea4efb446eef9ef4b8c695559e2a",
+        "current_sha256": "e0a33dc0fb954f2ca038f95d48c165d0ab523b2efb147352e38495a5d0215aa3"
+      },
+      {
+        "id": 1357,
+        "name": "Scaredy Pot",
+        "source_sha256": "84a7852de4aae54eccd08a34a84b4c76dd94079e7b1cb782baf7a17347375031",
+        "current_sha256": "34e44210ea58f0af62b2bd9a12c13898ece27bd7ad233b71418e8049192a9778"
+      },
+      {
+        "id": 1358,
+        "name": "Ray-shroom",
+        "source_sha256": "cd817969cc22e7db4c2460fb3f85d8703900e0cfe12b330e134249cd6e1044ba",
+        "current_sha256": "79c0e5f564905d45f2f6a0ba2180ae8af1d6a3e877e265565b9e4eed216ef6fa"
+      },
+      {
+        "id": 1370,
+        "name": "Squish",
+        "source_sha256": "c37400a0a104023d5b22d78265e60cae7a21f2bf9ab1a792f62a3a6bbc85ef1b",
+        "current_sha256": "fef996edf8fad6ba4b0830eeb4b052a24f1d121542b8a5891f7535d5b6b6913a"
+      },
+      {
+        "id": 1371,
+        "name": "Doom Pumpkin",
+        "source_sha256": "ed1ce8395a58576a5d1e140b414e236ed48c0afeb1c3e094485eb280c4a99d63",
+        "current_sha256": "ba656c50b63de717b8bf7068b4550acfa9fbbdd0ec7b01ddc2df2ad9b9b7096f"
+      },
+      {
+        "id": 1372,
+        "name": "Spike Pot",
+        "source_sha256": "e052d1553a15c409b5cc34d490b5032c904606f8569771edee4ccfe5a2d45727",
+        "current_sha256": "c8ff89aeeaa1a356d62805d881f34e59c0fb3513cff4cf003418f4b305609a9f"
+      },
+      {
+        "id": 1373,
+        "name": "Beamshooter",
+        "source_sha256": "9e2c5f4acbad40adfb818189648c421383ffa0777e87cf0c5cf9c7e334a1f39c",
+        "current_sha256": "8e039d3e5fcd95390a0e92d2732414653f6b9273790d2eeb3f88ceca9de1aa39"
+      },
+      {
+        "id": 1375,
+        "name": "Coldslaw",
+        "source_sha256": "217fd25b628431b23623fe810975fd0722ccc411782f6e5aadca446485c11c51",
+        "current_sha256": "c3c0ef612a0cc26bd045ec1613396c83d0d0b31eed7aae433a0eb3be7b5bfb70"
+      },
+      {
+        "id": 1377,
+        "name": "Tingle Kelp",
+        "source_sha256": "b037589f08d20c989d27ae492d86b991da56fb79662623a9c4add7f983d2cb6e",
+        "current_sha256": "f62b28a904da57150dfc7871c65836ada5a3e99ffeb970e82744d779960857c7"
+      },
+      {
+        "id": 1380,
+        "name": "Hypno Pot",
+        "source_sha256": "48f5dcf141afe08e7a531b080408ce696cf0f114e4d4b148b736d7fcf0d9c253",
+        "current_sha256": "a5cb40493fb3dbe554aa2c3fce34dd77f712e1101f3445ff907a439731dbd0ee"
+      },
+      {
+        "id": 1381,
+        "name": "Rebeamer",
+        "source_sha256": "7f075c90a94faf8d7f7d8a254afcd007eb472db9bf02f2fad42c4d3d81666820",
+        "current_sha256": "f594aba67998664b8dde31ad3a14cd8eeb422b3831937a8cd0c64b4e79a9e1bb"
+      },
+      {
+        "id": 1383,
+        "name": "Gatling Beam",
+        "source_sha256": "7b30eedcf61d13881bc463af5409c2d2d5e2c9d48690d94dad35acaf643a8db5",
+        "current_sha256": "0fdf8cc1b9399383d6ebe0498c134caa7d43f0d98c6672dff0e737d8dea7094b"
+      },
+      {
+        "id": 1385,
+        "name": "Poison Pea",
+        "source_sha256": "6574af9f34bc5053ca0cc4c229e213e74376d130b619f19282aab68efb1a76d7",
+        "current_sha256": "16b5318bd465c8534b69540dd05b5055a07f931381d36a874670606d223837a1"
+      },
+      {
+        "id": 1390,
+        "name": "Jawbreaker",
+        "source_sha256": "6cd59e0e1df435ff144e0a0f3d5c89ac268928dba1ab3b6f1ab5cb60c21a2ae8",
+        "current_sha256": "8b41e01f7c1a516b9edb183a14099c397768538b1d2299e6446da1c800529089"
+      },
+      {
+        "id": 1394,
+        "name": "Hypnowood",
+        "source_sha256": "de1afa0078788db7b67e7484e5a033eda7c3f75b918347bc9423cb6b702fb69a",
+        "current_sha256": "c6e7237e26b527db42578d321684b6c7cd657af94a8ba21ed265b6010f97a319"
+      },
+      {
+        "id": 1398,
+        "name": "Kimchi-pult",
+        "source_sha256": "173253d6ebb6e20bcda4548ec5a4b658a2e418e77919353f9ed41efbd0711a9d",
+        "current_sha256": "f21dbce71031e16ce8b0de31821e35ee93b2a2eaeb9e14c748f56e166f4cc1be"
+      },
+      {
+        "id": 1400,
+        "name": "Popcorn-pult",
+        "source_sha256": "948acb191f6ebe8ba5c25ec9e8cf81925601ed932246e8f0146a37831c06c418",
+        "current_sha256": "8d2f5de7fae43a6eba3efd7d99ad5ca0b34612fddef447358811f7ce8a6b9bf2"
+      },
+      {
+        "id": 1401,
+        "name": "Ice Mine",
+        "source_sha256": "b037f0911767f9cc976233445fdfb8c3c440de245d192bb9ee4326fb127e07be",
+        "current_sha256": "a8e771c615a42452d2ac48cd7f7717b48f6e435e3d017e2fb73541fe8f8ce9ab"
+      },
+      {
+        "id": 1403,
+        "name": "Hoarfrost Lotus",
+        "source_sha256": "027b16656f923421f37b3fe8ed6d00c585b8c3a92bb3040a8471d646bb8ea34c",
+        "current_sha256": "71af7da35c50b8911f43e095cdbb5424d9a27174c63715335b4d3205b2edd6a2"
+      },
+      {
+        "id": 1407,
+        "name": "Pumpkommando",
+        "source_sha256": "e151804a835009b94ba24369468d7218f0394c771086dfb3850d4965ac952bba",
+        "current_sha256": "065c9f83d8809d18a65f984b1c35ba95a6c2fcedb6ef810199a6ebc865c07f3e"
+      },
+      {
+        "id": 1408,
+        "name": "Doom-pult",
+        "source_sha256": "9f1f8e7e8b7a1b56f1c5ff483117860a3914757eab53628e92168fe226933aae",
+        "current_sha256": "c368854554daa62cd6483553328e7c43d74404d476a549640026a26fbabe49d4"
+      },
+      {
+        "id": 1409,
+        "name": "Aloe Nivea",
+        "source_sha256": "27e48d41e6e397b1228c46228e02d88c41e325f2d1040f46616fef8529739347",
+        "current_sha256": "83ee51aaa7b2f032876591e0091533df4af49ac50c76daff6384197ef1fe7eeb"
+      },
+      {
+        "id": 1411,
+        "name": "Debris-pult",
+        "source_sha256": "fe5fb4cfd0d78420889d3803dba61e6c705e885be994b995f61827bea6b8eedf",
+        "current_sha256": "b08a2ddbbb7dc6083d5f9805f0bd12ef3d02781ec5f64dffefb01c8d9e982c48"
+      },
+      {
+        "id": 1413,
+        "name": "Pyro Pumpkin",
+        "source_sha256": "f99f24671a4fc48833f1e780785db7ce300d72d8b74ef909752b08cc801eb99e",
+        "current_sha256": "70ac0e1fddad0c8350501efa5431b16cfb46961a0c4e9414f949950db584f949"
+      },
+      {
+        "id": 1416,
+        "name": "Snow-me-not",
+        "source_sha256": "5b9ecb4647eb355209a8c5112d65ab06ef6d598e2d4a7ada86ea9cb7c36257ea",
+        "current_sha256": "8e473bc6712b8a6b1e5423f6eaef319a8142cf1dddc15875335d3938e484f48e"
+      },
+      {
+        "id": 1421,
+        "name": "Hot Potato",
+        "source_sha256": "9bd5ad71c50bb6bfcf2d62ddfc016df166ea4f6ba0c5aa0759cc6fc1b6c5d596",
+        "current_sha256": "cf0d6480d718bda7d8d0e496d71771b9b3504496d5983b2ca44df5943440db00"
+      },
+      {
+        "id": 1423,
+        "name": "Pea-nut Commando",
+        "source_sha256": "e606a3779614ebbb033167b159bc336075563e31a7cd14b01193fb7559955eb2",
+        "current_sha256": "44961536515ca44cebd61f30aa6bc0500952d04d4de935cc6b634991f5070a33"
+      },
+      {
+        "id": 1424,
+        "name": "Snapper Snipea",
+        "source_sha256": "31b9bc9f6702a8ad0536bdde640efd5a7c3505db8b95bd64b3a8c27a7a8dc42a",
+        "current_sha256": "74daa25fa7581d36c52499c095617fb66597d4cd1423a0ad7dd6ff6aa24bea2e"
+      },
+      {
+        "id": 1425,
+        "name": "Speedy-shroom",
+        "source_sha256": "0b2e683e167ea0ea1753df3b8db14e65ff196445e50f7174fe79f1de39a63ceb",
+        "current_sha256": "454a0d482e6d03ccfc35eb7b0b4d5e75b2c1e7307fef272cca85cbae529fd420"
+      },
+      {
+        "id": 1429,
+        "name": "Starcaller Snipea",
+        "source_sha256": "002d4798bbebc025166e808ce041bd61d435c659f33c0af5250d0ab90881fed4",
+        "current_sha256": "92cc3eb2587f36f77f4b25f11874599d69e349e9cfc4fdcd9938d00bf81a39ae"
+      },
+      {
+        "id": 1430,
+        "name": "Torch Driftwood",
+        "source_sha256": "6d34d8e4144bb38e3b3760caf5fba5e83f6969c748590582ce4420eef1527ded",
+        "current_sha256": "398230621c38f3b34df2eff3dde07ca13ce563ac8a8e406dc6756048f2c22e95"
+      },
+      {
+        "id": 1432,
+        "name": "Peatato Commando",
+        "source_sha256": "e934d65b9392573e1e70ab419e3a74c4bb74137e889d1e8a73a0052e0da2736d",
+        "current_sha256": "9bd195894c06e5a85e051db0aad9ef90d7a75c715d5623a2e87f96946fe447de"
+      },
+      {
+        "id": 1435,
+        "name": "Three-pumpkin",
+        "source_sha256": "55a5b53281b27834fbe059d89006abb5bff02f92ec1384239d9c8d2d87105b69",
+        "current_sha256": "175b89a14921ef59e5b0b73a0ee112941d3e8f3f07f32121509a75a21b3ae587"
+      },
+      {
+        "id": 1437,
+        "name": "Blover Pot",
+        "source_sha256": "69bb0ee221dc1979c1f37836630077098ae3845165e8b84ac615ef6e1c214017",
+        "current_sha256": "a403e21aa7278472a61aacb5c204488b00597ad1c610962459a2bbd5aa289ee6"
+      },
+      {
+        "id": 1438,
+        "name": "Caltrop-shroom",
+        "source_sha256": "8b2da5d6963f1d8d84715428f9d761bc93a8aac79702439b39367c1062af344a",
+        "current_sha256": "07b8d8a23f9f08a0b32f546b3340b5efc4ce3012d6b8f19ba404ee3e9d2b8af7"
+      },
+      {
+        "id": 1440,
+        "name": "Doom-spreader",
+        "source_sha256": "fe43fd46fdbfb5e0b0735301236017b0bb95d41926c97be3f4b3fa698940cce8",
+        "current_sha256": "a83f57fd0344d37e393013ce1fe97cee85ccd7dc1104086e2f55de1fb5ea2512"
+      },
+      {
+        "id": 1442,
+        "name": "Tri-pot",
+        "source_sha256": "bca53b5399d928f17dd4b1a83f3825e23da7ed997bbf7fdbc456a5603fa94fa2",
+        "current_sha256": "653244c1bd6a0816fe58c40fe6a9331f3c5c171370c641c55b20125905adda1c"
+      },
+      {
+        "id": 1445,
+        "name": "Flurry Commando",
+        "source_sha256": "007ede287b869de3f1b69a3ae99b8b98d45abce8391a6796dc04201a4e368efd",
+        "current_sha256": "70e5139685a7324e86702c281ef84f016ab3a8a8535b11ade4b306f07153779e"
+      },
+      {
+        "id": 1448,
+        "name": "Fearmonger Snipea",
+        "source_sha256": "3c1668fc0f586f0346a8ac1d9ecbc4452d9fa66df2520d4c2d54c69641f162b2",
+        "current_sha256": "7642d19253be07328c117663dcd8e77fc7167eabfc2cb94736e5b18c8bf55936"
+      },
+      {
+        "id": 1451,
+        "name": "Cherry Pop",
+        "source_sha256": "2e8455caff2035ac64917f7636f82800d5ba0e991e9724476a37f327148b64e6",
+        "current_sha256": "152b1e3e273bbae364371620631c6c34920ef32229071475556000d44a2e893c"
+      },
+      {
+        "id": 1453,
+        "name": "Bush-shroom",
+        "source_sha256": "316b10ec58abd8a43d037ef2b6523d335d3f2ea46f25e102e8ba20a7a08f44c4",
+        "current_sha256": "0c4f5787d0b31c30ec979349b389d504856ebb9e1fb4180e1cd60468b5f758ab"
+      },
+      {
+        "id": 1455,
+        "name": "Doombrella",
+        "source_sha256": "801935424a0ffc2f125717591d4bcb866420b79ad952d0bd948ecc229d8db445",
+        "current_sha256": "cade872e2b8969c551321defe4397bc8a6d691771d9bc5c20cf74fa4921d5249"
+      },
+      {
+        "id": 1456,
+        "name": "Gulper-shroom",
+        "source_sha256": "8848ca363e75f7f727f0288f618864a6c9f6ff1a593b148fead81e91d884bd9d",
+        "current_sha256": "f5fef29c38c36890262a8dd1660e33ab204ceeebb823afe2de20a09d1cdc5455"
+      },
+      {
+        "id": 1458,
+        "name": "Belch-shroom",
+        "source_sha256": "f375ec745bebd6e9512432b9b372337d0d779e3b3317fd349242f43b9bc094cb",
+        "current_sha256": "604a445fae12661b0b0b1a46026ab7dc646470baf53ba53d4219d598e1d14ff0"
+      },
+      {
+        "id": 1459,
+        "name": "Nibble-shroom",
+        "source_sha256": "f62db626bb72eb7e521432bbaee56beaf5bc00d69b8cb65bb5de9d04b313a147",
+        "current_sha256": "86bb1f34f667d1865272f2b42959849567a50cb2624e78214af946b271f9bcdd"
+      },
+      {
+        "id": 1460,
+        "name": "Sea Pot",
+        "source_sha256": "95c0db9e613ba0a2464d477a265945d45054391691beb332422b496e4425b0ef",
+        "current_sha256": "eb7659b512fb88c2e1cce97b21e7fc92334e713a0394f885cfe9b3b3e40ed2da"
+      },
+      {
+        "id": 1462,
+        "name": "Frostbiter",
+        "source_sha256": "151abaa86e03f4ddb9da1d3b144fd15166b81c2d0a8dfc5bbb9986f1149cb4c7",
+        "current_sha256": "09240097bf9b8a2a1dd009c173a444199d4199dffe35a4f80f73d722b246098d"
+      },
+      {
+        "id": 1467,
+        "name": "Clash-shroom",
+        "source_sha256": "b26673803155846aac495de7d9e6ecd6db2c65034d3c72034fe4436414f5ff69",
+        "current_sha256": "211ccb7a9227f4cd0b7654f80c302f925fa9fc759c495cfbd7b6a4a7212bbd5c"
+      },
+      {
+        "id": 1468,
+        "name": "Aqua Tundraweed",
+        "source_sha256": "691eff029da15c64714beaecbf493f2a4e07408bfb05c4e8cd6d8fb4b0062995",
+        "current_sha256": "9ecc5a163c15dea380489e3bb456ef4abdbc29cc78845392fd8518eabbcd4d5e"
+      },
+      {
+        "id": 1469,
+        "name": "Wave-shroom",
+        "source_sha256": "3c46a4d277b7a40f6fb9f4454c912c59eaeaecdc4fd4ceb18d6a35db52f89ee5",
+        "current_sha256": "e58a7f869b6262df7fc9f92b7fa5fca2293bedf0822a7b54f6f2ce1d06c9a5dc"
+      },
+      {
+        "id": 1470,
+        "name": "Cliff-shroom",
+        "source_sha256": "2dfe4151efbac5b380b0f2202c98ab0ba8c6b14fe8f992043ee401977cb9fab2",
+        "current_sha256": "8684973ca462c82354f07a2c6329eaa6669fdc6c82269b0e12b01e00776c70a8"
+      },
+      {
+        "id": 1471,
+        "name": "Drone Commando",
+        "source_sha256": "9a829e77dd71ba360ecc83f91693e71e34b2ee3d2d9aaeeac37431744ce290bb",
+        "current_sha256": "0340f1144b7ab9cdcc4d49224e2013310e36daf5d83ef0389b0f89adce44539c"
+      },
+      {
+        "id": 1478,
+        "name": "Snipurr",
+        "source_sha256": "f38ed13e5e0c16aadd2dec03ef356c149faba02df088ea66a93a491536429689",
+        "current_sha256": "4bf53cb4d9cbf7774d31fa23f0c03d5853289c27db9681b2034083f21975d0f5"
+      },
+      {
+        "id": 1479,
+        "name": "Aqua Lithops",
+        "source_sha256": "3ad8d0d2c896d96598c6cd8f886691b1462ae8b5665dd25d299a0f87d2a667e5",
+        "current_sha256": "2a6875fc82d9b221e33decfe452809c6514a121ca400539b3f45a3c911f53de1"
+      },
+      {
+        "id": 1480,
+        "name": "Lichen Firnace",
+        "source_sha256": "3cf94ad49b0784d97e54fe5a733ff6fb90c28345bc05845e5df3ec43ca9ad36d",
+        "current_sha256": "147b7db4c76b0857f7d38b162056118ec95bad3d654999bab450f5df693a1fe0"
+      },
+      {
+        "id": 1481,
+        "name": "Tundraweed Firnace",
+        "source_sha256": "69f2a2836ac7842bef3543bccb2b26148aded5f1ed28eeefc7080cf51d4de8ed",
+        "current_sha256": "fc528538d196c81a0349937e1e70432a5925881bd0b7df4a4a68412a6aece27b"
+      },
+      {
+        "id": 1482,
+        "name": "Sword Firnace",
+        "source_sha256": "0074a6895146b2ed286dad40de9c07fae28bfa8951ee3eae286d660347917992",
+        "current_sha256": "a040ca984623b61c3a41817f69fc8591e6bc7a542d4c409427b8864daf391264"
+      },
+      {
+        "id": 1483,
+        "name": "Shield Firnace",
+        "source_sha256": "072279db9cb537ce04b84d0601c78aebc9d55b5161d678c7fe516276f31c9767",
+        "current_sha256": "f5dcefaf971946989d748605da051d737d95fcb05423751d4664a20efb0e52a1"
+      },
+      {
+        "id": 1487,
+        "name": "Mandiboulder",
+        "source_sha256": "d17d45779d741cd36a572d460191d63ef4a9381176e23d1ea750d11f4fa56707",
+        "current_sha256": "2fbc90a9a2cf290f419e948686ff4c7c0291869e5fd8233e5923455eb301fec3"
+      },
+      {
+        "id": 1490,
+        "name": "Scrap-pult",
+        "source_sha256": "327cf1ae4d27272b4ea84af449fc56879052f1c8ee36f84b3bede34159fdd3c4",
+        "current_sha256": "39c7efca0d07a2c5020bd7069b9c890a75080e97eadacac1a4734264a75a68a6"
+      },
+      {
+        "id": 1491,
+        "name": "Chrono-pult",
+        "source_sha256": "49c523bd2da9443a60fffde54afcc108690e550c58257cc1152900c863099b49",
+        "current_sha256": "9271484657d9f299889b1098baaa5dbf3027a9bc09d21a63c930e6f049d9be34"
+      },
+      {
+        "id": 1497,
+        "name": "Trinity-shroom",
+        "source_sha256": "798cabe11de95fd49e81bde2f4d121a4ba1b36fccfe1420457834db523d10307",
+        "current_sha256": "6a52ba61de7a5ce62a6a919303a09f6d33526a6c2f83839c71b127145a14858a"
+      }
+    ]
+  },
+  {
+    "system": "Mechanics",
+    "id": "玩法-手套",
+    "issue": "Source says both glove types occupy the same cooldown; English says independently calculated cooldowns.",
+    "source": "通关冒险模式第4关可解锁<color=#FF7400>手套</color>。用好手套，“掌握”场上局势！\n\n手套分为两种：\n<color=#FF7400>植物手套</color>可用于移动植物，冷却时间为<color=#77FFF8>10秒</color>。移动可密植、载体、飞行植物时，只需要<color=#77FFF8>1/3倍</color>的冷却时间。\n<color=#FF7400>僵尸手套</color>可用于移动僵尸，冷却时间为<color=#77FFF8>30秒</color>。移动魅惑僵尸时，只需要<color=#77FFF8>1/2倍</color>的冷却时间。\n两种手套占据同一冷却时间。\n\n使用<color=#77FFF8>快捷键2</color>可立即拿起/放下手套。\n使用<color=#77FFF8>快捷键V</color>可在两种手套间切换。",
+    "current": "After completing level 4 of Adventure, you will unlock the <color=#002461>Gloves</color>, which can help you control many different scenarios on the lawn.\nThere are two types of gloves:\n    • <color=#002461>The Plant Glove</color>, which can be used to move plants and have a cooldown of <color=#77FFF8>10 seconds</color>. When moving smaller plants that can be planted multiple times in the same tile (such as Puff-shrooms), platform plants (such as Flower Pots or Lilypads), or flying plants (such as drone fusions or Coldsnap Bean), the cooldown is reduced by <color=#77FFF8>2/3rds to around 3.33 seconds</color>. \n    • <color=#002461>The Zombie Glove</color> can be used to move zombies, with a cooldown of <color=#77FFF8>30 seconds</color>. When moving a hypnotized zombie, the cooldown is reduced to <color=#77FFF8>15 seconds</color>.\nThe cooldowns for both gloves are calculated independently.\nTip: To quickly access the Gloves, you can use the <color=#77FFF8>\"2\" key on your keyboard</color> to instantly pick up or put down the Gloves. Use the <color=#77FFF8>\"V\" key on your keyboard</color> to switch between the two types of gloves.",
+    "source_sha256": "1392b38dc1505cde170f3cb7147ecfd2c01cb3d61e87380abdb33b18cdd909da",
+    "current_sha256": "4f41ee9a39d6245bb716fda8d9d1ae0432c04f9ac69eaace57eb1c096ecadd45"
+  },
+  {
+    "system": "Mechanics",
+    "id": "可密植、坚实、金属植物",
+    "issue": "Stackable-fusion description omits one other plant on the tile. The metal-plant cherry protection description adds Mecha-nut fragments, whereas source names only buckets and football helmets.",
+    "source": "<color=#FF7400>可密植植物</color>主要是小喷菇类植物。体型小巧，在一个格子中最多可以放置3个。为可密植植物融合时，会同时为本格其他可密植植物以及本格1个其他植物融合相同的植物。\n\n<color=#FF7400>坚实植物</color>主要是坚果类和南瓜类植物。一般具有较高的韧性，在血量低于2/3、1/3倍韧性时会出现破损（主要体现为贴图的变化）。只有坚实植物会被僵尸搭梯。\n\n<color=#FF7400>金属植物</color>通过各种途径融合了铁器，可以消耗铁器回血500。\n如果融合的铁器是铁桶或橄榄帽，则受到的樱桃爆炸伤害减半。",
+    "current": "<color=#002461>Stackable plants</color> (mostly Puff-shroom fusions) are compact in size, and can be planted up to 3 times in a single tile. When fusing one plant with a stackable plant, all stackable plants in that tile will also fuse at the same time with that plant (if possible).\n\n<color=#002461>Defensive plants</color> usually have higher health and show signs of damage (in sprite) when dropping below 2/3 and 1/3 of their Toughness. Ladder Zombies can only place ladders on defensive plants.\n\n<color=#002461>Metal plants</color> can be fused with various metal objects found in game and can be given metal objects to restore 500 HP.\nTip: If a plant is fused with a bucket, football helmet, or Mecha-nut fragment, the damage taken from cherry explosions will be halved.",
+    "source_sha256": "a5d7f822a9c9d1440043af7639a3131efea717c535755333b020efc3865c4619",
+    "current_sha256": "14ea2084846cbcdfde07fe71687d5d6bd795c5f63a75f596d8b55d02d9e62167"
+  },
+  {
+    "system": "Mechanics",
+    "id": "植物机制-寒冷与冻结状态",
+    "issue": "Corrupted Garlic/poison prefix, duplicated sentence fragments and a mislabeled Freeze-buildup paragraph. Uses Overheat where the established current source status is Enflamed.",
+    "source": "部分<color=#77FFF8>寒冰菇融合植物</color>能施加寒冷状态、冻结状态或赋予冻结值\n处于<color=#FF7400>寒冷状态</color>的僵尸移速和攻速降低<color=#77FFF8>50%</color>\n处于<color=#FF7400>冻结状态</color>的僵尸停止行动。僵尸被施加冻结状态时，通常也会被施加10秒寒冷状态。在冻结期间，寒冷状态的时间暂停流逝\n<color=#FF7400>冻结值</color>：未处于冻结状态的僵尸，其冻结值不低于<color=#77FFF8>100</color>时，被施加4秒冻结状态并使下次冻结所需的阈值增加100，最高增加至<color=#77FFF8>1000</color>\n\n冻结值仅会在解除冻结状态时被清空\n寒冷状态和冻结状态均会被火焰伤害和<color=#FF7400>红温状态</color>解除",
+    "current": "Some plants (mostly Garlic fusions) can add <color=#77FFF8>Ice-shroom fusions</color> can apply Chill, Freeze or Freeze buildup.\nZombies affected by <color=#FF7400>Chill</color> have reduced movement and attack speed.<color=#77FFF8>50%</color>\nZombies affected by <color=#FF7400>Freeze</color> stops zombies. Applying Freeze usually also applies Chill for 10s. Chill duration pauses while frozen.\n<color=#FF7400>Chill</color>: When an unfrozen zombie's Freeze buildup reaches <color=#77FFF8>100</color>, it receives Freeze for 4s and its next threshold rises by 100, up to <color=#77FFF8>1000</color>\n\nFreeze buildup clears only when Freeze ends.\nChill and Freeze are removed by fire damage and <color=#FF7400>Overheat</color>.",
+    "source_sha256": "3bc28b2db6da75a741f2c39d93f9f428c5c429ea3c64fd9d3acf25f3e3597b5d",
+    "current_sha256": "1e5dd52bd45bc4fc7bc43c7e15412792ee2560ad6a8d96f325531ab1a3bce3d3"
+  },
+  {
+    "system": "Mechanics",
+    "id": "植物机制-水草值",
+    "issue": "Corrupted Garlic/poison prefix and malformed Land Kelp explanation can change the meaning of the one-third damage relationship.",
+    "source": "部分<color=#77FFF8>缠绕水草融合植物</color>的攻击能赋予水中僵尸<color=#FF7400>水草值</color>。赋予水草值后，如果目标的水草值高于6点/30点，则额外造成目标1%韧性/100%韧性的伤害；如果该伤害击杀目标，则在目标所在格子生成一株<color=#77FFF8>水草苗</color>。\n部分<color=#77FFF8>缠绕水草融合植物</color>的攻击能赋予陆地僵尸<color=#FF7400>陆地水草值</color>。陆地水草值带来的额外伤害是相同情况下水草值的<color=#77FFF8>1/3倍</color>。\n\n赋予水草值或陆地水草值的攻击，还会为对应环境的僵尸施加2秒缠绕状态（移速降低50%），缠绕状态的时间可叠加。",
+    "current": "Some plants (mostly Garlic fusions) can add <color=#77FFF8>Tangle Kelp fusions</color> can give aquatic zombies <color=#FF7400>Tangled</color>. After applying Kelp, if the target has more than 6/30 Kelp, additionally deals 1%/100% of maximum HP. If that damage kills it, creates a plant on its tile: <color=#77FFF8>Tingle Kelp</color>。\nSome plants (mostly Garlic fusions) can add <color=#77FFF8>Tangle Kelp fusions</color> can give land zombies <color=#FF7400>Land Kelp</color>. Land Kelp bonus damage is, under equivalent conditions, this fraction of aquatic Kelp damage: <color=#77FFF8>1/3 of their base HP</color>。\n\nAttacks that add Kelp or Land Kelp also Entangle zombies in the corresponding environment for 2s, reducing movement speed by 50%. Entangle durations stack.",
+    "source_sha256": "609353ef750f03aeba30ad549ceb1f73e4ba7cc1e80384980e66387c12f3597e",
+    "current_sha256": "3debda73dc24078f1a10c415d022767e937823805803f1989e00e4ac7753f69f"
+  },
+  {
+    "system": "Mechanics",
+    "id": "植物机制-余烬状态",
+    "issue": "Mechanics page calls the status Irradiated while reviewed current plant/modifier descriptions use Embers; terminology needs reconciliation using the same current source identity.",
+    "source": "部分<color=#77FFF8>毁灭菇融合植物</color>能对僵尸施加<color=#FF7400>余烬状态</color>。余烬状态与部分异常状态共存时，会强化这些异常状态\n·寒冷状态：速度额外降低10%\n·红温状态：红温增伤幅度+10%\n·中毒状态：持续时间变为无限",
+    "current": "Certain Doom-shroom fusions can inflict the <color=#460075>Irradiated</color> debuff on zombies. When Irradiated is combined with other debuffs/status effects, it can enhance them.\n    • <color=#008AE6>Chilled</color>: Zombies are slowed down by an extra <color=#77FFF8>10% (50% → 60%)</color>\n    • <color=#8F0000>Enflamed</color>: Damage boost increases by <color=#77FFF8>10% (50% → 60%)</color>\n    • <color=#069923>Poison</color>: The Poison duration becomes <color=#77FFF8>infinite</color>.",
+    "source_sha256": "993b51bf5f483f3bf3016575df764aa0aa63873bc0684dbb5ec5afe15560d443",
+    "current_sha256": "18816fe3cc21e1143d4969b74a05cac1277d402fe3dcfbd641bfb77778a9ce59"
+  },
+  {
+    "system": "Mechanics",
+    "id": "植物机制-中毒状态",
+    "issue": "Source says fire damage and Enflamed remove Poison; English only mentions Enflamed.",
+    "source": "部分<color=#77FFF8>大蒜融合植物</color>能对僵尸施加<color=#FF7400>蒜值</color>。\n<color=#FF7400>蒜值上限</color>为5点\n僵尸被赋予蒜值时，若蒜值已有5点，则施加5秒<color=#77FFF8>中毒状态</color>\n<color=#FF7400>剧毒效果</color>：施加10秒中毒状态。施加时若蒜值<color=#77FFF8>已有5点</color>，则使蒜值上限突破至<color=#77FFF8>30</color>，且本次中毒每次被赋予蒜值时，均会附带剧毒效果\n\n<color=#FF7400>中毒状态</color>：每秒一次，僵尸受到20×蒜值的伤害\n中毒状态会被火焰伤害和红温状态解除",
+    "current": "Some plants (mostly Garlic fusions) can add <color=#5E1675>poison points</color> to zombies. \nThe normal <color=#5E1675>poison point cap</color> is 5 points. \nIf a zombie already has 5 poison points, adding more inflicts the <color=#77FFF8>poisoned</color> status for 5s.\n<color=#5E1675>Poisoned Status</color>: A zombie will take (20 × Poison Points) damage every second they are poisoned.\n<color=#5E1675>Toxic Effect</color>: Inflicts a 10-second Poison status on a zombie. If a zombie already has <color=#77FFF8>5 poison points</color>, their poison point cap will increase to <color=#77FFF8>30</color>, and while this status is active all other applications of poison points will trigger the effect again.\nNote: Poison effects are removed by the <color=#8F0000>Enflamed</color> debuff.",
+    "source_sha256": "a979e3ec219421744e0b651a38f69a97e246ae077635b5259dcce44effbe89c1",
+    "current_sha256": "72293a65cb9e65531cb4a506c7a7d36b0f5803ca899c44de16e62d16ca621037"
+  },
+  {
+    "system": "Mechanics",
+    "id": "僵尸机制-三叉戟",
+    "issue": "Drenched lasts 5s; duration is omitted. Source distinguishes ice encasement from Freeze for snow tridents.",
+    "source": "<color=#FF7400>三叉戟</color>是僵尸的一种远程攻击方式，但其不属于<color=#FF7400>投掷物</color>。命中时会造成（植物当前血量20%，且最少为60）的伤害，并施加潮湿状态\n\n<color=#FF7400>潮湿状态</color>会使植物的<color=#77FFF8>速度</color>降低25%，持续时间5秒，每次施加会重置持续时间\n\n<color=#FF7400>雪叉</color>是三叉戟的变种，在三叉戟的基础上还能施加冰封",
+    "current": "Some zombies are able to launch <color=#FF7400>tridents</color>, it is a ranged attack but is not considered a projectile. It deals damage equal to 20% of the plant's current hp(minimum 60 damage) and inflicts <color=#FF7400>Drenched</color>.\n<color=#FF7400>Drenched</color> slows the plant by 25% and the duration resets if it's applied again.\nSnow trident is a variant of the Trident, it can additionally inflict freezing effects.\nTip: <color=#77FFF8>Magnetar</color> <color=#77FFF8>stars</color> can shoot down tridents.",
+    "source_sha256": "7c56ffcd86bc6bce9b88a0376419f1304bc1aa969f53e2742d9f69e32c255d27",
+    "current_sha256": "c3ca93ae3559a52176e887129b319ac13e5bd9e1f869584009b1218faf14fec3"
+  },
+  {
+    "system": "Mechanics",
+    "id": "僵尸机制-防寒等级与冻结",
+    "issue": "Current source defines resistance levels and default level zero. English replaces it with an older regular/deep Chill distinction and adds immunity categories beyond this source paragraph.",
+    "source": "<color=#FF7400>防寒等级</color>可以使僵尸免疫低于其等级的寒冷和冻结状态\n如无标注，防寒等级与寒冷、冻结状态默认为0级\n\n<color=#FF7400>冻结</color>状态的植物停止行动，火系植物、冰系植物、飞行植物、被<color=#77FFF8>小松炉及其融合植物</color>保护的植物免疫冻结\n由攻击施加的冻结效果可以额外为部分植物提供充能",
+    "current": "Some zombies (mostly Snow zombies) have regular Chill immunity, but are susceptible to Deep Chill inflicted by certain fusions of Snow plants and enhanced ice peas.\n\n<color=#002461>Frozen plants</color>, as the name implies, are completely immobilized. Fire plants, ice plants, certain Snow plants, flying/platform plants, and plants protected by <color=#77FFF8>Firnace and its fusions</color> are immune to freezing.",
+    "source_sha256": "edb661c97eca0dcf6d233038a055230fd696da46a83360a2c9d2e035c1a06b1e",
+    "current_sha256": "13694869249ed5a5e089125f0be9f573bf56e8dc13d9da0e30562ae769576677"
+  },
+  {
+    "system": "Mechanics",
+    "id": "环境机制-熔岩地块",
+    "issue": "Source describes 50 damage per second to zombies as well as plant/pot damage; English omits zombie damage.",
+    "source": "每秒灼伤上方所有单位。对僵尸：造成50伤害。对植物：优先对花盆造成10伤害。如果没有花盆，则对本格植物造成50伤害",
+    "current": "<color=#610000>Lava tiles</color> can spawn randomly on maps like the Beach map, damaging plants that are on top of it every second.\n    • If a pot is on the tile, the lava will deal <color=#77FFF8>10 damage</color> to the pot first.\n    • If there is no pot, the lava will deal <color=#77FFF8>50 damage</color> to the plant on top of it.\nTip: Nut Pot itself and the plant on top of it will be <color=#77FFF8>immune</color> to the damage from lava tiles.",
+    "source_sha256": "fa44d7d836f7ccdbb740c1019cd49e84384510575dd6595d21593310cc9b7922",
+    "current_sha256": "ba29eee54cbddab7ef021996349749a4950544b99e064fb091a13531338db6d0"
+  },
+  {
+    "system": "Mechanics",
+    "id": "胆小菇之梦",
+    "issue": "Source gives Repeater forward+up, Split Pea left+right, Gatling forward+up+down. English gives Repeater the Gatling pattern and omits Split Pea.",
+    "source": "本模式中，胆小菇不论前方有无僵尸，都会不断射击；其他射手、投手类植物不会主动攻击，仅在被豌豆和孢子子弹命中时发射子弹\n\n双发射手类植物弹道修改为向前和向上各发射一发子弹\n裂荚射手类植物弹道修改为向左和向右各发射一发子弹\n机枪射手类植物弹道修改为向前、向上、向下各发射一发子弹",
+    "current": "In <color=#002461>\"Scaredy's Dream\"</color>, use the <color=#77FFF8>Scaredy-shroom</color> you are provided at the start of the level that <color=#77FFF8>continuously shoots</color> to trigger other plants that shoot projectiles <color=#77FFF8>(by having the Scaredy spores hit them)</color>.\nPea-shooting plants have been altered in the mode to take advantage of this mechanic, specifically Repeater and Gatling pea will now fire <color=#77FFF8>one pea forwards, one downwards, and one upwards</color>.",
+    "source_sha256": "bf7e819d32f401f35fa9c574584ec3171ac3dfce6338070c22cf91d0b2f15eea",
+    "current_sha256": "79ea191a8a6d66e5238cdf844a47a35016f95056b17a166817bc0c5e92a2c728"
+  },
+  {
+    "system": "Mechanics",
+    "id": "杂项-配方解锁",
+    "issue": "Normal permanent-recipe list contains Stardrop and Pumpkarrier although neither appears in the current source list.",
+    "source": "◆以下配方需要通关[挑战模式-高级挑战]对应关卡<color=#FF7400>永久</color>解锁\n超级樱桃射手、超级大嘴花、超级魅惑菇、超级大喷菇、超级火炬树桩、超级水草、超级投手、超级保护伞、超级云杉\n\n◆在旅行生存模式中，强究配方、部分弱究亚种配方需要在<color=#FF7400>局内</color>获取词条解锁\n若在超级随机模式中，无需解锁配方也可进行常规的融合",
+    "current": "The following recipes are <color=#FF7400>permanently</color> unlocked by completing their corresponding levels in [Challenge Mode - Fusion Challenge]:\nExplode-o-shooter, Chompzilla, Charm-shroom, Glacier-shroom, Infernowood, Hydra Kelp, Stardrop, Pumpkarrier, Salad-pult, Alchemist Umbrella, Spruce Supershooter.\n\nIn Odyssey Survival modes, Epic Odyssey, SP Common Odyssey and Common Odyssey Subspecies plants are unlocked <color=#FF7400>for that particular run</color> by obtaining their corresponding Modifiers.\nIn Odyssey Gacha modes, they can be freely created even without Modifiers.",
+    "source_sha256": "809459c90c726e9e31d0f825a2e97c51e28d58f2b8dec0ef707387b2d91d3174",
+    "current_sha256": "db5729f4dad2270ab29ee7d499c3aaa66f0360446a82534cae75a6260381ce21"
+  },
+  {
+    "system": "Abyss",
+    "id": 52,
+    "issue": "Opportunity allows an additional choice on EVEN-numbered levels; English says ODD-numbered levels.",
+    "source": {
+      "name": "通用_机遇",
+      "introduce": "词条刷新次数-{value}，但偶数关可以多选1个",
+      "value": 3
+    },
+    "current": {
+      "name": "<color=#FF6700>Generalis:</color>\nOpportunity",
+      "introduce": "Modifier Reroll Times -{value}, but you can pick 1 more on odd-numbered levels."
+    }
+  },
+  {
+    "system": "Abyss",
+    "id": 37,
+    "issue": "Source applies Freeze to zombies in the same lane when the pepper flame burns out. English omits both the end-of-flame trigger and lane restriction.",
+    "source": {
+      "name": "烈焰_鬼火",
+      "introduce": "辣椒火焰燃尽时，有{value}概率对本行僵尸施加冻结状态",
+      "value": 50
+    },
+    "current": {
+      "name": "<color=#AA0022>Ignis:</color>\nFrigid Fire",
+      "introduce": "Jalapeno effects have a {value}% chance to Freeze the surviving zombies."
+    }
+  },
+  {
+    "system": "Shooting Almanac",
+    "id": "Tactics:Shooting_全能3",
+    "issue": "Omnipotence - B overall damage bonus is 30%; English says 10%. The separate respawn reduction is also 30%, so whole-record number-presence checks alone would miss the wrong statistic.",
+    "fields": {
+      "title": {
+        "source": "沉淀-全能",
+        "effective": "Omnipotence - B"
+      },
+      "description": {
+        "source": "幸运提高75，全体伤害增幅提高30%，获得3次刷新机会，复活时间降低30%",
+        "effective": "Increase Luck by 75, overall attack damage by 10%, 3 rerolls, and respawn timer reduction by 30%"
+      },
+      "condition": {
+        "source": "已获得本组前 2 级词条后可出现。尚未获得此级词条。",
+        "effective": "It can appear after you have obtained the first 2 level entry in this group. This level of entry has not yet been obtained."
+      }
+    }
+  },
+  {
+    "system": "Shooting Almanac",
+    "id": "Tactics:Shooting_木桩1",
+    "issue": "Source says Dummy Zombies instantly kill hypnotized zombies they contact (source has a contact wording typo). English instead claims damage from hypnotized zombies cannot transfer, which is a different effect.",
+    "fields": {
+      "title": {
+        "source": "群攻-木桩",
+        "effective": "Voodoo Dummy"
+      },
+      "description": {
+        "source": "在场上生成一个木桩僵尸，木桩僵尸会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动木桩僵尸\n木桩会秒杀解除到的魅惑僵尸",
+        "effective": "Summons a Dummy Zombie on the lawn which distributes 60% of the damage it takes among all zombies; can be moved with the Zombie Glove; cannot transfer damage dealt by Hypnotized Zombies"
+      },
+      "condition": {
+        "source": "尚未获得本组战术时可出现。尚未获得此级词条。",
+        "effective": "It can appear when you have not obtained this group of tactics yet. This level of entry has not yet been obtained."
+      }
+    }
+  },
+  {
+    "system": "Shooting Almanac",
+    "id": "Tactics:Shooting_硬化Max",
+    "issue": "Source condition is possession of the Counterstrike zombie modifier. English assigns possession to the zombie itself.",
+    "fields": {
+      "title": {
+        "source": "硬化-坚不可摧",
+        "effective": "Iron Curtain - X"
+      },
+      "description": {
+        "source": "全体植物受到的伤害降低90%，生命值降低时在原地发射一枚攻击力等同于自身最大生命值的豌豆子弹\n若拥有僵尸词条正当防卫则改为受到的伤害降低99%",
+        "effective": "Reduces damage taken by all plants by 90%; whenever a plant loses HP, it fires a pea projectile from its position with damage equal to its max HP | If the zombie has the Counterstrike Modifier, effect is changed to reducing damage taken by 99%"
+      },
+      "condition": {
+        "source": "已获得本组前 3 级词条后可出现。尚未获得此级词条。需在图鉴消耗300诸神币购买本战术满阶后才可出现。",
+        "effective": "It can appear after you have obtained the first 3 level entry in this group. This level of entry has not yet been obtained. You need to spend 300 coins in the illustrated book to purchase this strategy before it reaches the full level."
+      }
+    }
+  },
+  {
+    "system": "Shooting Almanac",
+    "id": "Tactics:Shooting_系统3",
+    "issue": "Uses Dr. Zombie King instead of the established Dr. Zomboss identity.",
+    "fields": {
+      "title": {
+        "source": "护航-系统",
+        "effective": "Escort-System"
+      },
+      "description": {
+        "source": "检测到系统被僵王博士入侵了，立即将你的幸运设置为-250",
+        "effective": "It is detected that the system has been invaded by Dr. Zombie King, immediately set your luck to -250"
+      },
+      "condition": {
+        "source": "已获得本组前 2 级词条后可出现。尚未获得此级词条。\n诸神进化无尽模式禁用。",
+        "effective": "It can appear after you have obtained the first 2 level entry in this group. This level of entry has not yet been obtained.\nGods Evolution endless mode is disabled."
+      }
+    }
+  }
+]

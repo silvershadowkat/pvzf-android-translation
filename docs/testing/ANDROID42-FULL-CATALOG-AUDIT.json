@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "status": "audit_complete_translation_remediation_not_complete",
+  "release7_on_hold": true,
+  "published": false,
+  "s26_operated": false,
+  "portal_operated": false,
+  "source_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+  "original_android_sha256": "cb7e35e60fe3261a7b5dac1b9d9d45db2745098f0bc396b71664f5a9ab8f65db",
+  "candidate_source_commit": "0970e698c33a6299977ef3e5238875a2dcf24720",
+  "coverage": {
+    "plants": 762,
+    "zombies": 242,
+    "plant_zombie_display_fields": 3774,
+    "odyssey_records": 525,
+    "abyss_records": 66,
+    "shooting_entries": 88,
+    "mechanics_pages": 48,
+    "recipe_blocks": 609,
+    "structured_metric_fields": 1376
+  },
+  "checks": {
+    "all_plant_zombie_names_info_flavor_cost_match_original_source": true,
+    "all_stable_ids_present_and_unique": true,
+    "all_current_catalog_display_fields_enumerated": true,
+    "actual_review_bundle_almanacs_extracted": true,
+    "current_bundle_and_managed_zombie_fields_consistent": true,
+    "all_travel_modifier_sources_match_prior_review": true,
+    "all_abyss_templates_rendered_through_actual_java": true,
+    "all_mechanics_pages_matched_by_original_source_text": true,
+    "all_shooting_ids_present_in_actual_bundle": true,
+    "source_english_pin_rechecked_unchanged": true
+  },
+  "findings": {
+    "confirmed_groups": 45,
+    "wrong_recipe_heading_records": 218,
+    "catalog_candidate_records": 333,
+    "catalog_candidates_by_type": {
+      "numeric_review": 321,
+      "missing_movement_speed": 50
+    },
+    "structured_numeric_candidates": 50,
+    "unmatched_metric_labels": 125
+  },
+  "limitations": [
+    "Numeric and missing-label candidates are not automatically confirmed translation errors. Equivalent fractions, grouped attacks, summed versus per-stage HP and separate damage-cap paragraphs can explain differences.",
+    "The full field census does not certify every unflagged English sentence as semantically perfect. Confirmed findings have exact source/current evidence; unresolved candidates remain in separate reports.",
+    "This compares current original Android 4.2 source to current English. A stale English value does not prove that the underlying game behavior changed in the latest Blooms commit.",
+    "Source text validation is not a combat-code or device/gameplay verification. No new APK was built, installed or published by this audit."
+  ]
+}
