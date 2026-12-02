@@ -1,0 +1,126 @@
+{
+  "checks": {
+    "python": 136,
+    "java_fixtures": 6476,
+    "native_aliases": 1682,
+    "managed_refresh": 8,
+    "save_fixtures": 11,
+    "signed_restore_per_edition": {
+      "metadata": 4,
+      "almanac": 12
+    }
+  },
+  "stage": [
+    {
+      "edition": "EN",
+      "base_sha256": "9177f73239f2dd07c62d79b41f90496b335d156ee09cac67f3c4f946088a0fe4",
+      "metadata_sha256": "28517b2a83849b99674f70b471e0a97e80ec4db7986ebd7ca972881419c518bf",
+      "dictionary_sha256": "86e7ed96cd4d72125d31a9ebd52c7dada345e5b93d79ace762796fdb22da4be5",
+      "candidate_bundle_sha256": "28980cd70f900a112c98143dadf1225fb296fdb01057e1d2b524202e25972cf9",
+      "catalog_sha256": {
+        "LawnStrings": "6a6b26da9f88521786a5e9734abf4d1eb5476dd7b8803297a5e9d64f4dca9de0",
+        "ZombieStrings": "d52d20408e92147d3ba6f3aa73d3962e7aab5ec59ec99f6856ee54a241db9254",
+        "DetailStrings": "61ab3a09d537d4969f6617129449b7e5c2c333b551467f09892e1ccf503a9aa8",
+        "ShootingAlmanacIndex": "fbdd4ea43c2db3e7dd7b467f361371f7209ea5e136899c214451d032adc9a5fd"
+      },
+      "catalog_fields": 1310,
+      "metadata_fields": 92,
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          4671
+        ],
+        [
+          "resources.assets",
+          4685
+        ],
+        [
+          "resources.assets",
+          4689
+        ],
+        [
+          "resources.assets",
+          4719
+        ]
+      ],
+      "protected_slots_verified": true,
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    },
+    {
+      "edition": "ENAI",
+      "base_sha256": "1023a3bdc7406679acbc99002bb1623f7b5769c8c5aae4d1e8eb312d34d0660b",
+      "metadata_sha256": "28517b2a83849b99674f70b471e0a97e80ec4db7986ebd7ca972881419c518bf",
+      "dictionary_sha256": "86e7ed96cd4d72125d31a9ebd52c7dada345e5b93d79ace762796fdb22da4be5",
+      "candidate_bundle_sha256": "d6a565670da060ab7356834bf8a60f71f3d2777411fa859379de771b86c2ada5",
+      "catalog_sha256": {
+        "LawnStrings": "6a6b26da9f88521786a5e9734abf4d1eb5476dd7b8803297a5e9d64f4dca9de0",
+        "ZombieStrings": "d52d20408e92147d3ba6f3aa73d3962e7aab5ec59ec99f6856ee54a241db9254",
+        "DetailStrings": "61ab3a09d537d4969f6617129449b7e5c2c333b551467f09892e1ccf503a9aa8",
+        "ShootingAlmanacIndex": "fbdd4ea43c2db3e7dd7b467f361371f7209ea5e136899c214451d032adc9a5fd"
+      },
+      "catalog_fields": 1310,
+      "metadata_fields": 92,
+      "objects_checked": 236511,
+      "changed_objects": [
+        [
+          "resources.assets",
+          4671
+        ],
+        [
+          "resources.assets",
+          4685
+        ],
+        [
+          "resources.assets",
+          4689
+        ],
+        [
+          "resources.assets",
+          4719
+        ]
+      ],
+      "protected_slots_verified": true,
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    }
+  ],
+  "portal": {
+    "device": "AYN Odin 2 Portal",
+    "editions": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "final_apk_verified": "396f10abe8473880facc16506e4db7fa31b157d58019800511beb02d9562c01f",
+        "accessible_files_restored": 2,
+        "identity_preserved": true
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "final_apk_verified": "c31ae5d0d309c5bbd42ef06090ab523d66de6e561e4b1e98fbfc54abfc7d6030",
+        "accessible_files_restored": 1,
+        "identity_preserved": true
+      }
+    ],
+    "stay_awake_restored": true,
+    "s26_operated": false,
+    "panels": [
+      "EN startup",
+      "EN normal plant",
+      "EN recipe heading",
+      "EN zombie stats",
+      "EN mechanics",
+      "ENAI startup",
+      "ENAI Shovel mechanics",
+      "ENAI Cherry Skystrike modifier"
+    ],
+    "logs": {
+      "EN": {
+        "pid": 27809,
+        "fatal_or_null_reference_matches": 0
+      },
+      "ENAI": {
+        "pid": 28062,
+        "fatal_or_null_reference_matches": 0
+      }
+    }
+  }
+}

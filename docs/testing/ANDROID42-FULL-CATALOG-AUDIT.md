@@ -1,6 +1,6 @@
 # Full 4.2 catalog audit
 
-Pre-release 7 remains on hold. This audit finds additional normal, TD, Odyssey, zombie and modifier text requiring correction. It does not publish or install anything.
+Historical baseline audit. Its findings and broad candidates have now been remediated or explicitly triaged for pre-release 7. See ANDROID42-PRE7-AUDIT.md and the guarded review asset for final changes. The findings below describe the original pre-correction English.
 
 ## Coverage
 

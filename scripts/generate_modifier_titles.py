@@ -23,6 +23,8 @@ def main():
     if a.version=='4.2':
         review=json.loads((root/'assets/odyssey-4.2-rework-review.json').read_text('utf8'))
         records.update(review['modifier_titles'])
+        supplemental=root/'assets/prerelease7-4.2-full-catalog-review.json'
+        if supplemental.exists():records.update(json.loads(supplemental.read_text('utf8'))['modifier_titles'])
     output=render(records,fallback)
     target=root/'runtime/modifier_titles.h'
     if a.check:assert target.read_text('utf8')==output,'Regenerate modifier_titles.h'
