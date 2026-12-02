@@ -1,0 +1,25 @@
+{
+  "inputs": 8212,
+  "remaining": 1534,
+  "remaining_by_kind": {
+    "TextAsset": 54,
+    "Component": 363,
+    "RawComponentString": 158,
+    "MetadataLiteral": 509,
+    "EnumName": 450
+  },
+  "objects": 236511,
+  "components": 21921,
+  "failed_component_payloads_examined": 245,
+  "aliases_added": 92,
+  "anchored_format_rules_added": 1,
+  "newly_covered_occurrences": 117,
+  "display_fixtures": 2347,
+  "python_tests": 115,
+  "managed_checks": 8,
+  "native_checks": 3,
+  "texture_inventory": 4342,
+  "texture_candidates_visually_reviewed": 382,
+  "blooms_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "newer_blooms_translations_found": false
+}

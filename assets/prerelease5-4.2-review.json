@@ -1,0 +1,1716 @@
+{
+  "version": "4.2-pre5",
+  "blooms_commit": "9beca3383aa8a2b0c5b22a2dd20d8d7c3f54d0b9",
+  "exact": {
+    "在条件为真时，同一帧内重复执行循环体。": "Repeats the loop body within the same frame while the condition is true.",
+    "事件接触发，真假值接条件，循环体接动作；每次循环前重新检查条件，循环体中的当前索引从0开始。": "Connect an event to Trigger, a Boolean value to Condition, and actions to Loop Body. The condition is checked before each iteration. Current Index starts at 0.",
+    "整数变量初值0，变量小于3接条件；循环体接整数变量加1，变量达到3后停止。": "Set an integer variable to 0 and connect Variable < 3 to Condition. Add 1 to the variable in Loop Body. The loop stops when it reaches 3.",
+    "条件未接默认false，不执行循环体。每次循环体执行后索引加1；不会等待循环体完成异步任务。条件一直为真会触发执行保护；间隔执行可用周期切换或循环直到条件成立。": "An unconnected condition defaults to false, so the loop does not run. The index increases by 1 after each iteration. The loop does not wait for asynchronous tasks to finish. A condition that stays true triggers execution protection. For spaced execution, use Periodic Cycle or Repeat Until.",
+    "输入接真假值，输出接条件分支。": "Connect a Boolean value to Input and connect Output to a Condition Branch.",
+    "比较波次与5，把等于接到分支条件。": "Compare the wave number with 5 and connect Equal to the branch condition.",
+    "范围设10～50 → 获得阳光数量；小数先按需要转整数。": "Set the range to 10 to 50 and connect the result to Sun Amount on Gain Sun. Convert a decimal result to an integer first if needed.",
+    "每次读取都可能重新随机。需要多个动作使用同一个结果时，先写入变量再读取。整数包含两端。": "Each read may generate a new random value. To share one result between actions, store it in a variable first. Integer ranges include both endpoints.",
+    "整数计数 → 整数转布尔 → 条件分支。": "Integer counter → Integer to Boolean → Condition Branch.",
+    "小数NaN和无穷值均返回假；负数也是真。": "Decimal NaN and infinity return false. Negative numbers return true.",
+    "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。": "String \"25\" → String to Integer → Sun Amount. Check the Valid output first.",
+    "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。": "List \"Reward Amounts\" → Get Integer List Item (index 0) → Gain Sun.",
+    "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。": "List \"Completed Tasks\" and value \"Boss\" → Find in String List. Connect Contains to a Condition Branch.",
+    "疾速狂热": "Berserker I",
+    "疾速狂热II": "Berserker II",
+    "植物的攻击速度增加10%": "Plant attack speed increases by 10%.",
+    "植物的攻击速度增加20%": "Plant attack speed increases by 20%.",
+    "每融合1次植物，下次融合的植物获得1%伤害加成": "Each plant fusion grants the next fused plant a 1% damage bonus.",
+    "植物射击一定次数后，接下来的1秒内获得无限射速": "After a plant fires a certain number of times, it gains unlimited firing speed for 1 second.",
+    "解锁超级水草、超级窝炬": "Unlock Hydra Kelp & Infernowood",
+    "植物造成伤害时会消耗本类型的全部植物当前血量的10%，造成100%已消耗血量的伤害，在血量低于10%时不触发": "When a plant deals damage, it consumes 10% of the current HP of all plants of its type and deals damage equal to 100% of the HP consumed. Does not trigger below 10% HP.",
+    "石头": "Stone",
+    "泥土": "Soil",
+    "水面": "Water",
+    "追踪": "Tracking",
+    "穿甲": "Armor Piercing",
+    "上方": "Top",
+    "左边": "Left",
+    "右边": "Right",
+    "下方": "Bottom",
+    "寒冷秒数": "Chill Duration (seconds)",
+    "余烬": "Embers",
+    "中毒秒数": "Poison Duration (seconds)",
+    "蒜值": "Garlic Value",
+    "水草值": "Kelp Value",
+    "冻结秒数": "Freeze Duration (seconds)",
+    "传送秒数": "Teleport Duration (seconds)",
+    "一类防具血量": "Type 1 Armor HP",
+    "二类防具血量": "Type 2 Armor HP",
+    "基础移速": "Base Movement Speed",
+    "体型": "Size",
+    "本体最大血量": "Body Max HP",
+    "小推车": "Lawn Mower",
+    "桶": "Bucket",
+    "加农炮目标": "Cannon Target",
+    "植物预览": "Plant Preview",
+    "僵尸预览": "Zombie Preview",
+    "其他": "Other",
+    "减": "Subtract",
+    "乘": "Multiply",
+    "除": "Divide",
+    "取余": "Remainder",
+    "墓碑": "Gravestone",
+    "弹坑": "Crater",
+    "梯子": "Ladder",
+    "冰块": "Ice Block",
+    "方向角度": "Direction Angle",
+    "兵": "Pawn",
+    "車": "Chariot",
+    "馬": "Horse",
+    "炮": "Cannon",
+    "相": "Elephant",
+    "士": "Advisor",
+    "将": "General",
+    "模式设置新增“僵尸进家失败”，默认开启，旧关卡保持原规则。关闭后可用事件自行判定胜负，保护目标等其他失败来源仍然有效。\n\n卡牌高级模式 → 完整数值：修改血量、伤害、间隔、防具等，只写当前关卡，最后仍须保存整关。\n\n僵尸生成和移动新增“列（小数）”，例如2.5在第3和第4列之间；未填写时沿用旧整数端口。\n\n等待条件和循环直到条件会定时重新检查，默认0.1秒，切阶段或退出关卡自动取消。逻辑分类的While循环在同一帧内执行，每次循环前检查条件；循环体应使条件最终变为false，条件持续为true时会触发执行保护。\n\n切图只支持相同地形的一组昼夜地图互换，不重建占格、不改变游戏速度。不同地形会走失败输出并说明原因。\n\n子弹通过游戏对象池创建。修改节点使用专用子弹引用，子弹回收后旧引用失效；不能把已回收的引用当成下一发子弹。单帧最多创建128个事件对象或子弹，最多256个事件对象、1024个事件子弹。\n\n移除旅行词条会取消拥有资格和后续动态效果，已领取的一次性资源和永久改值不会倒退。": "Mode Settings adds \"Lose When Zombies Enter the House\", enabled by default. Existing levels retain their original rules. Turn it off to determine victory or defeat with events; other failure conditions, such as protecting a target, still apply.\n\nAdvanced Card Mode → Full Stats: edit HP, damage, interval, armor and other values for the current level only. Save the entire level afterward.\n\nZombie spawning and movement add \"Column (Decimal)\". For example, 2.5 is between columns 3 and 4. When omitted, the previous integer port is used.\n\nWait for Condition and Repeat Until recheck periodically, every 0.1 seconds by default. Changing stages or leaving the level cancels them. The Logic category's While Loop runs within the same frame and checks its condition before each iteration. Its body should eventually make the condition false. A condition that stays true triggers execution protection.\n\nScene switching supports day/night maps with the same terrain. It does not rebuild occupied tiles or change game speed. Different terrain uses the Failure output and explains the reason.\n\nProjectiles are created through the game's object pool. Modification nodes use dedicated projectile references. Once a projectile is recycled, its old reference is invalid and cannot represent the next projectile. At most 128 event objects or projectiles can be created per frame, with at most 256 event objects and 1024 event projectiles in total.\n\nRemoving an Odyssey modifier cancels ownership and future dynamic effects. Already granted one-time resources and permanent stat changes are not reversed.",
+    "机枪路线": "Apeacalypse Minigun Route",
+    "樱桃路线": "Gatling Cherrybomber Route",
+    "寒冰路线": "Blizzard Commando Route",
+    "毁灭路线": "SP Gatling Doom Route",
+    "黑高路线": "Obsidian Tall-nut Route",
+    "灾果路线": "SP Twin Inferno-nut Route",
+    "大喷路线": "Doominator Route",
+    "忧郁路线": "Shroomageddon Route",
+    "大帝路线": "Magnetar Route",
+    "剑仙路线": "Swordsage Starfruit Route",
+    "战神路线": "Cherrizilla Route",
+    "毁胆路线": "SP Gatling Frenzy-shroom Route",
+    "魅胆路线": "Charmatron Route",
+    "魅后路线": "Enchantress-shroom Route",
+    "冰炮路线": "Cob-literator Route",
+    "火炮路线": "Vulcannon Route",
+    "火神路线": "Napalm-shroom Route",
+    "究投路线": "Wither-pult Route",
+    "瓜炮路线": "Panmelonium Route",
+    "菜炮路线": "Kaledera Eruptor Route",
+    "大哥路线": "Tri-phoon Commando Route",
+    "浴火路线": "Phoenix Threepeater Route",
+    "绿伞路线": "Midas Umbrella Route",
+    "玄钢路线": "Obsidian Spikerock Route",
+    "刺果路线": "Obsidian Spike-nut Route",
+    "爆竹路线": "Dragonbreath Torcher Route",
+    "黑曜路线": "Cryolina Reaper Route"
+  },
+  "route_provenance": [
+    {
+      "source": "机枪路线",
+      "target_enum": "UltimateBigGatling",
+      "catalog_source": "究极机枪炮台",
+      "catalog_english": "Apeacalypse Minigun",
+      "english": "Apeacalypse Minigun Route"
+    },
+    {
+      "source": "樱桃路线",
+      "target_enum": "UltimateGatling",
+      "catalog_source": "究极樱桃射手",
+      "catalog_english": "Gatling Cherrybomber",
+      "english": "Gatling Cherrybomber Route"
+    },
+    {
+      "source": "寒冰路线",
+      "target_enum": "SuperSnowGatling",
+      "catalog_source": "寒冰超级机枪射手",
+      "catalog_english": "Blizzard Commando",
+      "english": "Blizzard Commando Route"
+    },
+    {
+      "source": "毁灭路线",
+      "target_enum": "UltimateDoomGatling",
+      "catalog_source": "究极毁灭菇射手",
+      "catalog_english": "SP Gatling Doom",
+      "english": "SP Gatling Doom Route"
+    },
+    {
+      "source": "黑高路线",
+      "target_enum": "UltimateTallNut",
+      "catalog_source": "究极黑曜石高坚果",
+      "catalog_english": "Obsidian Tall-nut",
+      "english": "Obsidian Tall-nut Route"
+    },
+    {
+      "source": "灾果路线",
+      "target_enum": "UltimateJalaNut",
+      "catalog_source": "究极火焰帝果",
+      "catalog_english": "SP Twin Inferno-nut",
+      "english": "SP Twin Inferno-nut Route"
+    },
+    {
+      "source": "大喷路线",
+      "target_enum": "UltimateFume",
+      "catalog_source": "究极大喷菇",
+      "catalog_english": "Doominator",
+      "english": "Doominator Route"
+    },
+    {
+      "source": "忧郁路线",
+      "target_enum": "UltimateGloom",
+      "catalog_source": "究极忧郁菇",
+      "catalog_english": "Shroomageddon",
+      "english": "Shroomageddon Route"
+    },
+    {
+      "source": "大帝路线",
+      "target_enum": "UltimateStar",
+      "catalog_source": "究极杨桃大帝",
+      "catalog_english": "Magnetar",
+      "english": "Magnetar Route"
+    },
+    {
+      "source": "剑仙路线",
+      "target_enum": "AbyssSwordStar",
+      "catalog_source": "究极剑仙杨桃",
+      "catalog_english": "Swordsage Starfruit",
+      "english": "Swordsage Starfruit Route"
+    },
+    {
+      "source": "战神路线",
+      "target_enum": "UltimateChomper",
+      "catalog_source": "究极樱桃战神",
+      "catalog_english": "Cherrizilla",
+      "english": "Cherrizilla Route"
+    },
+    {
+      "source": "毁胆路线",
+      "target_enum": "UltimateDoomScaredy",
+      "catalog_source": "究极毁灭胆小菇",
+      "catalog_english": "SP Gatling Frenzy-shroom",
+      "english": "SP Gatling Frenzy-shroom Route"
+    },
+    {
+      "source": "魅胆路线",
+      "target_enum": "UltimateHypno",
+      "catalog_source": "究极魅惑菇",
+      "catalog_english": "Charmatron",
+      "english": "Charmatron Route"
+    },
+    {
+      "source": "魅后路线",
+      "target_enum": "HypnoQueen",
+      "catalog_source": "魅后菇",
+      "catalog_english": "Enchantress-shroom",
+      "english": "Enchantress-shroom Route"
+    },
+    {
+      "source": "冰炮路线",
+      "target_enum": "UltimateCannon",
+      "catalog_source": "究极冷寂加农炮",
+      "catalog_english": "Cob-literator",
+      "english": "Cob-literator Route"
+    },
+    {
+      "source": "火炮路线",
+      "target_enum": "UltimateExplodeCannon",
+      "catalog_source": "究极爆破加农炮",
+      "catalog_english": "Vulcannon",
+      "english": "Vulcannon Route"
+    },
+    {
+      "source": "火神路线",
+      "target_enum": "UltimateSpring",
+      "catalog_source": "究极火神弹弹菇",
+      "catalog_english": "Napalm-shroom",
+      "english": "Napalm-shroom Route"
+    },
+    {
+      "source": "究投路线",
+      "target_enum": "UltimateMelon",
+      "catalog_source": "究极投手",
+      "catalog_english": "Wither-pult",
+      "english": "Wither-pult Route"
+    },
+    {
+      "source": "瓜炮路线",
+      "target_enum": "UltimateMelonCannon",
+      "catalog_source": "究极冷寂榴弹炮",
+      "catalog_english": "Panmelonium",
+      "english": "Panmelonium Route"
+    },
+    {
+      "source": "菜炮路线",
+      "target_enum": "UltimateCabbageCannon",
+      "catalog_source": "究极爆破迫击炮",
+      "catalog_english": "Kaledera Eruptor",
+      "english": "Kaledera Eruptor Route"
+    },
+    {
+      "source": "大哥路线",
+      "target_enum": "SuperThreeGatling",
+      "catalog_source": "三线超级机枪射手",
+      "catalog_english": "Tri-phoon Commando",
+      "english": "Tri-phoon Commando Route"
+    },
+    {
+      "source": "浴火路线",
+      "target_enum": "SuperThreePeater",
+      "catalog_source": "浴火三线射手",
+      "catalog_english": "Phoenix Threepeater",
+      "english": "Phoenix Threepeater Route"
+    },
+    {
+      "source": "绿伞路线",
+      "target_enum": "EmeraldUmbrella",
+      "catalog_source": "绿宝石伞",
+      "catalog_english": "Midas Umbrella",
+      "english": "Midas Umbrella Route"
+    },
+    {
+      "source": "玄钢路线",
+      "target_enum": "ObsidianSpike",
+      "catalog_source": "玄钢地刺王",
+      "catalog_english": "Obsidian Spikerock",
+      "english": "Obsidian Spikerock Route"
+    },
+    {
+      "source": "刺果路线",
+      "target_enum": "ObsidianWallNut",
+      "catalog_source": "玄钢地刺坚果",
+      "catalog_english": "Obsidian Spike-nut",
+      "english": "Obsidian Spike-nut Route"
+    },
+    {
+      "source": "爆竹路线",
+      "target_enum": "BambooDragon",
+      "catalog_source": "烈焰竹龙",
+      "catalog_english": "Dragonbreath Torcher",
+      "english": "Dragonbreath Torcher Route"
+    },
+    {
+      "source": "黑曜路线",
+      "target_enum": "UltimateJalapeno",
+      "catalog_source": "究极黑曜石辣椒菇",
+      "catalog_english": "Cryolina Reaper",
+      "english": "Cryolina Reaper Route"
+    }
+  ],
+  "provenance_notes": [
+    "Berserker I/II reuse the existing 急速狂热 aliases for the serialized 疾速 spelling.",
+    "Talent 36 retains its stable ID, name and cost and uses icon PlantType.SuperTorch (1052); reuse the established Hydra Kelp and Infernowood unlock wording for the serialized 窝炬 typo.",
+    "Route labels use the existing canonical name of their actual terminal PlantType, followed by Route. No new plant names or abilities are introduced.",
+    "Editor labels are display-only. Internal enum names, JSON keys and identifiers are not rewritten.",
+    "Editor help uses the existing Periodic Cycle, Repeat Until, and Condition Branch UI labels."
+  ],
+  "source_occurrences": [
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "topics",
+        10,
+        "body"
+      ],
+      "text": "模式设置新增“僵尸进家失败”，默认开启，旧关卡保持原规则。关闭后可用事件自行判定胜负，保护目标等其他失败来源仍然有效。\n\n卡牌高级模式 → 完整数值：修改血量、伤害、间隔、防具等，只写当前关卡，最后仍须保存整关。\n\n僵尸生成和移动新增“列（小数）”，例如2.5在第3和第4列之间；未填写时沿用旧整数端口。\n\n等待条件和循环直到条件会定时重新检查，默认0.1秒，切阶段或退出关卡自动取消。逻辑分类的While循环在同一帧内执行，每次循环前检查条件；循环体应使条件最终变为false，条件持续为true时会触发执行保护。\n\n切图只支持相同地形的一组昼夜地图互换，不重建占格、不改变游戏速度。不同地形会走失败输出并说明原因。\n\n子弹通过游戏对象池创建。修改节点使用专用子弹引用，子弹回收后旧引用失效；不能把已回收的引用当成下一发子弹。单帧最多创建128个事件对象或子弹，最多256个事件对象、1024个事件子弹。\n\n移除旅行词条会取消拥有资格和后续动态效果，已领取的一次性资源和永久改值不会倒退。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        89,
+        "purpose"
+      ],
+      "text": "在条件为真时，同一帧内重复执行循环体。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        89,
+        "usage"
+      ],
+      "text": "事件接触发，真假值接条件，循环体接动作；每次循环前重新检查条件，循环体中的当前索引从0开始。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        89,
+        "example"
+      ],
+      "text": "整数变量初值0，变量小于3接条件；循环体接整数变量加1，变量达到3后停止。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        89,
+        "warning"
+      ],
+      "text": "条件未接默认false，不执行循环体。每次循环体执行后索引加1；不会等待循环体完成异步任务。条件一直为真会触发执行保护；间隔执行可用周期切换或循环直到条件成立。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        95,
+        "usage"
+      ],
+      "text": "输入接真假值，输出接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        96,
+        "usage"
+      ],
+      "text": "输入接真假值，输出接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        97,
+        "usage"
+      ],
+      "text": "输入接真假值，输出接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        98,
+        "example"
+      ],
+      "text": "比较波次与5，把等于接到分支条件。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        99,
+        "example"
+      ],
+      "text": "比较波次与5，把等于接到分支条件。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        115,
+        "example"
+      ],
+      "text": "范围设10～50 → 获得阳光数量；小数先按需要转整数。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        115,
+        "warning"
+      ],
+      "text": "每次读取都可能重新随机。需要多个动作使用同一个结果时，先写入变量再读取。整数包含两端。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        116,
+        "example"
+      ],
+      "text": "范围设10～50 → 获得阳光数量；小数先按需要转整数。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        116,
+        "warning"
+      ],
+      "text": "每次读取都可能重新随机。需要多个动作使用同一个结果时，先写入变量再读取。整数包含两端。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        136,
+        "example"
+      ],
+      "text": "整数计数 → 整数转布尔 → 条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        136,
+        "warning"
+      ],
+      "text": "小数NaN和无穷值均返回假；负数也是真。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        137,
+        "example"
+      ],
+      "text": "整数计数 → 整数转布尔 → 条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        137,
+        "warning"
+      ],
+      "text": "小数NaN和无穷值均返回假；负数也是真。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        139,
+        "example"
+      ],
+      "text": "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        140,
+        "example"
+      ],
+      "text": "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        142,
+        "example"
+      ],
+      "text": "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        144,
+        "example"
+      ],
+      "text": "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        150,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        151,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        155,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        156,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        160,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        161,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        165,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        166,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        170,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        171,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        175,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        176,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        180,
+        "example"
+      ],
+      "text": "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4490,
+      "asset": "LevelCreatorHelp",
+      "path": [
+        "nodes",
+        181,
+        "example"
+      ],
+      "text": "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        0,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "机枪路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        0,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "樱桃路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        0,
+        "value",
+        "routes",
+        2,
+        "routeName"
+      ],
+      "text": "寒冰路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        0,
+        "value",
+        "routes",
+        3,
+        "routeName"
+      ],
+      "text": "毁灭路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        1,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "黑高路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        1,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "灾果路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        2,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "大喷路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        2,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "忧郁路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        3,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "大帝路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        3,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "剑仙路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        4,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "战神路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        5,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "毁胆路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        5,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "魅胆路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        6,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "魅后路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        7,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "冰炮路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        7,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "火炮路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        8,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "火神路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        8,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "究投路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        8,
+        "value",
+        "routes",
+        2,
+        "routeName"
+      ],
+      "text": "瓜炮路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        9,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "菜炮路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        10,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "大哥路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        10,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "浴火路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        11,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "绿伞路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        12,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "玄钢路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        12,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "刺果路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        13,
+        "value",
+        "routes",
+        0,
+        "routeName"
+      ],
+      "text": "爆竹路线"
+    },
+    {
+      "kind": "TextAsset",
+      "file": "resources.assets",
+      "id": 4673,
+      "asset": "PlantEvolutionData",
+      "path": [
+        "plants",
+        13,
+        "value",
+        "routes",
+        1,
+        "routeName"
+      ],
+      "text": "黑曜路线"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 214010,
+      "path": [
+        "data",
+        "name"
+      ],
+      "hierarchy": [
+        "node_41",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "疾速狂热"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 214010,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_41",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "植物的攻击速度增加10%"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 214342,
+      "path": [
+        "data",
+        "name"
+      ],
+      "hierarchy": [
+        "node_42",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "疾速狂热II"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 214342,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_42",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "植物的攻击速度增加20%"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217125,
+      "path": [
+        "materials",
+        0,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn"
+      ],
+      "enabled": 1,
+      "text": "石头"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217125,
+      "path": [
+        "materials",
+        2,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn"
+      ],
+      "enabled": 1,
+      "text": "泥土"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217125,
+      "path": [
+        "materials",
+        3,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn"
+      ],
+      "enabled": 1,
+      "text": "水面"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217126,
+      "path": [
+        "materials",
+        0,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn2"
+      ],
+      "enabled": 1,
+      "text": "石头"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217126,
+      "path": [
+        "materials",
+        2,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn2"
+      ],
+      "enabled": 1,
+      "text": "泥土"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 217126,
+      "path": [
+        "materials",
+        3,
+        "displayName"
+      ],
+      "hierarchy": [
+        "GridMap",
+        "ClassicTowerLawn2"
+      ],
+      "enabled": 1,
+      "text": "水面"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 219528,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_32",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "每融合1次植物，下次融合的植物获得1%伤害加成"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 223173,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_43",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "植物射击一定次数后，接下来的1秒内获得无限射速"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 225039,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_36",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "解锁超级水草、超级窝炬"
+    },
+    {
+      "kind": "Component",
+      "file": "resources.assets",
+      "id": 229223,
+      "path": [
+        "data",
+        "description"
+      ],
+      "hierarchy": [
+        "node_46",
+        "NodeContainer",
+        "Talents",
+        "Mask",
+        "AdvantureStarMenu"
+      ],
+      "enabled": 1,
+      "text": "植物造成伤害时会消耗本类型的全部植物当前血量的10%，造成100%已消耗血量的伤害，在血量低于10%时不触发"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "0",
+      "text": "兵"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "1",
+      "text": "車"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "2",
+      "text": "馬"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "3",
+      "text": "炮"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "4",
+      "text": "相"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "5",
+      "text": "士"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "ChessType",
+      "value": "6",
+      "text": "将"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "FruitNinjaManager.FruitStart",
+      "value": "0",
+      "text": "上方"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "FruitNinjaManager.FruitStart",
+      "value": "1",
+      "text": "左边"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "FruitNinjaManager.FruitStart",
+      "value": "2",
+      "text": "右边"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "FruitNinjaManager.FruitStart",
+      "value": "3",
+      "text": "下方"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "Empowerment",
+      "value": "0",
+      "text": "追踪"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "Empowerment",
+      "value": "3",
+      "text": "穿甲"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "0",
+      "text": "寒冷秒数"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "2",
+      "text": "余烬"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "3",
+      "text": "中毒秒数"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "4",
+      "text": "蒜值"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "5",
+      "text": "水草值"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "7",
+      "text": "冻结秒数"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStatus",
+      "value": "8",
+      "text": "传送秒数"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStat",
+      "value": "1",
+      "text": "一类防具血量"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStat",
+      "value": "2",
+      "text": "二类防具血量"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStat",
+      "value": "3",
+      "text": "基础移速"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStat",
+      "value": "4",
+      "text": "体型"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventZombieStat",
+      "value": "6",
+      "text": "本体最大血量"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "4",
+      "text": "小推车"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "6",
+      "text": "桶"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "7",
+      "text": "加农炮目标"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "8",
+      "text": "植物预览"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "9",
+      "text": "僵尸预览"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventToolType",
+      "value": "10",
+      "text": "其他"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventArithmeticOperation",
+      "value": "1",
+      "text": "减"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventArithmeticOperation",
+      "value": "2",
+      "text": "乘"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventArithmeticOperation",
+      "value": "3",
+      "text": "除"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventArithmeticOperation",
+      "value": "4",
+      "text": "取余"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventGridObstacle",
+      "value": "0",
+      "text": "墓碑"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventGridObstacle",
+      "value": "1",
+      "text": "弹坑"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventGridObstacle",
+      "value": "2",
+      "text": "梯子"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventGridObstacle",
+      "value": "3",
+      "text": "冰块"
+    },
+    {
+      "kind": "EnumName",
+      "enum": "EventBulletProperty",
+      "value": "3",
+      "text": "方向角度"
+    }
+  ],
+  "regex": [
+    [
+      "^(\\d{4})年(\\d{1,2})月(\\d{1,2})日(\\d{1,2})时(\\d{1,2})分(\\d{1,2})秒$",
+      "{0}-{1}-{2} {3}:{4}:{5}"
+    ]
+  ],
+  "fixtures": {
+    "在条件为真时，同一帧内重复执行循环体。": "Repeats the loop body within the same frame while the condition is true.",
+    "事件接触发，真假值接条件，循环体接动作；每次循环前重新检查条件，循环体中的当前索引从0开始。": "Connect an event to Trigger, a Boolean value to Condition, and actions to Loop Body. The condition is checked before each iteration. Current Index starts at 0.",
+    "整数变量初值0，变量小于3接条件；循环体接整数变量加1，变量达到3后停止。": "Set an integer variable to 0 and connect Variable < 3 to Condition. Add 1 to the variable in Loop Body. The loop stops when it reaches 3.",
+    "条件未接默认false，不执行循环体。每次循环体执行后索引加1；不会等待循环体完成异步任务。条件一直为真会触发执行保护；间隔执行可用周期切换或循环直到条件成立。": "An unconnected condition defaults to false, so the loop does not run. The index increases by 1 after each iteration. The loop does not wait for asynchronous tasks to finish. A condition that stays true triggers execution protection. For spaced execution, use Periodic Cycle or Repeat Until.",
+    "输入接真假值，输出接条件分支。": "Connect a Boolean value to Input and connect Output to a Condition Branch.",
+    "比较波次与5，把等于接到分支条件。": "Compare the wave number with 5 and connect Equal to the branch condition.",
+    "范围设10～50 → 获得阳光数量；小数先按需要转整数。": "Set the range to 10 to 50 and connect the result to Sun Amount on Gain Sun. Convert a decimal result to an integer first if needed.",
+    "每次读取都可能重新随机。需要多个动作使用同一个结果时，先写入变量再读取。整数包含两端。": "Each read may generate a new random value. To share one result between actions, store it in a variable first. Integer ranges include both endpoints.",
+    "整数计数 → 整数转布尔 → 条件分支。": "Integer counter → Integer to Boolean → Condition Branch.",
+    "小数NaN和无穷值均返回假；负数也是真。": "Decimal NaN and infinity return false. Negative numbers return true.",
+    "字符串“25” → 字符串转整数 → 阳光数量；先检查有效输出。": "String \"25\" → String to Integer → Sun Amount. Check the Valid output first.",
+    "列表“奖励数量” → 整数列表获取项（索引0）→ 获得阳光。": "List \"Reward Amounts\" → Get Integer List Item (index 0) → Gain Sun.",
+    "列表“已完成任务”和值“首领” → 字符串列表查找 → 包含口接条件分支。": "List \"Completed Tasks\" and value \"Boss\" → Find in String List. Connect Contains to a Condition Branch.",
+    "疾速狂热": "Berserker I",
+    "疾速狂热II": "Berserker II",
+    "植物的攻击速度增加10%": "Plant attack speed increases by 10%.",
+    "植物的攻击速度增加20%": "Plant attack speed increases by 20%.",
+    "每融合1次植物，下次融合的植物获得1%伤害加成": "Each plant fusion grants the next fused plant a 1% damage bonus.",
+    "植物射击一定次数后，接下来的1秒内获得无限射速": "After a plant fires a certain number of times, it gains unlimited firing speed for 1 second.",
+    "解锁超级水草、超级窝炬": "Unlock Hydra Kelp & Infernowood",
+    "植物造成伤害时会消耗本类型的全部植物当前血量的10%，造成100%已消耗血量的伤害，在血量低于10%时不触发": "When a plant deals damage, it consumes 10% of the current HP of all plants of its type and deals damage equal to 100% of the HP consumed. Does not trigger below 10% HP.",
+    "石头": "Stone",
+    "泥土": "Soil",
+    "水面": "Water",
+    "追踪": "Tracking",
+    "穿甲": "Armor Piercing",
+    "上方": "Top",
+    "左边": "Left",
+    "右边": "Right",
+    "下方": "Bottom",
+    "寒冷秒数": "Chill Duration (seconds)",
+    "余烬": "Embers",
+    "中毒秒数": "Poison Duration (seconds)",
+    "蒜值": "Garlic Value",
+    "水草值": "Kelp Value",
+    "冻结秒数": "Freeze Duration (seconds)",
+    "传送秒数": "Teleport Duration (seconds)",
+    "一类防具血量": "Type 1 Armor HP",
+    "二类防具血量": "Type 2 Armor HP",
+    "基础移速": "Base Movement Speed",
+    "体型": "Size",
+    "本体最大血量": "Body Max HP",
+    "小推车": "Lawn Mower",
+    "桶": "Bucket",
+    "加农炮目标": "Cannon Target",
+    "植物预览": "Plant Preview",
+    "僵尸预览": "Zombie Preview",
+    "其他": "Other",
+    "减": "Subtract",
+    "乘": "Multiply",
+    "除": "Divide",
+    "取余": "Remainder",
+    "墓碑": "Gravestone",
+    "弹坑": "Crater",
+    "梯子": "Ladder",
+    "冰块": "Ice Block",
+    "方向角度": "Direction Angle",
+    "兵": "Pawn",
+    "車": "Chariot",
+    "馬": "Horse",
+    "炮": "Cannon",
+    "相": "Elephant",
+    "士": "Advisor",
+    "将": "General",
+    "模式设置新增“僵尸进家失败”，默认开启，旧关卡保持原规则。关闭后可用事件自行判定胜负，保护目标等其他失败来源仍然有效。\n\n卡牌高级模式 → 完整数值：修改血量、伤害、间隔、防具等，只写当前关卡，最后仍须保存整关。\n\n僵尸生成和移动新增“列（小数）”，例如2.5在第3和第4列之间；未填写时沿用旧整数端口。\n\n等待条件和循环直到条件会定时重新检查，默认0.1秒，切阶段或退出关卡自动取消。逻辑分类的While循环在同一帧内执行，每次循环前检查条件；循环体应使条件最终变为false，条件持续为true时会触发执行保护。\n\n切图只支持相同地形的一组昼夜地图互换，不重建占格、不改变游戏速度。不同地形会走失败输出并说明原因。\n\n子弹通过游戏对象池创建。修改节点使用专用子弹引用，子弹回收后旧引用失效；不能把已回收的引用当成下一发子弹。单帧最多创建128个事件对象或子弹，最多256个事件对象、1024个事件子弹。\n\n移除旅行词条会取消拥有资格和后续动态效果，已领取的一次性资源和永久改值不会倒退。": "Mode Settings adds \"Lose When Zombies Enter the House\", enabled by default. Existing levels retain their original rules. Turn it off to determine victory or defeat with events; other failure conditions, such as protecting a target, still apply.\n\nAdvanced Card Mode → Full Stats: edit HP, damage, interval, armor and other values for the current level only. Save the entire level afterward.\n\nZombie spawning and movement add \"Column (Decimal)\". For example, 2.5 is between columns 3 and 4. When omitted, the previous integer port is used.\n\nWait for Condition and Repeat Until recheck periodically, every 0.1 seconds by default. Changing stages or leaving the level cancels them. The Logic category's While Loop runs within the same frame and checks its condition before each iteration. Its body should eventually make the condition false. A condition that stays true triggers execution protection.\n\nScene switching supports day/night maps with the same terrain. It does not rebuild occupied tiles or change game speed. Different terrain uses the Failure output and explains the reason.\n\nProjectiles are created through the game's object pool. Modification nodes use dedicated projectile references. Once a projectile is recycled, its old reference is invalid and cannot represent the next projectile. At most 128 event objects or projectiles can be created per frame, with at most 256 event objects and 1024 event projectiles in total.\n\nRemoving an Odyssey modifier cancels ownership and future dynamic effects. Already granted one-time resources and permanent stat changes are not reversed.",
+    "机枪路线": "Apeacalypse Minigun Route",
+    "樱桃路线": "Gatling Cherrybomber Route",
+    "寒冰路线": "Blizzard Commando Route",
+    "毁灭路线": "SP Gatling Doom Route",
+    "黑高路线": "Obsidian Tall-nut Route",
+    "灾果路线": "SP Twin Inferno-nut Route",
+    "大喷路线": "Doominator Route",
+    "忧郁路线": "Shroomageddon Route",
+    "大帝路线": "Magnetar Route",
+    "剑仙路线": "Swordsage Starfruit Route",
+    "战神路线": "Cherrizilla Route",
+    "毁胆路线": "SP Gatling Frenzy-shroom Route",
+    "魅胆路线": "Charmatron Route",
+    "魅后路线": "Enchantress-shroom Route",
+    "冰炮路线": "Cob-literator Route",
+    "火炮路线": "Vulcannon Route",
+    "火神路线": "Napalm-shroom Route",
+    "究投路线": "Wither-pult Route",
+    "瓜炮路线": "Panmelonium Route",
+    "菜炮路线": "Kaledera Eruptor Route",
+    "大哥路线": "Tri-phoon Commando Route",
+    "浴火路线": "Phoenix Threepeater Route",
+    "绿伞路线": "Midas Umbrella Route",
+    "玄钢路线": "Obsidian Spikerock Route",
+    "刺果路线": "Obsidian Spike-nut Route",
+    "爆竹路线": "Dragonbreath Torcher Route",
+    "黑曜路线": "Cryolina Reaper Route",
+    "2026年12月01日16时59分58秒": "2026-12-01 16:59:58"
+  }
+}

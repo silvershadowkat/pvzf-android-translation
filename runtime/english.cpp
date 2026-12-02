@@ -204,16 +204,14 @@ static P displayText(P o,P source){
         }
         if(std::char_traits<char16_t>::find(chars,length,u'+')||
            std::char_traits<char16_t>::find(chars,length,u'→')){
-            // Floating recipe tooltips are siblings of the hovered cards. Match
-            // the live HUD's materials field, not every label under InGameUI.
-            P hud=parentComponent(o,"NewPVZ","InGameUI");
-            bool tooltip=hud&&field<P>(hud,"fusionTooltipMaterials")==o;
-            if(tooltip||within(o,"NewPVZ","MultipleChoiceOption")||within(o,"NewPVZ","FusionRecipeDisplay")||within(o,"NewPVZ","FusionShortcutCard")){
-                std::u16string recipe(chars,length);
-                recipe+=u"_parallel_recipe";
-                P key=il2cpp_string_new_utf16(recipe.data(),recipe.size()),result=translated(key);
-                if(result!=key)return result;
-            }
+            // Detached tooltips need not share their card's ancestry. The Java
+            // validator accepts only complete pairs of known catalog names,
+            // preserving operators/order and rejecting stats or unknown names.
+            // Render input only: do not rewrite recipe data or retain UI objects.
+            std::u16string recipe(chars,length);
+            recipe+=u"_parallel_recipe";
+            P key=il2cpp_string_new_utf16(recipe.data(),recipe.size()),result=translated(key);
+            if(result!=key)return result;
         }
     }
     // A general Blooms modifier label says "Upgrade: Damage". The modern

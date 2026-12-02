@@ -1,6 +1,6 @@
-# Pending follow-up: Parallel Adventure fusion tooltips
+# Ready for publication: 4.2 English / ENAI pre-release 5
 
-December 1, 2026: confirmed two S26 screenshots and corrected the separate `NewPVZ.InGameUI.fusionTooltipMaterials` render context. Known-ingredient recipes now handle multiple routes and preserve + versus directional arrows. See `docs/testing/ANDROID42-PARALLEL-TOOLTIPS.md` and `assets/parallel-tooltips-4.2-review.json`. Both ABIs compile, 115 Python tests and 576 display fixtures pass. No follow-up APK or device install; Portal visual verification pending. Next build must compile the changed Java DEX as well as native bridges. Published pre4 stays unchanged. The startup status overlay is still only a proposal, not implemented.
+December 1, 2026: full source census, known-recipe tooltip validation without ancestry dependence, 92 exact aliases and one displayed-date rule. Both public editions tested on Portal; 2,347 Java fixtures, eight managed checks, 115 Python tests and three native checks pass. See docs/testing/ANDROID42-PRE5-AUDIT.md and scripts/stage_42_pre5.py / build_42_pre5.py. Final publication proof records package hashes and source commit. Startup status remains a proposal and is not implemented. Preserve previous release tags and artwork. Private derivative stays outside public Git/release assets.
 
 # Current release checkpoint: 4.2 English / ENAI pre-release 4
 
