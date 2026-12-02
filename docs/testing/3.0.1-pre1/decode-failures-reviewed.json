@@ -1,0 +1,35 @@
+[
+  {
+    "file": "globalgamemanagers.assets",
+    "id": 2867,
+    "error": "read_str out of bounds",
+    "bytes": 232,
+    "sha256": "871e1414704914f788ae13e8fc80bef93986c1387bf62cb31db8f1034a212a55",
+    "script_file": "globalgamemanagers.assets",
+    "script_id": 585,
+    "script": "UniversalRenderPipelineGlobalSettings",
+    "recovered_cjk_strings": []
+  },
+  {
+    "file": "resources.assets",
+    "id": 138251,
+    "error": "File unity default resources not found in <PVZF301_WORK>\\301",
+    "bytes": 68,
+    "sha256": "dd19a259e6cc754dcba06e53c6a3de1313d648833223feb1f47cd02452988808",
+    "script_file": "Library/unity default resources",
+    "script_id": 12395,
+    "script": null,
+    "recovered_cjk_strings": []
+  },
+  {
+    "file": "resources.assets",
+    "id": 138257,
+    "error": "File unity default resources not found in <PVZF301_WORK>\\301",
+    "bytes": 68,
+    "sha256": "dd19a259e6cc754dcba06e53c6a3de1313d648833223feb1f47cd02452988808",
+    "script_file": "Library/unity default resources",
+    "script_id": 12395,
+    "script": null,
+    "recovered_cjk_strings": []
+  }
+]

@@ -1,4 +1,20 @@
-# Ready for publication: 4.2 English / ENAI pre-release 5
+# Active isolated work: Android 3.0.1 pre-release 1
+
+Branch `agent/translation-3.0.1-prerelease1`, based on immutable 4.2 pre5. Do not edit the other chat's 4.2 worktree or move its tags/download links. That chat finished pre6 before Portal testing began here.
+
+The user permits complete best-effort English translation, including invented/contextual names, for this older edition only. Use exact-version Blooms commit `dd998bbd5ed82323afdbc2144aeed4d27f3e68d9` plus the pinned public pre5 naming base. Keep package `com.LanPiaoPiao.PlantsVsZombies30`, original launcher label `PlantsVsZombiesRH`, and `30` APK filenames. No AI gameplay or private MOD edition was requested.
+
+The verified Abyss 17/27 initialization repair is in `runtime301/abyss_ghost_fix.inc`. It only bypasses CheckBox during the stock helper's two scripted Ghost Gloom placements. Never inspect that helper's unused `this`: one LTO call site leaves it unspecified. Normal planting and all other placements pass through. Focused Portal tests verified spawns, zombie/wave progress and damage to plants and zombies.
+
+See `docs/testing/ANDROID301-PRERELEASE1.md` and `docs/testing/3.0.1-pre1/`. The 6,866-occurrence Java census and 66 fixtures pass, with no remaining CJK UI fields. Image review covered 2,274 canvases. The complete object audit permits only 1,731 display-object changes out of 157,110. Original native libraries/metadata and gameplay asset data are unchanged. Keep diagnostic mode OFF for publication and test final APK bytes.
+
+Source tooling is `scripts/legacy301`, using `PVZF301_WORK` for extracted inputs/intermediates. Deliverables are outside Git under the project's releases directory. Do not commit generated dictionaries/almanacs, APKs, dumps, extracted game files, raw source textures or signing material. Reviewed English PNGs and compact audit evidence are tracked.
+
+Device policy: AYN Odin 2 Portal only. SDK ADB server port 5039; resolve the serial from local `work/upgrade301/device-original.json` and verify model `Odin2 Portal`. Never use Retroid, S26 or AYANEO. Never reset a shared ADB server. Package 30 did not preexist. Restore the fresh package-30 save and original Portal power settings (stay-awake 0, timeout 60000) after final testing.
+
+Production verification is complete. The final APK is 79afb481a1b474859483bb72d47bad10c079124dfe90afb42840dfaa9ce47c56. Portal installation/hash, startup, English menus, Mechanics fit, Almanac pagination and focused Abyss 17/27 checks passed. The fresh test save and original power settings were restored. Publish only the dedicated `v3.0.1-release-1` tag; no 4.2 tag or latest-download link may move. See device-verification.json for the final layout-only delta and optional Defender scan limitation.
+
+# Historical base: 4.2 English / ENAI pre-release 5
 
 December 1, 2026: full source census, known-recipe tooltip validation without ancestry dependence, 92 exact aliases and one displayed-date rule. Both public editions tested on Portal; 2,347 Java fixtures, eight managed checks, 115 Python tests and three native checks pass. See docs/testing/ANDROID42-PRE5-AUDIT.md and scripts/stage_42_pre5.py / build_42_pre5.py. Final publication proof records package hashes and source commit. Startup status remains a proposal and is not implemented. Preserve previous release tags and artwork. Private derivative stays outside public Git/release assets.
 

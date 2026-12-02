@@ -1,0 +1,45 @@
+{
+  "device": "AYN Odin 2 Portal",
+  "final_apk_sha256": "79afb481a1b474859483bb72d47bad10c079124dfe90afb42840dfaa9ce47c56",
+  "installed_apk_sha256_matches": true,
+  "successful_install": true,
+  "final_startup_and_mechanics_page_pass": true,
+  "all_six_mechanics_explanations_visible": true,
+  "final_odyssey_menu_and_adventure_menu_pass": true,
+  "gameplay_regression_apk_sha256": "5136dace3e04ed8407f64cfe9c0c0d995787d53f42dfd90f0f78203e6fdf58d9",
+  "gameplay_to_final_delta": "Only the existing Mechanics paragraph autosizing fields changed. All other serialized objects were hash-checked unchanged by fit_mechanics.py; runtime binary/source hashes are identical.",
+  "abyss17_both_ghosts_and_zombie_waves": true,
+  "abyss27_both_ghosts_and_zombie_waves": true,
+  "ghost_damage_to_plants_and_zombies_verified": true,
+  "normal_planting_verified": true,
+  "no_observed_runtime_exceptions": true,
+  "full_stage_clear_tested": false,
+  "all_stages_played": false,
+  "screenshot_sha256": {
+    "release-bytes-abyss17-board": "14e06c3721656f088bcefb57250e3a40d7b1aee41834b085bcf7ddfee90e9fef",
+    "release-bytes-abyss17-waves": "625803247766769405b788ff80f9fc515b57043ae56cef37f6b7bc408b6ce408",
+    "release-bytes-abyss27-board": "eedad6681a5292af6911ea2336ce694d043ba0b0734de585e4026beb5402bfc3",
+    "release-bytes-abyss27-damage": "a60eb2daccbf654fbe2e35bcfe72db7caa87da8dca2689fcee21c97c76ac84ce",
+    "release-bytes-zombies": "c9879581f4862864b3dcb57e38aeb58a701b1cfbc54d6a3c5e92687ebf4ba27f",
+    "final-description-page2": "120029a0552dc393a52d5869ea6064cd5a6c8f7f3c21df079b0a96f135989e8b",
+    "final-help": "d6696ebec910c9f06ae09e993f73d261f38c4b4cadff2fb4216ba423e1267cb6",
+    "final-mechanics-fitted": "7d34e33f7b2c6aef87966d6cb7616ab7cad69c0b513d21c5aee93f4ef00ba376",
+    "final-odyssey-menu": "717b24e99d7d4f941225956082a3289b1d33452ab1b8eb5916abcc065d873b59",
+    "final-odyssey-adventure": "1b38c788dfd59910c91a498f273dfd7fc1db00f2d6e0724c4ffc6c62e6f25c4a"
+  },
+  "device_restoration": {
+    "device": "AYN Odin 2 Portal",
+    "initial_save_restored": true,
+    "initial_save_sha256": "3366fcedf492696e5c9cf2e91caee3a326b6d54645b5ddc003b90387f26072eb",
+    "power_settings_restored": true,
+    "stay_awake": 0,
+    "screen_timeout_ms": 60000,
+    "final_apk_sha256": "79afb481a1b474859483bb72d47bad10c079124dfe90afb42840dfaa9ce47c56",
+    "final_apk_remains_installed": true,
+    "other_profiles_untouched": true
+  },
+  "optional_defender_scan": {
+    "status": "Unavailable: scan command returned 0x80508023",
+    "clean_scan_claimed": false
+  }
+}

@@ -1,0 +1,4 @@
+Payload display census: 5037 occurrences; 66 screenshot/regression fixtures passed.
+Dynamic numeric fixtures 65
+Remaining: {'Component': 41, 'Metadata': 20}
+UI fields remaining 0

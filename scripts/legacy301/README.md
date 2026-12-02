@@ -1,0 +1,23 @@
+# Legacy Android 3.0.1 workflow
+
+This tooling is intentionally separate from the 4.2 pipeline. Run from this worktree with `PVZF301_WORK` set to an external `work/upgrade301` directory. Never run the archived Blooms plugin DLL. Only its JSON and PNG resources are inputs.
+
+Inputs and tools:
+
+- Original `OtherVersion_3.0.1.apk` and comparison `OtherVersion_2.8.2.apk` under the project artifacts/original-chinese directory. Their SHA256 values are pinned in the verification notes and packager.
+- Blooms `3.0.1_android_v2`, commit `dd998bbd5ed82323afdbc2144aeed4d27f3e68d9`, extracted as `blooms301/PvZ_Fusion_Translator`.
+- Immutable public 4.2 pre5 APK in the project releases directory, used only as a canonical translation/naming source.
+- Python with UnityPy and Pillow; Java/Android SDK/NDK/CMake; Dobby source; Il2CppDumper. Set `PVZF301_JAVA_HOME`, `ANDROID_HOME`, `PVZF301_DOBBY_SOURCE`, `PVZF301_IL2CPP_DUMPER_DIR` and `PVZF301_INSPECT_TOOLS` as needed.
+- `PVZF301_SECRETS` points to local signing material. Secrets, extracted assets, dictionaries and APKs stay outside Git.
+
+Ordered production steps:
+
+1. Run `inspect_sources.py`, then `inventory.py` to extract and inventory pinned originals. Investigation scripts are read-only and optional.
+2. Run `prepare_dictionary.py`, `complete_dictionary.py`, `metadata_translations.py`, `trim_dictionary.py`, `extend_runtime_inputs.py`, `normalize_typography.py --dictionary-only`, `render_census.py`, and `audit_font_sources.py`. The census executes the actual Java translator and numeric regression fixtures.
+3. Run `bake_bundle.py`, `bake_credits.py`, `fix_context_labels.py`, `refresh_almanacs.py`, `fit_buttons.py`, `fit_menu_labels.py`, `restore_body_layout.py`, `fit_mechanics.py`, then `bake_reviewed_art.py`. Reviewed English PNGs and their region manifest are committed under assets/artwork-3.0.1. Preserve body paragraph wrapping/pagination.
+4. To reproduce the reviewed image formatting from imagegen outputs, set `PVZF301_GENERATED_IMAGES` and run `prepare_art.ps1`; the outputs are audited by `audit_prepared_art.py`. The exact English lettering, constraints and source provenance are recorded with the artwork. This formatting step is optional when using committed reviewed PNGs.
+5. Run `final_bundle_audit.py`, `build_runtime.py` without diagnostics, `verify_native_apis.py`, then `package_local.py`. The packager rejects stale source/binary/dictionary/bundle audit combinations, verifies signatures/alignment/identity, and compares original native libraries and metadata byte for byte.
+6. Verify final APK bytes on the AYN Odin 2 Portal only, resolving its serial from a local baseline file and confirming the model before use. Never reset shared ADB servers. Use disposable package-30 saves, check Abyss 17/27 and layout/menus, collect logs, then restore the initial save and power settings. Device-specific scripts and serials are intentionally untracked.
+7. Publish the final APK, checksums and build report on a dedicated 3.0.1 pre-release tag. Keep 4.2 branches, tags and latest-download links untouched.
+
+The diagnostic build is private investigation tooling, not a release artifact. No runtime scene scan or per-frame hook is added. See `../../docs/testing/ANDROID301-PRERELEASE1.md` for scope and limitations.

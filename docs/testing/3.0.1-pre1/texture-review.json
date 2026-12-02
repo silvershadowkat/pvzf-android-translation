@@ -1,0 +1,13 @@
+{
+  "textures_scanned": 2274,
+  "minimum_canvas": [
+    32,
+    16
+  ],
+  "visible_alpha_composited": true,
+  "changed_english_canvases": 23,
+  "all_prepared_edits_ocr_cjk_free": true,
+  "original_pixels_outside_reviewed_regions_unchanged": true,
+  "method": "Sequential RapidOCR 1.4.4, two CPU threads, manual review of text-like false positives",
+  "source_sha256": "5f472b29f5b97254c1668be7137a5f2582f3f508384716f54dfa2c07090d7c31"
+}

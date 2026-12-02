@@ -1,0 +1,109 @@
+[
+  {
+    "generated_source_prefix": "exec-9362f0fc",
+    "texture_ids": [
+      1735
+    ],
+    "english_text": "PLAYER PROFILE",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-1b62d3e7",
+    "texture_ids": [
+      1487
+    ],
+    "english_text": "ALMANAC",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-c8b61627",
+    "texture_ids": [
+      792,
+      1003
+    ],
+    "english_text": "SHOP",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-a9d174b6",
+    "texture_ids": [
+      1050,
+      1687
+    ],
+    "english_text": "START ADVENTURE",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-7e927def",
+    "texture_ids": [
+      2252
+    ],
+    "english_text": "ODYSSEY",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-9c5bf3f0",
+    "texture_ids": [
+      183
+    ],
+    "english_text": "PLANTS VS ZOMBIES FUSION / FULL VERSION",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-42dde2bf",
+    "texture_ids": [
+      156
+    ],
+    "english_text": "ODYSSEY TRIALS / ODYSSEY GAMES / ODYSSEY ADVENTURE / CLASSIC ODYSSEY",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-bfc31b64",
+    "texture_ids": [
+      1434
+    ],
+    "english_text": "Official PvZ Fusion: / Bilibili creator LanPiaoPiaoFly",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-e9ffd0c5",
+    "texture_ids": [
+      1146,
+      2199
+    ],
+    "english_text": "ENGLISH EDITION",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-17f3e925",
+    "texture_ids": [
+      498,
+      1205,
+      1918,
+      2175,
+      2328
+    ],
+    "english_text": "Brains, please! / No trouble!",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-7058c2ae",
+    "texture_ids": [
+      507,
+      871,
+      1015,
+      1289
+    ],
+    "english_text": "Brains, please! / No trouble!",
+    "reviewed_brief": "Replace the Chinese inscription with the specified English. Match the original game style, preserve transparency, proportions, unrelated artwork and sprite positions. This is the retained generation brief, not a verbatim transcript."
+  },
+  {
+    "generated_source_prefix": "exec-c66ddefb",
+    "texture_ids": [
+      635,
+      794
+    ],
+    "prompt": "English localization of this square zombie animation texture atlas. Preserve its exact square canvas and every separated body part's position, size, silhouette, colors, shading and transparency. Edit ONLY two inscriptions: on the curved yellow paper talisman near the center, replace ALL red Chinese writing with the red English word 'SEAL', letters stacked vertically along the curve; on the small red badge on the purple torso at the left, replace the white Chinese character with the small white English word 'STONE', fitting inside that badge. Keep the paper's border and badge shape unchanged. No other artwork or body parts may change. Production sprite atlas, not a character redesign or mockup.",
+    "formatting": "Only lettering regions retained. Portrait uses matching paper coordinates and a clipped badge patch; all other original pixels remain unchanged."
+  }
+]

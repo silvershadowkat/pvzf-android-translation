@@ -1,0 +1,12 @@
+{
+  "301": {
+    "file": "<PROJECT>\\artifacts\\original-chinese\\OtherVersion_3.0.1.apk",
+    "sha256": "346ba354488f0c12dc73b066813b4a237a62c149c7d80de9e1ee7308366ed428",
+    "bytes": 434398039
+  },
+  "282": {
+    "file": "<PROJECT>\\artifacts\\original-chinese\\OtherVersion_2.8.2.apk",
+    "sha256": "035d346b78081bca33b6dd7ac610745fde70e4153d4ee744ec1eae44830ea981",
+    "bytes": 405998077
+  }
+}

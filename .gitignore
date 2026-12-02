@@ -11,6 +11,8 @@
 !/scripts/*.py
 !/runtime/
 !/runtime/**
+!/runtime301/
+!/runtime301/**
 !/tests/
 !/tests/*.py
 !/assets/
@@ -91,3 +93,14 @@ __pycache__/
 !assets/artwork-4.2-pre4/*.png
 !assets/parallel-tooltips-4.2-review.json
 !assets/prerelease5-4.2-review.json
+
+!assets/artwork-3.0.1/
+assets/artwork-3.0.1/*
+!assets/artwork-3.0.1/thanks-english.png
+!assets/artwork-3.0.1/provenance.json
+!assets/artwork-3.0.1/BLOOMS-LICENSE.txt
+!assets/artwork-3.0.1/reviewed/
+!assets/artwork-3.0.1/reviewed/*.png
+!assets/artwork-3.0.1/reviewed/manifest.json
+
+!assets/artwork-3.0.1/generation-prompts.json

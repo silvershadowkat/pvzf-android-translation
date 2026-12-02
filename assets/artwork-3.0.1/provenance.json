@@ -1,0 +1,36 @@
+{
+  "thanks-english.png": {
+    "method": "Built-in imagegen edit",
+    "source": "Blooms 3.0.1 Android v2 English/Menu/thanks.png",
+    "changes": "Romanized remaining creator names and used metadata-confirmed 3.0.1 hotkeys",
+    "logical_canvas": [
+      1400,
+      600
+    ],
+    "import": "Preserve generated pixels; Sprite geometry keeps original displayed width."
+  },
+  "reviewed/": {
+    "tool": "Built-in image_gen.imagegen",
+    "method": "Generated English lettering/icon edits, formatted with System.Drawing. Vehicle edits retain original pixels outside text regions and original alpha.",
+    "prompt_file": "generation-prompts.json",
+    "generation_constraints": "Replace specified Chinese lettering with reviewed English; preserve sprite layout, proportions, transparency and unrelated artwork.",
+    "english_text": [
+      "PLAYER PROFILE",
+      "ALMANAC",
+      "SHOP",
+      "START ADVENTURE",
+      "ODYSSEY",
+      "ODYSSEY TRIALS",
+      "ODYSSEY GAMES",
+      "ODYSSEY ADVENTURE",
+      "CLASSIC ODYSSEY",
+      "PLANTS VS ZOMBIES FUSION",
+      "FULL VERSION",
+      "Brains, please! / No trouble!",
+      "Official PvZ Fusion: / Bilibili creator LanPiaoPiaoFly",
+      "ENGLISH EDITION",
+      "SEAL",
+      "STONE"
+    ]
+  }
+}

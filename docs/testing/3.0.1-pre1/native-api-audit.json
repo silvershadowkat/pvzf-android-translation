@@ -1,0 +1,24 @@
+[
+  {
+    "abi": "arm64-v8a",
+    "required_api_exports": 26,
+    "all_exports_present": true,
+    "load_alignments": [
+      16384,
+      16384,
+      16384
+    ],
+    "diagnostic_strings_absent": true
+  },
+  {
+    "abi": "armeabi-v7a",
+    "required_api_exports": 26,
+    "all_exports_present": true,
+    "load_alignments": [
+      16384,
+      16384,
+      16384
+    ],
+    "diagnostic_strings_absent": true
+  }
+]

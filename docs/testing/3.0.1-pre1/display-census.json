@@ -1,0 +1,15 @@
+{
+  "occurrences": 6866,
+  "regression_fixtures": 66,
+  "remaining_ui_fields": 0,
+  "remaining_by_kind": {
+    "Component": 41,
+    "Metadata": 20
+  },
+  "dictionary_sha256": "ff123f98eacaca7d91cd3c66a13288e7ea363b8b73e60bc797d50655c83938fa",
+  "java_source_sha256": "556269d74cb21188abbda2454e4a6f669e94e0c34ab5d6259291a53ff25309e2",
+  "input_sha256": "87c7dbf1bb3360f8f47cbcb0381db4bbe1ff6bb11c9f46db812fc31d4fe3f13b",
+  "exact_entries": 4980,
+  "whole_display_rules": 977,
+  "dictionary_bytes": 1270450
+}

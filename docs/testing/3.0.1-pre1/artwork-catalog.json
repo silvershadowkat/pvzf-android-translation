@@ -1,0 +1,979 @@
+[
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\Doom.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1378,
+        "name": "Doom",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\ExplosionPowie.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1624,
+        "name": "ExplosionPowie",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\ExplosionSpudow.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1043,
+        "name": "ExplosionSpudow",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\guang.png",
+    "size": [
+      136,
+      96
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1960,
+        "name": "guang",
+        "width": 136,
+        "height": 96,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\Pow.png",
+    "size": [
+      136,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1851,
+        "name": "Pow",
+        "width": 136,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\Sproing.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1327,
+        "name": "Sproing",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Sprites\\Particles\\SunExplosionPowie.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2381,
+        "name": "SunExplosionPowie",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\FinalWave.png",
+    "size": [
+      344,
+      80
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1169,
+        "name": "FinalWave",
+        "width": 344,
+        "height": 80,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\FlagMeterLevelProgress.png",
+    "size": [
+      88,
+      12
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1330,
+        "name": "FlagMeterLevelProgress",
+        "width": 88,
+        "height": 12,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\Graves.png",
+    "size": [
+      1676,
+      1416
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1328,
+        "name": "Graves",
+        "width": 1676,
+        "height": 1416,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\HugeWave.png",
+    "size": [
+      292,
+      40
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 948,
+        "name": "HugeWave",
+        "width": 292,
+        "height": 40,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\StartPlant.png",
+    "size": [
+      300,
+      132
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1226,
+        "name": "StartPlant",
+        "width": 300,
+        "height": 132,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\StartReady.png",
+    "size": [
+      300,
+      132
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2306,
+        "name": "StartReady",
+        "width": 300,
+        "height": 132,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Game\\StartSet.png",
+    "size": [
+      300,
+      132
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1621,
+        "name": "StartSet",
+        "width": 300,
+        "height": 132,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Logo\\Logo3.0.png",
+    "size": [
+      1468,
+      1092
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2383,
+        "name": "Logo3.0",
+        "width": 1468,
+        "height": 1092,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Logo\\LogoSnow.png",
+    "size": [
+      1496,
+      920
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2366,
+        "name": "LogoSnow",
+        "width": 1496,
+        "height": 920,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Logo\\LogoSnow_old.png",
+    "size": [
+      1496,
+      920
+    ],
+    "matches": []
+  },
+  {
+    "source": "Localization\\English\\Textures\\Logo\\标题合集.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 183,
+        "name": "标题合集",
+        "width": 2048,
+        "height": 2048,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\MainMenu3.0.png",
+    "size": [
+      1024,
+      2048
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 438,
+        "name": "MainMenu3.0",
+        "width": 1024,
+        "height": 2048,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\MainMenu3.0travel2.png",
+    "size": [
+      1024,
+      2048
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 134,
+        "name": "MainMenu3.0travel2",
+        "width": 1024,
+        "height": 2048,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\mysterious.png",
+    "size": [
+      216,
+      192
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1368,
+        "name": "mysterious",
+        "width": 216,
+        "height": 192,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\mysterious_highlight.png",
+    "size": [
+      216,
+      192
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1463,
+        "name": "mysterious_highlight",
+        "width": 216,
+        "height": 192,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\NewAdv.png",
+    "size": [
+      256,
+      512
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 145,
+        "name": "NewAdv",
+        "width": 256,
+        "height": 512,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\options_menuback.png",
+    "size": [
+      420,
+      504
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 759,
+        "name": "options_menuback",
+        "width": 420,
+        "height": 504,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Adventure_button.png",
+    "size": [
+      332,
+      120
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 862,
+        "name": "SelectorScreen_Adventure_button",
+        "width": 332,
+        "height": 120,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Adventure_highlight.png",
+    "size": [
+      332,
+      120
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1107,
+        "name": "SelectorScreen_Adventure_highlight",
+        "width": 332,
+        "height": 120,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Almanac.png",
+    "size": [
+      100,
+      100
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 813,
+        "name": "SelectorScreen_Almanac",
+        "width": 100,
+        "height": 100,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_AlmanacHighlight.png",
+    "size": [
+      100,
+      100
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1394,
+        "name": "SelectorScreen_AlmanacHighlight",
+        "width": 100,
+        "height": 100,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Challenges_button.png",
+    "size": [
+      288,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2236,
+        "name": "SelectorScreen_Challenges_button",
+        "width": 288,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Challenges_highlight.png",
+    "size": [
+      288,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2371,
+        "name": "SelectorScreen_Challenges_highlight",
+        "width": 288,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Challenge_button.png",
+    "size": [
+      316,
+      136
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 742,
+        "name": "SelectorScreen_Challenge_button",
+        "width": 316,
+        "height": 136,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Challenge_highlight.png",
+    "size": [
+      316,
+      136
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 858,
+        "name": "SelectorScreen_Challenge_highlight",
+        "width": 316,
+        "height": 136,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Help1.png",
+    "size": [
+      48,
+      24
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1302,
+        "name": "SelectorScreen_Help1",
+        "width": 48,
+        "height": 24,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Help2.png",
+    "size": [
+      48,
+      24
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 778,
+        "name": "SelectorScreen_Help2",
+        "width": 48,
+        "height": 24,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Options1.png",
+    "size": [
+      81,
+      31
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2185,
+        "name": "SelectorScreen_Options1",
+        "width": 81,
+        "height": 31,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Options2.png",
+    "size": [
+      81,
+      31
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1334,
+        "name": "SelectorScreen_Options2",
+        "width": 81,
+        "height": 31,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Quit1.png",
+    "size": [
+      47,
+      27
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 752,
+        "name": "SelectorScreen_Quit1",
+        "width": 47,
+        "height": 27,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Quit2.png",
+    "size": [
+      47,
+      27
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2297,
+        "name": "SelectorScreen_Quit2",
+        "width": 47,
+        "height": 27,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_Vasebreaker_button.png",
+    "size": [
+      268,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2307,
+        "name": "SelectorScreen_Vasebreaker_button",
+        "width": 268,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_vasebreaker_highlight.png",
+    "size": [
+      268,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1856,
+        "name": "SelectorScreen_vasebreaker_highlight",
+        "width": 268,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_WoodSign1.png",
+    "size": [
+      296,
+      152
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1735,
+        "name": "SelectorScreen_WoodSign1",
+        "width": 296,
+        "height": 152,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_WoodSign2.png",
+    "size": [
+      292,
+      72
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2140,
+        "name": "SelectorScreen_WoodSign2",
+        "width": 292,
+        "height": 72,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_WoodSign2_press.png",
+    "size": [
+      292,
+      72
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 808,
+        "name": "SelectorScreen_WoodSign2_press",
+        "width": 292,
+        "height": 72,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_ZenGarden.png",
+    "size": [
+      192,
+      164
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 773,
+        "name": "SelectorScreen_ZenGarden",
+        "width": 192,
+        "height": 164,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SelectorScreen_ZenGardenHighlight.png",
+    "size": [
+      192,
+      164
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1997,
+        "name": "SelectorScreen_ZenGardenHighlight",
+        "width": 192,
+        "height": 164,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\SZW.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 217,
+        "name": "SZW",
+        "width": 2048,
+        "height": 2048,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\thanks.png",
+    "size": [
+      1400,
+      600
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1676,
+        "name": "thanks",
+        "width": 1400,
+        "height": 600,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\TowerEnter.png",
+    "size": [
+      512,
+      1024
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 540,
+        "name": "TowerEnter",
+        "width": 512,
+        "height": 1024,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\travel.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 224,
+        "name": "travel",
+        "width": 1024,
+        "height": 1024,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\深渊入口.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 631,
+        "name": "深渊入口",
+        "width": 1024,
+        "height": 1024,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Menu\\钥匙经典.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 528,
+        "name": "钥匙经典",
+        "width": 1024,
+        "height": 1024,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\Doom.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1378,
+        "name": "Doom",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\ExplosionPowie.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1624,
+        "name": "ExplosionPowie",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\ExplosionSpudow.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1043,
+        "name": "ExplosionSpudow",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\guang.png",
+    "size": [
+      136,
+      96
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1960,
+        "name": "guang",
+        "width": 136,
+        "height": 96,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\Pow.png",
+    "size": [
+      136,
+      124
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1851,
+        "name": "Pow",
+        "width": 136,
+        "height": 124,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\Sproing.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 1327,
+        "name": "Sproing",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  },
+  {
+    "source": "Localization\\English\\Textures\\Particles\\SunExplosionPowie.png",
+    "size": [
+      200,
+      200
+    ],
+    "matches": [
+      {
+        "file": "resources.assets",
+        "id": 2381,
+        "name": "SunExplosionPowie",
+        "width": 200,
+        "height": 200,
+        "format": 50
+      }
+    ]
+  }
+]
