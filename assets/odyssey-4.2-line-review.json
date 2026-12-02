@@ -1,0 +1,1186 @@
+{
+  "base": "4.2-pre5",
+  "purpose": "Complete-line aliases for composed panels; existing translations only. No new plant or ability terminology.",
+  "exact": {
+    "危机显现": "Incoming Dangers",
+    "保存花园存档失败": "Garden data failed to save!",
+    "奖励2：": "Reward B:",
+    "点击箭头让它指向其他箭头，僵尸将按这个方向移动": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+    "切换场景": "Change Background",
+    "文件中level键值重复": "Duplicate level key in the file!",
+    "文件内容为空或格式错误": "Empty file or incorrect format!",
+    "文件加载错误": "Error loading the file!",
+    "定位：": "Role:",
+    "尚未拥有这个词条": "This Modifier has not been upgraded yet.",
+    "同时解锁首条进化路线：": "Also unlocks the first evolution path:",
+    "当前版本：": "Current version:",
+    "待审核": "Pending review",
+    "点击中栏此词条，可永久解锁该组的满阶战术。": "Select this modifier in the middle panel to permanently unlock the maximum tier for this group.",
+    "版本：": "Version:",
+    "获得植物：": "Obtained plant:",
+    "请检查设备权限是否开启": "Please check that storage permission is enabled.",
+    "路径:": "Path:",
+    "追踪：": "Tracking:",
+    "个词条 · 前三级免费": "modifiers · First three levels free",
+    "子弹弹射数量+1": "Projectile Bounces + 1",
+    "当前up植物：": "Current Featured Plant:",
+    "当前数据：": "Current Stats:",
+    "融合树统计:": "Fusion tree statistics:",
+    "请按左中右的顺序放置以下植物": "Please place the following plants in order",
+    "通关后随机刷新本关场景和僵尸": "After clearing the level, randomly reroll its scene and zombies",
+    "随机到的僵尸词条：": "Random zombie modifiers:",
+    "音频文件加载错误，请检查文件是否在正确的位置": "Failed to load audio. Check that the file is in the correct location.",
+    "（无激活羁绊）": "(No active synergies)",
+    "位置：出战卡槽": "Location: Active Slot",
+    "装备：": "Equipment:",
+    "波次中途的操作不保存，重进从此处继续": "Mid-wave actions are not saved. Reopening resumes here.",
+    "位置：备战席": "Location: Bench",
+    "特种黄金巨人将会出现": "Celestial Gargantuar will appear",
+    "毁灭机枪读报僵尸将会出现": "Gatling Doom Newspaper Zombie will appear",
+    "特种机械飞碟将会出现": "D.A.M.P. Disc will appear",
+    "阿尔法狙击手将会出现": "Alpha Assassin Hitman will appear",
+    "机枪黑橄榄骑兵团长将会出现": "Buckshot Knight Captain Zombie will appear",
+    "黑橄榄高坚果武士团长将会出现": "Giga Football-nut Acrobat Zombie will appear",
+    "冰封三叉戟僵尸将会出现": "Harpooneer Frost Tall-nut Zombie will appear",
+    "究极黑曜石巨人将会出现": "Abyssal Gargantuar will appear as a Mini-boss",
+    "究极小鬼国王将会出现": "Imperor's Ark of the Duck will appear as a Mini-boss",
+    "究极舞台巡演车将会出现": "Jackson Worldwide will appear as a Mini-boss",
+    "究极黑橄榄将军将会出现": "Giga Football Striker will appear as a Mini-boss",
+    "究极渊海三叉戟将会出现": "Pozeidon will appear as a Mini-boss",
+    "究极机械保龄球将会出现": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+    "究极鱼型裂空机甲将会出现": "Skystrider Mecha will appear as a Mini-boss",
+    "究极Z教授将会出现": "Professor Cherryz will appear as a Mini-boss",
+    "究极玩偶匣皇后将会出现": "Queen Jill-in-the-Box will appear as a Mini-boss",
+    "究极阿尔法小队将会出现": "Omega Assassin Squad will appear as a Mini-boss",
+    "究极黑橄榄大帅将会出现": "Archduke Deathrider will appear as a Mini-boss",
+    "究极万年不化骨将会出现": "Millennium Dragon & Warden will appear as a Mini-boss",
+    "究极古鲸骑士将会出现": "Cerasocetus Rider will appear as a Mini-boss",
+    "究极僵尸火红莲将会出现": "King Necroflame will appear as a Mini-boss",
+    "究极黑曜石巨人在场时额外为全场僵尸提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "究极小鬼国王在场时额外为全场僵尸提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "究极黑橄榄将军在场时额外为全场僵尸提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "究极舞台巡演车在场时额外为全场僵尸提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "究极黑橄榄大帅在场时额外为全场僵尸提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "[空]": "[Empty]",
+    "点击箭头让它指向其他箭头，Zombie将按这个方向移动": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+    "通关后随机刷新本关场景和Zombie": "After clearing the level, randomly reroll its scene and zombies",
+    "随机到的Zombie词条：": "Random zombie modifiers:",
+    "Celestial Gargantuar将会出现": "Celestial Gargantuar will appear",
+    "Gatling Doom Newspaper Zombie将会出现": "Gatling Doom Newspaper Zombie will appear",
+    "D.A.M.P. Disc将会出现": "D.A.M.P. Disc will appear",
+    "Alpha Assassin Hitman将会出现": "Alpha Assassin Hitman will appear",
+    "Buckshot Knight Captain Zombie将会出现": "Buckshot Knight Captain Zombie will appear",
+    "Giga Football-nut Acrobat Zombie将会出现": "Giga Football-nut Acrobat Zombie will appear",
+    "Harpooneer Frost Tall-nut Zombie将会出现": "Harpooneer Frost Tall-nut Zombie will appear",
+    "Abyssal Gargantuar将会出现": "Abyssal Gargantuar will appear as a Mini-boss",
+    "Imperor's Ark of the Duck将会出现": "Imperor's Ark of the Duck will appear as a Mini-boss",
+    "Jackson Worldwide将会出现": "Jackson Worldwide will appear as a Mini-boss",
+    "Giga Football Striker将会出现": "Giga Football Striker will appear as a Mini-boss",
+    "Pozeidon将会出现": "Pozeidon will appear as a Mini-boss",
+    "Ultra Mecha-nut Zombie将会出现": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+    "Skystrider Mecha将会出现": "Skystrider Mecha will appear as a Mini-boss",
+    "Professor Cherryz将会出现": "Professor Cherryz will appear as a Mini-boss",
+    "Queen Jill-in-the-Box将会出现": "Queen Jill-in-the-Box will appear as a Mini-boss",
+    "Omega Assassin Squad将会出现": "Omega Assassin Squad will appear as a Mini-boss",
+    "Archduke Deathrider将会出现": "Archduke Deathrider will appear as a Mini-boss",
+    "Millennium Dragon & Warden将会出现": "Millennium Dragon & Warden will appear as a Mini-boss",
+    "Cerasocetus Rider将会出现": "Cerasocetus Rider will appear as a Mini-boss",
+    "King Necroflame将会出现": "King Necroflame will appear as a Mini-boss",
+    "Abyssal Gargantuar在场时额外为全场僵尸提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "究极黑曜石巨人在场时额外为全场Zombie提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "Abyssal Gargantuar在场时额外为全场Zombie提供400点护甲": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+    "Imperor's Ark of the Duck在场时额外为全场僵尸提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "究极小鬼国王在场时额外为全场Zombie提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "Imperor's Ark of the Duck在场时额外为全场Zombie提供400点护甲": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+    "Giga Football Striker在场时额外为全场僵尸提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "究极黑橄榄将军在场时额外为全场Zombie提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "Giga Football Striker在场时额外为全场Zombie提供400点护甲": "Giga Football Striker grants +400 DR value to all zombies while present",
+    "Jackson Worldwide在场时额外为全场僵尸提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "究极舞台巡演车在场时额外为全场Zombie提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "Jackson Worldwide在场时额外为全场Zombie提供400点护甲": "Jackson Worldwide grants +400 DR value to all zombies while present",
+    "Archduke Deathrider在场时额外为全场僵尸提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "究极黑橄榄大帅在场时额外为全场Zombie提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "Archduke Deathrider在场时额外为全场Zombie提供400点护甲": "Archduke Deathrider grants +400 DR value to all zombies while present",
+    "期货奖励：不增加海克斯品质难度。": "Futures reward: does not increase modifier-quality difficulty.",
+    "点击开启，随机获得一项": "Tap to open and receive one random",
+    "但也开到了一些僵尸": "But you also found some zombies.",
+    "位置：溢出区": "Location: Overflow",
+    "免费种植": "Free planting",
+    "新奖励：": "New reward:",
+    "点击选择，在草坪上种植": "Tap to select, then plant on the lawn.",
+    "解锁": "Unlock"
+  },
+  "regex": [],
+  "provenance": [
+    {
+      "source": "危机显现",
+      "target": "Incoming Dangers",
+      "existing": [
+        {
+          "source": "危机显现\n",
+          "target": "Incoming Dangers\n"
+        }
+      ]
+    },
+    {
+      "source": "保存花园存档失败",
+      "target": "Garden data failed to save!",
+      "existing": [
+        {
+          "source": "保存花园存档失败\n",
+          "target": "Garden data failed to save!"
+        }
+      ]
+    },
+    {
+      "source": "奖励2：",
+      "target": "Reward B:",
+      "existing": [
+        {
+          "source": "\n奖励2：",
+          "target": "\nReward B: "
+        }
+      ]
+    },
+    {
+      "source": "点击箭头让它指向其他箭头，僵尸将按这个方向移动",
+      "target": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+      "existing": [
+        {
+          "source": "点击箭头让它指向其他箭头，僵尸将按这个方向移动\n",
+          "target": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction."
+        }
+      ]
+    },
+    {
+      "source": "切换场景",
+      "target": "Change Background",
+      "existing": [
+        {
+          "source": "切换场景\n",
+          "target": "Change Background"
+        }
+      ]
+    },
+    {
+      "source": "文件中level键值重复",
+      "target": "Duplicate level key in the file!",
+      "existing": [
+        {
+          "source": "文件中level键值重复\n",
+          "target": "Duplicate level key in the file!\n"
+        }
+      ]
+    },
+    {
+      "source": "文件内容为空或格式错误",
+      "target": "Empty file or incorrect format!",
+      "existing": [
+        {
+          "source": "文件内容为空或格式错误\n",
+          "target": "Empty file or incorrect format!\n"
+        }
+      ]
+    },
+    {
+      "source": "文件加载错误",
+      "target": "Error loading the file!",
+      "existing": [
+        {
+          "source": "文件加载错误\n",
+          "target": "Error loading the file!\n"
+        }
+      ]
+    },
+    {
+      "source": "定位：",
+      "target": "Role:",
+      "existing": [
+        {
+          "source": "\n\n定位：",
+          "target": "\n\nRole: "
+        }
+      ]
+    },
+    {
+      "source": "尚未拥有这个词条",
+      "target": "This Modifier has not been upgraded yet.",
+      "existing": [
+        {
+          "source": "\n\n尚未拥有这个词条",
+          "target": "\n\nThis Modifier has not been upgraded yet."
+        }
+      ]
+    },
+    {
+      "source": "同时解锁首条进化路线：",
+      "target": "Also unlocks the first evolution path:",
+      "existing": [
+        {
+          "source": "\n同时解锁首条进化路线：\n",
+          "target": "\nAlso unlocks the first evolution path:\n"
+        }
+      ]
+    },
+    {
+      "source": "当前版本：",
+      "target": "Current version:",
+      "existing": [
+        {
+          "source": "\n当前版本：",
+          "target": "\nCurrent version: "
+        }
+      ]
+    },
+    {
+      "source": "待审核",
+      "target": "Pending review",
+      "existing": [
+        {
+          "source": "\n待审核",
+          "target": "\nPending review"
+        }
+      ]
+    },
+    {
+      "source": "点击中栏此词条，可永久解锁该组的满阶战术。",
+      "target": "Select this modifier in the middle panel to permanently unlock the maximum tier for this group.",
+      "existing": [
+        {
+          "source": "\n点击中栏此词条，可永久解锁该组的满阶战术。",
+          "target": "\nSelect this modifier in the middle panel to permanently unlock the maximum tier for this group."
+        }
+      ]
+    },
+    {
+      "source": "版本：",
+      "target": "Version:",
+      "existing": [
+        {
+          "source": "\n版本：",
+          "target": "\nVersion: "
+        }
+      ]
+    },
+    {
+      "source": "获得植物：",
+      "target": "Obtained plant:",
+      "existing": [
+        {
+          "source": "\n获得植物：",
+          "target": "\nObtained plant: "
+        }
+      ]
+    },
+    {
+      "source": "请检查设备权限是否开启",
+      "target": "Please check that storage permission is enabled.",
+      "existing": [
+        {
+          "source": "\n请检查设备权限是否开启",
+          "target": "\nPlease check that storage permission is enabled."
+        }
+      ]
+    },
+    {
+      "source": "路径:",
+      "target": "Path:",
+      "existing": [
+        {
+          "source": "\n路径: ",
+          "target": "\nPath: "
+        }
+      ]
+    },
+    {
+      "source": "追踪：",
+      "target": "Tracking:",
+      "existing": [
+        {
+          "source": "\n追踪：",
+          "target": "\nTracking: "
+        }
+      ]
+    },
+    {
+      "source": "个词条 · 前三级免费",
+      "target": "modifiers · First three levels free",
+      "existing": [
+        {
+          "source": " 个词条 · 前三级免费\n",
+          "target": " modifiers · First three levels free\n"
+        }
+      ]
+    },
+    {
+      "source": "子弹弹射数量+1",
+      "target": "Projectile Bounces + 1",
+      "existing": [
+        {
+          "source": "子弹弹射数量+1\n",
+          "target": "Projectile Bounces + 1"
+        }
+      ]
+    },
+    {
+      "source": "当前up植物：",
+      "target": "Current Featured Plant:",
+      "existing": [
+        {
+          "source": "当前up植物：\n",
+          "target": "Current Featured Plant:\n"
+        }
+      ]
+    },
+    {
+      "source": "当前数据：",
+      "target": "Current Stats:",
+      "existing": [
+        {
+          "source": "当前数据：\n",
+          "target": "Current Stats:\n"
+        }
+      ]
+    },
+    {
+      "source": "融合树统计:",
+      "target": "Fusion tree statistics:",
+      "existing": [
+        {
+          "source": "融合树统计:\n",
+          "target": "Fusion tree statistics:\n"
+        }
+      ]
+    },
+    {
+      "source": "请按左中右的顺序放置以下植物",
+      "target": "Please place the following plants in order",
+      "existing": [
+        {
+          "source": "请按左中右的顺序放置以下植物\n",
+          "target": "Please place the following plants in order\n"
+        }
+      ]
+    },
+    {
+      "source": "通关后随机刷新本关场景和僵尸",
+      "target": "After clearing the level, randomly reroll its scene and zombies",
+      "existing": [
+        {
+          "source": "通关后随机刷新本关场景和僵尸\n",
+          "target": "After clearing the level, randomly reroll its scene and zombies\n"
+        }
+      ]
+    },
+    {
+      "source": "随机到的僵尸词条：",
+      "target": "Random zombie modifiers:",
+      "existing": [
+        {
+          "source": "随机到的僵尸词条：\n",
+          "target": "Random zombie modifiers:\n"
+        }
+      ]
+    },
+    {
+      "source": "音频文件加载错误，请检查文件是否在正确的位置",
+      "target": "Failed to load audio. Check that the file is in the correct location.",
+      "existing": [
+        {
+          "source": "音频文件加载错误，请检查文件是否在正确的位置\n",
+          "target": "Failed to load audio. Check that the file is in the correct location.\n"
+        }
+      ]
+    },
+    {
+      "source": "（无激活羁绊）",
+      "target": "(No active synergies)",
+      "existing": [
+        {
+          "source": "（无激活羁绊）\n",
+          "target": "(No active synergies)\n"
+        }
+      ]
+    },
+    {
+      "source": "位置：出战卡槽",
+      "target": "Location: Active Slot",
+      "existing": [
+        {
+          "source": "\n位置：出战卡槽",
+          "target": "\nLocation: Active Slot"
+        }
+      ]
+    },
+    {
+      "source": "装备：",
+      "target": "Equipment:",
+      "existing": [
+        {
+          "source": "\n装备：",
+          "target": "\nEquipment:"
+        }
+      ]
+    },
+    {
+      "source": "波次中途的操作不保存，重进从此处继续",
+      "target": "Mid-wave actions are not saved. Reopening resumes here.",
+      "existing": [
+        {
+          "source": "\n波次中途的操作不保存，重进从此处继续",
+          "target": "\nMid-wave actions are not saved. Reopening resumes here."
+        }
+      ]
+    },
+    {
+      "source": "位置：备战席",
+      "target": "Location: Bench",
+      "existing": [
+        {
+          "source": "\n位置：备战席",
+          "target": "\nLocation: Bench"
+        }
+      ]
+    },
+    {
+      "source": "特种黄金巨人将会出现",
+      "target": "Celestial Gargantuar will appear",
+      "existing": [
+        {
+          "source": "\n特种黄金巨人将会出现",
+          "target": "Celestial Gargantuar will appear"
+        }
+      ]
+    },
+    {
+      "source": "毁灭机枪读报僵尸将会出现",
+      "target": "Gatling Doom Newspaper Zombie will appear",
+      "existing": [
+        {
+          "source": "\n毁灭机枪读报僵尸将会出现",
+          "target": "Gatling Doom Newspaper Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "特种机械飞碟将会出现",
+      "target": "D.A.M.P. Disc will appear",
+      "existing": [
+        {
+          "source": "\n特种机械飞碟将会出现",
+          "target": "D.A.M.P. Disc will appear"
+        }
+      ]
+    },
+    {
+      "source": "阿尔法狙击手将会出现",
+      "target": "Alpha Assassin Hitman will appear",
+      "existing": [
+        {
+          "source": "\n阿尔法狙击手将会出现",
+          "target": "Alpha Assassin Hitman will appear"
+        }
+      ]
+    },
+    {
+      "source": "机枪黑橄榄骑兵团长将会出现",
+      "target": "Buckshot Knight Captain Zombie will appear",
+      "existing": [
+        {
+          "source": "\n机枪黑橄榄骑兵团长将会出现",
+          "target": "Buckshot Knight Captain Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "黑橄榄高坚果武士团长将会出现",
+      "target": "Giga Football-nut Acrobat Zombie will appear",
+      "existing": [
+        {
+          "source": "\n黑橄榄高坚果武士团长将会出现",
+          "target": "Giga Football-nut Acrobat Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "冰封三叉戟僵尸将会出现",
+      "target": "Harpooneer Frost Tall-nut Zombie will appear",
+      "existing": [
+        {
+          "source": "\n冰封三叉戟僵尸将会出现",
+          "target": "Harpooneer Frost Tall-nut Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "究极黑曜石巨人将会出现",
+      "target": "Abyssal Gargantuar will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极黑曜石巨人将会出现",
+          "target": "Abyssal Gargantuar will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极小鬼国王将会出现",
+      "target": "Imperor's Ark of the Duck will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极小鬼国王将会出现",
+          "target": "Imperor's Ark of the Duck will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极舞台巡演车将会出现",
+      "target": "Jackson Worldwide will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极舞台巡演车将会出现",
+          "target": "Jackson Worldwide will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄将军将会出现",
+      "target": "Giga Football Striker will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄将军将会出现",
+          "target": "Giga Football Striker will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极渊海三叉戟将会出现",
+      "target": "Pozeidon will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极渊海三叉戟将会出现",
+          "target": "Pozeidon will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极机械保龄球将会出现",
+      "target": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极机械保龄球将会出现",
+          "target": "Ultra Mecha-nut Zombie will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极鱼型裂空机甲将会出现",
+      "target": "Skystrider Mecha will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极鱼型裂空机甲将会出现",
+          "target": "Skystrider Mecha will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极Z教授将会出现",
+      "target": "Professor Cherryz will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极Z教授将会出现",
+          "target": "Professor Cherryz will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极玩偶匣皇后将会出现",
+      "target": "Queen Jill-in-the-Box will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极玩偶匣皇后将会出现",
+          "target": "Queen Jill-in-the-Box will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极阿尔法小队将会出现",
+      "target": "Omega Assassin Squad will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极阿尔法小队将会出现",
+          "target": "Omega Assassin Squad will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄大帅将会出现",
+      "target": "Archduke Deathrider will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄大帅将会出现",
+          "target": "Archduke Deathrider will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极万年不化骨将会出现",
+      "target": "Millennium Dragon & Warden will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极万年不化骨将会出现",
+          "target": "Millennium Dragon & Warden will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极古鲸骑士将会出现",
+      "target": "Cerasocetus Rider will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极古鲸骑士将会出现",
+          "target": "Cerasocetus Rider will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极僵尸火红莲将会出现",
+      "target": "King Necroflame will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\n究极僵尸火红莲将会出现",
+          "target": "King Necroflame will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "究极黑曜石巨人在场时额外为全场僵尸提供400点护甲",
+      "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑曜石巨人在场时额外为全场僵尸提供400点护甲",
+          "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极小鬼国王在场时额外为全场僵尸提供400点护甲",
+      "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极小鬼国王在场时额外为全场僵尸提供400点护甲",
+          "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄将军在场时额外为全场僵尸提供400点护甲",
+      "target": "Giga Football Striker grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄将军在场时额外为全场僵尸提供400点护甲",
+          "target": "Giga Football Striker grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极舞台巡演车在场时额外为全场僵尸提供400点护甲",
+      "target": "Jackson Worldwide grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极舞台巡演车在场时额外为全场僵尸提供400点护甲",
+          "target": "Jackson Worldwide grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄大帅在场时额外为全场僵尸提供400点护甲",
+      "target": "Archduke Deathrider grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄大帅在场时额外为全场僵尸提供400点护甲",
+          "target": "Archduke Deathrider grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "[空]",
+      "target": "[Empty]",
+      "existing": [
+        {
+          "source": "[空]\n",
+          "target": "[Empty]\n"
+        }
+      ]
+    },
+    {
+      "source": "点击箭头让它指向其他箭头，Zombie将按这个方向移动",
+      "target": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction.",
+      "existing": [
+        {
+          "source": "点击箭头让它指向其他箭头，Zombie将按这个方向移动\n",
+          "target": "Click an Arrow to point it toward another Arrow. Zombies will move in that direction."
+        }
+      ]
+    },
+    {
+      "source": "通关后随机刷新本关场景和Zombie",
+      "target": "After clearing the level, randomly reroll its scene and zombies",
+      "existing": [
+        {
+          "source": "通关后随机刷新本关场景和Zombie\n",
+          "target": "After clearing the level, randomly reroll its scene and zombies\n"
+        }
+      ]
+    },
+    {
+      "source": "随机到的Zombie词条：",
+      "target": "Random zombie modifiers:",
+      "existing": [
+        {
+          "source": "随机到的Zombie词条：\n",
+          "target": "Random zombie modifiers:\n"
+        }
+      ]
+    },
+    {
+      "source": "Celestial Gargantuar将会出现",
+      "target": "Celestial Gargantuar will appear",
+      "existing": [
+        {
+          "source": "\nCelestial Gargantuar将会出现",
+          "target": "Celestial Gargantuar will appear"
+        }
+      ]
+    },
+    {
+      "source": "Gatling Doom Newspaper Zombie将会出现",
+      "target": "Gatling Doom Newspaper Zombie will appear",
+      "existing": [
+        {
+          "source": "\nGatling Doom Newspaper Zombie将会出现",
+          "target": "Gatling Doom Newspaper Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "D.A.M.P. Disc将会出现",
+      "target": "D.A.M.P. Disc will appear",
+      "existing": [
+        {
+          "source": "\nD.A.M.P. Disc将会出现",
+          "target": "D.A.M.P. Disc will appear"
+        }
+      ]
+    },
+    {
+      "source": "Alpha Assassin Hitman将会出现",
+      "target": "Alpha Assassin Hitman will appear",
+      "existing": [
+        {
+          "source": "\nAlpha Assassin Hitman将会出现",
+          "target": "Alpha Assassin Hitman will appear"
+        }
+      ]
+    },
+    {
+      "source": "Buckshot Knight Captain Zombie将会出现",
+      "target": "Buckshot Knight Captain Zombie will appear",
+      "existing": [
+        {
+          "source": "\nBuckshot Knight Captain Zombie将会出现",
+          "target": "Buckshot Knight Captain Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "Giga Football-nut Acrobat Zombie将会出现",
+      "target": "Giga Football-nut Acrobat Zombie will appear",
+      "existing": [
+        {
+          "source": "\nGiga Football-nut Acrobat Zombie将会出现",
+          "target": "Giga Football-nut Acrobat Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "Harpooneer Frost Tall-nut Zombie将会出现",
+      "target": "Harpooneer Frost Tall-nut Zombie will appear",
+      "existing": [
+        {
+          "source": "\nHarpooneer Frost Tall-nut Zombie将会出现",
+          "target": "Harpooneer Frost Tall-nut Zombie will appear"
+        }
+      ]
+    },
+    {
+      "source": "Abyssal Gargantuar将会出现",
+      "target": "Abyssal Gargantuar will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nAbyssal Gargantuar将会出现",
+          "target": "Abyssal Gargantuar will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Imperor's Ark of the Duck将会出现",
+      "target": "Imperor's Ark of the Duck will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nImperor's Ark of the Duck将会出现",
+          "target": "Imperor's Ark of the Duck will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Jackson Worldwide将会出现",
+      "target": "Jackson Worldwide will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nJackson Worldwide将会出现",
+          "target": "Jackson Worldwide will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Giga Football Striker将会出现",
+      "target": "Giga Football Striker will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nGiga Football Striker将会出现",
+          "target": "Giga Football Striker will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Pozeidon将会出现",
+      "target": "Pozeidon will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nPozeidon将会出现",
+          "target": "Pozeidon will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Ultra Mecha-nut Zombie将会出现",
+      "target": "Ultra Mecha-nut Zombie will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nUltra Mecha-nut Zombie将会出现",
+          "target": "Ultra Mecha-nut Zombie will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Skystrider Mecha将会出现",
+      "target": "Skystrider Mecha will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nSkystrider Mecha将会出现",
+          "target": "Skystrider Mecha will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Professor Cherryz将会出现",
+      "target": "Professor Cherryz will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nProfessor Cherryz将会出现",
+          "target": "Professor Cherryz will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Queen Jill-in-the-Box将会出现",
+      "target": "Queen Jill-in-the-Box will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nQueen Jill-in-the-Box将会出现",
+          "target": "Queen Jill-in-the-Box will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Omega Assassin Squad将会出现",
+      "target": "Omega Assassin Squad will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nOmega Assassin Squad将会出现",
+          "target": "Omega Assassin Squad will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Archduke Deathrider将会出现",
+      "target": "Archduke Deathrider will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nArchduke Deathrider将会出现",
+          "target": "Archduke Deathrider will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Millennium Dragon & Warden将会出现",
+      "target": "Millennium Dragon & Warden will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nMillennium Dragon & Warden将会出现",
+          "target": "Millennium Dragon & Warden will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Cerasocetus Rider将会出现",
+      "target": "Cerasocetus Rider will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nCerasocetus Rider将会出现",
+          "target": "Cerasocetus Rider will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "King Necroflame将会出现",
+      "target": "King Necroflame will appear as a Mini-boss",
+      "existing": [
+        {
+          "source": "\nKing Necroflame将会出现",
+          "target": "King Necroflame will appear as a Mini-boss"
+        }
+      ]
+    },
+    {
+      "source": "Abyssal Gargantuar在场时额外为全场僵尸提供400点护甲",
+      "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nAbyssal Gargantuar在场时额外为全场僵尸提供400点护甲",
+          "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极黑曜石巨人在场时额外为全场Zombie提供400点护甲",
+      "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑曜石巨人在场时额外为全场Zombie提供400点护甲",
+          "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Abyssal Gargantuar在场时额外为全场Zombie提供400点护甲",
+      "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nAbyssal Gargantuar在场时额外为全场Zombie提供400点护甲",
+          "target": "Abyssal Gargantuar grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Imperor's Ark of the Duck在场时额外为全场僵尸提供400点护甲",
+      "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nImperor's Ark of the Duck在场时额外为全场僵尸提供400点护甲",
+          "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极小鬼国王在场时额外为全场Zombie提供400点护甲",
+      "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极小鬼国王在场时额外为全场Zombie提供400点护甲",
+          "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Imperor's Ark of the Duck在场时额外为全场Zombie提供400点护甲",
+      "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nImperor's Ark of the Duck在场时额外为全场Zombie提供400点护甲",
+          "target": "Imperor's Ark of the Duck grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Giga Football Striker在场时额外为全场僵尸提供400点护甲",
+      "target": "Giga Football Striker grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nGiga Football Striker在场时额外为全场僵尸提供400点护甲",
+          "target": "Giga Football Striker grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄将军在场时额外为全场Zombie提供400点护甲",
+      "target": "Giga Football Striker grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄将军在场时额外为全场Zombie提供400点护甲",
+          "target": "Giga Football Striker grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Giga Football Striker在场时额外为全场Zombie提供400点护甲",
+      "target": "Giga Football Striker grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nGiga Football Striker在场时额外为全场Zombie提供400点护甲",
+          "target": "Giga Football Striker grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Jackson Worldwide在场时额外为全场僵尸提供400点护甲",
+      "target": "Jackson Worldwide grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nJackson Worldwide在场时额外为全场僵尸提供400点护甲",
+          "target": "Jackson Worldwide grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极舞台巡演车在场时额外为全场Zombie提供400点护甲",
+      "target": "Jackson Worldwide grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极舞台巡演车在场时额外为全场Zombie提供400点护甲",
+          "target": "Jackson Worldwide grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Jackson Worldwide在场时额外为全场Zombie提供400点护甲",
+      "target": "Jackson Worldwide grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nJackson Worldwide在场时额外为全场Zombie提供400点护甲",
+          "target": "Jackson Worldwide grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Archduke Deathrider在场时额外为全场僵尸提供400点护甲",
+      "target": "Archduke Deathrider grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nArchduke Deathrider在场时额外为全场僵尸提供400点护甲",
+          "target": "Archduke Deathrider grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "究极黑橄榄大帅在场时额外为全场Zombie提供400点护甲",
+      "target": "Archduke Deathrider grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\n究极黑橄榄大帅在场时额外为全场Zombie提供400点护甲",
+          "target": "Archduke Deathrider grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "Archduke Deathrider在场时额外为全场Zombie提供400点护甲",
+      "target": "Archduke Deathrider grants +400 DR value to all zombies while present",
+      "existing": [
+        {
+          "source": "\nArchduke Deathrider在场时额外为全场Zombie提供400点护甲",
+          "target": "Archduke Deathrider grants +400 DR value to all zombies while present"
+        }
+      ]
+    },
+    {
+      "source": "期货奖励：不增加海克斯品质难度。",
+      "target": "Futures reward: does not increase modifier-quality difficulty.",
+      "existing": [
+        {
+          "source": "\n\n期货奖励：不增加海克斯品质难度。",
+          "target": "\n\nFutures reward: does not increase modifier-quality difficulty."
+        }
+      ]
+    },
+    {
+      "source": "点击开启，随机获得一项",
+      "target": "Tap to open and receive one random",
+      "existing": [
+        {
+          "source": "\n\n点击开启，随机获得一项",
+          "target": "\n\nTap to open and receive one random "
+        }
+      ]
+    },
+    {
+      "source": "但也开到了一些僵尸",
+      "target": "But you also found some zombies.",
+      "existing": [
+        {
+          "source": "\n但也开到了一些僵尸",
+          "target": "\nBut you also found some zombies."
+        }
+      ]
+    },
+    {
+      "source": "位置：溢出区",
+      "target": "Location: Overflow",
+      "existing": [
+        {
+          "source": "\n位置：溢出区",
+          "target": "\nLocation: Overflow"
+        }
+      ]
+    },
+    {
+      "source": "免费种植",
+      "target": "Free planting",
+      "existing": [
+        {
+          "source": "\n免费种植",
+          "target": "\nFree planting"
+        }
+      ]
+    },
+    {
+      "source": "新奖励：",
+      "target": "New reward:",
+      "existing": [
+        {
+          "source": "\n新奖励：",
+          "target": "\nNew reward: "
+        }
+      ]
+    },
+    {
+      "source": "点击选择，在草坪上种植",
+      "target": "Tap to select, then plant on the lawn.",
+      "existing": [
+        {
+          "source": "\n点击选择，在草坪上种植",
+          "target": "\nTap to select, then plant on the lawn."
+        }
+      ]
+    },
+    {
+      "source": "解锁",
+      "target": "Unlock",
+      "existing": [
+        {
+          "source": "\n解锁",
+          "target": "\nUnlock"
+        }
+      ]
+    }
+  ]
+}

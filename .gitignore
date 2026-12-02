@@ -91,3 +91,5 @@ __pycache__/
 !assets/artwork-4.2-pre4/*.png
 !assets/parallel-tooltips-4.2-review.json
 !assets/prerelease5-4.2-review.json
+
+!assets/odyssey-4.2-line-review.json

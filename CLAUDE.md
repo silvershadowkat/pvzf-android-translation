@@ -1,3 +1,7 @@
+# Pending Odyssey Evolved follow-up
+
+Portal confirmed composed card-location Chinese despite translated metadata fragments. Added107 source-guarded complete-line aliases reusing existing English. 2668 Java display fixtures and managed refresh checks pass. See docs/testing/ANDROID42-ODYSSEY-FOLLOWUP.md. Not packaged, published or installed; preserve pre5. Portal original saves/settings restored; no S26 operations. Remaining mode panels are listed in the follow-up document.
+
 # Published: 4.2 English / ENAI pre-release 5
 
 Published and remotely verified December 1, 2026: https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-5. Immutable source tag: 0dc6e14ded50dd8bac4b93bd9d2ffb0865910d75. Four remote assets match their SHA256 digests and sizes; main download page updated. Proof: docs/testing/ANDROID42-PRE5-RELEASE-BUILD.json. Full source census, known-recipe tooltip validation without ancestry dependence, 92 exact aliases and one displayed-date rule. Both public editions tested on Portal; 2,347 Java fixtures, eight managed checks, 115 Python tests and three native checks pass. See docs/testing/ANDROID42-PRE5-AUDIT.md and scripts/stage_42_pre5.py / build_42_pre5.py. Final publication proof records package hashes and source commit. Startup status remains a proposal and is not implemented. Preserve previous release tags and artwork. Private derivative stays outside public Git/release assets.
