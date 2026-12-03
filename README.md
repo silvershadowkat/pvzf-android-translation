@@ -2,11 +2,11 @@
 
 An English fan translation of Plants vs. Zombies Fusion, using Blooms community translations with Android interface improvements and new 4.2 translations.
 
-## Download 4.2 pre-release 7
+## Download 4.2 pre-release 8
 
-- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-7/PvZ-Fusion-4.2-English-prerelease7.apk)
-- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-7/PvZ-Fusion-4.2-English-prerelease7-AI.apk)
-- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-7)
+- [English APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-8/PvZ-Fusion-4.2-English-prerelease8.apk)
+- [Offline AI APK](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-8/PvZ-Fusion-4.2-English-prerelease8-AI.apk)
+- [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-8)
 - [Earlier releases](https://github.com/silvershadowkat/pvzf-android-translation/releases)
 
 ## Install or update
@@ -18,6 +18,9 @@ An English fan translation of Plants vs. Zombies Fusion, using Blooms community 
 EN, ENAI and the Chinese app have separate saves. Follow the [save transfer guide](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.1-release-10/docs/PROJECT-BACKGROUND.md#moving-saves-without-restoring-old-translation-files) when moving between apps. Keep the old app until transferred saves load correctly.
 
 ## What's new
+
+- Validated the live Plant Info formatter and translated output individually for all plant configuration IDs, with normal, modified and zero-value cases.
+- Clarified live stat labels and translated Sandbox Sun-input placeholders while keeping typed values untouched.
 
 - Reviewed every plant and zombie catalog entry against current Android 4.2 source, including normal, TD, Odyssey and special forms.
 - Corrected changed stats, abilities, recipes and costs, plus Odyssey, Abyss and Shooting modifiers and mechanics pages.
@@ -54,9 +57,9 @@ Original creator names and actual Chinese chat-command examples retain their ori
 Thanks to LanPiaoPiaoFly and the Fusion team, Teyliu and the Blooms translation community, Joseph Franci, aha, and everyone who tests and reports issues. Android integration is maintained by SilverShadow with Codex. Thanks also to ClarkStacks for Projectile Info feedback and S.O.R.O.B for the music-choice suggestion.
 
 - [Full credits, translation policy and project background](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.1-release-10/docs/PROJECT-BACKGROUND.md)
-- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-7/RELEASE-BUILD.json)
-- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-7/docs/testing/ANDROID42-PRE7-AUDIT.md)
-- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-7/CLAUDE.md)
+- [Build verification and APK checksums](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-8/RELEASE-BUILD.json)
+- [Technical audit](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-8/docs/testing/ANDROID42-PRE8-AUDIT.md)
+- [Maintainer workflow](https://github.com/silvershadowkat/pvzf-android-translation/blob/v4.2-release-8/CLAUDE.md)
 - [Third-party attribution](THIRD_PARTY.md)
 
 This is an independent, noncommercial fan project. Translation data from Teyliu's project is CC BY-NC 4.0. It is not affiliated with PopCap, Electronic Arts, or the original game team.

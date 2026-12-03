@@ -1,0 +1,103 @@
+{
+  "counts": {
+    "plant_configurations": 782,
+    "almanac_plants": 762,
+    "internal_configurations": 20,
+    "native_cases": 2346,
+    "secondary_literal_cases": 108,
+    "managed_exceptions": 0,
+    "remaining_chinese_in_names_or_rendered_cases": 0
+  },
+  "checks": {
+    "python": 144,
+    "java_fixtures": 6757,
+    "native_scoped_label_cases": 8,
+    "native_input_policy": true,
+    "managed_refresh": 8,
+    "preserved_save_fixtures": 11,
+    "metadata_restore_per_edition": 4,
+    "almanac_restore_per_edition": 12
+  },
+  "native_census": {
+    "class_count": 6,
+    "methods": 60,
+    "literal_slots": 22012,
+    "unique_literals": 124,
+    "cjk_original": 59,
+    "method_groups": {
+      "PlantDataMenu": 48,
+      "PlantInfoHover": 9,
+      "UIResourcesLoader": 1,
+      "BaseMenu": 2
+    }
+  },
+  "runtime_source_hashes": {
+    "runtime/english.cpp": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+    "runtime/plant_panel_labels.h": "aba30d1d0300b83cbaec5296e259cc8d1e4e1ad4dab328c0d919cffaeaeefd5b",
+    "runtime/input_text_policy.h": "2129673bbdd1e3735f8411be6f4a05a7c092ab9de94febed469c65bddd7de6e4"
+  },
+  "staged_dictionaries": [
+    {
+      "edition": "EN",
+      "base_sha256": "396f10abe8473880facc16506e4db7fa31b157d58019800511beb02d9562c01f",
+      "dictionary_sha256": "426071dce80661a537b27d544c3d96a4231bc5112d5c121bda1c401efe1f5ec6",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+      "scoped_labels": 8,
+      "existing_global_stat_labels_unchanged": true,
+      "reviewed_sandbox_aliases": 4,
+      "game_assets_unchanged": true
+    },
+    {
+      "edition": "ENAI",
+      "base_sha256": "c31ae5d0d309c5bbd42ef06090ab523d66de6e561e4b1e98fbfc54abfc7d6030",
+      "dictionary_sha256": "426071dce80661a537b27d544c3d96a4231bc5112d5c121bda1c401efe1f5ec6",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+      "scoped_labels": 8,
+      "existing_global_stat_labels_unchanged": true,
+      "reviewed_sandbox_aliases": 4,
+      "game_assets_unchanged": true
+    }
+  ],
+  "portal": {
+    "device": "AYN Odin 2 Portal",
+    "editions": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "final_apk_verified": "1235adb07a40036551ce85251a3ced8599561d3ccf2e0baeae7a6bcc3a83ae60",
+        "accessible_files_restored": 2,
+        "identity_preserved": true
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "final_apk_verified": "e6ccc48024e2490da3a1998ac226e2ea3e5f4c8746da36ebb09dca53484e8eed",
+        "accessible_files_restored": 1,
+        "identity_preserved": true
+      }
+    ],
+    "stay_awake_restored": true,
+    "s26_operated": false,
+    "panels": [
+      "Original native formatter: 782 configuration IDs × 3 controlled states",
+      "All 762 catalog names through original Lawnf.GetName",
+      "EN actual Peashooter Plant Info: power 20, interval 1.5s, HP 300/300, Light Level",
+      "EN actual Sunflower Plant Info: Production Interval 25s, HP 300/300",
+      "EN Sandbox Sun prompts: English and typed value 123 preserved; actual Sun becomes 123",
+      "ENAI final startup graphics"
+    ],
+    "logs": {
+      "EN": {
+        "pid": 5494,
+        "fatal_or_null_reference_matches": 0
+      },
+      "ENAI": {
+        "pid": 5890,
+        "fatal_or_null_reference_matches": 0
+      },
+      "diagnostic": {
+        "pid": 31672,
+        "managed_exceptions": 0
+      }
+    }
+  },
+  "public_diagnostic_runner_absent": true
+}

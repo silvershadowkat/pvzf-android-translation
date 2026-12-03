@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "base_edition_sha256": {
+    "EN": "396f10abe8473880facc16506e4db7fa31b157d58019800511beb02d9562c01f",
+    "ENAI": "c31ae5d0d309c5bbd42ef06090ab523d66de6e561e4b1e98fbfc54abfc7d6030"
+  },
+  "labels": [
+    {
+      "source": "伤害增幅",
+      "key": "伤害增幅_plantstats",
+      "previous_global": "Upgrade: Damage",
+      "previous_scoped": "Damage Bonus",
+      "english": "Damage Bonus"
+    },
+    {
+      "source": "属性倒计时",
+      "key": "属性倒计时_plantstats",
+      "previous_global": "Property CD",
+      "previous_scoped": null,
+      "english": "Attribute Countdown"
+    },
+    {
+      "source": "属性倒计速率",
+      "key": "属性倒计速率_plantstats",
+      "previous_global": "Ability CD Speed",
+      "previous_scoped": null,
+      "english": "Attribute Countdown Rate"
+    },
+    {
+      "source": "生产间隔",
+      "key": "生产间隔_plantstats",
+      "previous_global": "Production CD",
+      "previous_scoped": null,
+      "english": "Production Interval"
+    },
+    {
+      "source": "攻速加成",
+      "key": "攻速加成_plantstats",
+      "previous_global": "Attack Speed Buff",
+      "previous_scoped": null,
+      "english": "Attack Speed Bonus"
+    },
+    {
+      "source": "光照等级",
+      "key": "光照等级_plantstats",
+      "previous_global": "Lumos Level",
+      "previous_scoped": null,
+      "english": "Light Level"
+    },
+    {
+      "source": "磁力数量",
+      "key": "磁力数量_plantstats",
+      "previous_global": "Magnetic Links",
+      "previous_scoped": null,
+      "english": "Magnet Count"
+    },
+    {
+      "source": "诅咒任务",
+      "key": "诅咒任务_plantstats",
+      "previous_global": "Curse modifier progress",
+      "previous_scoped": null,
+      "english": "Curse Progress"
+    }
+  ],
+  "scope": "PlantDataMenu rendered labels only; formatter templates and all numerical inputs remain unchanged",
+  "display_aliases": [
+    {
+      "source": "设置阳光数",
+      "previous": null,
+      "english": "Set Sun",
+      "evidence": "Visible Sandbox Pick Plants button on Portal final UI check."
+    },
+    {
+      "source": "植物掉落阳光数",
+      "previous": "Sun Drop Multiplier",
+      "english": "Plant Sun Drops",
+      "evidence": "Visible Sandbox Pick Plants button on Portal final UI check."
+    },
+    {
+      "source": "设置阳光数​",
+      "previous": "Set Sun Amount",
+      "english": "Set Sun​",
+      "evidence": "Serialized TextMeshProUGUI default prompt includes U+200B; allow only its unfocused named numeric input."
+    },
+    {
+      "source": "植物掉落阳光数​",
+      "previous": null,
+      "english": "Plant Sun Drops​",
+      "evidence": "Serialized TextMeshProUGUI default prompt includes U+200B; allow only its unfocused named numeric input."
+    }
+  ],
+  "numeric_input_prompts": {
+    "SetSun": "设置阳光数",
+    "SetDropSunCount": "植物掉落阳光数"
+  }
+}

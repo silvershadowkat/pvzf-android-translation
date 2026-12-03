@@ -16,6 +16,8 @@
 #include <cmath>
 #include "field_access.h"
 #include "display_cache.h"
+#include "plant_panel_labels.h"
+#include "input_text_policy.h"
 
 using P=void*;
 using M=const void*;
@@ -158,7 +160,19 @@ static P translated(P text){
     }
     return result;
 }
-static bool editable(P o){for(P c:{cls("TMPro","TMP_InputField"),cls("UnityEngine.UI","InputField")}){if(!c)continue;P args[]={type(c)};if(call(overload(cls("UnityEngine","Component"),"GetComponentInParent",{"System.Type"}),o,args))return true;}return false;}
+static bool editable(P o,P source){
+    for(P c:{cls("TMPro","TMP_InputField"),cls("UnityEngine.UI","InputField")}){
+        if(!c)continue;P args[]={type(c)};
+        P input=call(overload(cls("UnityEngine","Component"),"GetComponentInParent",{"System.Type"}),o,args);
+        if(input&&english::preserveInputValue(input,call(input,"get_placeholder"),o)){
+            // Numeric Sandbox inputs prefill their instructions. Translate only
+            // that exact unfocused prompt; keep the input value itself intact.
+            if(source&&!value<bool>(call(input,"get_isFocused"))&&
+               english::sandboxSunPrompt(name(call(input,"get_gameObject")).c_str(),il2cpp_string_chars(source),il2cpp_string_length(source)))continue;
+            return true;
+        }
+    }return false;
+}
 static P parentComponent(P o,const char* ns,const char* className){
     P c=cls(ns,className);if(!c)return nullptr;P args[]={type(c)};
     return call(overload(cls("UnityEngine","Component"),"GetComponentInParent",{"System.Type"}),o,args);
@@ -214,11 +228,10 @@ static P displayText(P o,P source){
             if(result!=key)return result;
         }
     }
-    // A general Blooms modifier label says "Upgrade: Damage". The modern
-    // Plant Info card instead displays a numeric damage bonus. Resolve only
-    // this colliding label and only within that menu, after its stat parser.
-    if(sameText(source,u"伤害增幅") && within(o,"","PlantDataMenu"))
-        return translated(str("伤害增幅_plantstats"));
+    // Resolve parsed Plant Info labels in their own context. Other menus
+    // retain their existing terms; upstream stat templates/numbers stay intact.
+    if(source)if(const char* key=english::plantPanelLabel(il2cpp_string_chars(source),il2cpp_string_length(source)))
+        if(within(o,"","PlantDataMenu"))return translated(str(key));
     // The source literal is shared with settings toggles. Only the creator help
     // window's standalone close label uses Close; Disabled remains valid elsewhere.
     if((sameText(source,u"Disabled")||sameText(source,u"关闭")) &&
@@ -281,7 +294,7 @@ static void parseText(P o,M m){
     // Most HUD updates contain only English/numbers. Do not inspect ancestors,
     // cross JNI, or run contextual rules for those. Disabled is the deliberate
     // English exception: the editor's close button still needs contextual repair.
-    if(!displayCandidate(source)||editable(o)){oldParse(o,m);return;}
+    if(!displayCandidate(source)||editable(o,source)){oldParse(o,m);return;}
     P english=displayText(o,source);
     if(english==source){oldParse(o,m);return;}
     P original=field<P>(o,"m_text");int input=field<int>(o,"m_inputSource");
@@ -292,7 +305,7 @@ static void parseText(P o,M m){
 }
 static void populateText(P o,P helper,M m){
     P original=field<P>(o,"m_Text");
-    if(!displayCandidate(original)||editable(o)){oldPopulate(o,helper,m);return;}
+    if(!displayCandidate(original)||editable(o,original)){oldPopulate(o,helper,m);return;}
     setreffield(o,"m_Text",displayText(o,original));oldPopulate(o,helper,m);setreffield(o,"m_Text",original);
 }
 struct V2{float x,y;};
