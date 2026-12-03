@@ -1,0 +1,292 @@
+{
+  "release": "v4.2-release-9",
+  "source_commit": "930b102abdd842b26b516ee9cfb6553b07175c8e",
+  "status": "Published and remotely verified",
+  "assets": [
+    {
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "file": "PvZ-Fusion-4.2-English-prerelease9.apk",
+      "apk": "C:\\Users\\plim\\Documents\\Codex\\Projects\\Plants-Vs-Zombies-Fusion\\releases\\4.2-English\\prerelease9\\PvZ-Fusion-4.2-English-prerelease9.apk",
+      "sha256": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+      "bytes": 760000448,
+      "base_sha256": "1235adb07a40036551ce85251a3ced8599561d3ccf2e0baeae7a6bcc3a83ae60",
+      "version_code": 4200117,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true
+    },
+    {
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "file": "PvZ-Fusion-4.2-English-prerelease9-AI.apk",
+      "apk": "C:\\Users\\plim\\Documents\\Codex\\Projects\\Plants-Vs-Zombies-Fusion\\releases\\4.2-English\\prerelease9\\PvZ-Fusion-4.2-English-prerelease9-AI.apk",
+      "sha256": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+      "bytes": 1025639202,
+      "base_sha256": "e6ccc48024e2490da3a1998ac226e2ea3e5f4c8746da36ebb09dca53484e8eed",
+      "version_code": 4200118,
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true
+    }
+  ],
+  "device_verification": {
+    "device": "AYN Odin 2 Portal",
+    "editions": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "final_apk_verified": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+        "accessible_files_restored": 2,
+        "identity_preserved": true
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "final_apk_verified": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+        "accessible_files_restored": 1,
+        "identity_preserved": true
+      }
+    ],
+    "stay_awake_restored": true,
+    "s26_operated": false,
+    "checks": [
+      "EN actual Cherry Bomb explosion shows complete POWIE!! on Portal",
+      "ENAI final signed package startup graphics verified"
+    ],
+    "logs": {
+      "EN": {
+        "pid": 10710,
+        "fatal_or_null_reference_matches": 0
+      },
+      "ENAI": {
+        "pid": 11923,
+        "fatal_or_null_reference_matches": 0
+      }
+    }
+  },
+  "verification": {
+    "date": "2026-12-02",
+    "revision": "4.2 English / ENAI pre-release 9",
+    "reports": {
+      "en": {
+        "artwork": {
+          "source_sha256": "28980cd70f900a112c98143dadf1225fb296fdb01057e1d2b524202e25972cf9",
+          "output_sha256": "8d9bedabd4138ae86646ad596c35af68fdda1091544430d58ce259b018a8c5d1",
+          "objects_checked": 236511,
+          "changed_objects": [
+            [
+              "resources.assets",
+              2736
+            ],
+            [
+              "resources.assets",
+              2837
+            ],
+            [
+              "resources.assets",
+              4391
+            ],
+            [
+              "resources.assets",
+              18075
+            ]
+          ],
+          "textures": [
+            {
+              "id": 2736,
+              "format": 4,
+              "mean_pixel_error": 0
+            },
+            {
+              "id": 2837,
+              "format": 50,
+              "mean_pixel_error": 0.01215625
+            }
+          ],
+          "atlas_neighbors_preserved": 18,
+          "atlas_map_and_sprite_pointers_unchanged": true,
+          "all_other_objects_identical": true,
+          "english_source": "4.1 EN pre10 reviewed POWIE!! artwork",
+          "runtime_overhead_added": false
+        },
+        "build": {
+          "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+          "file": "PvZ-Fusion-4.2-English-prerelease9.apk",
+          "apk": "C:\\Users\\plim\\Documents\\Codex\\Projects\\Plants-Vs-Zombies-Fusion\\releases\\4.2-English\\prerelease9\\PvZ-Fusion-4.2-English-prerelease9.apk",
+          "sha256": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+          "bytes": 760000448,
+          "base_sha256": "1235adb07a40036551ce85251a3ced8599561d3ccf2e0baeae7a6bcc3a83ae60",
+          "version_code": 4200117,
+          "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+          "changed_entries": [
+            "AndroidManifest.xml",
+            "assets/bin/Data/data.unity3d"
+          ],
+          "all_other_entries_identical": true,
+          "compression_preserved": true
+        }
+      },
+      "ai": {
+        "artwork": {
+          "source_sha256": "d6a565670da060ab7356834bf8a60f71f3d2777411fa859379de771b86c2ada5",
+          "output_sha256": "e9809bcd1665537101cd9364cd15b0761fc242e08af030ad3fd9ebe9a20cce32",
+          "objects_checked": 236511,
+          "changed_objects": [
+            [
+              "resources.assets",
+              2736
+            ],
+            [
+              "resources.assets",
+              2837
+            ],
+            [
+              "resources.assets",
+              4391
+            ],
+            [
+              "resources.assets",
+              18075
+            ]
+          ],
+          "textures": [
+            {
+              "id": 2736,
+              "format": 4,
+              "mean_pixel_error": 0
+            },
+            {
+              "id": 2837,
+              "format": 50,
+              "mean_pixel_error": 0.01215625
+            }
+          ],
+          "atlas_neighbors_preserved": 18,
+          "atlas_map_and_sprite_pointers_unchanged": true,
+          "all_other_objects_identical": true,
+          "english_source": "4.1 EN pre10 reviewed POWIE!! artwork",
+          "runtime_overhead_added": false
+        },
+        "build": {
+          "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+          "file": "PvZ-Fusion-4.2-English-prerelease9-AI.apk",
+          "apk": "C:\\Users\\plim\\Documents\\Codex\\Projects\\Plants-Vs-Zombies-Fusion\\releases\\4.2-English\\prerelease9\\PvZ-Fusion-4.2-English-prerelease9-AI.apk",
+          "sha256": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+          "bytes": 1025639202,
+          "base_sha256": "e6ccc48024e2490da3a1998ac226e2ea3e5f4c8746da36ebb09dca53484e8eed",
+          "version_code": 4200118,
+          "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+          "changed_entries": [
+            "AndroidManifest.xml",
+            "assets/bin/Data/data.unity3d"
+          ],
+          "all_other_entries_identical": true,
+          "compression_preserved": true
+        }
+      }
+    },
+    "regression_tests": {
+      "python": 144,
+      "passed": true
+    },
+    "device": {
+      "device": "AYN Odin 2 Portal",
+      "editions": [
+        {
+          "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+          "final_apk_verified": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+          "accessible_files_restored": 2,
+          "identity_preserved": true
+        },
+        {
+          "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+          "final_apk_verified": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+          "accessible_files_restored": 1,
+          "identity_preserved": true
+        }
+      ],
+      "stay_awake_restored": true,
+      "s26_operated": false,
+      "checks": [
+        "EN actual Cherry Bomb explosion shows complete POWIE!! on Portal",
+        "ENAI final signed package startup graphics verified"
+      ],
+      "logs": {
+        "EN": {
+          "pid": 10710,
+          "fatal_or_null_reference_matches": 0
+        },
+        "ENAI": {
+          "pid": 11923,
+          "fatal_or_null_reference_matches": 0
+        }
+      }
+    },
+    "scope": "Artwork-only; no runtime or translation changes",
+    "limitations": [
+      "Real-device checks use arm64 Portal; no ARMv7 device available",
+      "Actual Cherry Bomb effect verified in EN; ENAI artwork validated through bundle and extracted sprite checks plus startup"
+    ],
+    "malware_scan": {
+      "scanner": "ClamAV 1.5.5",
+      "date": "2026-12-02",
+      "exit_code": 0,
+      "known_signatures": 3628219,
+      "scanned_files": 2,
+      "infected_files": 0,
+      "data_scanned_gib": 5.28,
+      "databases": {
+        "main": 63,
+        "daily": 28199,
+        "bytecode": 339
+      },
+      "engine_download_sha256": "90169f5e551010bfbd0208b50d9b2fa8988ef396cccbd46b0cc8cae03e22a4a4",
+      "limits": {
+        "max_filesize": "1800M",
+        "max_scansize": "3500M",
+        "alert_exceeds_max": true
+      },
+      "defender": "CLI and AMSI stalled without output; task-owned attempts terminated, no Defender pass claimed"
+    }
+  },
+  "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+  "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-9",
+  "release_id": 467264078,
+  "published_at": "2026-12-03T04:44:13Z",
+  "homepage_readme_commit": "0ed8374b7dea50c0a8e0bb14df3e029cdeafe923",
+  "remote_assets": [
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease9-AI.apk",
+      "id": 825552591,
+      "size": 1025639202,
+      "digest": "sha256:4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-9/PvZ-Fusion-4.2-English-prerelease9-AI.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease9.apk",
+      "id": 825550431,
+      "size": 760000448,
+      "digest": "sha256:ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-9/PvZ-Fusion-4.2-English-prerelease9.apk"
+    },
+    {
+      "name": "RELEASE-BUILD.json",
+      "id": 825555094,
+      "size": 9461,
+      "digest": "sha256:01c71e62d719548596423a6a3060d49ea424e459a6145eba91b558d316a5a848",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-9/RELEASE-BUILD.json"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "id": 825555009,
+      "size": 215,
+      "digest": "sha256:b5eabcdfbc0d3d02cf8c70a3f1678632688dd63889efa81028aefbe258d81fb7",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-9/SHA256SUMS.txt"
+    }
+  ]
+}
