@@ -1,3 +1,11 @@
+# 3.0.1 pre-release 2: Blooms music ready for publication
+
+The user requested the matching Blooms soundtrack by default, without a toggle. Sixteen compatible exact-version tracks replace music assets. Rhythm Loon and unmatched Battle are deliberately not remapped. The new APK is `134a3b6adf028901eb4e6581dcf06f6abd7817bf5516010378ffdd6ebc27949c`, package30/version3010002, original label retained. All native code, DEX, metadata, dictionaries and non-audio Unity objects are unchanged from pre1; the Abyss fix remains intact. Music imports use stock playback, no new hooks or polling.
+
+See `docs/testing/ANDROID301-PRERELEASE2-MUSIC.md` and `3.0.1-pre2/`. Final installation/hash and actual audio output on Portal pass. Current user save bytes and power settings have been restored. Public helpers are `scripts/legacy301/build_blooms_music.py` and `package_blooms_music.py`, with explicit input/tool paths and pinned pre1 input. Publish only `v3.0.1-release-2`, without overwriting pre1 or any 4.2 tags/links. Delete task-only audio/build intermediates after retaining the verified deliverable; storage was recently cleaned.
+
+# Historical pre1 checkpoint
+
 # Active isolated work: Android 3.0.1 pre-release 1
 
 Branch `agent/translation-3.0.1-prerelease1`, based on immutable 4.2 pre5. Do not edit the other chat's 4.2 worktree or move its tags/download links. That chat finished pre6 before Portal testing began here.

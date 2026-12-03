@@ -1,0 +1,52 @@
+{
+  "device": "AYN Odin 2 Portal, Android 13",
+  "apk_sha256": "134a3b6adf028901eb4e6581dcf06f6abd7817bf5516010378ffdd6ebc27949c",
+  "actual_installed_sha256_matches": true,
+  "menu": {
+    "original": {
+      "duration_seconds": 24.832,
+      "active_frames": 182,
+      "reference_similarity": 0.715179542162214,
+      "reference_offset_seconds": 0.768,
+      "active_start_seconds": 12.544
+    },
+    "blooms": {
+      "duration_seconds": 24.9175,
+      "active_frames": 210,
+      "reference_similarity": 0.9928170367612897,
+      "reference_offset_seconds": 1.1520000000000001,
+      "active_start_seconds": 11.648
+    }
+  },
+  "stages": {
+    "SelectCard": {
+      "capture_duration_seconds": 11.8615,
+      "reference_similarity": 0.998784031064556,
+      "reference_offset_seconds": 4.224
+    },
+    "Day": {
+      "capture_duration_seconds": 11.8615,
+      "reference_similarity": 0.9997394471657867,
+      "reference_offset_seconds": 42.688
+    },
+    "Night": {
+      "capture_duration_seconds": 15.872,
+      "reference_similarity": 0.9621357233324079,
+      "reference_offset_seconds": 9.888
+    }
+  },
+  "method": "Audio-only lossless capture of device output; 4kHz mono spectral windows compared against the actual matching Blooms PCM. Day rechecked with in-game SFX muted, then original profile/settings restored. Similarity is a signal-comparison score, not a probability.",
+  "no_observed_runtime_or_audio_errors": true,
+  "abyss17_ghosts_visible_and_attacking": true,
+  "restoration": {
+    "device": "AYN Odin 2 Portal",
+    "final_installed_apk_sha256": "134a3b6adf028901eb4e6581dcf06f6abd7817bf5516010378ffdd6ebc27949c",
+    "save_restored_byte_exact": true,
+    "power_settings_restored": true,
+    "original_save_sha256": "3366fcedf492696e5c9cf2e91caee3a326b6d54645b5ddc003b90387f26072eb",
+    "app_left_closed": true,
+    "pre2_remains_installed": true
+  },
+  "scope": "Menu, selection, day and night actual output checked; all16 banks and source frame counts checked offline. Other songs were not individually played through.",
+  "stale_cached_input_negative_test_passed": true
+}

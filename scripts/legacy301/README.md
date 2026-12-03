@@ -21,3 +21,7 @@ Ordered production steps:
 7. Publish the final APK, checksums and build report on a dedicated 3.0.1 pre-release tag. Keep 4.2 branches, tags and latest-download links untouched.
 
 The diagnostic build is private investigation tooling, not a release artifact. No runtime scene scan or per-frame hook is added. See `../../docs/testing/ANDROID301-PRERELEASE1.md` for scope and limitations.
+
+
+
+For the music-only pre2 update, see `../../docs/testing/ANDROID301-PRERELEASE2-MUSIC.md`. It starts from the retained immutable pre1 APK and archived Blooms ZIP; the full translation pipeline does not need to be rerun.

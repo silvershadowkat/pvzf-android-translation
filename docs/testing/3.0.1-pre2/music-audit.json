@@ -1,0 +1,2008 @@
+{
+  "base_apk_sha256": "79afb481a1b474859483bb72d47bad10c079124dfe90afb42840dfaa9ce47c56",
+  "blooms_archive_sha256": "66068032aa569227558067852ea8b1356ffebf9ae6e540a23d17576ddc46b39d",
+  "included": [
+    "Boss2",
+    "Day",
+    "Day_drum",
+    "Fog",
+    "Fog_drum",
+    "Garden",
+    "IZ",
+    "MainMenu",
+    "Night",
+    "Night_drum",
+    "Pool",
+    "Pool_drum",
+    "Roof",
+    "Roof_drum",
+    "Roof_pre",
+    "SelectCard"
+  ],
+  "excluded": {
+    "Battle": "No matching 3.0.1 AudioClip/resource name; no speculative mapping",
+    "loon": "Rhythm-game timing content preserved"
+  },
+  "tracks": [
+    {
+      "name": "Boss2",
+      "frames": 7969126,
+      "rate": 44100,
+      "bank_sha256": "3b5ac00b533dd1a65c1ed8a3dd0d0b554ff3f0ae783a0e0b43480b742c3412de",
+      "source_sha256": "1244f357f75a48a216b7b0dee6de455909748f71dd6ecd580f183c9db7da3dfc",
+      "gain_db": -2.369999999999999
+    },
+    {
+      "name": "Day",
+      "frames": 5644795,
+      "rate": 44100,
+      "bank_sha256": "ee4ca63ca96c43b2c442ded67fb072493bf10742f218e00c35ff7da47d39ee31",
+      "source_sha256": "9be3ea7d8a95267ff5b2271a8ff5dea25e886cc62f7a990fc29b6fdb6cd7fc11",
+      "gain_db": -5.01
+    },
+    {
+      "name": "Day_drum",
+      "frames": 5644795,
+      "rate": 44100,
+      "bank_sha256": "724be86030dd9dec5b1385bde571c62752c825f7c38373c0a890d78edb47adf4",
+      "source_sha256": "69e2b72d8d7df8d28d9659ddd5207e9768ebb6838a73a3645134bd5d69ca8a12",
+      "gain_db": -5.01
+    },
+    {
+      "name": "Fog",
+      "frames": 9454246,
+      "rate": 44100,
+      "bank_sha256": "dd53ebd92e5b72a94adf16643a21482e9a733e1a4e48724be21ade12e0de1bef",
+      "source_sha256": "1ba21b333203bdd28e0568a754f92415c93cb1a64f7ed8a4a4ad9072b915cb62",
+      "gain_db": -4.02
+    },
+    {
+      "name": "Fog_drum",
+      "frames": 9454246,
+      "rate": 44100,
+      "bank_sha256": "0e532658233bfff8df53f845a1818e777118cef46788753e3514b6fbca0db03b",
+      "source_sha256": "10857d0062248ebbb287ffa0d6aef8bf917a0824b5908651a098aa9aaab05371",
+      "gain_db": -4.02
+    },
+    {
+      "name": "Garden",
+      "frames": 8542772,
+      "rate": 44100,
+      "bank_sha256": "6d6f9633a5fd49b44e63844b3dd3b5f51f96efa9908a02bbae755a911eda27d7",
+      "source_sha256": "b64e0de58c6d85ed3ac4368bfa86b25c40667ecc916b8054c4df1f3310cc64d6",
+      "gain_db": -5.42
+    },
+    {
+      "name": "IZ",
+      "frames": 5462709,
+      "rate": 44100,
+      "bank_sha256": "d54d50447d31d8d6f43e47cc27d140b4a5f4e1d0ef36ef7aef743a0afbb5ba2e",
+      "source_sha256": "9b88de305eaa6465818646e6d0efb9ddab7cd11ce94fd4b643f403d27c9c12f2",
+      "gain_db": -1.120000000000001
+    },
+    {
+      "name": "MainMenu",
+      "frames": 10082319,
+      "rate": 44100,
+      "bank_sha256": "d936d093219688d1c30c31479e50c92dc4383919068d62e1385392e7c3468b3d",
+      "source_sha256": "6811b765db00c65522bb284158e8598e426c647279a09404d59afb2267a74cc7",
+      "gain_db": -3.2300000000000004
+    },
+    {
+      "name": "Night",
+      "frames": 7362781,
+      "rate": 44100,
+      "bank_sha256": "5766cc8007a7e30fc502c743b8e016990c6b6448fe50fff9d792c9f8551e78e8",
+      "source_sha256": "363f360843c20d8495de4beccfeecd8e4f54403c9d3e1744d40f5037a198303e",
+      "gain_db": -3.5700000000000003
+    },
+    {
+      "name": "Night_drum",
+      "frames": 7592868,
+      "rate": 44100,
+      "bank_sha256": "be50b18fdc6861c09dc3eeeea12ab56674241ec19f5c30459ee1e00ecee49ff8",
+      "source_sha256": "73aad4d298744b7f2cb18854563c612b38649b5b6583fc4e38830236c9c4be97",
+      "gain_db": -3.5700000000000003
+    },
+    {
+      "name": "Pool",
+      "frames": 8467200,
+      "rate": 44100,
+      "bank_sha256": "d57731075622aed51c77f7153c9fcf50bad8fc22273ce443573314f385580997",
+      "source_sha256": "46b2e96293d68ebe13f8f140868c6619f8b6c5871cf3e9d45968a18252920bc1",
+      "gain_db": -8.04
+    },
+    {
+      "name": "Pool_drum",
+      "frames": 8467200,
+      "rate": 44100,
+      "bank_sha256": "006cebb3e412f26eb9ee83c6b73f0debc515a379a9597a38ccba30c2827bf88b",
+      "source_sha256": "06e659c420faa0ec0475654852e8c2df57dacce05c1378a0dfde0918c1d69376",
+      "gain_db": -8.04
+    },
+    {
+      "name": "Roof",
+      "frames": 5879999,
+      "rate": 44100,
+      "bank_sha256": "3f723599958f5075da02ce9b11298fa5eb14406515e2e03df99951bc96f104e9",
+      "source_sha256": "14fb532a2571c9c20c98227281390a66f1c0d1ca97a8e7f1dd40857127cf7894",
+      "gain_db": -3.1799999999999997
+    },
+    {
+      "name": "Roof_drum",
+      "frames": 5879999,
+      "rate": 44100,
+      "bank_sha256": "cb6e961d69d69f6a4099813dde8f360cfc0d923d2d4ecff2f12b80bd5c70d287",
+      "source_sha256": "fef01334f5b344c4064977858bce6642ebc0abca88b315d29d066e5515e7d2e8",
+      "gain_db": -3.1799999999999997
+    },
+    {
+      "name": "Roof_pre",
+      "frames": 4409,
+      "rate": 44100,
+      "bank_sha256": "827afb150cf4213cfcecac64d5d1661c8dcdaf34d48527d3721546d57079cbfa",
+      "source_sha256": "f2efd9fa0731366b841985b2318972530d11146a36ee442c640cd912f432e751",
+      "gain_db": 0
+    },
+    {
+      "name": "SelectCard",
+      "frames": 797897,
+      "rate": 44100,
+      "bank_sha256": "2a7e533728bae8f15a01d01f8215fd8f64609295ba9d8b0d8309062e6566a4ae",
+      "source_sha256": "a3419f0ef65701e99b080413b0ccb00401a4298d71f7caf6b6d1e2f1af9256fe",
+      "gain_db": 8.600000000000001
+    }
+  ],
+  "groups": [
+    {
+      "names": [
+        "Boss2"
+      ],
+      "gain_db": -2.369999999999999,
+      "input_lufs": -15.63,
+      "input_peak_db": 0.05,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Day",
+        "Day_drum"
+      ],
+      "gain_db": -5.01,
+      "input_lufs": -12.99,
+      "input_peak_db": 2.89,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Fog",
+        "Fog_drum"
+      ],
+      "gain_db": -4.02,
+      "input_lufs": -14.73,
+      "input_peak_db": 2.02,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Garden"
+      ],
+      "gain_db": -5.42,
+      "input_lufs": -12.58,
+      "input_peak_db": 0.25,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "IZ"
+      ],
+      "gain_db": -1.120000000000001,
+      "input_lufs": -16.88,
+      "input_peak_db": -2.56,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "MainMenu"
+      ],
+      "gain_db": -3.2300000000000004,
+      "input_lufs": -14.77,
+      "input_peak_db": 0.32,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Night",
+        "Night_drum"
+      ],
+      "gain_db": -3.5700000000000003,
+      "input_lufs": -14.43,
+      "input_peak_db": 1.25,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Pool",
+        "Pool_drum"
+      ],
+      "gain_db": -8.04,
+      "input_lufs": -10.66,
+      "input_peak_db": 6.04,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Roof",
+        "Roof_drum"
+      ],
+      "gain_db": -3.1799999999999997,
+      "input_lufs": -15.12,
+      "input_peak_db": 1.18,
+      "intentional_silence": false
+    },
+    {
+      "names": [
+        "Roof_pre"
+      ],
+      "gain_db": 0,
+      "input_lufs": null,
+      "input_peak_db": null,
+      "intentional_silence": true
+    },
+    {
+      "names": [
+        "SelectCard"
+      ],
+      "gain_db": 8.600000000000001,
+      "input_lufs": -26.6,
+      "input_peak_db": -11.61,
+      "intentional_silence": false
+    }
+  ],
+  "changed_audio_objects": [
+    {
+      "id": 4195,
+      "name": "Fog_drum",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4196,
+      "name": "ballooninflate",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4197,
+      "name": "Snow_drum",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4198,
+      "name": "hugewave",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4199,
+      "name": "snowShield",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4200,
+      "name": "bowlingimpact",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4201,
+      "name": "yuck2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4202,
+      "name": "Cattail_Plant1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4203,
+      "name": "butter",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4204,
+      "name": "evillaugh",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4205,
+      "name": "lowgroan2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4206,
+      "name": "ZombiesOnYourLawn",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4207,
+      "name": "groan5",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4208,
+      "name": "crazydaveextralong3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4209,
+      "name": "limbs_pop",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4210,
+      "name": "watering",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4211,
+      "name": "digger_zombie",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4212,
+      "name": "hatchback_open",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4213,
+      "name": "chomp2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4214,
+      "name": "SmallDoom",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4215,
+      "name": "bungee_scream3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4216,
+      "name": "groan3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4217,
+      "name": "bonk",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4218,
+      "name": "pogo_zombie",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4219,
+      "name": "hatchback_close",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4220,
+      "name": "plastichit2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4221,
+      "name": "sukhbir",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4222,
+      "name": "Cattail_Plant2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4223,
+      "name": "sword",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4224,
+      "name": "ladder_zombie",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4225,
+      "name": "paper",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4226,
+      "name": "splat3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4227,
+      "name": "zombie_falling_1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4228,
+      "name": "laser",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4229,
+      "name": "boing",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4230,
+      "name": "slurp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4231,
+      "name": "dolphin_appears",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4232,
+      "name": "Boss",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4233,
+      "name": "Boss2",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4234,
+      "name": "bossboulderattack",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4235,
+      "name": "pool_cleaner",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4236,
+      "name": "Pool_drum",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4237,
+      "name": "sukhbir6",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4238,
+      "name": "zombiesplash",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4239,
+      "name": "kernelpult",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4240,
+      "name": "doomshroom",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4241,
+      "name": "Fog",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4242,
+      "name": "RVthrow",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4243,
+      "name": "shovel",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4244,
+      "name": "splat",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4245,
+      "name": "frozenpear2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4246,
+      "name": "plant2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4247,
+      "name": "balloon_pop",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4248,
+      "name": "Day",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4249,
+      "name": "Cattail_hit",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4250,
+      "name": "lightfill",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4251,
+      "name": "Roof_pre",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4252,
+      "name": "magnetshroom",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4253,
+      "name": "Knife",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4254,
+      "name": "gravebusterchomp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4255,
+      "name": "gargantudeath",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4256,
+      "name": "throw",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4257,
+      "name": "sukhbir2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4258,
+      "name": "newspaper_rarrgh2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4259,
+      "name": "crazydavescream2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4260,
+      "name": "basketball",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4261,
+      "name": "sukhbir5",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4262,
+      "name": "losemusic",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4263,
+      "name": "crazydavelong3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4264,
+      "name": "siren",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4265,
+      "name": "loon",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4266,
+      "name": "points",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4267,
+      "name": "loadingbar_zombie",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4268,
+      "name": "IZ",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4269,
+      "name": "mindcontrolled",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4270,
+      "name": "jack_surprise",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4271,
+      "name": "newspaper_rip",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4272,
+      "name": "bleep",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4273,
+      "name": "ignite2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4274,
+      "name": "lowgroan",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4275,
+      "name": "puff",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4276,
+      "name": "pause",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4277,
+      "name": "prize",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4278,
+      "name": "horse_die",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4279,
+      "name": "bungee_scream",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4280,
+      "name": "bungee_scream2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4281,
+      "name": "jackinthebox",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4282,
+      "name": "loadingbar_flower",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4283,
+      "name": "hydraulic",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4284,
+      "name": "chomp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4285,
+      "name": "frozenpear3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4286,
+      "name": "bowlingimpact2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4287,
+      "name": "hydraulic_short",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4288,
+      "name": "awooga",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4289,
+      "name": "groan2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4290,
+      "name": "imp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4291,
+      "name": "horse_hit",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4292,
+      "name": "crazydaveextralong2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4293,
+      "name": "newspaper_rarrgh",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4294,
+      "name": "explosion",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4295,
+      "name": "Garden",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4296,
+      "name": "tap",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4297,
+      "name": "buttonclick",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4298,
+      "name": "bossexplosion",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4299,
+      "name": "moneyfalls",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4300,
+      "name": "phonograph",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4301,
+      "name": "lawnmower",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4302,
+      "name": "imp2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4303,
+      "name": "crazydaveshort2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4304,
+      "name": "blover",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4305,
+      "name": "wakeup",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4306,
+      "name": "yuck",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4307,
+      "name": "snowShield3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4308,
+      "name": "ignite",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4309,
+      "name": "grassstep",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4310,
+      "name": "finalfanfare",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4311,
+      "name": "KirovReproting",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4312,
+      "name": "bugspray",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4313,
+      "name": "rain",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4314,
+      "name": "shieldhit",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4315,
+      "name": "Snow_boss",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4316,
+      "name": "floop",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4317,
+      "name": "frozen",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4318,
+      "name": "plastichit",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4319,
+      "name": "snowShield2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4320,
+      "name": "zombaquarium_die",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4321,
+      "name": "Lighting",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4322,
+      "name": "thunder",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4323,
+      "name": "seedlift",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4324,
+      "name": "crazydaveshort1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4325,
+      "name": "fertilizer",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4326,
+      "name": "throw2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4327,
+      "name": "sukhbir3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4328,
+      "name": "plant",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4329,
+      "name": "scream",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4330,
+      "name": "explode_sword",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4331,
+      "name": "gargantuar_thump",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4332,
+      "name": "groan4",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4333,
+      "name": "snow_pea_sparkles",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4334,
+      "name": "crazydavecrazy",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4335,
+      "name": "buzzer",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4336,
+      "name": "dolphin_before_jumping",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4337,
+      "name": "melonimpact",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4338,
+      "name": "chime",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4339,
+      "name": "frozenpear5",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4340,
+      "name": "jack_surprise2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4341,
+      "name": "SelectCard",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4342,
+      "name": "finalwave",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4343,
+      "name": "sukhbir4",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4344,
+      "name": "zombie_entering_water",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4345,
+      "name": "melonimpact2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4346,
+      "name": "Roof_drum",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4347,
+      "name": "groan6",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4348,
+      "name": "crazydavelong1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4349,
+      "name": "Day_drum",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4350,
+      "name": "fume",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4351,
+      "name": "crazydaveextralong1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4352,
+      "name": "firepea",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4353,
+      "name": "coblaunch",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4354,
+      "name": "roll_in",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4355,
+      "name": "frozenpear1",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4356,
+      "name": "DoomSniper_shoot",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4357,
+      "name": "crazydavescream",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4358,
+      "name": "diamond",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4359,
+      "name": "ceramic",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4360,
+      "name": "Snow",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4361,
+      "name": "polevault",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4362,
+      "name": "Night",
+      "fields": [
+        "m_Frequency",
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4363,
+      "name": "slotmachine",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4364,
+      "name": "tap2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4365,
+      "name": "crazydaveshort3",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4366,
+      "name": "coffee",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4367,
+      "name": "plantern",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4368,
+      "name": "Pool",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4369,
+      "name": "chompsoft",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4370,
+      "name": "bowling",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4371,
+      "name": "swing",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4372,
+      "name": "gulp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4373,
+      "name": "squash_hmm",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4374,
+      "name": "dancer",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4375,
+      "name": "potato_mine",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4376,
+      "name": "UltimateBattle",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4377,
+      "name": "winmusic",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4378,
+      "name": "plant_water",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4379,
+      "name": "splat2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4380,
+      "name": "WaterBomb",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4381,
+      "name": "juicy",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4382,
+      "name": "MainMenu",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4383,
+      "name": "groan",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4384,
+      "name": "jalapeno",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4385,
+      "name": "plantgrow",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4386,
+      "name": "gravebutton",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4387,
+      "name": "readysetplant",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4388,
+      "name": "kernelpult2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4389,
+      "name": "bigsniper",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4390,
+      "name": "vase_breaking",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4391,
+      "name": "bigchomp",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4392,
+      "name": "coin",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4393,
+      "name": "Night_drum",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4394,
+      "name": "Roof",
+      "fields": [
+        "m_Length",
+        "m_LoadInBackground",
+        "m_Resource"
+      ],
+      "replacement": true
+    },
+    {
+      "id": 4395,
+      "name": "portal",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4396,
+      "name": "zamboni",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4397,
+      "name": "gravestone_rumble",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4398,
+      "name": "frozenpear4",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4399,
+      "name": "dirt_rise",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4400,
+      "name": "cherrybomb",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4401,
+      "name": "crazydavelong2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4402,
+      "name": "shieldhit2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4403,
+      "name": "squash_hmm2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4404,
+      "name": "laser_charge",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4405,
+      "name": "shoop",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4406,
+      "name": "reverse_explosion",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    },
+    {
+      "id": 4407,
+      "name": "zombie_falling_2",
+      "fields": [
+        "m_Resource"
+      ],
+      "replacement": false
+    }
+  ],
+  "unchanged_other_objects": 156897,
+  "all_sound_effect_payloads_preserved": true,
+  "original_resource_bytes": 34238272,
+  "new_resource_bytes": 88432256,
+  "bundle_sha256": "2e3b5c5c7e9ace15406ffc63d9f0b72d8bfb43a474b413ace59a465ac1473588",
+  "resource_sha256": "6bce3648ba7e65cb14b4cb04f5e1b4dbf85243aada4ebc2f306f0428c14d4b46",
+  "runtime_code_added": false
+}
