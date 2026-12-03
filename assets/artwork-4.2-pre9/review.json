@@ -1,0 +1,37 @@
+{
+  "source_release": "v4.1-release-10",
+  "source_bundle_sha256": "868ea662b6194758199ef391f80ccc62542d5b3dbcc6cae8eecc27f908bca504",
+  "source_texture": {
+    "file": "resources.assets",
+    "id": 2316,
+    "name": "ExplosionPowie",
+    "pixel_sha256": "1d953f67e952eae1fe8364867c3f5d4fcd5d777025b9c9eca02707a7eb15e7b6"
+  },
+  "restoration": "Existing reviewed English POWIE!! artwork; no new lettering or names invented",
+  "targets": {
+    "standalone": [
+      2736,
+      2837
+    ],
+    "atlas_texture": 4391,
+    "atlas": 210100,
+    "atlas_sprite": 17977,
+    "tight_sprite": 18075
+  },
+  "atlas_patch": {
+    "unity_rect": [
+      0,
+      0,
+      200,
+      200
+    ],
+    "astc_block_footprint": [
+      0,
+      0,
+      204,
+      204
+    ],
+    "other_blocks": "retained byte-for-byte",
+    "neighbors": 18
+  }
+}
