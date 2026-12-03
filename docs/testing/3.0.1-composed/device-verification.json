@@ -1,0 +1,11 @@
+{
+  "device": "Odin2 Portal",
+  "installed_apk_sha256": "6d9c1cd5d46302efb5dea74dfae9478fe5b174f6cef1209a0f3f1290fee94eed",
+  "production_candidate_installed": true,
+  "private_fixture_removed": true,
+  "current_user_save_restored": true,
+  "power_settings_restored": true,
+  "startup_errors": [],
+  "production_dictionary_loaded": true,
+  "app_closed": true
+}

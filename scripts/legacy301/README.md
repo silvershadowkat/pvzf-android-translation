@@ -25,3 +25,16 @@ The diagnostic build is private investigation tooling, not a release artifact. N
 
 
 For the music-only pre2 update, see `../../docs/testing/ANDROID301-PRERELEASE2-MUSIC.md`. It starts from the retained immutable pre1 APK and archived Blooms ZIP; the full translation pipeline does not need to be rerun.
+
+For the composed-display correction after pre2, run `fix_composed_displays.py`
+after dictionary preparation and typography normalization, then run both
+`render_census.py` and `audit_composed_displays.py`. The latter checks assembled
+first/repeat-clear reward panels, LF/CRLF variants, live stat lines, color
+arguments, named final hits, Odyssey completion, and unknown-input pass-through.
+The original census alone did not cover the assembled result screen.
+
+`package_display_fix.py` accepts explicit base, dictionary, work, SDK, JDK and
+secret directories. It pins the immutable pre2 APK and permits exactly two
+changed entries: the dictionary and the version marker. No native, DEX, music,
+gameplay data or artwork rebuild is needed. Candidate builds remain local until
+publication is requested. See `../../docs/testing/ANDROID301-COMPOSED-DISPLAYS.md`.

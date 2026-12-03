@@ -1,0 +1,321 @@
+{
+  "additions": [
+    {
+      "kind": "exact",
+      "source": "查看拼图",
+      "target": "View Puzzle"
+    },
+    {
+      "kind": "exact",
+      "source": "价格：",
+      "target": "Price:"
+    },
+    {
+      "kind": "exact",
+      "source": "【普通】",
+      "target": "[Basic]"
+    },
+    {
+      "kind": "exact",
+      "source": "【究极】",
+      "target": "[Ultimate]"
+    },
+    {
+      "kind": "exact",
+      "source": "【超级】",
+      "target": "[Super]"
+    },
+    {
+      "kind": "exact",
+      "source": "产出叶绿素总计：{0}",
+      "target": "Total Chlorophyll earned: {0}"
+    },
+    {
+      "kind": "exact",
+      "source": "关卡叶绿素产出：{0}",
+      "target": "Stage Chlorophyll reward: {0}"
+    },
+    {
+      "kind": "exact",
+      "source": "剩余小推车数量：{0}，获得叶绿素：{1}",
+      "target": "Mowers left: {0}; Chlorophyll earned: {1}"
+    },
+    {
+      "kind": "exact",
+      "source": "困难模式产出：{0}",
+      "target": "Hard Mode reward: {0}"
+    },
+    {
+      "kind": "exact",
+      "source": "杀敌数量：{0}",
+      "target": "Zombies defeated: {0}"
+    },
+    {
+      "kind": "exact",
+      "source": "极限模式产出：{0}",
+      "target": "Extreme Mode reward: {0}"
+    },
+    {
+      "kind": "exact",
+      "source": "植物限制：{0}/{1}",
+      "target": "Plant limit: {0}/{1}"
+    },
+    {
+      "kind": "exact",
+      "source": "超级限制：{0}/{1}",
+      "target": "Super limit: {0}/{1}"
+    },
+    {
+      "kind": "exact",
+      "source": "通关用时：{0}分{1}秒",
+      "target": "Clear time: {0}m {1}s"
+    },
+    {
+      "kind": "exact",
+      "source": "非首胜无额外产出",
+      "target": "No extra reward for repeat clears"
+    },
+    {
+      "kind": "exact",
+      "source": "首胜产出：{0}",
+      "target": "First-clear reward: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^产出叶绿素总计：([0-9.+-]+)$",
+      "target": "Total Chlorophyll earned: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^关卡叶绿素产出：([0-9.+-]+)$",
+      "target": "Stage Chlorophyll reward: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^剩余小推车数量：([0-9.+-]+)，获得叶绿素：([0-9.+-]+)$",
+      "target": "Mowers left: {0}; Chlorophyll earned: {1}"
+    },
+    {
+      "kind": "regex",
+      "source": "^困难模式产出：([0-9.+-]+)$",
+      "target": "Hard Mode reward: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^杀敌数量：([0-9.+-]+)$",
+      "target": "Zombies defeated: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^极限模式产出：([0-9.+-]+)$",
+      "target": "Extreme Mode reward: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^植物限制：([0-9.+-]+)/([0-9.+-]+)$",
+      "target": "Plant limit: {0}/{1}"
+    },
+    {
+      "kind": "regex",
+      "source": "^超级限制：([0-9.+-]+)/([0-9.+-]+)$",
+      "target": "Super limit: {0}/{1}"
+    },
+    {
+      "kind": "regex",
+      "source": "^通关用时：([0-9.+-]+)分([0-9.+-]+)秒$",
+      "target": "Clear time: {0}m {1}s"
+    },
+    {
+      "kind": "regex",
+      "source": "^首胜产出：([0-9.+-]+)$",
+      "target": "First-clear reward: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^<size=65%>命中\\ ([^\\r\\n]{1,160})\\ 次$",
+      "target": "<size=65%> hits {0} times"
+    },
+    {
+      "kind": "regex",
+      "source": "^属性倒计速率：([^\\r\\n]{1,160})%$",
+      "target": "Ability CD Speed: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^幸运一击伤害：([^\\r\\n]{1,160})%$",
+      "target": "Crit Damage: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^独立伤害增幅：([^\\r\\n]{1,160})%$",
+      "target": "Independent Damage Buff: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^属性倒计时：([^\\r\\n]{1,160})秒$",
+      "target": "Ability CD: {0}s"
+    },
+    {
+      "kind": "regex",
+      "source": "^幸运一击率：([^\\r\\n]{1,160})%$",
+      "target": "Crit Chance: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^伤害增幅：([^\\r\\n]{1,160})%$",
+      "target": "Attack Damage Buff: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^攻击间隔：([^\\r\\n]{1,160})秒$",
+      "target": "Attack Interval: {0}s"
+    },
+    {
+      "kind": "regex",
+      "source": "^攻速加成：([^\\r\\n]{1,160})%$",
+      "target": "Attack Speed Buff: {0}%"
+    },
+    {
+      "kind": "regex",
+      "source": "^生产间隔：([^\\r\\n]{1,160})秒$",
+      "target": "Production CD: {0}s"
+    },
+    {
+      "kind": "regex",
+      "source": "^敌方护甲：([^\\r\\n]{1,160})$",
+      "target": "Enemy armor: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^光照等级：([^\\r\\n]{1,160})$",
+      "target": "Lumos Level: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^属性计数：([^\\r\\n]{1,160})$",
+      "target": "Attribute Count: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^磁力数量：([^\\r\\n]{1,160})$",
+      "target": "Magnetic Links: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^诅咒任务：([^\\r\\n]{1,160})$",
+      "target": "Curse objective: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^护盾量：([^\\r\\n]{1,160})$",
+      "target": "Shield Amount: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^攻击力：([^\\r\\n]{1,160})$",
+      "target": "Damage: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^赋能：([^\\s]+)$",
+      "target": "Empowerment: {0}"
+    },
+    {
+      "kind": "regex",
+      "source": "^价格：(\\d+)$",
+      "target": "Cost: {0} "
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^射速：<color=([#A-Za-z0-9]{1,32})>([0-9.+-]+)</color><color=([#A-Za-z0-9]{1,32})>\\(\\+([0-9.+-]+)%\\)</color>(\\r?\\n)?$",
+      "target": "Attack/Prod CD: <color={0}>{1}</color><color={2}>(+{3}%)</color>{4}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^攻击力：<color=([#A-Za-z0-9]{1,32})>([0-9.+-]+)</color><color=([#A-Za-z0-9]{1,32})>\\(\\+([0-9.+-]+)%\\)</color>(\\r?\\n)?$",
+      "target": "Attack Damage: <color={0}>{1}</color><color={2}>(+{3}%)</color>{4}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^射速：([0-9.+-]+)\\(\\+([0-9.+-]+)%\\)(\\r?\\n)?$",
+      "target": "Attack/Prod CD: {0}(+{1}%){2}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^最后一击：([^\\r\\n]{1,160})(\\r?\\n)?$",
+      "target": "Final Hit: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^当前波数：([0-9.+-]+)/([0-9.+-]+)(\\r?\\n)?$",
+      "target": "Current Wave: {0}/{1}{2}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^该词条已拥有([0-9.+-]+)个(\\r?\\n)?$",
+      "target": "This Modifier has already been upgraded {0} time(s).{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^不死：([0-9.+-]+)秒(\\r?\\n)?$",
+      "target": "Invulnerability: {0}s{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^冷却：([0-9.+-]+)秒(\\r?\\n)?$",
+      "target": "Cooldown: {0}s{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^参考价值：([0-9.+-]+)(\\r?\\n)?$",
+      "target": "Value for Ref: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^成长值：([0-9.+-]+)(\\r?\\n)?$",
+      "target": "Growth Value: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^植物品质：([^\\r\\n]{1,160})(\\r?\\n)?$",
+      "target": "Plant Quality: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^生长阶段：([^\\r\\n]{1,160})(\\r?\\n)?$",
+      "target": "Growth Stage: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^等级：([0-9.+-]+)(\\r?\\n)?$",
+      "target": "Level: {0}{1}"
+    },
+    {
+      "kind": "typed-regex",
+      "source": "^耐久：([0-9.+-]+)/([0-9.+-]+)(\\r?\\n)?$",
+      "target": "Durability: {0}/{1}{2}"
+    }
+  ],
+  "obsolete_result_rules": [
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n极限模式产出：(\\d+)\n非首胜无额外产出\n产出叶绿素总计：(\\d+)",
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n极限模式产出：(\\d+)\n首胜产出：(\\d+)\n剩余小推车数量：(\\d+)，获得叶绿素：(\\d+)\n产出叶绿素总计：(\\d+)",
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n首胜产出：(\\d+)\n剩余小推车数量：(\\d+)，获得叶绿素：(\\d+)\n产出叶绿素总计：(\\d+)",
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n困难模式产出：(\\d+)\n首胜产出：(\\d+)\n剩余小推车数量：(\\d+)，获得叶绿素：(\\d+)\n产出叶绿素总计：(\\d+)",
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n非首胜无额外产出\n产出叶绿素总计：(\\d+)",
+    "第(\\d+)关\n通关用时：(\\d+)分(\\d+)秒\n杀敌数量：(\\d+)\n关卡叶绿素产出：(\\d+)\n困难模式产出：(\\d+)\n非首胜无额外产出\n产出叶绿素总计：(\\d+)"
+  ],
+  "corrected_odyssey_rules": [
+    {
+      "source": "^生存模式：旅行 (\\\\d+)轮已经完成",
+      "target": "^生存模式：旅行 (\\d+)轮已经完成"
+    },
+    {
+      "source": "^生存(模式)?(：)([^\\\\s]+) (\\\\d+)轮已经完成",
+      "target": "^生存(模式)?(：)([^\\s]+) (\\d+)轮已经完成"
+    }
+  ],
+  "input_sha256": "ff123f98eacaca7d91cd3c66a13288e7ea363b8b73e60bc797d50655c83938fa",
+  "output_sha256": "92c81216cb859f0d627e5731c1ac9c5210c57e21544213776654e8c8c97a4202",
+  "exact_entries": 4996,
+  "regex_rules": 1014
+}

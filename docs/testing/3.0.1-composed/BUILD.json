@@ -1,0 +1,21 @@
+{
+  "apk": "PvZ-Fusion-3.0.1-30-prerelease3.apk",
+  "sha256": "6d9c1cd5d46302efb5dea74dfae9478fe5b174f6cef1209a0f3f1290fee94eed",
+  "bytes": 500194237,
+  "base_sha256": "134a3b6adf028901eb4e6581dcf06f6abd7817bf5516010378ffdd6ebc27949c",
+  "dictionary_sha256": "92c81216cb859f0d627e5731c1ac9c5210c57e21544213776654e8c8c97a4202",
+  "changed_zip_entries": [
+    "AndroidManifest.xml",
+    "assets/english/translations.json"
+  ],
+  "native_dex_metadata_assets_audio_unchanged": true,
+  "runtime_hooks_added": 0,
+  "package": "com.LanPiaoPiao.PlantsVsZombies30",
+  "version_code": 3010003,
+  "signature_schemes": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "zip_and_16kb_alignment_pass": true
+}

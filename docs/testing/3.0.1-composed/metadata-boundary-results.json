@@ -1,0 +1,170 @@
+{
+  "source_metadata_boundary_fragments": 41,
+  "remaining_cjk": [],
+  "outputs": [
+    [
+      "尚未拥有这个词条",
+      "This Modifier has not been upgraded yet."
+    ],
+    [
+      "该词条已拥有11个",
+      "This Modifier has already been upgraded 11 time(s)."
+    ],
+    [
+      "不死",
+      "Invulnerability"
+    ],
+    [
+      "不死：11秒",
+      "Invulnerability: 11s"
+    ],
+    [
+      "价格：",
+      "Price:"
+    ],
+    [
+      "冷却：11秒",
+      "Cooldown: 11s"
+    ],
+    [
+      "参考价值：11",
+      "Value for Ref: 11"
+    ],
+    [
+      "当前分数：11",
+      "Current Points: 11"
+    ],
+    [
+      "成长值：11",
+      "Growth Value: 11"
+    ],
+    [
+      "植物品质：11",
+      "Plant Quality: 11"
+    ],
+    [
+      "生长阶段：11",
+      "Growth Stage: 11"
+    ],
+    [
+      "等级：11",
+      "Level: 11"
+    ],
+    [
+      "耐久：11/22",
+      "Durability: 11/22"
+    ],
+    [
+      "请检查设备权限是否开启",
+      "Please check that storage permission is enabled."
+    ],
+    [
+      "【普通】",
+      "[Basic]"
+    ],
+    [
+      "【究极】",
+      "[Ultimate]"
+    ],
+    [
+      "【超级】",
+      "[Super]"
+    ],
+    [
+      "产出叶绿素总计：11",
+      "Total Chlorophyll earned: 11"
+    ],
+    [
+      "保存花园存档失败",
+      "Garden data failed to save!"
+    ],
+    [
+      "关卡叶绿素产出：11",
+      "Stage Chlorophyll reward: 11"
+    ],
+    [
+      "剩余小推车数量：11，获得叶绿素：22",
+      "Mowers left: 11; Chlorophyll earned: 22"
+    ],
+    [
+      "困难模式产出：11",
+      "Hard Mode reward: 11"
+    ],
+    [
+      "射速：<color=#FFFFFF>1.25</color><color=green>(+30%)</color>",
+      "Attack/Prod CD: <color=#FFFFFF>1.25</color><color=green>(+30%)</color>"
+    ],
+    [
+      "射速：11(+22%)",
+      "Attack/Prod CD: 11(+22%)"
+    ],
+    [
+      "当前up植物：",
+      "Current Featured Plant:"
+    ],
+    [
+      "当前数据：",
+      "Current Stats:"
+    ],
+    [
+      "当前波数：11/22",
+      "Current Wave: 11/22"
+    ],
+    [
+      "攻击力：<color=#FFFFFF>1.25</color><color=green>(+30%)</color>",
+      "Attack Damage: <color=#FFFFFF>1.25</color><color=green>(+30%)</color>"
+    ],
+    [
+      "攻击力：11(+22%)",
+      "Damage: 11(+22%)"
+    ],
+    [
+      "文件中level键值重复",
+      "Duplicate level key in the file!"
+    ],
+    [
+      "文件内容为空或格式错误",
+      "Empty file or incorrect format!"
+    ],
+    [
+      "文件加载错误",
+      "Error loading the file!"
+    ],
+    [
+      "最后一击：Peashooter",
+      "Final Hit: Peashooter"
+    ],
+    [
+      "杀敌数量：11",
+      "Zombies defeated: 11"
+    ],
+    [
+      "极限模式产出：11",
+      "Extreme Mode reward: 11"
+    ],
+    [
+      "植物限制：11/22",
+      "Plant limit: 11/22"
+    ],
+    [
+      "第11关",
+      "Level 11"
+    ],
+    [
+      "超级限制：11/22",
+      "Super limit: 11/22"
+    ],
+    [
+      "通关用时：11分22秒",
+      "Clear time: 11m 22s"
+    ],
+    [
+      "非首胜无额外产出",
+      "No extra reward for repeat clears"
+    ],
+    [
+      "首胜产出：11",
+      "First-clear reward: 11"
+    ]
+  ]
+}

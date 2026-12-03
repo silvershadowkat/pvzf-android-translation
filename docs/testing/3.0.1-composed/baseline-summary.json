@@ -1,0 +1,6 @@
+{
+  "fixtures": 203,
+  "failures": 129,
+  "dictionary_sha256": "ff123f98eacaca7d91cd3c66a13288e7ea363b8b73e60bc797d50655c83938fa",
+  "note": "Includes wording and separator differences as well as remaining Chinese."
+}

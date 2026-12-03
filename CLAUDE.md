@@ -1,3 +1,25 @@
+# 3.0.1 composed-display correction: local pre3 candidate
+
+The reported Chinese Abyss results screen was a runtime composition gap: final
+LF prevented inherited panel matches, while the line fallback removed LF that
+numeric fragment rules required. `scripts/legacy301/fix_composed_displays.py`
+adds 59 reviewed exact/rule variants, removes six redundant result rules and
+repairs two Odyssey completion patterns. Its broader audit covers leading-LF
+modifier/garden/equipment fields too. See
+`docs/testing/ANDROID301-COMPOSED-DISPLAYS.md` and `3.0.1-composed/`.
+
+203 real-Java composition fixtures, all 41 boundary metadata fragments, the
+6,866-occurrence census and 66 existing fixtures pass. Candidate SHA256 is
+`6d9c1cd5d46302efb5dea74dfae9478fe5b174f6cef1209a0f3f1290fee94eed`.
+Only dictionary and manifest version differ from immutable pre2; audio, assets,
+all native/DEX and the Abyss repair are unchanged. Portal stock settlement
+layout fixtures fit first and repeat clears. The final candidate is reinstalled
+on Portal, its hash/startup verified, and the current save and power settings
+restored. Private fixture builds were removed, freeing 2.36 GiB. The local
+deliverable is under this chat's `outputs/statistics301-fix/`. Keep it local
+until publication is requested. Do not touch
+4.2, S26 or other devices.
+
 # 3.0.1 pre-release 2: Blooms music ready for publication
 
 The user requested the matching Blooms soundtrack by default, without a toggle. Sixteen compatible exact-version tracks replace music assets. Rhythm Loon and unmatched Battle are deliberately not remapped. The new APK is `134a3b6adf028901eb4e6581dcf06f6abd7817bf5516010378ffdd6ebc27949c`, package30/version3010002, original label retained. All native code, DEX, metadata, dictionaries and non-audio Unity objects are unchanged from pre1; the Abyss fix remains intact. Music imports use stock playback, no new hooks or polling.
