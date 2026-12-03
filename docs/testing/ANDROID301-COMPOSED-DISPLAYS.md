@@ -1,7 +1,7 @@
 # 3.0.1 composed-display corrections
 
-Prepared December 3, 2026 against immutable English pre2. This is a local
-pre3 candidate, not a published GitHub release.
+Prepared December 3, 2026 against immutable English pre2. The tested candidate
+is approved for publication as GitHub pre-release `v3.0.1-release-3`.
 
 ## Report and cause
 

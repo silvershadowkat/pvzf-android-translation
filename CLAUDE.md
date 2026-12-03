@@ -1,4 +1,4 @@
-# 3.0.1 composed-display correction: local pre3 candidate
+# 3.0.1 composed-display correction: pre3 ready for publication
 
 The reported Chinese Abyss results screen was a runtime composition gap: final
 LF prevented inherited panel matches, while the line fallback removed LF that
@@ -16,8 +16,9 @@ all native/DEX and the Abyss repair are unchanged. Portal stock settlement
 layout fixtures fit first and repeat clears. The final candidate is reinstalled
 on Portal, its hash/startup verified, and the current save and power settings
 restored. Private fixture builds were removed, freeing 2.36 GiB. The local
-deliverable is under this chat's `outputs/statistics301-fix/`. Keep it local
-until publication is requested. Do not touch
+deliverable is under this chat's `outputs/statistics301-fix/`. The user has
+authorized publication as `v3.0.1-release-3`; use the verified bytes and preserve
+all previous tags. See `docs/RELEASE-NOTES-3.0.1-PRE3.md`. Do not touch
 4.2, S26 or other devices.
 
 # 3.0.1 pre-release 2: Blooms music ready for publication
