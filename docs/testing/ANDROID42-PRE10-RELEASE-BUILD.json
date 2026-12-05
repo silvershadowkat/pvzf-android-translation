@@ -1,0 +1,349 @@
+{
+  "release": "v4.2-release-10",
+  "source_commit": "4e573d59a623c4db1a55f1f65db3ccb4f8ac49e4",
+  "status": "Published and remotely verified",
+  "assets": [
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease10.apk",
+      "sha256": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+      "bytes": 760459236,
+      "base_sha256": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4200119,
+      "version_name": "4.2-English-pre10",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d",
+        "assets/english/manifest.json",
+        "assets/english/translations.json"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true,
+      "native_sha256": {
+        "arm64-v8a": "3c77243fa26d91664f8269ba6589c0bd6b9cd487c97c1851b3d153f4b2be7d59",
+        "armeabi-v7a": "3af638654db85b53ba968a9a6448299efce35bf5122b420361fea068d78a86fb"
+      },
+      "protected_metadata": {
+        "protected_strings": 46,
+        "present_strings": 32,
+        "verified_slots": 32,
+        "absent_strings": [
+          "ShootingAlmanacIndex",
+          "\u4e0d\u7834\u4e0d\u7acb",
+          "\u4e24\u6781\u5206\u5316",
+          "\u50b2\u6162\u4e4b\u7f5a",
+          "\u5927\u5e1d\u795d\u798f",
+          "\u5927\u5e1d\u8bc5\u5492",
+          "\u5ac9\u5992\u4e4b\u60e9",
+          "\u706b\u83dc\u70ae\u795d\u798f",
+          "\u706b\u83dc\u70ae\u8bc5\u5492",
+          "\u78c1\u575a\u795d\u798f",
+          "\u78c1\u575a\u8bc5\u5492",
+          "\u7a76\u6a31\u795d\u798f",
+          "\u7a76\u6a31\u8bc5\u5492",
+          "\u8bd5\u70bc"
+        ]
+      },
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+      "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+      "prerelease": 10,
+      "java_source_fingerprint": "unchanged-from-pinned-pre9",
+      "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    },
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease10-AI.apk",
+      "sha256": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+      "bytes": 1026081606,
+      "base_sha256": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4200120,
+      "version_name": "4.2-English-pre10-ENAI",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d",
+        "assets/english/manifest.json",
+        "assets/english/translations.json"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true,
+      "native_sha256": {
+        "arm64-v8a": "335c82b36b2adb8ae5d5fb3acb0a45b8fbb664e7f4550211736ad4468653c49d",
+        "armeabi-v7a": "ac8f745b3928c0b840d44ecda370b2c54aa38ca62c85e0e1e21fcafa82e81585"
+      },
+      "protected_metadata": {
+        "protected_strings": 46,
+        "present_strings": 32,
+        "verified_slots": 32,
+        "absent_strings": [
+          "ShootingAlmanacIndex",
+          "\u4e0d\u7834\u4e0d\u7acb",
+          "\u4e24\u6781\u5206\u5316",
+          "\u50b2\u6162\u4e4b\u7f5a",
+          "\u5927\u5e1d\u795d\u798f",
+          "\u5927\u5e1d\u8bc5\u5492",
+          "\u5ac9\u5992\u4e4b\u60e9",
+          "\u706b\u83dc\u70ae\u795d\u798f",
+          "\u706b\u83dc\u70ae\u8bc5\u5492",
+          "\u78c1\u575a\u795d\u798f",
+          "\u78c1\u575a\u8bc5\u5492",
+          "\u7a76\u6a31\u795d\u798f",
+          "\u7a76\u6a31\u8bc5\u5492",
+          "\u8bd5\u70bc"
+        ]
+      },
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+      "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+      "prerelease": 10,
+      "java_source_fingerprint": "unchanged-from-pinned-pre9",
+      "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    }
+  ],
+  "device_verification": {
+    "device": "AYN Odin 2 Portal",
+    "editions": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "final_apk_verified": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+        "accessible_files_restored": 2,
+        "identity_preserved": true
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "final_apk_verified": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+        "accessible_files_restored": 1,
+        "identity_preserved": true
+      }
+    ],
+    "stay_awake_restored": true,
+    "s26_operated": false,
+    "checks": {
+      "en_intro_title_and_footer": true,
+      "en_dense_tutorial": true,
+      "en_credits": true,
+      "en_bside": true,
+      "enai_startup": true,
+      "gameplay_stages_not_played": true
+    },
+    "logs": {
+      "en_permission_warning_resolved_by_writable_shell_fixture": true,
+      "en_final_recheck_exceptions": 0,
+      "enai_startup_exceptions": 0
+    },
+    "external_overlay_permission_restored": true
+  },
+  "verification": {
+    "release": "v4.2-release-10",
+    "date": "2026-12-04",
+    "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+    "scope": {
+      "stages": 92,
+      "source_aligned": 89,
+      "individually_reviewed_differences": 3,
+      "footer_rules": 26,
+      "creator_names_preserved": true
+    },
+    "tests": {
+      "python": 147,
+      "java_display_fixtures": 6944,
+      "managed_refresh": 8,
+      "preserved_refresh_fixtures": 11
+    },
+    "editions": [
+      {
+        "file": "PvZ-Fusion-4.2-English-prerelease10.apk",
+        "sha256": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+        "bytes": 760459236,
+        "base_sha256": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "version_code": 4200119,
+        "version_name": "4.2-English-pre10",
+        "changed_entries": [
+          "AndroidManifest.xml",
+          "assets/bin/Data/data.unity3d",
+          "assets/english/manifest.json",
+          "assets/english/translations.json"
+        ],
+        "all_other_entries_identical": true,
+        "compression_preserved": true,
+        "native_sha256": {
+          "arm64-v8a": "3c77243fa26d91664f8269ba6589c0bd6b9cd487c97c1851b3d153f4b2be7d59",
+          "armeabi-v7a": "3af638654db85b53ba968a9a6448299efce35bf5122b420361fea068d78a86fb"
+        },
+        "protected_metadata": {
+          "protected_strings": 46,
+          "present_strings": 32,
+          "verified_slots": 32,
+          "absent_strings": [
+            "ShootingAlmanacIndex",
+            "\u4e0d\u7834\u4e0d\u7acb",
+            "\u4e24\u6781\u5206\u5316",
+            "\u50b2\u6162\u4e4b\u7f5a",
+            "\u5927\u5e1d\u795d\u798f",
+            "\u5927\u5e1d\u8bc5\u5492",
+            "\u5ac9\u5992\u4e4b\u60e9",
+            "\u706b\u83dc\u70ae\u795d\u798f",
+            "\u706b\u83dc\u70ae\u8bc5\u5492",
+            "\u78c1\u575a\u795d\u798f",
+            "\u78c1\u575a\u8bc5\u5492",
+            "\u7a76\u6a31\u795d\u798f",
+            "\u7a76\u6a31\u8bc5\u5492",
+            "\u8bd5\u70bc"
+          ]
+        },
+        "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+        "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+        "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+        "prerelease": 10,
+        "java_source_fingerprint": "unchanged-from-pinned-pre9",
+        "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+        "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+      },
+      {
+        "file": "PvZ-Fusion-4.2-English-prerelease10-AI.apk",
+        "sha256": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+        "bytes": 1026081606,
+        "base_sha256": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "version_code": 4200120,
+        "version_name": "4.2-English-pre10-ENAI",
+        "changed_entries": [
+          "AndroidManifest.xml",
+          "assets/bin/Data/data.unity3d",
+          "assets/english/manifest.json",
+          "assets/english/translations.json"
+        ],
+        "all_other_entries_identical": true,
+        "compression_preserved": true,
+        "native_sha256": {
+          "arm64-v8a": "335c82b36b2adb8ae5d5fb3acb0a45b8fbb664e7f4550211736ad4468653c49d",
+          "armeabi-v7a": "ac8f745b3928c0b840d44ecda370b2c54aa38ca62c85e0e1e21fcafa82e81585"
+        },
+        "protected_metadata": {
+          "protected_strings": 46,
+          "present_strings": 32,
+          "verified_slots": 32,
+          "absent_strings": [
+            "ShootingAlmanacIndex",
+            "\u4e0d\u7834\u4e0d\u7acb",
+            "\u4e24\u6781\u5206\u5316",
+            "\u50b2\u6162\u4e4b\u7f5a",
+            "\u5927\u5e1d\u795d\u798f",
+            "\u5927\u5e1d\u8bc5\u5492",
+            "\u5ac9\u5992\u4e4b\u60e9",
+            "\u706b\u83dc\u70ae\u795d\u798f",
+            "\u706b\u83dc\u70ae\u8bc5\u5492",
+            "\u78c1\u575a\u795d\u798f",
+            "\u78c1\u575a\u8bc5\u5492",
+            "\u7a76\u6a31\u795d\u798f",
+            "\u7a76\u6a31\u8bc5\u5492",
+            "\u8bd5\u70bc"
+          ]
+        },
+        "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+        "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+        "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+        "prerelease": 10,
+        "java_source_fingerprint": "unchanged-from-pinned-pre9",
+        "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+        "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+      }
+    ],
+    "serialized_comparison": {
+      "objects_checked": 236511,
+      "changed": 92,
+      "only_tips_fields_changed": true,
+      "internal_names_and_gameplay_preserved": true
+    },
+    "public_runtime_unchanged": true,
+    "scan": {
+      "engine": "ClamAV 1.5.5",
+      "signed_current_definitions": true,
+      "public_apks_ok": 2,
+      "infected_files": 0
+    },
+    "device": {
+      "model": "AYN Odin 2 Portal",
+      "screens": [
+        "release-intro-final.png",
+        "release-long-tutorial.png",
+        "release-credits.png",
+        "release-bside.png",
+        "release-ai-startup.png"
+      ],
+      "per_stage_playthrough": false,
+      "log_note": "Initial EN shell-created fixture was read-only to the game; setting test fixture writable resolved the warning. Final EN recheck and ENAI startup have no captured exception or fatal error.",
+      "restoration": {
+        "device": "AYN Odin 2 Portal",
+        "editions": [
+          {
+            "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+            "final_apk_verified": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+            "accessible_files_restored": 2,
+            "identity_preserved": true
+          },
+          {
+            "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+            "final_apk_verified": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+            "accessible_files_restored": 1,
+            "identity_preserved": true
+          }
+        ],
+        "stay_awake_restored": true,
+        "s26_operated": false,
+        "checks": {
+          "en_intro_title_and_footer": true,
+          "en_dense_tutorial": true,
+          "en_credits": true,
+          "en_bside": true,
+          "enai_startup": true,
+          "gameplay_stages_not_played": true
+        },
+        "logs": {
+          "en_permission_warning_resolved_by_writable_shell_fixture": true,
+          "en_final_recheck_exceptions": 0,
+          "enai_startup_exceptions": 0
+        },
+        "external_overlay_permission_restored": true
+      }
+    }
+  },
+  "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+  "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-10",
+  "release_id": 469868625,
+  "published_at": "2026-12-05T00:07:44Z",
+  "homepage_readme_commit": "37bb71549145931c8cc9092dc60d46eb199f887c",
+  "remote_assets": [
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease10-AI.apk",
+      "id": 834521611,
+      "size": 1026081606,
+      "digest": "sha256:dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-10/PvZ-Fusion-4.2-English-prerelease10-AI.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease10.apk",
+      "id": 834519618,
+      "size": 760459236,
+      "digest": "sha256:d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-10/PvZ-Fusion-4.2-English-prerelease10.apk"
+    },
+    {
+      "name": "RELEASE-BUILD.json",
+      "id": 834524677,
+      "size": 12901,
+      "digest": "sha256:4fbb2f10af1acc3ef6be8bb46f7ddd1b2dc0793d4fe80ed1a7fa99efb604b10d",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-10/RELEASE-BUILD.json"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "id": 834524632,
+      "size": 217,
+      "digest": "sha256:005a9778f6605bb26835e4195ad5375414d6568aa07c59760f5491ad5da14d62",
+      "browser_download_url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-10/SHA256SUMS.txt"
+    }
+  ]
+}
