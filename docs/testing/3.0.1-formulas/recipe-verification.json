@@ -1,0 +1,13 @@
+{
+  "catalog_entries_checked": 464,
+  "recipes_checked": 359,
+  "fusion": 339,
+  "conversion": 20,
+  "unchanged_no_recipe_entries": 105,
+  "operator_count_order_base_notes_preserved": true,
+  "old_descriptions_and_other_fields_preserved": true,
+  "representative_expected_recipe_checks": 11,
+  "unknown_ingredient_rejected": true,
+  "idempotent": true,
+  "on_device_tested": false
+}

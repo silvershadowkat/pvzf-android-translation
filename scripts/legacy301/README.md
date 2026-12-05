@@ -22,6 +22,22 @@ Ordered production steps:
 
 The diagnostic build is private investigation tooling, not a release artifact. No runtime scene scan or per-frame hook is added. See `../../docs/testing/ANDROID301-PRERELEASE1.md` for scope and limitations.
 
+The archived English plant descriptions omit original recipe sections. After
+the English catalog is generated, run `restore_fusion_formulas.py` before
+`bake_bundle.py` or `refresh_almanacs.py`. Supply the matching original
+`LawnStrings.txt`, generated English catalog and packaged dictionary. The pass
+restores 339 fusion recipes and 20 conversion recipes by source plant ID,
+preserves ingredient order, quantities and base/upgrade notes, and leaves 105
+entries with no source recipe untouched. It rejects unknown ingredient tokens
+and is idempotent. Never translate full recipe strings through the display
+dictionary because some recipe-shaped keys contain challenge/unlock messages.
+
+For a catalog-only update over immutable pre3, use `build_formula_bundle.py`,
+`audit_formula_catalog.py`, then `package_formula_fix.py`. These preserve all other Unity objects and APK
+entries except the required manifest version marker. See
+`../../docs/testing/ANDROID301-FUSION-FORMULAS.md`. Portal layout testing is
+still required before publishing the prepared pre4 candidate.
+
 
 
 For the music-only pre2 update, see `../../docs/testing/ANDROID301-PRERELEASE2-MUSIC.md`. It starts from the retained immutable pre1 APK and archived Blooms ZIP; the full translation pipeline does not need to be rerun.

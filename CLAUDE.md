@@ -1,4 +1,27 @@
-# 3.0.1 composed-display correction: pre3 ready for publication
+# 3.0.1 pre4 formulas: local candidate, Portal check pending
+
+December 4: all 464 plant entries audited. Restored 339 original fusion recipes
+and 20 conversion recipes omitted by the historical English catalog. 105 entries
+without source recipes remain unchanged. Original quantities, base/upgrade notes,
+Titan operators and conversion arrows are preserved; ingredient names reuse
+the established English catalog/dictionary. Descriptions and other fields are
+unchanged. Unknown ingredients fail closed and the pass is idempotent.
+
+See `docs/testing/ANDROID301-FUSION-FORMULAS.md`, `3.0.1-formulas/` and the four
+new helpers under `scripts/legacy301`. The signed local pre4 candidate is
+`e60a217fcda8476d29d24686b547eeafc7f0ccae30f44aada958c6f6ca044b4d`, under
+this chat's `outputs/formulas301-fix/`. Only LawnStrings changes among 157,110
+Unity objects, and only the bundle/manifest change in the APK. Signatures,
+alignment and offline catalog audits pass. Music, native/DEX/dictionary,
+artwork and Abyss repairs are unchanged.
+
+The user corrected their availability answer: PORTAL IS NOT FREE. Leave it
+untouched until they say it is available. No device testing or publication of
+pre4 yet. Next step is actual almanac recipe/pagination/long formula layout
+checks on Portal, using a fresh current save/settings baseline. Public pre3 is
+already published at `v3.0.1-release-3`; preserve it and all4.2 work.
+
+# Historical 3.0.1 composed-display correction: pre3
 
 The reported Chinese Abyss results screen was a runtime composition gap: final
 LF prevented inherited panel matches, while the line fallback removed LF that

@@ -1,0 +1,2987 @@
+{
+  "catalog_entries": 464,
+  "fusion_recipes": 339,
+  "conversion_recipes": 20,
+  "no_source_recipe": 105,
+  "unchanged_without_source_recipe": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    300,
+    301,
+    302,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    912,
+    1057,
+    1109,
+    1135,
+    1137,
+    1139,
+    1142,
+    1144,
+    1146,
+    1155,
+    1156,
+    1188,
+    1249,
+    1252,
+    1283,
+    1285,
+    1289
+  ],
+  "recipes": [
+    {
+      "id": 900,
+      "name": "Empress-shroom",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇×2",
+      "english": "Hypno-shroom×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom×2</color>"
+    },
+    {
+      "id": 901,
+      "name": "Gatling Cherrybomber",
+      "kind": "Fusion Recipe",
+      "source": "樱桃机枪射手+超级樱桃射手",
+      "english": "Gatling Cherry + Explode-o-shooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Gatling Cherry + Explode-o-shooter</color>"
+    },
+    {
+      "id": 902,
+      "name": "Infernal Squashwood",
+      "kind": "Fusion Recipe",
+      "source": "超级火炬树桩+火爆窝瓜",
+      "english": "Infernowood + Spicy Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Infernowood + Spicy Squash</color>"
+    },
+    {
+      "id": 903,
+      "name": "Cherrizilla",
+      "kind": "Fusion Recipe",
+      "source": "樱桃大嘴花+超级大嘴花",
+      "english": "Cherry Chomper + Chompzilla",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cherry Chomper + Chompzilla</color>"
+    },
+    {
+      "id": 904,
+      "name": "Doominator",
+      "kind": "Fusion Recipe",
+      "source": "超级大喷菇+寒冰魅惑菇",
+      "english": "Glacier-shroom + Cryonic-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Glacier-shroom + Cryonic-shroom</color>"
+    },
+    {
+      "id": 905,
+      "name": "Twin Solar-nut",
+      "kind": "Fusion Recipe",
+      "source": "阳光坚果+坚果",
+      "english": "Solar-nut + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Solar-nut + Wall-nut</color>"
+    },
+    {
+      "id": 906,
+      "name": "Obsidian Spikerock",
+      "kind": "Fusion Recipe",
+      "source": "寒冰地刺王+火焰地刺王",
+      "english": "Icerock + Hearthrock",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Icerock + Hearthrock</color>"
+    },
+    {
+      "id": 907,
+      "name": "Gatling Doom",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×4+毁灭菇",
+      "english": "Peashooter×4 + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×4 + Doom-shroom</color>"
+    },
+    {
+      "id": 908,
+      "name": "Gatling Icicle-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手×4+寒冰菇",
+      "english": "Puff-shroom (Base) + Peashooter×4 + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter×4 + Ice-shroom</color>"
+    },
+    {
+      "id": 909,
+      "name": "Magnetar",
+      "kind": "Fusion Recipe",
+      "source": "超级杨桃+磁力仙人掌",
+      "english": "Stardrop + Magnet Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Stardrop + Magnet Cactus</color>"
+    },
+    {
+      "id": 910,
+      "name": "Shroomageddon",
+      "kind": "Fusion Recipe",
+      "source": "超级大喷菇+寒冰忧郁菇",
+      "english": "Glacier-shroom + Frost Gloom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Glacier-shroom + Frost Gloom-shroom</color>"
+    },
+    {
+      "id": 911,
+      "name": "Laser Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "超级南瓜+磁力三叶草",
+      "english": "Pumpkarrier + Magnet Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkarrier + Magnet Blover</color>"
+    },
+    {
+      "id": 913,
+      "name": "Obsidian Tall-nut",
+      "kind": "Fusion Recipe",
+      "source": "寒冰高坚果+火焰高坚果",
+      "english": "Frost Tall-nut + Flame Tall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Frost Tall-nut + Flame Tall-nut</color>"
+    },
+    {
+      "id": 914,
+      "name": "Wither-pult",
+      "kind": "Fusion Recipe",
+      "source": "超级投手+蒜西瓜投手",
+      "english": "Salad-pult + Garlic-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Salad-pult + Garlic-pult</color>"
+    },
+    {
+      "id": 915,
+      "name": "Cob-literator",
+      "kind": "Fusion Recipe",
+      "source": "寒冰加农炮（底座）+寒冰毁灭菇",
+      "english": "Cryo Cannon (Base) + Demise-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cryo Cannon (Base) + Demise-shroom</color>"
+    },
+    {
+      "id": 916,
+      "name": "Midas Umbrella",
+      "kind": "Fusion Recipe",
+      "source": "超级保护伞+卷心菜保护伞",
+      "english": "Alchemist Umbrella + Umbrella Kale",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Alchemist Umbrella + Umbrella Kale</color>"
+    },
+    {
+      "id": 917,
+      "name": "Enchantress-shroom",
+      "kind": "Conversion Recipe",
+      "source": "魅惑菇←→樱桃炸弹",
+      "english": "Hypno-shroom ←→ Cherry Bomb",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Hypno-shroom ←→ Cherry Bomb</color>"
+    },
+    {
+      "id": 918,
+      "name": "Charred Threepeater",
+      "kind": "Fusion Recipe",
+      "source": "焦黑三线射手+火爆辣椒",
+      "english": "Scorched Threepeater + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scorched Threepeater + Jalapeno</color>"
+    },
+    {
+      "id": 919,
+      "name": "Phoenix Threepeater",
+      "kind": "Fusion Recipe",
+      "source": "灰烬三线射手+火爆辣椒",
+      "english": "Charred Threepeater + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Charred Threepeater + Jalapeno</color>"
+    },
+    {
+      "id": 920,
+      "name": "Pulsar",
+      "kind": "Conversion Recipe",
+      "source": "杨桃←→三叶草",
+      "english": "Starfruit ←→ Blover",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Starfruit ←→ Blover</color>"
+    },
+    {
+      "id": 921,
+      "name": "Garlizilla",
+      "kind": "Conversion Recipe",
+      "source": "樱桃炸弹←→大蒜",
+      "english": "Cherry Bomb ←→ Garlic",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Cherry Bomb ←→ Garlic</color>"
+    },
+    {
+      "id": 922,
+      "name": "Blast Pumpkin",
+      "kind": "Conversion Recipe",
+      "source": "仙人掌←→樱桃炸弹",
+      "english": "Cactus ←→ Cherry Bomb",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Cactus ←→ Cherry Bomb</color>"
+    },
+    {
+      "id": 923,
+      "name": "Aegis Umbrella",
+      "kind": "Conversion Recipe",
+      "source": "卷心菜投手←→西瓜投手",
+      "english": "Cabbage-pult ←→ Melon-pult",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Cabbage-pult ←→ Melon-pult</color>"
+    },
+    {
+      "id": 924,
+      "name": "Charmatron",
+      "kind": "Fusion Recipe",
+      "source": "超级魅惑菇+魅惑磁力菇",
+      "english": "Charm-shroom + Hypno Magnet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Charm-shroom + Hypno Magnet</color>"
+    },
+    {
+      "id": 925,
+      "name": "Obsidian Mine",
+      "kind": "Conversion Recipe",
+      "source": "高坚果←→土豆雷",
+      "english": "Tall-nut ←→ Potato Mine",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Tall-nut ←→ Potato Mine</color>"
+    },
+    {
+      "id": 926,
+      "name": "Aristocattail",
+      "kind": "Fusion Recipe",
+      "source": "猫尾草+猫瓜",
+      "english": "Cattail + Nyan Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cattail + Nyan Squash</color>"
+    },
+    {
+      "id": 927,
+      "name": "Apeacalypse Minigun",
+      "kind": "Fusion Recipe",
+      "source": "机枪豌豆炮台（底座）+黑曜石辣椒",
+      "english": "Titan Pea Turret (Base) + Spicicle",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Titan Pea Turret (Base) + Spicicle</color>"
+    },
+    {
+      "id": 928,
+      "name": "Calamity-shroom",
+      "kind": "Fusion Recipe",
+      "source": "毁灭魅惑菇+毁灭菇",
+      "english": "Curse-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Curse-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 929,
+      "name": "Gatling Sunburst-shroom",
+      "kind": "Conversion Recipe",
+      "source": "寒冰菇←→向日葵",
+      "english": "Ice-shroom ←→ Sunflower",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Ice-shroom ←→ Sunflower</color>"
+    },
+    {
+      "id": 930,
+      "name": "Gatling Frenzy-shroom",
+      "kind": "Conversion Recipe",
+      "source": "豌豆射手←→胆小菇",
+      "english": "Peashooter ←→ Scaredy-shroom",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Peashooter ←→ Scaredy-shroom</color>"
+    },
+    {
+      "id": 931,
+      "name": "Obsidian Spike-nut",
+      "kind": "Conversion Recipe",
+      "source": "地刺王←→坚果",
+      "english": "Spikerock ←→ Wall-nut",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Spikerock ←→ Wall-nut</color>"
+    },
+    {
+      "id": 932,
+      "name": "Tycoonwood",
+      "kind": "Fusion Recipe",
+      "source": "三线火炬树桩+吸金磁",
+      "english": "Torchthree + Gold Magnet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchthree + Gold Magnet</color>"
+    },
+    {
+      "id": 933,
+      "name": "Thornminator",
+      "kind": "Conversion Recipe",
+      "source": "大喷菇←→仙人掌",
+      "english": "Fume-shroom ←→ Cactus",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Fume-shroom ←→ Cactus</color>"
+    },
+    {
+      "id": 934,
+      "name": "Helios Cabbage",
+      "kind": "Fusion Recipe",
+      "source": "阳光卷心菜+金卷心菜",
+      "english": "Solar-pult + Golden Cabbage",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Solar-pult + Golden Cabbage</color>"
+    },
+    {
+      "id": 935,
+      "name": "Omni Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "磁力南瓜（底座）+磁力菇",
+      "english": "Pumpkin Morph (Base) + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin Morph (Base) + Magnet-shroom</color>"
+    },
+    {
+      "id": 936,
+      "name": "Radiant Pot",
+      "kind": "Fusion Recipe",
+      "source": "金花盆（底座）+向日葵",
+      "english": "Golden Pot (Base) + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Golden Pot (Base) + Sunflower</color>"
+    },
+    {
+      "id": 937,
+      "name": "Pharos Umbrella",
+      "kind": "Fusion Recipe",
+      "source": "光叶保护伞+流光仙人掌",
+      "english": "Lumos Umbrella + Lumos Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Lumos Umbrella + Lumos Cactus</color>"
+    },
+    {
+      "id": 938,
+      "name": "Avarice-shroom",
+      "kind": "Conversion Recipe",
+      "source": "毁灭菇←→金盏花",
+      "english": "Doom-shroom ←→ Marigold",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Doom-shroom ←→ Marigold</color>"
+    },
+    {
+      "id": 939,
+      "name": "Cherrybomber Drone",
+      "kind": "Conversion Recipe",
+      "source": "铲除←→三叶草",
+      "english": "Shovel ←→ Blover",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Shovel ←→ Blover</color>"
+    },
+    {
+      "id": 940,
+      "name": "Napalm-shroom",
+      "kind": "Fusion Recipe",
+      "source": "火瓜+橄榄大喷菇",
+      "english": "Summer Melon + Football-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Summer Melon + Football-shroom</color>"
+    },
+    {
+      "id": 941,
+      "name": "Kelptain Goldbeard",
+      "kind": "Fusion Recipe",
+      "source": "超级水草（底座）+双子金盏花",
+      "english": "Hydra Kelp (Base) + Twin Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hydra Kelp (Base) + Twin Marigold</color>"
+    },
+    {
+      "id": 942,
+      "name": "Buck-shroom Squad",
+      "kind": "Fusion Recipe",
+      "source": "铁豆小喷菇x3（底座）+磁力菇",
+      "english": "Buck-shroom×3 (Base) + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Buck-shroom×3 (Base) + Magnet-shroom</color>"
+    },
+    {
+      "id": 943,
+      "name": "Cosmo-pult",
+      "kind": "Fusion Recipe",
+      "source": "小玉米投手x3（底座）+超时空玉米投手",
+      "english": "Popcorn-pult×3 (Base) + Vortex-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Popcorn-pult×3 (Base) + Vortex-pult</color>"
+    },
+    {
+      "id": 944,
+      "name": "Tesla Magnet",
+      "kind": "Fusion Recipe",
+      "source": "流光磁力菇+樱桃磁力菇",
+      "english": "Lumos Magnet + Grenadier Magnet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Lumos Magnet + Grenadier Magnet</color>"
+    },
+    {
+      "id": 945,
+      "name": "Astro-nut",
+      "kind": "Conversion Recipe",
+      "source": "玉米投手←→坚果",
+      "english": "Kernel-pult ←→ Wall-nut",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Kernel-pult ←→ Wall-nut</color>"
+    },
+    {
+      "id": 946,
+      "name": "Apeacalypse Railgun",
+      "kind": "Conversion Recipe",
+      "source": "豌豆射手←→狙击射手",
+      "english": "Peashooter ←→ Snipea",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Peashooter ←→ Snipea</color>"
+    },
+    {
+      "id": 947,
+      "name": "Lifereaver Spruce",
+      "kind": "Fusion Recipe",
+      "source": "超级云杉+莲花云杉",
+      "english": "Spruce Supershooter + Snowbloom Spruce",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Supershooter + Snowbloom Spruce</color>"
+    },
+    {
+      "id": 948,
+      "name": "Infernal Sparkwood",
+      "kind": "Conversion Recipe",
+      "source": "窝瓜←→杨桃",
+      "english": "Squash ←→ Starfruit",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Squash ←→ Starfruit</color>"
+    },
+    {
+      "id": 949,
+      "name": "Atomheart Plantern",
+      "kind": "Conversion Recipe",
+      "source": "忧郁菇←→路灯花",
+      "english": "Gloom-shroom ←→ Plantern",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Gloom-shroom ←→ Plantern</color>"
+    },
+    {
+      "id": 950,
+      "name": "Radiant Pad",
+      "kind": "Conversion Recipe",
+      "source": "铲除←→铲除",
+      "english": "Shovel ←→ Shovel",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Shovel ←→ Shovel</color>"
+    },
+    {
+      "id": 951,
+      "name": "Tyrannoflora Lux",
+      "kind": "Fusion Recipe",
+      "source": "巨型大嘴花（底座）+灯笼大嘴花",
+      "english": "Chomper Maw (Base) + Lumos Angler",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper Maw (Base) + Lumos Angler</color>"
+    },
+    {
+      "id": 952,
+      "name": "Litter-pult",
+      "kind": "Conversion Recipe",
+      "source": "小喷菇（底座）←→西瓜投手",
+      "english": "Puff-shroom (Base) ←→ Melon-pult",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Puff-shroom (Base) ←→ Melon-pult</color>"
+    },
+    {
+      "id": 953,
+      "name": "Vulcannon",
+      "kind": "Fusion Recipe",
+      "source": "火焰加农炮（底座）+樱桃辣椒",
+      "english": "Pyro Cannon (Base) + Pepper Popper",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pyro Cannon (Base) + Pepper Popper</color>"
+    },
+    {
+      "id": 954,
+      "name": "Princess Solarnova",
+      "kind": "Fusion Recipe",
+      "source": "金向日葵+火炬向日葵",
+      "english": "Golden Sunflower + Torchflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Golden Sunflower + Torchflower</color>"
+    },
+    {
+      "id": 955,
+      "name": "Selene Cabbage",
+      "kind": "Conversion Recipe",
+      "source": "向日葵←→路灯花",
+      "english": "Sunflower ←→ Plantern",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Sunflower ←→ Plantern</color>"
+    },
+    {
+      "id": 956,
+      "name": "Grim Arbiter",
+      "kind": "Fusion Recipe",
+      "source": "毁灭大嘴花+毁灭辣椒",
+      "english": "Doom Chomper + M.A.D. Pepper",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Doom Chomper + M.A.D. Pepper</color>"
+    },
+    {
+      "id": 1000,
+      "name": "Solar-shooter",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+豌豆射手",
+      "english": "Sunflower + Peashooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Peashooter</color>"
+    },
+    {
+      "id": 1001,
+      "name": "Cherryshooter",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+樱桃炸弹",
+      "english": "Peashooter + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Cherry Bomb</color>"
+    },
+    {
+      "id": 1002,
+      "name": "Solar Bomb",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+樱桃炸弹",
+      "english": "Sunflower + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Cherry Bomb</color>"
+    },
+    {
+      "id": 1003,
+      "name": "Cherry-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+樱桃炸弹",
+      "english": "Wall-nut + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Cherry Bomb</color>"
+    },
+    {
+      "id": 1004,
+      "name": "Pea-nut",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+坚果",
+      "english": "Peashooter + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Wall-nut</color>"
+    },
+    {
+      "id": 1005,
+      "name": "Explode-o-shooter",
+      "kind": "Fusion Recipe",
+      "source": "樱桃射手+樱桃炸弹",
+      "english": "Cherryshooter + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cherryshooter + Cherry Bomb</color>"
+    },
+    {
+      "id": 1006,
+      "name": "Solar-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+向日葵",
+      "english": "Wall-nut + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Sunflower</color>"
+    },
+    {
+      "id": 1007,
+      "name": "Peatato Mine",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+土豆雷",
+      "english": "Peashooter + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Potato Mine</color>"
+    },
+    {
+      "id": 1008,
+      "name": "Cherrypeater",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×2+樱桃炸弹",
+      "english": "Peashooter×2 + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×2 + Cherry Bomb</color>"
+    },
+    {
+      "id": 1009,
+      "name": "Solar Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷+向日葵",
+      "english": "Potato Mine + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine + Sunflower</color>"
+    },
+    {
+      "id": 1010,
+      "name": "Mine-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+土豆雷",
+      "english": "Wall-nut + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Potato Mine</color>"
+    },
+    {
+      "id": 1011,
+      "name": "Chomp-shooter",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+大嘴花",
+      "english": "Peashooter + Chomper",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Chomper</color>"
+    },
+    {
+      "id": 1012,
+      "name": "Chomp-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+大嘴花",
+      "english": "Wall-nut + Chomper",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Chomper</color>"
+    },
+    {
+      "id": 1013,
+      "name": "Chompzilla",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+大嘴花+坚果",
+      "english": "Peashooter + Chomper + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Chomper + Wall-nut</color>"
+    },
+    {
+      "id": 1014,
+      "name": "Solar Chomper",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花+向日葵",
+      "english": "Chomper + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper + Sunflower</color>"
+    },
+    {
+      "id": 1015,
+      "name": "Chomp-mine",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花+土豆雷",
+      "english": "Chomper + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper + Potato Mine</color>"
+    },
+    {
+      "id": 1016,
+      "name": "Cherry Chomper",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花+樱桃炸弹",
+      "english": "Chomper + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper + Cherry Bomb</color>"
+    },
+    {
+      "id": 1017,
+      "name": "Gatling Cherry",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×4+樱桃炸弹",
+      "english": "Peashooter×4 + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×4 + Cherry Bomb</color>"
+    },
+    {
+      "id": 1018,
+      "name": "Pea-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手",
+      "english": "Puff-shroom (Base) + Peashooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter</color>"
+    },
+    {
+      "id": 1019,
+      "name": "Repeat-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手×2",
+      "english": "Puff-shroom (Base) + Peashooter×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter×2</color>"
+    },
+    {
+      "id": 1020,
+      "name": "Buckshooter",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手（底座）+铁桶",
+      "english": "Peashooter (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter (Base) + Bucket</color>"
+    },
+    {
+      "id": 1021,
+      "name": "Nut-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+坚果",
+      "english": "Puff-shroom (Base) + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Wall-nut</color>"
+    },
+    {
+      "id": 1022,
+      "name": "Gnome-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+魅惑菇",
+      "english": "Puff-shroom (Base) + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Hypno-shroom</color>"
+    },
+    {
+      "id": 1023,
+      "name": "Perfume-shroom",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+大喷菇",
+      "english": "Hypno-shroom + Fume-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Fume-shroom</color>"
+    },
+    {
+      "id": 1024,
+      "name": "Trippy-shroom",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+胆小菇",
+      "english": "Hypno-shroom + Scaredy-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Scaredy-shroom</color>"
+    },
+    {
+      "id": 1025,
+      "name": "Gutsy-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+大喷菇",
+      "english": "Scaredy-shroom + Fume-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Fume-shroom</color>"
+    },
+    {
+      "id": 1026,
+      "name": "Charm-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+胆小菇+魅惑菇",
+      "english": "Fume-shroom + Scaredy-shroom + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Scaredy-shroom + Hypno-shroom</color>"
+    },
+    {
+      "id": 1027,
+      "name": "Tall-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+高坚果或其卡片/肥料",
+      "english": "Wall-nut (Base) + Tall-nut or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Tall-nut or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1028,
+      "name": "Football-nut",
+      "kind": "Fusion Recipe",
+      "source": "高坚果（底座）+橄榄帽",
+      "english": "Tall-nut (Base) + Football Helmet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tall-nut (Base) + Football Helmet</color>"
+    },
+    {
+      "id": 1029,
+      "name": "Buck-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+铁桶",
+      "english": "Wall-nut (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Bucket</color>"
+    },
+    {
+      "id": 1030,
+      "name": "Repeater",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×2",
+      "english": "Peashooter×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×2</color>"
+    },
+    {
+      "id": 1031,
+      "name": "Sun-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+向日葵",
+      "english": "Puff-shroom (Base) + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Sunflower</color>"
+    },
+    {
+      "id": 1032,
+      "name": "Gatling Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×4",
+      "english": "Peashooter×4",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×4</color>"
+    },
+    {
+      "id": 1033,
+      "name": "Twin Sunflower",
+      "kind": "Fusion Recipe",
+      "source": "向日葵×2",
+      "english": "Sunflower×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower×2</color>"
+    },
+    {
+      "id": 1034,
+      "name": "Snow Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+寒冰菇",
+      "english": "Peashooter + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Ice-shroom</color>"
+    },
+    {
+      "id": 1035,
+      "name": "Icicle-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手+寒冰菇",
+      "english": "Puff-shroom (Base) + Peashooter + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter + Ice-shroom</color>"
+    },
+    {
+      "id": 1036,
+      "name": "Hail-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+寒冰菇",
+      "english": "Puff-shroom (Base) + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Ice-shroom</color>"
+    },
+    {
+      "id": 1037,
+      "name": "Frost-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+寒冰菇",
+      "english": "Fume-shroom + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Ice-shroom</color>"
+    },
+    {
+      "id": 1038,
+      "name": "Shivery-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+寒冰菇",
+      "english": "Scaredy-shroom + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Ice-shroom</color>"
+    },
+    {
+      "id": 1039,
+      "name": "Frost Tall-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+高坚果或其卡片/肥料+寒冰菇",
+      "english": "Wall-nut (Base) + Tall-nut or its seed packet/fertilizer + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Tall-nut or its seed packet/fertilizer + Ice-shroom</color>"
+    },
+    {
+      "id": 1040,
+      "name": "Demise-shroom",
+      "kind": "Fusion Recipe",
+      "source": "寒冰菇+毁灭菇",
+      "english": "Ice-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Ice-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 1041,
+      "name": "Cryonic-shroom",
+      "kind": "Fusion Recipe",
+      "source": "寒冰菇+魅惑菇",
+      "english": "Ice-shroom + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Ice-shroom + Hypno-shroom</color>"
+    },
+    {
+      "id": 1042,
+      "name": "Frenzy-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+毁灭菇",
+      "english": "Scaredy-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 1043,
+      "name": "Soot-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+毁灭菇",
+      "english": "Fume-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 1044,
+      "name": "Boom-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+毁灭菇",
+      "english": "Puff-shroom (Base) + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Doom-shroom</color>"
+    },
+    {
+      "id": 1045,
+      "name": "Curse-shroom",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+毁灭菇",
+      "english": "Hypno-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 1046,
+      "name": "Glacier-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+寒冰菇+毁灭菇",
+      "english": "Fume-shroom + Ice-shroom + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Ice-shroom + Doom-shroom</color>"
+    },
+    {
+      "id": 1047,
+      "name": "Squash-spreader",
+      "kind": "Fusion Recipe",
+      "source": "三线射手+窝瓜",
+      "english": "Threepeater + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Threepeater + Squash</color>"
+    },
+    {
+      "id": 1048,
+      "name": "Spike-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+地刺",
+      "english": "Wall-nut + Spikeweed",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Spikeweed</color>"
+    },
+    {
+      "id": 1049,
+      "name": "Spicy Kelp",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+火爆辣椒",
+      "english": "Tangle Kelp (Base) + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Jalapeno</color>"
+    },
+    {
+      "id": 1050,
+      "name": "Strangle Kelp",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+窝瓜",
+      "english": "Tangle Kelp (Base) + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Squash</color>"
+    },
+    {
+      "id": 1051,
+      "name": "Kelp-spreader",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+三线射手",
+      "english": "Tangle Kelp (Base) + Threepeater",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Threepeater</color>"
+    },
+    {
+      "id": 1052,
+      "name": "Infernowood",
+      "kind": "Fusion Recipe",
+      "source": "火爆树桩+火爆辣椒",
+      "english": "Scorchwood + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scorchwood + Jalapeno</color>"
+    },
+    {
+      "id": 1053,
+      "name": "Scorchwood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+火爆辣椒",
+      "english": "Torchwood + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Jalapeno</color>"
+    },
+    {
+      "id": 1054,
+      "name": "Spicy Squash",
+      "kind": "Fusion Recipe",
+      "source": "窝瓜+火爆辣椒",
+      "english": "Squash + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Squash + Jalapeno</color>"
+    },
+    {
+      "id": 1055,
+      "name": "Torchthree",
+      "kind": "Fusion Recipe",
+      "source": "三线射手+火炬树桩",
+      "english": "Threepeater + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Threepeater + Torchwood</color>"
+    },
+    {
+      "id": 1056,
+      "name": "Torch-kelp",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+火炬树桩",
+      "english": "Tangle Kelp (Base) + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Torchwood</color>"
+    },
+    {
+      "id": 1058,
+      "name": "Scorched Threepeater",
+      "kind": "Fusion Recipe",
+      "source": "三线射手+火爆辣椒",
+      "english": "Threepeater + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Threepeater + Jalapeno</color>"
+    },
+    {
+      "id": 1059,
+      "name": "Squashwood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+窝瓜",
+      "english": "Torchwood + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Squash</color>"
+    },
+    {
+      "id": 1060,
+      "name": "Spikerock",
+      "kind": "Fusion Recipe",
+      "source": "地刺（底座）+地刺王或其卡片/肥料",
+      "english": "Spikeweed (Base) + Spikerock or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed (Base) + Spikerock or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1061,
+      "name": "Torchweed",
+      "kind": "Fusion Recipe",
+      "source": "地刺+火炬树桩",
+      "english": "Spikeweed + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed + Torchwood</color>"
+    },
+    {
+      "id": 1062,
+      "name": "Scorchweed",
+      "kind": "Fusion Recipe",
+      "source": "地刺+火爆辣椒",
+      "english": "Spikeweed + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed + Jalapeno</color>"
+    },
+    {
+      "id": 1063,
+      "name": "Squashweed",
+      "kind": "Fusion Recipe",
+      "source": "地刺+窝瓜",
+      "english": "Spikeweed + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed + Squash</color>"
+    },
+    {
+      "id": 1064,
+      "name": "Weed-spreader",
+      "kind": "Fusion Recipe",
+      "source": "三线射手+地刺",
+      "english": "Threepeater + Spikeweed",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Threepeater + Spikeweed</color>"
+    },
+    {
+      "id": 1065,
+      "name": "Gatling Pea-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手×4",
+      "english": "Puff-shroom (Base) + Peashooter×4",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter×4</color>"
+    },
+    {
+      "id": 1066,
+      "name": "Hydra Kelp",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+三线射手+窝瓜",
+      "english": "Tangle Kelp (Base) + Threepeater + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Threepeater + Squash</color>"
+    },
+    {
+      "id": 1067,
+      "name": "Cattail",
+      "kind": "Fusion Recipe",
+      "source": "睡莲（底座）+猫尾草或其卡片/肥料",
+      "english": "Lily Pad (Base) + Cattail or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Lily Pad (Base) + Cattail or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1068,
+      "name": "Frost Cattail",
+      "kind": "Fusion Recipe",
+      "source": "猫尾草（底座）+寒冰菇",
+      "english": "Cattail (Base) + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cattail (Base) + Ice-shroom</color>"
+    },
+    {
+      "id": 1069,
+      "name": "Flame Cattail",
+      "kind": "Fusion Recipe",
+      "source": "猫尾草（底座）+火爆辣椒",
+      "english": "Cattail (Base) + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cattail (Base) + Jalapeno</color>"
+    },
+    {
+      "id": 1070,
+      "name": "Gloom-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇（底座）+忧郁菇或其卡片/肥料",
+      "english": "Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1071,
+      "name": "Flame Gloom-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇（底座）+忧郁菇或其卡片/肥料+火爆辣椒",
+      "english": "Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer + Jalapeno</color>"
+    },
+    {
+      "id": 1072,
+      "name": "Frost Gloom-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇（底座）+忧郁菇或其卡片/肥料+寒冰菇",
+      "english": "Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom (Base) + Gloom-shroom or its seed packet/fertilizer + Ice-shroom</color>"
+    },
+    {
+      "id": 1073,
+      "name": "Flame Tall-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+高坚果或其卡片/肥料+火爆辣椒",
+      "english": "Wall-nut (Base) + Tall-nut or its seed packet/fertilizer + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Tall-nut or its seed packet/fertilizer + Jalapeno</color>"
+    },
+    {
+      "id": 1074,
+      "name": "Icerock",
+      "kind": "Fusion Recipe",
+      "source": "地刺（底座）+地刺王或其卡片/肥料+寒冰菇",
+      "english": "Spikeweed (Base) + Spikerock or its seed packet/fertilizer + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed (Base) + Spikerock or its seed packet/fertilizer + Ice-shroom</color>"
+    },
+    {
+      "id": 1075,
+      "name": "Hearthrock",
+      "kind": "Fusion Recipe",
+      "source": "地刺（底座）+地刺王或其卡片/肥料+火爆辣椒",
+      "english": "Spikeweed (Base) + Spikerock or its seed packet/fertilizer + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed (Base) + Spikerock or its seed packet/fertilizer + Jalapeno</color>"
+    },
+    {
+      "id": 1076,
+      "name": "Urchin-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+仙人掌",
+      "english": "Sea-shroom (Base) + Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Cactus</color>"
+    },
+    {
+      "id": 1077,
+      "name": "Sunset-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+向日葵",
+      "english": "Sea-shroom (Base) + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Sunflower</color>"
+    },
+    {
+      "id": 1078,
+      "name": "Beacon-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+路灯花",
+      "english": "Sea-shroom (Base) + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Plantern</color>"
+    },
+    {
+      "id": 1079,
+      "name": "Lumos Cactus",
+      "kind": "Fusion Recipe",
+      "source": "仙人掌+路灯花",
+      "english": "Cactus + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cactus + Plantern</color>"
+    },
+    {
+      "id": 1080,
+      "name": "Glowver",
+      "kind": "Fusion Recipe",
+      "source": "三叶草+路灯花",
+      "english": "Blover + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Blover + Plantern</color>"
+    },
+    {
+      "id": 1081,
+      "name": "Starglow",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+路灯花",
+      "english": "Starfruit + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Plantern</color>"
+    },
+    {
+      "id": 1082,
+      "name": "Cactus Drone",
+      "kind": "Fusion Recipe",
+      "source": "仙人掌+三叶草",
+      "english": "Cactus + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cactus + Blover</color>"
+    },
+    {
+      "id": 1083,
+      "name": "Sea Star",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+杨桃",
+      "english": "Sea-shroom (Base) + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Starfruit</color>"
+    },
+    {
+      "id": 1084,
+      "name": "Starblover",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+三叶草",
+      "english": "Starfruit + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Blover</color>"
+    },
+    {
+      "id": 1085,
+      "name": "Starthorn",
+      "kind": "Fusion Recipe",
+      "source": "仙人掌+杨桃",
+      "english": "Cactus + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cactus + Starfruit</color>"
+    },
+    {
+      "id": 1086,
+      "name": "Tide-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+三叶草",
+      "english": "Sea-shroom (Base) + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Blover</color>"
+    },
+    {
+      "id": 1087,
+      "name": "Jack O' Plantern",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+路灯花",
+      "english": "Pumpkin (Base) + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Plantern</color>"
+    },
+    {
+      "id": 1088,
+      "name": "Thorny Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+仙人掌",
+      "english": "Pumpkin (Base) + Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Cactus</color>"
+    },
+    {
+      "id": 1089,
+      "name": "Starry Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+杨桃",
+      "english": "Pumpkin (Base) + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Starfruit</color>"
+    },
+    {
+      "id": 1090,
+      "name": "Split Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×3",
+      "english": "Peashooter×3",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×3</color>"
+    },
+    {
+      "id": 1091,
+      "name": "Windy Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+三叶草",
+      "english": "Pumpkin (Base) + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Blover</color>"
+    },
+    {
+      "id": 1092,
+      "name": "Pumpkin Morph",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+磁力菇",
+      "english": "Pumpkin (Base) + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Magnet-shroom</color>"
+    },
+    {
+      "id": 1093,
+      "name": "Starmorph",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+磁力菇",
+      "english": "Starfruit + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Magnet-shroom</color>"
+    },
+    {
+      "id": 1094,
+      "name": "Jokestar",
+      "kind": "Fusion Recipe",
+      "source": "磁力杨桃（底座）+玩偶匣",
+      "english": "Starmorph (Base) + Jack-in-the-Box",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starmorph (Base) + Jack-in-the-Box</color>"
+    },
+    {
+      "id": 1095,
+      "name": "Starpick",
+      "kind": "Fusion Recipe",
+      "source": "磁力杨桃（底座）+矿工镐",
+      "english": "Starmorph (Base) + Pickaxe",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starmorph (Base) + Pickaxe</color>"
+    },
+    {
+      "id": 1096,
+      "name": "Iron Star",
+      "kind": "Fusion Recipe",
+      "source": "磁力杨桃（底座）+铁桶",
+      "english": "Starmorph (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starmorph (Base) + Bucket</color>"
+    },
+    {
+      "id": 1097,
+      "name": "Steel Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "磁力南瓜（底座）+铁桶",
+      "english": "Pumpkin Morph (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin Morph (Base) + Bucket</color>"
+    },
+    {
+      "id": 1098,
+      "name": "Joker Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "磁力南瓜（底座）+玩偶匣",
+      "english": "Pumpkin Morph (Base) + Jack-in-the-Box",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin Morph (Base) + Jack-in-the-Box</color>"
+    },
+    {
+      "id": 1099,
+      "name": "Miner Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "磁力南瓜（底座）+矿工镐",
+      "english": "Pumpkin Morph (Base) + Pickaxe",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin Morph (Base) + Pickaxe</color>"
+    },
+    {
+      "id": 1100,
+      "name": "Lumos Magnet",
+      "kind": "Fusion Recipe",
+      "source": "路灯花+磁力菇",
+      "english": "Plantern + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Plantern + Magnet-shroom</color>"
+    },
+    {
+      "id": 1101,
+      "name": "Anchor-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+磁力菇",
+      "english": "Sea-shroom (Base) + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Magnet-shroom</color>"
+    },
+    {
+      "id": 1102,
+      "name": "Magnet Blover",
+      "kind": "Fusion Recipe",
+      "source": "三叶草+磁力菇",
+      "english": "Blover + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Blover + Magnet-shroom</color>"
+    },
+    {
+      "id": 1103,
+      "name": "Magnet Cactus",
+      "kind": "Fusion Recipe",
+      "source": "仙人掌+磁力菇",
+      "english": "Cactus + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cactus + Magnet-shroom</color>"
+    },
+    {
+      "id": 1104,
+      "name": "Stardrop",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+磁力菇+路灯花",
+      "english": "Starfruit + Magnet-shroom + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Magnet-shroom + Plantern</color>"
+    },
+    {
+      "id": 1105,
+      "name": "Snow Repeater",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×2+寒冰菇",
+      "english": "Peashooter×2 + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×2 + Ice-shroom</color>"
+    },
+    {
+      "id": 1106,
+      "name": "Gatling Snow",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×4+寒冰菇",
+      "english": "Peashooter×4 + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×4 + Ice-shroom</color>"
+    },
+    {
+      "id": 1107,
+      "name": "Split Snow",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×3+寒冰菇",
+      "english": "Peashooter×3 + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×3 + Ice-shroom</color>"
+    },
+    {
+      "id": 1108,
+      "name": "Split Cherry",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×3+樱桃炸弹",
+      "english": "Peashooter×3 + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×3 + Cherry Bomb</color>"
+    },
+    {
+      "id": 1110,
+      "name": "Pumpkarrier",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+仙人掌+三叶草",
+      "english": "Pumpkin (Base) + Cactus + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Cactus + Blover</color>"
+    },
+    {
+      "id": 1111,
+      "name": "Solar-pult",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+卷心菜投手",
+      "english": "Sunflower + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Cabbage-pult</color>"
+    },
+    {
+      "id": 1112,
+      "name": "Cabbage Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+卷心菜投手",
+      "english": "Flower Pot (Base) + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Cabbage-pult</color>"
+    },
+    {
+      "id": 1113,
+      "name": "Taco-pult",
+      "kind": "Fusion Recipe",
+      "source": "卷心菜投手+玉米投手",
+      "english": "Cabbage-pult + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cabbage-pult + Kernel-pult</color>"
+    },
+    {
+      "id": 1114,
+      "name": "Butter Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+玉米投手",
+      "english": "Flower Pot (Base) + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Kernel-pult</color>"
+    },
+    {
+      "id": 1115,
+      "name": "Umbrella Husk",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+玉米投手",
+      "english": "Umbrella Leaf + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Kernel-pult</color>"
+    },
+    {
+      "id": 1116,
+      "name": "Winter Melon",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手+寒冰菇",
+      "english": "Melon-pult + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult + Ice-shroom</color>"
+    },
+    {
+      "id": 1117,
+      "name": "Clove-pult",
+      "kind": "Fusion Recipe",
+      "source": "玉米投手+大蒜",
+      "english": "Kernel-pult + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel-pult + Garlic</color>"
+    },
+    {
+      "id": 1118,
+      "name": "Garbage-pult",
+      "kind": "Fusion Recipe",
+      "source": "卷心菜投手+大蒜",
+      "english": "Cabbage-pult + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cabbage-pult + Garlic</color>"
+    },
+    {
+      "id": 1119,
+      "name": "Garlic-pult",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手+大蒜",
+      "english": "Melon-pult + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult + Garlic</color>"
+    },
+    {
+      "id": 1120,
+      "name": "Cob Cannon",
+      "kind": "Fusion Recipe",
+      "source": "玉米投手×2（底座）+玉米加农炮或其卡片/肥料",
+      "english": "Kernel-pult×2 (Base) + Cob Cannon or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel-pult×2 (Base) + Cob Cannon or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1121,
+      "name": "Cob-pult",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手+玉米投手",
+      "english": "Melon-pult + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult + Kernel-pult</color>"
+    },
+    {
+      "id": 1122,
+      "name": "Pyro Cannon",
+      "kind": "Fusion Recipe",
+      "source": "玉米加农炮（底座）+火爆辣椒",
+      "english": "Cob Cannon (Base) + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cob Cannon (Base) + Jalapeno</color>"
+    },
+    {
+      "id": 1123,
+      "name": "Cryo Cannon",
+      "kind": "Fusion Recipe",
+      "source": "玉米加农炮（底座）+寒冰菇",
+      "english": "Cob Cannon (Base) + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cob Cannon (Base) + Ice-shroom</color>"
+    },
+    {
+      "id": 1124,
+      "name": "Overripe Melon",
+      "kind": "Fusion Recipe",
+      "source": "卷心菜投手+西瓜投手",
+      "english": "Cabbage-pult + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cabbage-pult + Melon-pult</color>"
+    },
+    {
+      "id": 1125,
+      "name": "Melon Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+西瓜投手",
+      "english": "Flower Pot (Base) + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Melon-pult</color>"
+    },
+    {
+      "id": 1126,
+      "name": "Salad-pult",
+      "kind": "Fusion Recipe",
+      "source": "卷心菜投手+玉米投手+西瓜投手",
+      "english": "Cabbage-pult + Kernel-pult + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cabbage-pult + Kernel-pult + Melon-pult</color>"
+    },
+    {
+      "id": 1127,
+      "name": "Umbrella Clove",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+大蒜",
+      "english": "Umbrella Leaf + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Garlic</color>"
+    },
+    {
+      "id": 1128,
+      "name": "Umbrella Kale",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+卷心菜投手",
+      "english": "Umbrella Leaf + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Cabbage-pult</color>"
+    },
+    {
+      "id": 1129,
+      "name": "Mecha-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+机械保龄球碎片",
+      "english": "Wall-nut (Base) + Mecha-nut Zombie Fragment",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Mecha-nut Zombie Fragment</color>"
+    },
+    {
+      "id": 1130,
+      "name": "Garlic Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+大蒜",
+      "english": "Flower Pot (Base) + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Garlic</color>"
+    },
+    {
+      "id": 1131,
+      "name": "Umbrella Rind",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+西瓜投手",
+      "english": "Umbrella Leaf + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Melon-pult</color>"
+    },
+    {
+      "id": 1132,
+      "name": "Melon Mortar",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手∞玉米投手∞西瓜投手",
+      "english": "Melon-pult ∞ Kernel-pult ∞ Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult ∞ Kernel-pult ∞ Melon-pult</color>"
+    },
+    {
+      "id": 1133,
+      "name": "Umbrella Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+叶子保护伞",
+      "english": "Flower Pot (Base) + Umbrella Leaf",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Umbrella Leaf</color>"
+    },
+    {
+      "id": 1134,
+      "name": "Silver Cabbage",
+      "kind": "Fusion Recipe",
+      "source": "金盏花+卷心菜投手",
+      "english": "Marigold + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Marigold + Cabbage-pult</color>"
+    },
+    {
+      "id": 1136,
+      "name": "Silver Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+金盏花",
+      "english": "Flower Pot (Base) + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Marigold</color>"
+    },
+    {
+      "id": 1138,
+      "name": "Silver Kernel",
+      "kind": "Fusion Recipe",
+      "source": "玉米投手+金盏花",
+      "english": "Kernel-pult + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel-pult + Marigold</color>"
+    },
+    {
+      "id": 1140,
+      "name": "Twin Marigold",
+      "kind": "Fusion Recipe",
+      "source": "金盏花×2",
+      "english": "Marigold×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Marigold×2</color>"
+    },
+    {
+      "id": 1141,
+      "name": "Silver Melon",
+      "kind": "Fusion Recipe",
+      "source": "金盏花+西瓜投手",
+      "english": "Marigold + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Marigold + Melon-pult</color>"
+    },
+    {
+      "id": 1143,
+      "name": "Silver Umbrella",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+金盏花",
+      "english": "Umbrella Leaf + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Marigold</color>"
+    },
+    {
+      "id": 1145,
+      "name": "Silver Garlic",
+      "kind": "Fusion Recipe",
+      "source": "金盏花+大蒜",
+      "english": "Marigold + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Marigold + Garlic</color>"
+    },
+    {
+      "id": 1147,
+      "name": "Hypno-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+魅惑菇",
+      "english": "Wall-nut + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Hypno-shroom</color>"
+    },
+    {
+      "id": 1148,
+      "name": "Alchemist Umbrella",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+金蒜；金保护伞+大蒜",
+      "english": "Umbrella Leaf + Golden Garlic；Golden Umbrella + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Golden Garlic；Golden Umbrella + Garlic</color>"
+    },
+    {
+      "id": 1149,
+      "name": "Summer Melon",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手+火爆辣椒",
+      "english": "Melon-pult + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult + Jalapeno</color>"
+    },
+    {
+      "id": 1150,
+      "name": "Gold Magnet",
+      "kind": "Fusion Recipe",
+      "source": "磁力菇+金盏花",
+      "english": "Magnet-shroom + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Magnet-shroom + Marigold</color>"
+    },
+    {
+      "id": 1151,
+      "name": "Giga Mecha-nut Zombie",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+超级机械保龄球碎片",
+      "english": "Wall-nut (Base) + Giga Mecha-nut Zombie Fragment",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Giga Mecha-nut Zombie Fragment</color>"
+    },
+    {
+      "id": 1152,
+      "name": "Buck-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手+铁桶",
+      "english": "Puff-shroom (Base) + Peashooter + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter + Bucket</color>"
+    },
+    {
+      "id": 1153,
+      "name": "Split Pea-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+豌豆射手×3",
+      "english": "Puff-shroom (Base) + Peashooter×3",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Peashooter×3</color>"
+    },
+    {
+      "id": 1154,
+      "name": "Solar Magnet",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+磁力菇",
+      "english": "Sunflower + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Magnet-shroom</color>"
+    },
+    {
+      "id": 1157,
+      "name": "Hypno Magnet",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+磁力菇",
+      "english": "Hypno-shroom + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Magnet-shroom</color>"
+    },
+    {
+      "id": 1158,
+      "name": "Morph-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+磁力菇",
+      "english": "Fume-shroom + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Magnet-shroom</color>"
+    },
+    {
+      "id": 1159,
+      "name": "Rust-shroom",
+      "kind": "Fusion Recipe",
+      "source": "磁力大喷菇（底座）+铁桶",
+      "english": "Morph-shroom (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Morph-shroom (Base) + Bucket</color>"
+    },
+    {
+      "id": 1160,
+      "name": "Football-shroom",
+      "kind": "Fusion Recipe",
+      "source": "铁桶大喷菇（底座）+橄榄帽",
+      "english": "Rust-shroom (Base) + Football Helmet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Rust-shroom (Base) + Football Helmet</color>"
+    },
+    {
+      "id": 1161,
+      "name": "Titan Pea Turret",
+      "kind": "Fusion Recipe",
+      "source": "双发射手∞三线射手∞双发射手",
+      "english": "Repeater ∞ Threepeater ∞ Repeater",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Repeater ∞ Threepeater ∞ Repeater</color>"
+    },
+    {
+      "id": 1162,
+      "name": "Cluster Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷+樱桃炸弹",
+      "english": "Potato Mine + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine + Cherry Bomb</color>"
+    },
+    {
+      "id": 1163,
+      "name": "Chip Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷+火爆辣椒",
+      "english": "Potato Mine + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine + Jalapeno</color>"
+    },
+    {
+      "id": 1164,
+      "name": "Cherry Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+樱桃炸弹",
+      "english": "Pumpkin (Base) + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Cherry Bomb</color>"
+    },
+    {
+      "id": 1165,
+      "name": "Blizzard Commando",
+      "kind": "Fusion Recipe",
+      "source": "超级机枪射手+寒冰菇",
+      "english": "Pea-storm Commando + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pea-storm Commando + Ice-shroom</color>"
+    },
+    {
+      "id": 1166,
+      "name": "Grenadier Magnet",
+      "kind": "Fusion Recipe",
+      "source": "磁力菇+樱桃炸弹",
+      "english": "Magnet-shroom + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Magnet-shroom + Cherry Bomb</color>"
+    },
+    {
+      "id": 1167,
+      "name": "Blazer Snipea",
+      "kind": "Fusion Recipe",
+      "source": "狙击射手+火爆辣椒",
+      "english": "Snipea + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Snipea + Jalapeno</color>"
+    },
+    {
+      "id": 1168,
+      "name": "Pea-storm Commando",
+      "kind": "Conversion Recipe",
+      "source": "豌豆射手←→豌豆射手",
+      "english": "Peashooter ←→ Peashooter",
+      "block": "<color=black>Conversion Recipe: </color><color=#8B0000>Peashooter ←→ Peashooter</color>"
+    },
+    {
+      "id": 1169,
+      "name": "Pumpkin Bunker",
+      "kind": "Fusion Recipe",
+      "source": "玩偶南瓜∞磁力菇∞樱桃南瓜",
+      "english": "Joker Pumpkin ∞ Magnet-shroom ∞ Cherry Pumpkin",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Joker Pumpkin ∞ Magnet-shroom ∞ Cherry Pumpkin</color>"
+    },
+    {
+      "id": 1170,
+      "name": "Nugget-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+土豆雷",
+      "english": "Puff-shroom (Base) + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Potato Mine</color>"
+    },
+    {
+      "id": 1171,
+      "name": "Spuddy-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+土豆雷",
+      "english": "Scaredy-shroom + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Potato Mine</color>"
+    },
+    {
+      "id": 1172,
+      "name": "Foul-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+大蒜",
+      "english": "Fume-shroom + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Garlic</color>"
+    },
+    {
+      "id": 1173,
+      "name": "Spicicle",
+      "kind": "Fusion Recipe",
+      "source": "火爆辣椒+寒冰菇",
+      "english": "Jalapeno + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Jalapeno + Ice-shroom</color>"
+    },
+    {
+      "id": 1174,
+      "name": "Chomper Maw",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花∞大嘴花∞大嘴花",
+      "english": "Chomper ∞ Chomper ∞ Chomper",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper ∞ Chomper ∞ Chomper</color>"
+    },
+    {
+      "id": 1175,
+      "name": "Kraken-shroom",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草∞海蘑菇∞缠绕水草",
+      "english": "Tangle Kelp ∞ Sea-shroom ∞ Tangle Kelp",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp ∞ Sea-shroom ∞ Tangle Kelp</color>"
+    },
+    {
+      "id": 1176,
+      "name": "Mind-blover",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+三叶草",
+      "english": "Hypno-shroom + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Blover</color>"
+    },
+    {
+      "id": 1177,
+      "name": "Twin Saw-me-not",
+      "kind": "Fusion Recipe",
+      "source": "钢叶草×2",
+      "english": "Saw-me-not×2",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Saw-me-not×2</color>"
+    },
+    {
+      "id": 1178,
+      "name": "Boomwood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+樱桃炸弹",
+      "english": "Torchwood + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Cherry Bomb</color>"
+    },
+    {
+      "id": 1179,
+      "name": "Pepper Popper",
+      "kind": "Fusion Recipe",
+      "source": "火爆辣椒+樱桃炸弹",
+      "english": "Jalapeno + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Jalapeno + Cherry Bomb</color>"
+    },
+    {
+      "id": 1180,
+      "name": "Iceweed",
+      "kind": "Fusion Recipe",
+      "source": "地刺+寒冰菇",
+      "english": "Spikeweed + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed + Ice-shroom</color>"
+    },
+    {
+      "id": 1181,
+      "name": "Disguster",
+      "kind": "Fusion Recipe",
+      "source": "三叶草+大蒜",
+      "english": "Blover + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Blover + Garlic</color>"
+    },
+    {
+      "id": 1182,
+      "name": "Frostburn-wood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+寒冰菇",
+      "english": "Torchwood + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Ice-shroom</color>"
+    },
+    {
+      "id": 1183,
+      "name": "Twinkle-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+杨桃",
+      "english": "Puff-shroom (Base) + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Starfruit</color>"
+    },
+    {
+      "id": 1184,
+      "name": "Solar Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+向日葵",
+      "english": "Flower Pot (Base) + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Sunflower</color>"
+    },
+    {
+      "id": 1185,
+      "name": "Lumos Umbrella",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+路灯花",
+      "english": "Umbrella Leaf + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Plantern</color>"
+    },
+    {
+      "id": 1186,
+      "name": "Umbrella Thorn",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+仙人掌",
+      "english": "Umbrella Leaf + Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Cactus</color>"
+    },
+    {
+      "id": 1187,
+      "name": "Silver Sunflower",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+金盏花",
+      "english": "Sunflower + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Marigold</color>"
+    },
+    {
+      "id": 1189,
+      "name": "Frost Wall-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+寒冰菇",
+      "english": "Wall-nut + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Ice-shroom</color>"
+    },
+    {
+      "id": 1190,
+      "name": "Pumpkin Mine",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+土豆雷",
+      "english": "Pumpkin (Base) + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Potato Mine</color>"
+    },
+    {
+      "id": 1191,
+      "name": "Doom Cactus",
+      "kind": "Fusion Recipe",
+      "source": "仙人掌+毁灭菇",
+      "english": "Cactus + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cactus + Doom-shroom</color>"
+    },
+    {
+      "id": 1192,
+      "name": "Doom Chomper",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花+毁灭菇",
+      "english": "Chomper + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper + Doom-shroom</color>"
+    },
+    {
+      "id": 1193,
+      "name": "Flame-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+火爆辣椒",
+      "english": "Fume-shroom + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Jalapeno</color>"
+    },
+    {
+      "id": 1194,
+      "name": "Doom Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+毁灭菇",
+      "english": "Peashooter + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Doom-shroom</color>"
+    },
+    {
+      "id": 1195,
+      "name": "Lumos Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+路灯花",
+      "english": "Flower Pot (Base) + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Plantern</color>"
+    },
+    {
+      "id": 1196,
+      "name": "Spring Melon",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+西瓜投手",
+      "english": "Fume-shroom + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Melon-pult</color>"
+    },
+    {
+      "id": 1197,
+      "name": "Sparkwood",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+火炬树桩",
+      "english": "Starfruit + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Torchwood</color>"
+    },
+    {
+      "id": 1198,
+      "name": "Spicy Starfruit",
+      "kind": "Fusion Recipe",
+      "source": "火爆辣椒+杨桃",
+      "english": "Jalapeno + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Jalapeno + Starfruit</color>"
+    },
+    {
+      "id": 1199,
+      "name": "Doomwood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+毁灭菇",
+      "english": "Torchwood + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Doom-shroom</color>"
+    },
+    {
+      "id": 1200,
+      "name": "Scareless Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+胆小菇",
+      "english": "Pumpkin (Base) + Scaredy-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Scaredy-shroom</color>"
+    },
+    {
+      "id": 1201,
+      "name": "Starry-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+杨桃",
+      "english": "Scaredy-shroom + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Starfruit</color>"
+    },
+    {
+      "id": 1202,
+      "name": "Squash Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+窝瓜",
+      "english": "Pumpkin (Base) + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Squash</color>"
+    },
+    {
+      "id": 1203,
+      "name": "Popcorn-pult",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+玉米投手",
+      "english": "Puff-shroom (Base) + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Kernel-pult</color>"
+    },
+    {
+      "id": 1204,
+      "name": "Hoverleaf",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+三叶草",
+      "english": "Umbrella Leaf + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Blover</color>"
+    },
+    {
+      "id": 1205,
+      "name": "Hypno Pumpkin",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+魅惑菇",
+      "english": "Pumpkin (Base) + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Hypno-shroom</color>"
+    },
+    {
+      "id": 1206,
+      "name": "Umbrella Shell",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+坚果",
+      "english": "Umbrella Leaf + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Wall-nut</color>"
+    },
+    {
+      "id": 1207,
+      "name": "Bombrella",
+      "kind": "Fusion Recipe",
+      "source": "叶子保护伞+樱桃炸弹",
+      "english": "Umbrella Leaf + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Umbrella Leaf + Cherry Bomb</color>"
+    },
+    {
+      "id": 1208,
+      "name": "Chrono Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手（底座）+时空碎片",
+      "english": "Peashooter (Base) + Chrono Core",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter (Base) + Chrono Core</color>"
+    },
+    {
+      "id": 1209,
+      "name": "Kernel Morph",
+      "kind": "Fusion Recipe",
+      "source": "玉米投手+磁力菇",
+      "english": "Kernel-pult + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel-pult + Magnet-shroom</color>"
+    },
+    {
+      "id": 1210,
+      "name": "Vortex-pult",
+      "kind": "Fusion Recipe",
+      "source": "磁力玉米投手（底座）+时空碎片",
+      "english": "Kernel Morph (Base) + Chrono Core",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel Morph (Base) + Chrono Core</color>"
+    },
+    {
+      "id": 1211,
+      "name": "Bolt-pult",
+      "kind": "Fusion Recipe",
+      "source": "磁力玉米投手（底座）+铁桶",
+      "english": "Kernel Morph (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Kernel Morph (Base) + Bucket</color>"
+    },
+    {
+      "id": 1212,
+      "name": "Frozen Cherry",
+      "kind": "Fusion Recipe",
+      "source": "樱桃炸弹+寒冰菇",
+      "english": "Cherry Bomb + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cherry Bomb + Ice-shroom</color>"
+    },
+    {
+      "id": 1213,
+      "name": "Dormant-shroom",
+      "kind": "Fusion Recipe",
+      "source": "毁灭菇+磁力菇",
+      "english": "Doom-shroom + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Doom-shroom + Magnet-shroom</color>"
+    },
+    {
+      "id": 1214,
+      "name": "Doomwarp-shroom",
+      "kind": "Fusion Recipe",
+      "source": "磁力毁灭菇（底座）+时空碎片",
+      "english": "Dormant-shroom (Base) + Chrono Core",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Dormant-shroom (Base) + Chrono Core</color>"
+    },
+    {
+      "id": 1215,
+      "name": "Chrono-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果（底座）+时空碎片",
+      "english": "Wall-nut (Base) + Chrono Core",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut (Base) + Chrono Core</color>"
+    },
+    {
+      "id": 1216,
+      "name": "Pea Drone",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+三叶草",
+      "english": "Peashooter + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Blover</color>"
+    },
+    {
+      "id": 1217,
+      "name": "Spruce Sawshooter",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手+钢叶草",
+      "english": "Spruce Sharpshooter + Saw-me-not",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter + Saw-me-not</color>"
+    },
+    {
+      "id": 1218,
+      "name": "Soak-me-not",
+      "kind": "Fusion Recipe",
+      "source": "钢叶草+水滴芦荟",
+      "english": "Saw-me-not + Aloe Aqua",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Saw-me-not + Aloe Aqua</color>"
+    },
+    {
+      "id": 1219,
+      "name": "Spruce Sprayshooter",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手+水滴芦荟",
+      "english": "Spruce Sharpshooter + Aloe Aqua",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter + Aloe Aqua</color>"
+    },
+    {
+      "id": 1220,
+      "name": "Spruce Supershooter",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手+水滴芦荟+钢叶草",
+      "english": "Spruce Sharpshooter + Aloe Aqua + Saw-me-not",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter + Aloe Aqua + Saw-me-not</color>"
+    },
+    {
+      "id": 1221,
+      "name": "Snowbloom Spruce",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手+寒冰莲花",
+      "english": "Spruce Sharpshooter + Snow Lotus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter + Snow Lotus</color>"
+    },
+    {
+      "id": 1222,
+      "name": "Shield Lotus",
+      "kind": "Fusion Recipe",
+      "source": "寒冰莲花+钢叶草",
+      "english": "Snow Lotus + Saw-me-not",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Snow Lotus + Saw-me-not</color>"
+    },
+    {
+      "id": 1223,
+      "name": "Spruce Firnace",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+云杉弓手",
+      "english": "Firnace + Spruce Sharpshooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Spruce Sharpshooter</color>"
+    },
+    {
+      "id": 1224,
+      "name": "Saw Firnace",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+钢叶草",
+      "english": "Firnace + Saw-me-not",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Saw-me-not</color>"
+    },
+    {
+      "id": 1225,
+      "name": "Lotus Firnace",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+寒冰莲花",
+      "english": "Firnace + Snow Lotus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Snow Lotus</color>"
+    },
+    {
+      "id": 1226,
+      "name": "Aloe Firnace",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+水滴芦荟",
+      "english": "Firnace + Aloe Aqua",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Aloe Aqua</color>"
+    },
+    {
+      "id": 1227,
+      "name": "Aloe Alba",
+      "kind": "Fusion Recipe",
+      "source": "水滴芦荟+寒冰莲花",
+      "english": "Aloe Aqua + Snow Lotus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Aloe Aqua + Snow Lotus</color>"
+    },
+    {
+      "id": 1228,
+      "name": "Icy Squash",
+      "kind": "Fusion Recipe",
+      "source": "窝瓜+寒冰菇",
+      "english": "Squash + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Squash + Ice-shroom</color>"
+    },
+    {
+      "id": 1229,
+      "name": "Hypno Squash",
+      "kind": "Fusion Recipe",
+      "source": "窝瓜+魅惑菇",
+      "english": "Squash + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Squash + Hypno-shroom</color>"
+    },
+    {
+      "id": 1230,
+      "name": "Hypno Garlic",
+      "kind": "Fusion Recipe",
+      "source": "大蒜+魅惑菇",
+      "english": "Garlic + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Garlic + Hypno-shroom</color>"
+    },
+    {
+      "id": 1231,
+      "name": "Hypno Mine",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+土豆雷",
+      "english": "Hypno-shroom + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Potato Mine</color>"
+    },
+    {
+      "id": 1232,
+      "name": "Tangle Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷（底座）+缠绕水草",
+      "english": "Potato Mine (Base) + Tangle Kelp",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine (Base) + Tangle Kelp</color>"
+    },
+    {
+      "id": 1233,
+      "name": "Kelp Mine",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+土豆雷",
+      "english": "Tangle Kelp (Base) + Potato Mine",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Potato Mine</color>"
+    },
+    {
+      "id": 1234,
+      "name": "Firnurse",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+芦荟医师",
+      "english": "Firnace + Aloe Alba",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Aloe Alba</color>"
+    },
+    {
+      "id": 1235,
+      "name": "Flame Wall-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+火爆辣椒",
+      "english": "Wall-nut + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Jalapeno</color>"
+    },
+    {
+      "id": 1236,
+      "name": "Doom-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+毁灭菇",
+      "english": "Wall-nut + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Doom-shroom</color>"
+    },
+    {
+      "id": 1237,
+      "name": "Spike-kelp",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+地刺",
+      "english": "Tangle Kelp (Base) + Spikeweed",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Spikeweed</color>"
+    },
+    {
+      "id": 1238,
+      "name": "Tangle Weed",
+      "kind": "Fusion Recipe",
+      "source": "地刺（底座）+缠绕水草",
+      "english": "Spikeweed (Base) + Tangle Kelp",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spikeweed (Base) + Tangle Kelp</color>"
+    },
+    {
+      "id": 1239,
+      "name": "Doomplate-shroom",
+      "kind": "Fusion Recipe",
+      "source": "磁力毁灭菇（底座）+铁桶",
+      "english": "Dormant-shroom (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Dormant-shroom (Base) + Bucket</color>"
+    },
+    {
+      "id": 1240,
+      "name": "Threetato Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷+三线射手",
+      "english": "Potato Mine + Threepeater",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine + Threepeater</color>"
+    },
+    {
+      "id": 1241,
+      "name": "Lumos Angler",
+      "kind": "Fusion Recipe",
+      "source": "大嘴花+路灯花",
+      "english": "Chomper + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Chomper + Plantern</color>"
+    },
+    {
+      "id": 1242,
+      "name": "Doombox-shroom",
+      "kind": "Fusion Recipe",
+      "source": "磁力毁灭菇（底座）+玩偶匣",
+      "english": "Dormant-shroom (Base) + Jack-in-the-Box",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Dormant-shroom (Base) + Jack-in-the-Box</color>"
+    },
+    {
+      "id": 1243,
+      "name": "Cherry Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+樱桃炸弹",
+      "english": "Flower Pot (Base) + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Cherry Bomb</color>"
+    },
+    {
+      "id": 1244,
+      "name": "Cherry Drone",
+      "kind": "Fusion Recipe",
+      "source": "樱桃炸弹+三叶草",
+      "english": "Cherry Bomb + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Cherry Bomb + Blover</color>"
+    },
+    {
+      "id": 1245,
+      "name": "Sunrise-shroom",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+大喷菇",
+      "english": "Sunflower + Fume-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Fume-shroom</color>"
+    },
+    {
+      "id": 1246,
+      "name": "Sunny-shroom",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+胆小菇",
+      "english": "Sunflower + Scaredy-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Scaredy-shroom</color>"
+    },
+    {
+      "id": 1247,
+      "name": "Spruce Ballista",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手×2（底座）+云杉弩炮或其卡片/肥料",
+      "english": "Spruce Sharpshooter×2 (Base) + Spruce Ballista or its seed packet/fertilizer",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter×2 (Base) + Spruce Ballista or its seed packet/fertilizer</color>"
+    },
+    {
+      "id": 1248,
+      "name": "Doomflower",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+毁灭菇",
+      "english": "Sunflower + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Doom-shroom</color>"
+    },
+    {
+      "id": 1250,
+      "name": "Squash-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+窝瓜",
+      "english": "Wall-nut + Squash",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Squash</color>"
+    },
+    {
+      "id": 1251,
+      "name": "Silver Doom-shroom",
+      "kind": "Fusion Recipe",
+      "source": "毁灭菇+金盏花",
+      "english": "Doom-shroom + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Doom-shroom + Marigold</color>"
+    },
+    {
+      "id": 1253,
+      "name": "Iron Squash",
+      "kind": "Fusion Recipe",
+      "source": "窝瓜（底座）+铁桶",
+      "english": "Squash (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Squash (Base) + Bucket</color>"
+    },
+    {
+      "id": 1254,
+      "name": "Atlantis Ballista",
+      "kind": "Fusion Recipe",
+      "source": "云杉弩炮（底座）+水滴芦荟",
+      "english": "Spruce Ballista (Base) + Aloe Aqua",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Ballista (Base) + Aloe Aqua</color>"
+    },
+    {
+      "id": 1255,
+      "name": "Drone-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+三叶草",
+      "english": "Wall-nut + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Blover</color>"
+    },
+    {
+      "id": 1256,
+      "name": "Thorn-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+仙人掌",
+      "english": "Wall-nut + Cactus",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Cactus</color>"
+    },
+    {
+      "id": 1257,
+      "name": "Star-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+杨桃",
+      "english": "Wall-nut + Starfruit",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Starfruit</color>"
+    },
+    {
+      "id": 1258,
+      "name": "Bamblotus",
+      "kind": "Fusion Recipe",
+      "source": "寒冰莲花+冬笋路障",
+      "english": "Snow Lotus + Bamblock",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Snow Lotus + Bamblock</color>"
+    },
+    {
+      "id": 1259,
+      "name": "Bambloe",
+      "kind": "Fusion Recipe",
+      "source": "水滴芦荟+冬笋路障",
+      "english": "Aloe Aqua + Bamblock",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Aloe Aqua + Bamblock</color>"
+    },
+    {
+      "id": 1260,
+      "name": "Bamboo Shooter",
+      "kind": "Fusion Recipe",
+      "source": "云杉弓手+冬笋路障",
+      "english": "Spruce Sharpshooter + Bamblock",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Spruce Sharpshooter + Bamblock</color>"
+    },
+    {
+      "id": 1261,
+      "name": "Melon-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+西瓜投手",
+      "english": "Wall-nut + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Melon-pult</color>"
+    },
+    {
+      "id": 1262,
+      "name": "Cabbage-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+卷心菜投手",
+      "english": "Wall-nut + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Cabbage-pult</color>"
+    },
+    {
+      "id": 1263,
+      "name": "Butter-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+玉米投手",
+      "english": "Wall-nut + Kernel-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Kernel-pult</color>"
+    },
+    {
+      "id": 1264,
+      "name": "Bamblade",
+      "kind": "Fusion Recipe",
+      "source": "冬笋路障+钢叶草",
+      "english": "Bamblock + Saw-me-not",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Bamblock + Saw-me-not</color>"
+    },
+    {
+      "id": 1265,
+      "name": "Bamboo Firnace",
+      "kind": "Fusion Recipe",
+      "source": "小松炉+冬笋路障",
+      "english": "Firnace + Bamblock",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Firnace + Bamblock</color>"
+    },
+    {
+      "id": 1266,
+      "name": "Jugger-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果∞高坚果∞坚果",
+      "english": "Wall-nut ∞ Tall-nut ∞ Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut ∞ Tall-nut ∞ Wall-nut</color>"
+    },
+    {
+      "id": 1267,
+      "name": "Hypno Pea",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手+魅惑菇",
+      "english": "Peashooter + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter + Hypno-shroom</color>"
+    },
+    {
+      "id": 1268,
+      "name": "Hypno Repeater",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×2+魅惑菇",
+      "english": "Peashooter×2 + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×2 + Hypno-shroom</color>"
+    },
+    {
+      "id": 1269,
+      "name": "Split Hypno",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×3+魅惑菇",
+      "english": "Peashooter×3 + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×3 + Hypno-shroom</color>"
+    },
+    {
+      "id": 1270,
+      "name": "Gatling Hypno",
+      "kind": "Fusion Recipe",
+      "source": "豌豆射手×4+魅惑菇",
+      "english": "Peashooter×4 + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Peashooter×4 + Hypno-shroom</color>"
+    },
+    {
+      "id": 1271,
+      "name": "Tri-phoon Commando",
+      "kind": "Fusion Recipe",
+      "source": "超级机枪射手+三线射手",
+      "english": "Pea-storm Commando + Threepeater",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pea-storm Commando + Threepeater</color>"
+    },
+    {
+      "id": 1272,
+      "name": "Reaper Snipea",
+      "kind": "Fusion Recipe",
+      "source": "狙击射手+毁灭菇",
+      "english": "Snipea + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Snipea + Doom-shroom</color>"
+    },
+    {
+      "id": 1273,
+      "name": "Camo-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+三叶草",
+      "english": "Scaredy-shroom + Blover",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Blover</color>"
+    },
+    {
+      "id": 1274,
+      "name": "Blasty-shroom",
+      "kind": "Fusion Recipe",
+      "source": "胆小菇+樱桃炸弹",
+      "english": "Scaredy-shroom + Cherry Bomb",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Scaredy-shroom + Cherry Bomb</color>"
+    },
+    {
+      "id": 1275,
+      "name": "Fallout Blover",
+      "kind": "Fusion Recipe",
+      "source": "三叶草+毁灭菇",
+      "english": "Blover + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Blover + Doom-shroom</color>"
+    },
+    {
+      "id": 1276,
+      "name": "Breeze Blover",
+      "kind": "Fusion Recipe",
+      "source": "三叶草+寒冰菇",
+      "english": "Blover + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Blover + Ice-shroom</color>"
+    },
+    {
+      "id": 1277,
+      "name": "Death Star",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+毁灭菇",
+      "english": "Starfruit + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Doom-shroom</color>"
+    },
+    {
+      "id": 1278,
+      "name": "Foul-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+大蒜",
+      "english": "Wall-nut + Garlic",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Garlic</color>"
+    },
+    {
+      "id": 1279,
+      "name": "Mag-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+磁力菇",
+      "english": "Wall-nut + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Magnet-shroom</color>"
+    },
+    {
+      "id": 1280,
+      "name": "Slice-pult",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+西瓜投手",
+      "english": "Puff-shroom (Base) + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Melon-pult</color>"
+    },
+    {
+      "id": 1281,
+      "name": "Sprout-pult",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+卷心菜投手",
+      "english": "Puff-shroom (Base) + Cabbage-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Cabbage-pult</color>"
+    },
+    {
+      "id": 1282,
+      "name": "Nutwood",
+      "kind": "Fusion Recipe",
+      "source": "火炬树桩+坚果",
+      "english": "Torchwood + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Torchwood + Wall-nut</color>"
+    },
+    {
+      "id": 1284,
+      "name": "Silver-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+金盏花",
+      "english": "Wall-nut + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Marigold</color>"
+    },
+    {
+      "id": 1286,
+      "name": "Hypno Melon",
+      "kind": "Fusion Recipe",
+      "source": "魅惑菇+西瓜投手",
+      "english": "Hypno-shroom + Melon-pult",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Hypno-shroom + Melon-pult</color>"
+    },
+    {
+      "id": 1287,
+      "name": "Ice Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+寒冰菇",
+      "english": "Flower Pot (Base) + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Ice-shroom</color>"
+    },
+    {
+      "id": 1288,
+      "name": "Pumpkin Brazier",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+火炬树桩",
+      "english": "Pumpkin (Base) + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Torchwood</color>"
+    },
+    {
+      "id": 1290,
+      "name": "Snipea-shroom Squad",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇×3（底座）+狙击射手",
+      "english": "Puff-shroom×3 (Base) + Snipea",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom×3 (Base) + Snipea</color>"
+    },
+    {
+      "id": 1291,
+      "name": "Shark-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+大喷菇",
+      "english": "Sea-shroom (Base) + Fume-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Fume-shroom</color>"
+    },
+    {
+      "id": 1292,
+      "name": "Brainstorm Commando",
+      "kind": "Fusion Recipe",
+      "source": "超级机枪射手+魅惑菇",
+      "english": "Pea-storm Commando + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pea-storm Commando + Hypno-shroom</color>"
+    },
+    {
+      "id": 1293,
+      "name": "Sea-nut",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+坚果",
+      "english": "Sea-shroom (Base) + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Wall-nut</color>"
+    },
+    {
+      "id": 1294,
+      "name": "Hermit-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+胆小菇",
+      "english": "Sea-shroom (Base) + Scaredy-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Scaredy-shroom</color>"
+    },
+    {
+      "id": 1295,
+      "name": "Three-nuts",
+      "kind": "Fusion Recipe",
+      "source": "坚果+三线射手",
+      "english": "Wall-nut + Threepeater",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Threepeater</color>"
+    },
+    {
+      "id": 1296,
+      "name": "Marigold Mine",
+      "kind": "Fusion Recipe",
+      "source": "土豆雷+金盏花",
+      "english": "Potato Mine + Marigold",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Potato Mine + Marigold</color>"
+    },
+    {
+      "id": 1297,
+      "name": "Swell-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+寒冰菇",
+      "english": "Sea-shroom (Base) + Ice-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Ice-shroom</color>"
+    },
+    {
+      "id": 1298,
+      "name": "Boost-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+豌豆射手",
+      "english": "Fume-shroom + Peashooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Peashooter</color>"
+    },
+    {
+      "id": 1299,
+      "name": "Nut Shell",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+坚果",
+      "english": "Pumpkin (Base) + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Wall-nut</color>"
+    },
+    {
+      "id": 1300,
+      "name": "Brood-shroom",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇∞忧郁菇∞小喷菇",
+      "english": "Puff-shroom ∞ Gloom-shroom ∞ Puff-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom ∞ Gloom-shroom ∞ Puff-shroom</color>"
+    },
+    {
+      "id": 1301,
+      "name": "Umbrella Cap",
+      "kind": "Fusion Recipe",
+      "source": "小喷菇（底座）+叶子保护伞",
+      "english": "Puff-shroom (Base) + Umbrella Leaf",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Puff-shroom (Base) + Umbrella Leaf</color>"
+    },
+    {
+      "id": 1302,
+      "name": "Minnow-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+小喷菇",
+      "english": "Sea-shroom (Base) + Puff-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Puff-shroom</color>"
+    },
+    {
+      "id": 1303,
+      "name": "Orca-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+毁灭菇",
+      "english": "Sea-shroom (Base) + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Doom-shroom</color>"
+    },
+    {
+      "id": 1304,
+      "name": "Torchflower",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+火炬树桩",
+      "english": "Sunflower + Torchwood",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Torchwood</color>"
+    },
+    {
+      "id": 1305,
+      "name": "Jelly-shroom",
+      "kind": "Fusion Recipe",
+      "source": "海蘑菇（底座）+魅惑菇",
+      "english": "Sea-shroom (Base) + Hypno-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sea-shroom (Base) + Hypno-shroom</color>"
+    },
+    {
+      "id": 1306,
+      "name": "Football Gatling",
+      "kind": "Fusion Recipe",
+      "source": "机枪射手（底座）+橄榄帽",
+      "english": "Gatling Pea (Base) + Football Helmet",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Gatling Pea (Base) + Football Helmet</color>"
+    },
+    {
+      "id": 1307,
+      "name": "Solarfruit",
+      "kind": "Fusion Recipe",
+      "source": "杨桃+向日葵",
+      "english": "Starfruit + Sunflower",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Starfruit + Sunflower</color>"
+    },
+    {
+      "id": 1308,
+      "name": "Solar Flare",
+      "kind": "Fusion Recipe",
+      "source": "向日葵+火爆辣椒",
+      "english": "Sunflower + Jalapeno",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Sunflower + Jalapeno</color>"
+    },
+    {
+      "id": 1309,
+      "name": "Illumi-nut",
+      "kind": "Fusion Recipe",
+      "source": "坚果+路灯花",
+      "english": "Wall-nut + Plantern",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Plantern</color>"
+    },
+    {
+      "id": 1310,
+      "name": "Sturdy-shroom",
+      "kind": "Fusion Recipe",
+      "source": "坚果+胆小菇",
+      "english": "Wall-nut + Scaredy-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Wall-nut + Scaredy-shroom</color>"
+    },
+    {
+      "id": 1311,
+      "name": "Nut Pot",
+      "kind": "Fusion Recipe",
+      "source": "花盆（底座）+坚果",
+      "english": "Flower Pot (Base) + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Flower Pot (Base) + Wall-nut</color>"
+    },
+    {
+      "id": 1312,
+      "name": "Wallop-shroom",
+      "kind": "Fusion Recipe",
+      "source": "大喷菇+坚果",
+      "english": "Fume-shroom + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Fume-shroom + Wall-nut</color>"
+    },
+    {
+      "id": 1313,
+      "name": "Tangle-nut",
+      "kind": "Fusion Recipe",
+      "source": "缠绕水草（底座）+坚果",
+      "english": "Tangle Kelp (Base) + Wall-nut",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Tangle Kelp (Base) + Wall-nut</color>"
+    },
+    {
+      "id": 1314,
+      "name": "Melon Morph",
+      "kind": "Fusion Recipe",
+      "source": "西瓜投手+磁力菇",
+      "english": "Melon-pult + Magnet-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon-pult + Magnet-shroom</color>"
+    },
+    {
+      "id": 1315,
+      "name": "Metal-pult",
+      "kind": "Fusion Recipe",
+      "source": "磁力西瓜投手（底座）+铁桶",
+      "english": "Melon Morph (Base) + Bucket",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon Morph (Base) + Bucket</color>"
+    },
+    {
+      "id": 1316,
+      "name": "Portal-pult",
+      "kind": "Fusion Recipe",
+      "source": "磁力西瓜投手（底座）+时空碎片",
+      "english": "Melon Morph (Base) + Chrono Core",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Melon Morph (Base) + Chrono Core</color>"
+    },
+    {
+      "id": 1317,
+      "name": "M.A.D. Pepper",
+      "kind": "Fusion Recipe",
+      "source": "火爆辣椒+毁灭菇",
+      "english": "Jalapeno + Doom-shroom",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Jalapeno + Doom-shroom</color>"
+    },
+    {
+      "id": 1318,
+      "name": "Pumpkin Pod",
+      "kind": "Fusion Recipe",
+      "source": "南瓜（底座）+豌豆射手",
+      "english": "Pumpkin (Base) + Peashooter",
+      "block": "<color=black>Fusion Recipe: </color><color=#8B0000>Pumpkin (Base) + Peashooter</color>"
+    }
+  ]
+}

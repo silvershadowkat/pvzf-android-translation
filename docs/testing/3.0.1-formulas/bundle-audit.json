@@ -1,0 +1,21 @@
+{
+  "base_apk_sha256": "6d9c1cd5d46302efb5dea74dfae9478fe5b174f6cef1209a0f3f1290fee94eed",
+  "bundle_sha256": "12cd82def9bb2a02f42f8727fb0a9ce70c927b0ee46e40099a9fe9d8da563212",
+  "objects": 157110,
+  "changed_objects": [
+    [
+      "resources.assets",
+      2537
+    ]
+  ],
+  "changed_catalog_fields": 359,
+  "total_plant_entries": 464,
+  "fusion_recipes": 339,
+  "conversion_recipes": 20,
+  "unchanged_without_source_recipe": 105,
+  "all_other_unity_objects_unchanged": true,
+  "catalog_id_and_name_fields_unchanged": true,
+  "existing_descriptions_preserved": true,
+  "idempotent": true,
+  "catalog_sha256": "0bb7e47509b95e0127220df1dadd807c973668f676eef609ddda8f8e91f35166"
+}
