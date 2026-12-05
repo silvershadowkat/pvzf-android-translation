@@ -1,0 +1,23 @@
+{
+  "apk": "PvZ-Fusion-3.0.1-30-prerelease4.apk",
+  "sha256": "bd70dccf2efd4d511247f5e30f7cb1a014b3a974d04d1ad490f840a068c1370a",
+  "bytes": 497478589,
+  "base_apk_sha256": "d883af140413fda2b922e4835047ef36329c8e3d342a2a9342d32cba9971e5af",
+  "changed_zip_entries": [
+    "assets/bin/Data/data.unity3d",
+    "lib/arm64-v8a/libpvzfenglish.so",
+    "lib/armeabi-v7a/libpvzfenglish.so"
+  ],
+  "game_native_dex_metadata_dictionary_music_manifest_unchanged": true,
+  "almanac_label_runtime_updated": true,
+  "fusion_formula_catalog_preserved": true,
+  "calibrated_font_family": "PvZ2 Regular",
+  "on_device_tested": true,
+  "signatures": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "alignment_16kb": true,
+  "publication_status": "Portal verified; authorized for pre-release 4 publication"
+}

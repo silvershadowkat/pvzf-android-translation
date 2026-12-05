@@ -1,4 +1,23 @@
-# 3.0.1 pre4 fonts/icon/formulas: local candidate, Portal check pending
+# 3.0.1 pre4 ready for authorized publication
+
+December 5: final APK is
+`bd70dccf2efd4d511247f5e30f7cb1a014b3a974d04d1ad490f840a068c1370a`.
+Portal installation/hash, startup/relaunch, named main/related almanac cards,
+recipe visibility, description page turning, headings, Settings, Help,
+Mechanics, modifiers and Odyssey selection checks pass. Original save bytes
+and power settings are restored; app closed. No checked managed/fatal errors.
+Native ARM64 was exercised on Portal; ARMv7 was built/audited offline.
+
+The user explicitly authorized release when ready. Publish only
+`v3.0.1-release-4` as pre-release, without moving the latest 4.2 download or
+any previous tag. See `docs/RELEASE-NOTES-3.0.1-PRE4.md` and
+`docs/testing/ANDROID301-MOBILE-FONTS.md`. The final follow-up adds an
+AlmanacCard.Start-only name callback and 241 reviewed layout/link changes.
+No per-frame callback or gameplay card changes. Public source builds reproduce
+the exact installed bundle and both plugin payloads. Formula catalog, music,
+original native libraries, DEX, metadata and dictionary remain preserved.
+
+## Historical font/icon candidate before Portal follow-up
 
 December 5: the combined pre4 now uses calibrated PvZ2 Regular roles from
 4.2 pre6, preserving capital height and vertical metrics instead of replacing

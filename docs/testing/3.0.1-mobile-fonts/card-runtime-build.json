@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "runtime301\\abyss_diagnostics.inc": "c6c63ceafae97a7a92356a205600118f7f14fb8e4dd482b12cc41ce4de56babd",
+    "runtime301\\abyss_ghost_fix.inc": "3c19031d42b7a1c5449ddeff244d0896dcf4243d1dab56a93cda353f0bb5c15e",
+    "runtime301\\almanac_card_labels.inc": "530ff48a29e75d19f051150405dca2499ea1dde7000c8c7677fb1dc3bca4e75d",
+    "runtime301\\CMakeLists.txt": "9e772192f57aacecfc81bc78ff2f27897c14cce500a18ad80c567180915fd08a",
+    "runtime301\\english.cpp": "ff3cfa0079fa6ee34893e53ca5aebae159a10daff9d172d5160c8c6643219700",
+    "runtime301\\java\\com\\silvershadow\\pvzf\\BoundedTextCache.java": "d307fff61342c26a75f653814856d46afc65f5076bcb841873477a9b7cee676c",
+    "runtime301\\java\\com\\silvershadow\\pvzf\\EnglishActivity.java": "e54224c2ef2c7f903c246f61ae4879fab023b530443edcb97d37872d6939c603",
+    "runtime301\\java\\com\\silvershadow\\pvzf\\EnglishApplication.java": "cb47c6822303ec1ca6b83789e03360ffc989032e74bb4a26f1ccea537c808ef4",
+    "runtime301\\java\\com\\silvershadow\\pvzf\\RegexPrefix.java": "0dab73ba799d8b5eae35a8e56094031f52f97760e53525d72e27fcb6cce8eb19",
+    "runtime301\\tests\\PayloadTranslationTest.java": "e26f9193faff886e89a7f88b3d485af91f2cd7c263d2a44326af7cfac5088424"
+  },
+  "diagnostics": false,
+  "dex_sha256": "95e5e6219810f39db8cd945a3c75531f8da05e8bc8a9ee0477cf9d7dddc1381a",
+  "native_sha256": {
+    "arm64-v8a": "e6476982610d15557da8e035aa30fa03a80828ccce2715d48f7073eb4cc4a0a1",
+    "armeabi-v7a": "86abe5ed708de5042b57a3e41ef3611f33bd8d64d4295ad8c9b665cf09538e3e"
+  }
+}

@@ -177,6 +177,7 @@ static bool bind(P lib){
 }
 
 #include "abyss_ghost_fix.inc"
+#include "almanac_card_labels.inc"
 #ifdef PVZF301_DIAGNOSTICS
 #include "abyss_diagnostics.inc"
 #endif
@@ -185,6 +186,7 @@ static void initialize(){
     hook(cls("TMPro","TMP_Text"),"ParseInputText",0,(P)parseText,(P*)&oldParse);
     hook(cls("UnityEngine.UI","Text"),"OnPopulateMesh",1,(P)populateText,(P*)&oldPopulate);
     initializeAbyssGhostFix();
+    initializeAlmanacCardLabels();
 #ifdef PVZF301_DIAGNOSTICS
     initializeAbyssDiagnostics();
 #endif

@@ -38,6 +38,13 @@ entries except the required manifest version marker. See
 `../../docs/testing/ANDROID301-FUSION-FORMULAS.md`. Portal layout testing is
 still required before publishing the prepared pre4 candidate.
 
+The final pre4 font/icon and card-name steps are documented in
+`../../docs/testing/ANDROID301-MOBILE-FONTS.md`. Apply calibrated fonts before
+the narrow `build_almanac_card_layout.py` follow-up, build the runtime with
+diagnostics OFF, then use `package_mobile_style.py --card-labels` over the
+pinned font/icon candidate. Card names come from the stock catalog lookup on
+AlmanacCard initialization, without changing gameplay card costs or unlocks.
+
 
 
 For the music-only pre2 update, see `../../docs/testing/ANDROID301-PRERELEASE2-MUSIC.md`. It starts from the retained immutable pre1 APK and archived Blooms ZIP; the full translation pipeline does not need to be rerun.

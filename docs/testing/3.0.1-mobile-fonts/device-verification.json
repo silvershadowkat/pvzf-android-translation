@@ -1,0 +1,22 @@
+{
+  "device": "AYN Odin 2 Portal",
+  "installed_apk_sha256": "bd70dccf2efd4d511247f5e30f7cb1a014b3a974d04d1ad490f840a068c1370a",
+  "production_candidate_installed": true,
+  "original_user_save_restored_byte_for_byte": true,
+  "power_settings_restored": true,
+  "app_closed": true,
+  "fresh_unlock_gating_preserved": true,
+  "plant_names_main_and_related_cards_visible": true,
+  "fusion_formula_visible": true,
+  "long_description_page_turning_verified": true,
+  "settings_labels_fitted": true,
+  "plants_zombies_titles_single_line": true,
+  "mechanics_and_modifier_text_readable": true,
+  "game_selection_sun_cost_labels_unchanged": true,
+  "android_app_icon_version_badge_visible": true,
+  "errors_in_test_and_original_save_relaunch_sessions": [],
+  "limitations": [
+    "Representative layout/initialization checks, not a complete playthrough",
+    "ARM64 tested on device; ARMv7 compiled and audited offline"
+  ]
+}

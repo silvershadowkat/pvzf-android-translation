@@ -1,0 +1,16 @@
+{
+  "base": "immutable 3.0.1 pre3",
+  "changed_zip_entries": [
+    "AndroidManifest.xml",
+    "assets/bin/Data/data.unity3d",
+    "lib/arm64-v8a/libpvzfenglish.so",
+    "lib/armeabi-v7a/libpvzfenglish.so",
+    "res/Iw.png",
+    "res/Ut.png",
+    "res/W5.png",
+    "res/YA.png",
+    "res/l4.png",
+    "res/oj.png"
+  ],
+  "original_game_native_dex_metadata_dictionary_music_preserved": true
+}
