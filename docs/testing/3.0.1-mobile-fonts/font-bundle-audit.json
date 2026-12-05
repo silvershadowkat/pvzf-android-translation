@@ -1,0 +1,502 @@
+{
+  "base_bundle_sha256": "12cd82def9bb2a02f42f8727fb0a9ce70c927b0ee46e40099a9fe9d8da563212",
+  "donor_bundle_sha256": "6f4e317c8198b09cbc22307937c83c57309e95c5caa734f23f90972c861d528d",
+  "output_bundle_sha256": "c77a8c6fb8f6dca0ef40e6da4ab78bf4f3f5ce227cc72a19fedce774abc703f1",
+  "objects": 157110,
+  "changed_objects": [
+    [
+      "resources.assets",
+      1
+    ],
+    [
+      "resources.assets",
+      2
+    ],
+    [
+      "resources.assets",
+      3
+    ],
+    [
+      "resources.assets",
+      84
+    ],
+    [
+      "resources.assets",
+      87
+    ],
+    [
+      "resources.assets",
+      88
+    ],
+    [
+      "resources.assets",
+      2429
+    ],
+    [
+      "resources.assets",
+      4931
+    ],
+    [
+      "resources.assets",
+      138205
+    ],
+    [
+      "resources.assets",
+      138208
+    ],
+    [
+      "resources.assets",
+      138210
+    ],
+    [
+      "resources.assets",
+      138211
+    ],
+    [
+      "resources.assets",
+      138212
+    ],
+    [
+      "resources.assets",
+      138213
+    ],
+    [
+      "resources.assets",
+      141460
+    ],
+    [
+      "resources.assets",
+      143105
+    ],
+    [
+      "resources.assets",
+      144515
+    ],
+    [
+      "resources.assets",
+      145748
+    ],
+    [
+      "resources.assets",
+      145779
+    ],
+    [
+      "resources.assets",
+      146524
+    ],
+    [
+      "resources.assets",
+      147131
+    ],
+    [
+      "resources.assets",
+      149465
+    ],
+    [
+      "resources.assets",
+      150796
+    ],
+    [
+      "resources.assets",
+      151141
+    ],
+    [
+      "resources.assets",
+      152773
+    ],
+    [
+      "resources.assets",
+      153689
+    ],
+    [
+      "resources.assets",
+      153813
+    ]
+  ],
+  "font_roles": {
+    "138208": {
+      "source_role": 138208,
+      "scale": 1.0166666666666668,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "FZShaoEr-M11",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 256,
+        "m_LineHeight": 103.359375,
+        "m_AscentLine": 80.5078125,
+        "m_CapLine": 61.0,
+        "m_MeanLine": 40.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.8515625,
+        "m_SuperscriptOffset": 80.5078125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -22.8515625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -20.7421875,
+        "m_UnderlineThickness": 4.21875,
+        "m_StrikethroughOffset": 16.0,
+        "m_StrikethroughThickness": 4.21875,
+        "m_TabWidth": 25.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0166666666666668,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 101.66495901639342,
+        "m_AscentLine": 79.18801229508196,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.47694672131147,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 24.590163934426226
+      }
+    },
+    "138210": {
+      "source_role": 138210,
+      "scale": 1.0166666666666668,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "FZShaoEr-M11",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 256,
+        "m_LineHeight": 103.359375,
+        "m_AscentLine": 80.5078125,
+        "m_CapLine": 61.0,
+        "m_MeanLine": 40.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.8515625,
+        "m_SuperscriptOffset": 80.5078125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -22.8515625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -20.7421875,
+        "m_UnderlineThickness": 4.21875,
+        "m_StrikethroughOffset": 16.0,
+        "m_StrikethroughThickness": 4.21875,
+        "m_TabWidth": 25.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0166666666666668,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 101.66495901639342,
+        "m_AscentLine": 79.18801229508196,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.47694672131147,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 24.590163934426226
+      }
+    },
+    "138211": {
+      "source_role": 138211,
+      "scale": 1.0833333333333335,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "FZCuYuan-M03S",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 256,
+        "m_LineHeight": 105.46875,
+        "m_AscentLine": 80.5078125,
+        "m_CapLine": 65.0,
+        "m_MeanLine": 49.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -24.9609375,
+        "m_SuperscriptOffset": 80.5078125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -24.9609375,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -22.8515625,
+        "m_UnderlineThickness": 4.21875,
+        "m_StrikethroughOffset": 19.600000381469727,
+        "m_StrikethroughThickness": 4.21875,
+        "m_TabWidth": 24.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0833333333333335,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 97.35576923076921,
+        "m_AscentLine": 74.31490384615384,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -23.04086538461538,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 22.15384615384615
+      }
+    },
+    "138212": {
+      "source_role": 138212,
+      "scale": 1.0833333333333335,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "FZCuYuan-M03S",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 256,
+        "m_LineHeight": 105.46875,
+        "m_AscentLine": 80.5078125,
+        "m_CapLine": 65.0,
+        "m_MeanLine": 49.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -24.9609375,
+        "m_SuperscriptOffset": 80.5078125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -24.9609375,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -22.8515625,
+        "m_UnderlineThickness": 4.21875,
+        "m_StrikethroughOffset": 19.600000381469727,
+        "m_StrikethroughThickness": 4.21875,
+        "m_TabWidth": 24.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0833333333333335,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 97.35576923076921,
+        "m_AscentLine": 74.31490384615384,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -23.04086538461538,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 22.15384615384615
+      }
+    },
+    "138213": {
+      "source_role": 138213,
+      "scale": 1.0166666666666668,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "FZShaoEr-M11",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 256,
+        "m_LineHeight": 103.359375,
+        "m_AscentLine": 80.5078125,
+        "m_CapLine": 61.0,
+        "m_MeanLine": 40.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.8515625,
+        "m_SuperscriptOffset": 80.5078125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -22.8515625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -20.7421875,
+        "m_UnderlineThickness": 4.21875,
+        "m_StrikethroughOffset": 16.0,
+        "m_StrikethroughThickness": 4.21875,
+        "m_TabWidth": 25.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0166666666666668,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 101.66495901639342,
+        "m_AscentLine": 79.18801229508196,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.47694672131147,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 24.590163934426226
+      }
+    },
+    "138205": {
+      "source_role": 138216,
+      "scale": 1.0,
+      "old_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "HYXiaRiTiW",
+        "m_StyleName": "Regular",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 1000,
+        "m_LineHeight": 104.04000091552734,
+        "m_AscentLine": 81.6300048828125,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 47.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.410001754760742,
+        "m_SuperscriptOffset": 81.6300048828125,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -22.410001754760742,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -24.660001754760742,
+        "m_UnderlineThickness": 4.5,
+        "m_StrikethroughOffset": 18.799999237060547,
+        "m_StrikethroughThickness": 4.5,
+        "m_TabWidth": 36.0
+      },
+      "new_face": {
+        "m_FaceIndex": 0,
+        "m_FamilyName": "PvZ2 Regular",
+        "m_StyleName": "By Beast and MF",
+        "m_PointSize": 90,
+        "m_Scale": 1.0,
+        "m_UnitsPerEM": 2048,
+        "m_LineHeight": 104.04000091552734,
+        "m_AscentLine": 81.6300048828125,
+        "m_CapLine": 60.0,
+        "m_MeanLine": 43.0,
+        "m_Baseline": 0.0,
+        "m_DescentLine": -22.410001754760742,
+        "m_SuperscriptOffset": 81.650390625,
+        "m_SuperscriptSize": 0.5,
+        "m_SubscriptOffset": -19.072265625,
+        "m_SubscriptSize": 0.5,
+        "m_UnderlineOffset": -5.8447265625,
+        "m_UnderlineThickness": 0.87890625,
+        "m_StrikethroughOffset": 17.200000762939453,
+        "m_StrikethroughThickness": 0.87890625,
+        "m_TabWidth": 36.0
+      }
+    }
+  },
+  "material_objects": [
+    1,
+    2,
+    3,
+    84,
+    87,
+    88
+  ],
+  "ui_spacing_or_font_reference_changes": [
+    {
+      "id": 141460,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 143105,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 144515,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 145748,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 145779,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 146524,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 147131,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 149465,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 150796,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 151141,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 152773,
+      "old_font": 138216,
+      "new_font": 138205
+    },
+    {
+      "id": 153689,
+      "old_font": 138208,
+      "new_font": 138208
+    },
+    {
+      "id": 153813,
+      "old_font": 138216,
+      "new_font": 138205
+    }
+  ],
+  "primary_family": "PvZ2 Regular",
+  "canonical_font": 138208,
+  "shared_atlas": 2429,
+  "one_dynamic_packer": true,
+  "original_cjk_fallback_preserved": true,
+  "font_sizes_autosize_bounds_wrapping_and_rectangles_preserved": true,
+  "cap_height_baselines_line_height_and_tab_spacing_preserved": true,
+  "new_scene_scan_or_runtime_hook": false,
+  "on_device_tested": false
+}

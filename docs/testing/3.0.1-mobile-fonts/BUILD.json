@@ -1,0 +1,26 @@
+{
+  "apk": "PvZ-Fusion-3.0.1-30-prerelease4.apk",
+  "sha256": "d883af140413fda2b922e4835047ef36329c8e3d342a2a9342d32cba9971e5af",
+  "bytes": 497474493,
+  "base_apk_sha256": "e60a217fcda8476d29d24686b547eeafc7f0ccae30f44aada958c6f6ca044b4d",
+  "changed_zip_entries": [
+    "assets/bin/Data/data.unity3d",
+    "res/Iw.png",
+    "res/Ut.png",
+    "res/W5.png",
+    "res/YA.png",
+    "res/l4.png",
+    "res/oj.png"
+  ],
+  "native_dex_metadata_dictionary_music_manifest_unchanged": true,
+  "fusion_formula_catalog_preserved": true,
+  "calibrated_font_family": "PvZ2 Regular",
+  "on_device_tested": false,
+  "signatures": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "alignment_16kb": true,
+  "publication_status": "local pre4 candidate, requires Portal layout and launcher checks"
+}

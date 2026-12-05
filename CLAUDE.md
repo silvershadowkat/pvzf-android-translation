@@ -1,4 +1,25 @@
-# 3.0.1 pre4 formulas: local candidate, Portal check pending
+# 3.0.1 pre4 fonts/icon/formulas: local candidate, Portal check pending
+
+December 5: the combined pre4 now uses calibrated PvZ2 Regular roles from
+4.2 pre6, preserving capital height and vertical metrics instead of replacing
+fonts at equal point sizes. All 2,633 TMP component sizing/wrapping fields are
+unchanged; 1,757 measured captions are no wider. Exactly 27 reviewed objects
+change from the formula-only bundle. Original CJK/numeric fallbacks remain;
+one shared atlas has one dynamic writer. No runtime hook or polling added.
+The existing launcher flower has a transparent bottom-right 3.0.1 badge at
+all six original densities. See `docs/testing/ANDROID301-MOBILE-FONTS.md`.
+
+Combined signed candidate SHA256:
+`d883af140413fda2b922e4835047ef36329c8e3d342a2a9342d32cba9971e5af`,
+in this chat's `outputs/fontstyle301-pre4/`. Signatures, alignment and exact
+seven-entry APK delta pass. Formula catalog, music, native/DEX/dictionary,
+metadata and manifest are unchanged from the formula-only pre4 below.
+Offline metrics do not replace actual rendering checks. Portal is NOT FREE;
+do not operate it until the user says available. Pending checks include
+buttons, long descriptions/recipe pagination and launcher badge readability.
+No pre4 device test, GitHub push or publication yet. Preserve public pre3.
+
+## Earlier formula-only baseline
 
 December 4: all 464 plant entries audited. Restored 339 original fusion recipes
 and 20 conversion recipes omitted by the historical English catalog. 105 entries

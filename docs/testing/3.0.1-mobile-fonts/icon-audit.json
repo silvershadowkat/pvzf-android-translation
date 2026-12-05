@@ -1,0 +1,38 @@
+{
+  "source_sha256": "7b34bf81b2bcec66bb7bc4007631f2ee8d25b6cfb7d767069d2aec393ff7ad70",
+  "source_asset": "assets/artwork-3.0.1/icon/icon-3.0.1-badged.png",
+  "generated_artwork": true,
+  "alpha_preserved": true,
+  "launcher_resources": [
+    {
+      "entry": "res/Ut.png",
+      "size": 36,
+      "sha256": "14f37c5df9e20945029eb2091124b97abd77336b0a5c0fce0aa341c797f0352c"
+    },
+    {
+      "entry": "res/W5.png",
+      "size": 48,
+      "sha256": "c763f4c6b5564f36fee5799d21e1f5ab6ecd871ea30cf5c0fc4986d235816ffc"
+    },
+    {
+      "entry": "res/YA.png",
+      "size": 72,
+      "sha256": "323afb7ada1fee7ebd5e3eaa587e8bb995b4869dfaa88979ee2c4d3759fa5e49"
+    },
+    {
+      "entry": "res/l4.png",
+      "size": 96,
+      "sha256": "2b32c625493cb1ddd772c506f3a8d5bef6cb3b3fa6d0ac816427c72faad82d91"
+    },
+    {
+      "entry": "res/Iw.png",
+      "size": 144,
+      "sha256": "948de7ddd4e1f63a379ce7b3a44249f6a81b2a0965e7527fb1baec4f12e16c98"
+    },
+    {
+      "entry": "res/oj.png",
+      "size": 192,
+      "sha256": "8bd8320b7d5f02f6a14f5c4fa8dc40e70d729564e9b8946f69f940bdf98cad8f"
+    }
+  ]
+}
