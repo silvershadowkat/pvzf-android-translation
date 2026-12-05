@@ -1,0 +1,176 @@
+{
+  "release": "v4.2-release-10",
+  "date": "2026-12-04",
+  "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7",
+  "scope": {
+    "stages": 92,
+    "source_aligned": 89,
+    "individually_reviewed_differences": 3,
+    "footer_rules": 26,
+    "creator_names_preserved": true
+  },
+  "tests": {
+    "python": 147,
+    "java_display_fixtures": 6944,
+    "managed_refresh": 8,
+    "preserved_refresh_fixtures": 11
+  },
+  "editions": [
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease10.apk",
+      "sha256": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+      "bytes": 760459236,
+      "base_sha256": "ab273305b07a163c2827ec9a401c7e1154046f91fa1e8be00f213d2188eae560",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4200119,
+      "version_name": "4.2-English-pre10",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d",
+        "assets/english/manifest.json",
+        "assets/english/translations.json"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true,
+      "native_sha256": {
+        "arm64-v8a": "3c77243fa26d91664f8269ba6589c0bd6b9cd487c97c1851b3d153f4b2be7d59",
+        "armeabi-v7a": "3af638654db85b53ba968a9a6448299efce35bf5122b420361fea068d78a86fb"
+      },
+      "protected_metadata": {
+        "protected_strings": 46,
+        "present_strings": 32,
+        "verified_slots": 32,
+        "absent_strings": [
+          "ShootingAlmanacIndex",
+          "不破不立",
+          "两极分化",
+          "傲慢之罚",
+          "大帝祝福",
+          "大帝诅咒",
+          "嫉妒之惩",
+          "火菜炮祝福",
+          "火菜炮诅咒",
+          "磁坚祝福",
+          "磁坚诅咒",
+          "究樱祝福",
+          "究樱诅咒",
+          "试炼"
+        ]
+      },
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+      "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+      "prerelease": 10,
+      "java_source_fingerprint": "unchanged-from-pinned-pre9",
+      "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    },
+    {
+      "file": "PvZ-Fusion-4.2-English-prerelease10-AI.apk",
+      "sha256": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+      "bytes": 1026081606,
+      "base_sha256": "4d1f993ba8b98f7750feba078a5a4001a721c2edce3a802b2f984834eb2fd1e8",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4200120,
+      "version_name": "4.2-English-pre10-ENAI",
+      "changed_entries": [
+        "AndroidManifest.xml",
+        "assets/bin/Data/data.unity3d",
+        "assets/english/manifest.json",
+        "assets/english/translations.json"
+      ],
+      "all_other_entries_identical": true,
+      "compression_preserved": true,
+      "native_sha256": {
+        "arm64-v8a": "335c82b36b2adb8ae5d5fb3acb0a45b8fbb664e7f4550211736ad4468653c49d",
+        "armeabi-v7a": "ac8f745b3928c0b840d44ecda370b2c54aa38ca62c85e0e1e21fcafa82e81585"
+      },
+      "protected_metadata": {
+        "protected_strings": 46,
+        "present_strings": 32,
+        "verified_slots": 32,
+        "absent_strings": [
+          "ShootingAlmanacIndex",
+          "不破不立",
+          "两极分化",
+          "傲慢之罚",
+          "大帝祝福",
+          "大帝诅咒",
+          "嫉妒之惩",
+          "火菜炮祝福",
+          "火菜炮诅咒",
+          "磁坚祝福",
+          "磁坚诅咒",
+          "究樱祝福",
+          "究樱诅咒",
+          "试炼"
+        ]
+      },
+      "certificate_sha256": "1f2552cc7dbfbbbee21d2ea7e77edf371a377902cdcb78ba4f3104e387cd7bc6",
+      "runtime_source_sha256": "e84e90a8eee5faf75c0f45e7ae590e07aefcf9f8df2d41baebe37255501d4ea1",
+      "native_titles_sha256": "f5d8460f1aaa28a68bb052e68358c49b239cdb18bf8c235658d5af9512e8257c",
+      "prerelease": 10,
+      "java_source_fingerprint": "unchanged-from-pinned-pre9",
+      "dictionary_sha256": "2d14b34b901e5880ba8c373e9d758d4b1deaca80f012f31ea7ce393f796073cb",
+      "blooms_commit": "9c563b845773ba4d3c0e4f64ef4fb0a05ab623a7"
+    }
+  ],
+  "serialized_comparison": {
+    "objects_checked": 236511,
+    "changed": 92,
+    "only_tips_fields_changed": true,
+    "internal_names_and_gameplay_preserved": true
+  },
+  "public_runtime_unchanged": true,
+  "scan": {
+    "engine": "ClamAV 1.5.5",
+    "signed_current_definitions": true,
+    "public_apks_ok": 2,
+    "infected_files": 0
+  },
+  "device": {
+    "model": "AYN Odin 2 Portal",
+    "screens": [
+      "release-intro-final.png",
+      "release-long-tutorial.png",
+      "release-credits.png",
+      "release-bside.png",
+      "release-ai-startup.png"
+    ],
+    "per_stage_playthrough": false,
+    "log_note": "Initial EN shell-created fixture was read-only to the game; setting test fixture writable resolved the warning. Final EN recheck and ENAI startup have no captured exception or fatal error.",
+    "restoration": {
+      "device": "AYN Odin 2 Portal",
+      "editions": [
+        {
+          "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+          "final_apk_verified": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+          "accessible_files_restored": 2,
+          "identity_preserved": true
+        },
+        {
+          "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+          "final_apk_verified": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+          "accessible_files_restored": 1,
+          "identity_preserved": true
+        }
+      ],
+      "stay_awake_restored": true,
+      "s26_operated": false,
+      "checks": {
+        "en_intro_title_and_footer": true,
+        "en_dense_tutorial": true,
+        "en_credits": true,
+        "en_bside": true,
+        "enai_startup": true,
+        "gameplay_stages_not_played": true
+      },
+      "logs": {
+        "en_permission_warning_resolved_by_writable_shell_fixture": true,
+        "en_final_recheck_exceptions": 0,
+        "enai_startup_exceptions": 0
+      },
+      "external_overlay_permission_restored": true
+    }
+  }
+}

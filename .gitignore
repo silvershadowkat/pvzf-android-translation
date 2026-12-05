@@ -98,3 +98,5 @@ __pycache__/
 !assets/artwork-4.2-pre9/
 !assets/artwork-4.2-pre9/*.png
 !assets/artwork-4.2-pre9/review.json
+
+!assets/prerelease10-4.2-iz-review.json
