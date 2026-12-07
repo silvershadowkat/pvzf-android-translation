@@ -10,5 +10,27 @@
   "raw_recovery_components": 789,
   "s26_operated": false,
   "portal_only": true,
-  "legacy_integration_complete": false
+  "legacy_integration_complete": false,
+  "portal_restoration": {
+    "device": "AYN Odin 2 Portal",
+    "editions": [
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+        "final_apk_verified": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+        "accessible_files_restored": 2,
+        "identity_preserved": true
+      },
+      {
+        "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+        "final_apk_verified": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb",
+        "accessible_files_restored": 1,
+        "identity_preserved": true
+      }
+    ],
+    "stay_awake_restored": true,
+    "s26_operated": false
+  },
+  "spanish_reference_uninstalled": true,
+  "enai_startup_checked": true,
+  "test_process_crash_markers": 0
 }

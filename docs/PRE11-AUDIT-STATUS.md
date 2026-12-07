@@ -53,3 +53,7 @@ Observed on Portal:
 Not yet established: full 30-stage behavior, final settlement, ghost friendly fire, all old attack branches, isolated recipes, complete save boundary behavior. Do not report these as defects without comparative evidence.
 
 The Spanish binary has not been bundled into EN or ENAI. Copying it unchanged would not satisfy the old almanac, ABI and source-verification gates.
+
+## Test-device cleanup
+
+Portal EN and ENAI are restored to their original pre10 APK hashes. All three backed-up accessible save files match their original hashes, package identities and first-install times are preserved, and the original stay-awake value is restored. The temporary Spanish reference app was removed. No S26 operations were performed. ENAI startup was checked; full legacy playtesting remains open.
