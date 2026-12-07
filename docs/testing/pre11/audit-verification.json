@@ -1,0 +1,14 @@
+{
+  "status": "translation candidate verified; legacy port not implemented; do not publish",
+  "blooms_commit": "e08bcc6f82e89186f29d323509da4f8d47957f06",
+  "metadata_corrections": 75,
+  "exact_mappings": 91,
+  "catalog_fields": 6,
+  "java_fixtures": 7034,
+  "python_tests": 151,
+  "serialized_objects": 236511,
+  "raw_recovery_components": 789,
+  "s26_operated": false,
+  "portal_only": true,
+  "legacy_integration_complete": false
+}

@@ -1,0 +1,1018 @@
+{
+  "version": 11,
+  "status": "work in progress; not a released build",
+  "blooms_commit": "e08bcc6f82e89186f29d323509da4f8d47957f06",
+  "metadata": [
+    {
+      "index": 16271,
+      "source": "{0}获得{1}{2}\n当前增幅：{3:F0}%\n{4}",
+      "before": "{0}获得{1}{2}\n当前增幅：{3:F0}%\n{4}",
+      "english": "{0} gains {1} {2}\nCurrent Bonus: {3:F0}%\n{4}",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 17038,
+      "source": "全体植物获得{0:F0}%伤害增幅\n当前增幅：{1:F0}%\n{2}",
+      "before": "全体植物获得{0:F0}%伤害增幅\n当前增幅：{1:F0}%\n{2}",
+      "english": "All plants gain {0:F0}% bonus damage\nCurrent Bonus: {1:F0}%\n{2}",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 21324,
+      "source": "速度转伤害的比例提高75%",
+      "before": "速度转伤害的比例提高75%",
+      "english": " speed-to-damage conversion ratio increases by 75%",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 126,
+      "source": "\n每轮额外固定发射1颗这种瓜，也加入随机发射池\n一局最多{0}种特种瓜，当前{1}种；开放该瓜的专属强化和质变",
+      "before": "\n每轮额外固定发射1颗这种瓜，也加入随机发射池\n一局最多{0}种特种瓜，当前{1}种；开放该瓜的专属强化和质变",
+      "english": "\nLaunch 1 extra melon of this type each round and add it to the random launch pool.\nUp to {0} special melon types per run; currently {1}. Unlocks this type's exclusive upgrades and transformations.",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 19968,
+      "source": "确认后随机选择本轮的出怪路线",
+      "before": "确认后随机选择本轮的出怪路线",
+      "english": "Confirm to randomly select the zombie route for this round.",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20843,
+      "source": "请选择第{0}轮回的出怪路线",
+      "before": "请选择第{0}轮回的出怪路线",
+      "english": "Choose the zombie route for cycle {0}.",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 21297,
+      "source": "选择这条路线",
+      "before": "选择这条路线",
+      "english": "Choose this route",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20521,
+      "source": "获得{0}次词条刷新机会\n当前剩余{1}次",
+      "before": "获得{0}次词条刷新机会\n当前剩余{1}次",
+      "english": "Gain {0} modifier rerolls\nRemaining: {1}",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16612,
+      "source": "专属强化：冰瓜",
+      "before": "专属强化：冰瓜",
+      "english": "Exclusive Upgrade: Winter Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16614,
+      "source": "专属强化：火瓜",
+      "before": "专属强化：火瓜",
+      "english": "Exclusive Upgrade: Summer Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16617,
+      "source": "专属强化：铁瓜",
+      "before": "专属强化：铁瓜",
+      "english": "Exclusive Upgrade: Iron Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16613,
+      "source": "专属强化：毁灭瓜",
+      "before": "专属强化：毁灭瓜",
+      "english": "Exclusive Upgrade: Destruction Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16618,
+      "source": "专属强化：魅惑瓜",
+      "before": "专属强化：魅惑瓜",
+      "english": "Exclusive Upgrade: Hypno Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16615,
+      "source": "专属强化：蒜瓜",
+      "before": "专属强化：蒜瓜",
+      "english": "Exclusive Upgrade: garlic melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 16616,
+      "source": "专属强化：金瓜",
+      "before": "专属强化：金瓜",
+      "english": "Exclusive Upgrade: golden melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20532,
+      "source": "获得冰瓜",
+      "before": "获得冰瓜",
+      "english": "Unlock Winter Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20547,
+      "source": "获得火瓜",
+      "before": "获得火瓜",
+      "english": "Unlock Summer Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20565,
+      "source": "获得铁瓜",
+      "before": "获得铁瓜",
+      "english": "Unlock Iron Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20546,
+      "source": "获得毁灭瓜",
+      "before": "获得毁灭瓜",
+      "english": "Unlock Destruction Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20568,
+      "source": "获得魅惑瓜",
+      "before": "获得魅惑瓜",
+      "english": "Unlock Hypno Melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20564,
+      "source": "获得金瓜",
+      "before": "获得金瓜",
+      "english": "Unlock golden melon",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 20683,
+      "source": "解锁瓜种后才能添加其专属词条；移除瓜种会同时移除其专属强化和质变。",
+      "before": "解锁瓜种后才能添加其专属词条；移除瓜种会同时移除其专属强化和质变。",
+      "english": "Unlock a melon type before adding its exclusive modifiers. Removing the type also removes its exclusive upgrades and transformations.",
+      "provenance": "Current 4.2 literal; screenshot family and context reviewed"
+    },
+    {
+      "index": 4424,
+      "source": "F8 水果词条控制台",
+      "before": "F8 水果词条控制台",
+      "english": "F8: Melon modifier console",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 16956,
+      "source": "僵尸死亡触发红温爆炸时，在死亡位置额外发射1发火瓜",
+      "before": "僵尸死亡触发红温爆炸时，在死亡位置额外发射1发火瓜",
+      "english": "When a zombie's death triggers an Overheat explosion, launch 1 extra Summer Melon from its death position.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17136,
+      "source": "冰瓜必定冻结范围内僵尸，冻结时长×2（8秒）",
+      "before": "冰瓜必定冻结范围内僵尸，冻结时长×2（8秒）",
+      "english": "Winter Melon always freezes zombies in range. Freeze duration is doubled to 8s.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17137,
+      "source": "冰瓜施加的冻结值提高30\n当前冻结值{0}",
+      "before": "冰瓜施加的冻结值提高30\n当前冻结值{0}",
+      "english": "Winter Melon freeze value +30\nCurrent freeze value: {0}",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17220,
+      "source": "分裂瓜",
+      "before": "分裂瓜",
+      "english": "Split Melon",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17223,
+      "source": "切割轨迹额外保留{0:F1}秒，期间仍可切瓜\n当前保留{1:F1}秒，已选{2}/5次",
+      "before": "切割轨迹额外保留{0:F1}秒，期间仍可切瓜\n当前保留{1:F1}秒，已选{2}/5次",
+      "english": "Blade trails remain active for {0:F1} extra seconds and can still cut melons.\nCurrent duration: {1:F1}s. Selected {2}/5 times.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17229,
+      "source": "切开时有10%概率触发15发金瓜雨",
+      "before": "切开时有10%概率触发15发金瓜雨",
+      "english": "Cutting has a 10% chance to launch a rain of 15 golden melons.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17232,
+      "source": "切开时造成普通西瓜2倍的伤害",
+      "before": "切开时造成普通西瓜2倍的伤害",
+      "english": "Deals twice a normal melon's damage when cut.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17234,
+      "source": "切开西瓜时，沿切割方向额外发射{0}颗小瓜\n小瓜继承瓜种，伤害为原瓜的1/3，可以切开但不再分裂\n每次选择增加2颗，当前{1}颗；漏掉小瓜不计Miss",
+      "before": "切开西瓜时，沿切割方向额外发射{0}颗小瓜\n小瓜继承瓜种，伤害为原瓜的1/3，可以切开但不再分裂\n每次选择增加2颗，当前{1}颗；漏掉小瓜不计Miss",
+      "english": "Cutting a melon launches {0} small melons along the cut direction.\nThey retain the original melon type and deal 1/3 of its damage. They can be cut but do not split again.\nEach selection adds 2; currently {1}. Missing small melons does not count as a Miss.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17531,
+      "source": "右侧来瓜",
+      "before": "右侧来瓜",
+      "english": "Right Launch",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 17848,
+      "source": "天降西瓜",
+      "before": "天降西瓜",
+      "english": "Melon Rain",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18096,
+      "source": "屏幕上侧",
+      "before": "屏幕上侧",
+      "english": "the top of the screen",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18097,
+      "source": "屏幕右侧",
+      "before": "屏幕右侧",
+      "english": "the right side of the screen",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18098,
+      "source": "屏幕左侧",
+      "before": "屏幕左侧",
+      "english": "the left side of the screen",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18110,
+      "source": "左侧来瓜",
+      "before": "左侧来瓜",
+      "english": "Left Launch",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18114,
+      "source": "巨型西瓜",
+      "before": "巨型西瓜",
+      "english": "Giant Melons",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18394,
+      "source": "当前没有可控制的水果忍者对局",
+      "before": "当前没有可控制的水果忍者对局",
+      "english": "No active Melon Ninja game to control.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18568,
+      "source": "所有西瓜的体积、伤害范围、切割判定和破碎特效同步增大\n每次增加基础大小的{0:F0}%，最多{1}次达到{2:0.##}倍\n当前{3:0.##}倍，已选{4}/{5}次",
+      "before": "所有西瓜的体积、伤害范围、切割判定和破碎特效同步增大\n每次增加基础大小的{0:F0}%，最多{1}次达到{2:0.##}倍\n当前{3:0.##}倍，已选{4}/{5}次",
+      "english": "Increases all melons' size, damage radius, cutting hitbox and break effects together.\nEach selection adds {0:F0}% of the base size, up to {1} selections for a {2:0.##}x multiplier.\nCurrent multiplier: {3:0.##}x. Selected {4}/{5} times.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18574,
+      "source": "手动刀判定范围增加{0}%\n已选{1}/5次",
+      "before": "手动刀判定范围增加{0}%\n已选{1}/5次",
+      "english": "Manual blade hitbox +{0}%\nSelected {1}/5 times.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18612,
+      "source": "抛入水果，每轮发射数量额外+1\n每颗水果从所有已解锁方向中独立随机发射，可连续同向",
+      "before": "抛入水果，每轮发射数量额外+1\n每颗水果从所有已解锁方向中独立随机发射，可连续同向",
+      "english": ". Launch 1 extra fruit per volley.\nEach fruit independently chooses a random unlocked direction; consecutive fruits may use the same direction.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18674,
+      "source": "按住鼠标左键切西瓜，右键切换持续挥刀\n在僵尸身旁切开西瓜造成伤害",
+      "before": "按住鼠标左键切西瓜，右键切换持续挥刀\n在僵尸身旁切开西瓜造成伤害",
+      "english": "Hold left click to cut melons; right click toggles continuous cutting.\nCut melons near zombies to deal damage.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 18914,
+      "source": "无法设置：请先解锁对应瓜种，或检查词条上限",
+      "before": "无法设置：请先解锁对应瓜种，或检查词条上限",
+      "english": "Cannot apply: unlock the melon type first and check its modifier limit.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19363,
+      "source": "毁灭爆炸范围升级为全屏；直接切割命中的僵尸仍附带余烬",
+      "before": "毁灭爆炸范围升级为全屏；直接切割命中的僵尸仍附带余烬",
+      "english": "Doom explosion range becomes the entire screen. Zombies directly hit by the cut still receive Embers.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19448,
+      "source": "每次蒜瓜命中立即叠加3层蒜毒，并按叠加后的层数计算增伤",
+      "before": "每次蒜瓜命中立即叠加3层蒜毒，并按叠加后的层数计算增伤",
+      "english": "Each garlic melon hit immediately adds 3 Garlic Poison stacks, then calculates bonus damage using the updated stack count.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19472,
+      "source": "每级金瓜雨概率增加5%\n当前触发概率{0:F0}%",
+      "before": "每级金瓜雨概率增加5%\n当前触发概率{0:F0}%",
+      "english": "Golden melon rain chance +5 percentage points per level\nCurrent chance: {0:F0}%",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19477,
+      "source": "每轮100波，共{0}波\n{1}\n轮回时保留全部西瓜词条，流程与诸神进化一致",
+      "before": "每轮100波，共{0}波\n{1}\n轮回时保留全部西瓜词条，流程与诸神进化一致",
+      "english": "100 waves per round; {0} waves total.\n{1}\nKeep all melon modifiers between cycles, following the Gods: Evolved progression.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19479,
+      "source": "每轮额外发射{0}个西瓜\n当前每轮{1}个，其中{2}个为特种瓜固定加发",
+      "before": "每轮额外发射{0}个西瓜\n当前每轮{1}个，其中{2}个为特种瓜固定加发",
+      "english": "Launch {0} extra melons per volley.\nCurrently {1} per volley, including {2} guaranteed extra special melons.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19489,
+      "source": "水果忍者 · 词条控制台",
+      "before": "水果忍者 · 词条控制台",
+      "english": "Melon Ninja: Modifier Console",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19492,
+      "source": "水果战术状态",
+      "before": "水果战术状态",
+      "english": "Fruit Tactics Status",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19662,
+      "source": "漂亮！一刀 {0} 瓜",
+      "before": "漂亮！一刀 {0} 瓜",
+      "english": "Nice! {0} melons in one cut",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19663,
+      "source": "漏掉的大西瓜有{0:F0}%概率以相同瓜种重新发射，成功时不计Miss、不清空连击\n每次选择提高10%概率，最多5次；当前{1:F0}%，已选{2}/{3}次\n每颗大西瓜最多回弹1次，回弹后再次漏掉正常计Miss；重新随机方向、初速度和瞄准，小瓜不参与回弹",
+      "before": "漏掉的大西瓜有{0:F0}%概率以相同瓜种重新发射，成功时不计Miss、不清空连击\n每次选择提高10%概率，最多5次；当前{1:F0}%，已选{2}/{3}次\n每颗大西瓜最多回弹1次，回弹后再次漏掉正常计Miss；重新随机方向、初速度和瞄准，小瓜不参与回弹",
+      "english": "Missed large melons have a {0:F0}% chance to relaunch as the same type without a Miss or losing your combo.\nEach selection adds 10 percentage points, up to 5 selections. Current chance: {1:F0}%. Selected {2}/{3} times.\nEach large melon can relaunch once; missing it again counts normally. Direction, initial velocity and aim are rerolled. Small melons cannot relaunch.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19870,
+      "source": "生成一把永久自动刀，带轻微偏角追踪僵尸附近的西瓜切割\n不受大刀、延迟刀加成，已选{0}/5次",
+      "before": "生成一把永久自动刀，带轻微偏角追踪僵尸附近的西瓜切割\n不受大刀、延迟刀加成，已选{0}/5次",
+      "english": "Creates a permanent automatic blade that tracks and cuts melons near zombies with a slight angle offset.\nUnaffected by blade-size and trail-duration upgrades. Selected {0}/5 times.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 19895,
+      "source": "痛快！一刀 {0} 瓜",
+      "before": "痛快！一刀 {0} 瓜",
+      "english": "Great! {0} melons in one cut",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20650,
+      "source": "西瓜发射速度增加{0}%\n当前每{1:F2}秒发射一轮，最快每{2:F2}秒一轮",
+      "before": "西瓜发射速度增加{0}%\n当前每{1:F2}秒发射一轮，最快每{2:F2}秒一轮",
+      "english": "Melon fire rate +{0}%\nCurrent volley interval: {1:F2}s. Minimum interval: {2:F2}s.",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20651,
+      "source": "西瓜攻击力增加{0}%",
+      "before": "西瓜攻击力增加{0}%",
+      "english": "Melon attack power +{0}%",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20671,
+      "source": "解锁从",
+      "before": "解锁从",
+      "english": "Unlock launches from ",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20869,
+      "source": "诸神水果忍者状态",
+      "before": "诸神水果忍者状态",
+      "english": "Melon Ninja: Evolved Status",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20878,
+      "source": "诸神进化：水果忍者，第{0}/{1}轮",
+      "before": "诸神进化：水果忍者，第{0}/{1}轮",
+      "english": "Melon Ninja: Evolved, Round {0}/{1}",
+      "provenance": "Current 4.2 Fruit Ninja display family; names and mechanics source matched"
+    },
+    {
+      "index": 20308,
+      "source": "能源补偿：\n◆<nobr><color=red>究极流光射手</color></nobr>：光能输送效率提高50%，对光能小于1000的目标额外提高250%\n◆<nobr><color=red>究极影蚀射手</color></nobr>：攻击时后脑勺额外发射2发子弹",
+      "before": "<nobr>Energy Discharge</nobr>：\nPhoton Splitter: Boosts Transfer efficiency by 50%, and by 250% if target's energy < 1000 | Axion Orbiter: Now fires 2 extra projectiles each attack",
+      "english": "<nobr>Energy Discharge</nobr>:\nPhoton Splitter: Transfer efficiency is 1.5x, or 4x when the target has less than 1000 energy.\nAxion Orbiter: Fires 2 extra projectiles from its rear head per attack.",
+      "provenance": "Latest Blooms modifier; 50% plus an additional 250% equals 4x total efficiency"
+    },
+    {
+      "index": 19490,
+      "source": "水果忍者2，推荐难度0~3",
+      "before": "Melon Ninja: Evolved, Recommended Diff: 0-3",
+      "english": "Melon Ninja: Odyssey, Recommended Diff: 0-3",
+      "provenance": "Latest Blooms mode naming; Portal found the old translated footer remained in metadata"
+    },
+    {
+      "index": 16274,
+      "source": "{0}轮",
+      "before": "{0} Rounds",
+      "english": "Rounds: {0}",
+      "provenance": "Portal round selector grammar; avoids singular/plural ambiguity without changing formatting"
+    },
+    {
+      "index": 17204,
+      "source": "击败随机的大帅、将军或渊海后通关",
+      "before": "击败随机的大帅、将军或渊海后通关",
+      "english": "Win by defeating a randomly selected Vengeful Archduke, Last Striker or Channeler Pozeidon.",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 17228,
+      "source": "切开时对范围内僵尸施加红温效果",
+      "before": "切开时对范围内僵尸施加红温效果",
+      "english": "Cutting applies Overheat to zombies in range.",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 17231,
+      "source": "切开时触发1次50%伤害的毁灭爆炸，直接命中的僵尸附带余烬",
+      "before": "切开时触发1次50%伤害的毁灭爆炸，直接命中的僵尸附带余烬",
+      "english": "Cutting triggers one Doom explosion dealing 50% damage. Zombies hit directly receive Embers.",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 18247,
+      "source": "幸运提高{0}，上限250\n提高好品质和稀有词条出现率，当前幸运{1:F0}",
+      "before": "幸运提高{0}，上限250\n提高好品质和稀有词条出现率，当前幸运{1:F0}",
+      "english": "Gain {0} Luck, up to 250.\nLuck increases the chance of higher-quality and rare modifiers. Current Luck: {1:F0}",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 20153,
+      "source": "第三轮进入诸神白天或沙漠，击败黄金僵王或白车后通关",
+      "before": "第三轮进入诸神白天或沙漠，击败黄金僵王或白车后通关",
+      "english": "Round 3 takes place in the Gods day or desert setting. Defeat Dr. Zomboss Auric Prime or Jackson Universe to win.",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 20535,
+      "source": "获得持续攻击的豌豆西瓜投手\n瞄准鼠标位置，以鼠标所在行确定落点；每发投掷弹飞行0.5秒\n随机发射已解锁瓜种，落地触发该瓜效果",
+      "before": "获得持续攻击的豌豆西瓜投手\n瞄准鼠标位置，以鼠标所在行确定落点；每发投掷弹飞行0.5秒\n随机发射已解锁瓜种，落地触发该瓜效果",
+      "english": "Gain a PeaMelon-pult that attacks continuously.\nIt aims at the pointer, using its lane to choose the impact point. Each projectile flies for 0.5 seconds.\nIt fires a random unlocked melon type and triggers that melon's effect on landing.",
+      "provenance": "Current 4.2 source and live Portal card reviewed; names matched to existing translations and stable catalog IDs"
+    },
+    {
+      "index": 17463,
+      "source": "双人成行",
+      "before": "双人成行",
+      "english": "Team Up",
+      "provenance": "Current 4.2 Duos introduction; live Portal flow reviewed"
+    },
+    {
+      "index": 19090,
+      "source": "曾经的你会帮助你作战",
+      "before": "曾经的你会帮助你作战",
+      "english": "A recording of your past run will fight alongside you.",
+      "provenance": "Current 4.2 Duos introduction; live Portal flow reviewed"
+    },
+    {
+      "index": 20202,
+      "source": "系统会记录你这一局选择的初始植物、进化路线、初始植物的词条选择和移动数据\n\n你可以将这些数据带到未来",
+      "before": "系统会记录你这一局选择的初始植物、进化路线、初始植物的词条选择和移动数据\n\n你可以将这些数据带到未来",
+      "english": "Record this run's starting plant, evolution route, modifier choices and starting-plant movements.\n\nYou can use this recording in a future run.",
+      "provenance": "Current 4.2 Duos introduction; live Portal flow reviewed"
+    },
+    {
+      "index": 20875,
+      "source": "诸神进化：双人成行",
+      "before": "诸神进化：双人成行",
+      "english": "The Gods: Evolved - Duos",
+      "provenance": "Current 4.2 Duos introduction; live Portal flow reviewed"
+    },
+    {
+      "index": 21413,
+      "source": "铭记此刻",
+      "before": "铭记此刻",
+      "english": "Record This Run",
+      "provenance": "Current 4.2 Duos introduction; live Portal flow reviewed"
+    },
+    {
+      "index": 20157,
+      "source": "第二轮进入夜晚或雪夜，击败僵王或雪皇后通关",
+      "before": "第二轮进入夜晚或雪夜，击败僵王或雪皇后通关",
+      "english": "Round 2 takes place at night or on a snowy night. Defeat Dr. Zomboss or Ice-borg Executrix Mk. Alpha to win.",
+      "provenance": "Round 2 source; canonical zombie IDs 44 and 228 (UltimateSnowZombie), matched to existing translated catalog"
+    }
+  ],
+  "exact": {
+    "{0}获得{1}{2}\n当前增幅：{3:F0}%\n{4}": "{0} gains {1} {2}\nCurrent Bonus: {3:F0}%\n{4}",
+    "全体植物获得{0:F0}%伤害增幅\n当前增幅：{1:F0}%\n{2}": "All plants gain {0:F0}% bonus damage\nCurrent Bonus: {1:F0}%\n{2}",
+    "速度转伤害的比例提高75%": " speed-to-damage conversion ratio increases by 75%",
+    "\n每轮额外固定发射1颗这种瓜，也加入随机发射池\n一局最多{0}种特种瓜，当前{1}种；开放该瓜的专属强化和质变": "\nLaunch 1 extra melon of this type each round and add it to the random launch pool.\nUp to {0} special melon types per run; currently {1}. Unlocks this type's exclusive upgrades and transformations.",
+    "确认后随机选择本轮的出怪路线": "Confirm to randomly select the zombie route for this round.",
+    "请选择第{0}轮回的出怪路线": "Choose the zombie route for cycle {0}.",
+    "选择这条路线": "Choose this route",
+    "默认路线": "Default Route",
+    "机械路线": "Machine Route",
+    "动物路线": "Animal Route",
+    "豌豆路线": "Pea Route",
+    "寒冰路线": "Ice Route",
+    "飞行路线": "Air Route",
+    "机枪路线": "Gatling Route",
+    "樱桃路线": "Cherry Route",
+    "毁灭路线": "Doom Route",
+    "伤害增幅：{0:F0}%\n": "Damage Bonus: {0:F0}%\n",
+    "独立伤害增幅：{0:F0}%\n": "Independent Damage Bonus: {0:F0}%\n",
+    "获得{0}次词条刷新机会\n当前剩余{1}次": "Gain {0} modifier rerolls\nRemaining: {1}",
+    "专属强化：冰瓜": "Exclusive Upgrade: Winter Melon",
+    "专属强化：火瓜": "Exclusive Upgrade: Summer Melon",
+    "专属强化：铁瓜": "Exclusive Upgrade: Iron Melon",
+    "专属强化：毁灭瓜": "Exclusive Upgrade: Destruction Melon",
+    "专属强化：魅惑瓜": "Exclusive Upgrade: Hypno Melon",
+    "专属强化：蒜瓜": "Exclusive Upgrade: garlic melon",
+    "专属强化：金瓜": "Exclusive Upgrade: golden melon",
+    "获得冰瓜": "Unlock Winter Melon",
+    "获得火瓜": "Unlock Summer Melon",
+    "获得铁瓜": "Unlock Iron Melon",
+    "获得毁灭瓜": "Unlock Destruction Melon",
+    "获得魅惑瓜": "Unlock Hypno Melon",
+    "获得金瓜": "Unlock golden melon",
+    "解锁瓜种后才能添加其专属词条；移除瓜种会同时移除其专属强化和质变。": "Unlock a melon type before adding its exclusive modifiers. Removing the type also removes its exclusive upgrades and transformations.",
+    "水果忍者2：进化": "Melon Ninja: Odyssey",
+    "水果忍者2，推荐难度0~3": "Melon Ninja: Odyssey, Recommended Diff: 0-3",
+    "诸神进化：\n水果忍者": "<size=70%>Melon Ninja: Evolved</size>",
+    "诸神进化：水果忍者": "Melon Ninja: Evolved",
+    "诸神进化：\n双人成行": "The God Evolved: Duos",
+    "坚果\n俄罗斯方块": "Tetrominut",
+    "左侧来瓜": "Left Launch",
+    "右侧来瓜": "Right Launch",
+    "天降西瓜": "Melon Rain",
+    "屏幕上侧": "the top of the screen",
+    "屏幕右侧": "the right side of the screen",
+    "屏幕左侧": "the left side of the screen",
+    "解锁从": "Unlock launches from ",
+    "抛入水果，每轮发射数量额外+1\n每颗水果从所有已解锁方向中独立随机发射，可连续同向": ". Launch 1 extra fruit per volley.\nEach fruit independently chooses a random unlocked direction; consecutive fruits may use the same direction.",
+    "分裂瓜": "Split Melon",
+    "巨型西瓜": "Giant Melons",
+    "切割轨迹额外保留{0:F1}秒，期间仍可切瓜\n当前保留{1:F1}秒，已选{2}/5次": "Blade trails remain active for {0:F1} extra seconds and can still cut melons.\nCurrent duration: {1:F1}s. Selected {2}/5 times.",
+    "切开西瓜时，沿切割方向额外发射{0}颗小瓜\n小瓜继承瓜种，伤害为原瓜的1/3，可以切开但不再分裂\n每次选择增加2颗，当前{1}颗；漏掉小瓜不计Miss": "Cutting a melon launches {0} small melons along the cut direction.\nThey retain the original melon type and deal 1/3 of its damage. They can be cut but do not split again.\nEach selection adds 2; currently {1}. Missing small melons does not count as a Miss.",
+    "所有西瓜的体积、伤害范围、切割判定和破碎特效同步增大\n每次增加基础大小的{0:F0}%，最多{1}次达到{2:0.##}倍\n当前{3:0.##}倍，已选{4}/{5}次": "Increases all melons' size, damage radius, cutting hitbox and break effects together.\nEach selection adds {0:F0}% of the base size, up to {1} selections for a {2:0.##}x multiplier.\nCurrent multiplier: {3:0.##}x. Selected {4}/{5} times.",
+    "手动刀判定范围增加{0}%\n已选{1}/5次": "Manual blade hitbox +{0}%\nSelected {1}/5 times.",
+    "漏掉的大西瓜有{0:F0}%概率以相同瓜种重新发射，成功时不计Miss、不清空连击\n每次选择提高10%概率，最多5次；当前{1:F0}%，已选{2}/{3}次\n每颗大西瓜最多回弹1次，回弹后再次漏掉正常计Miss；重新随机方向、初速度和瞄准，小瓜不参与回弹": "Missed large melons have a {0:F0}% chance to relaunch as the same type without a Miss or losing your combo.\nEach selection adds 10 percentage points, up to 5 selections. Current chance: {1:F0}%. Selected {2}/{3} times.\nEach large melon can relaunch once; missing it again counts normally. Direction, initial velocity and aim are rerolled. Small melons cannot relaunch.",
+    "生成一把永久自动刀，带轻微偏角追踪僵尸附近的西瓜切割\n不受大刀、延迟刀加成，已选{0}/5次": "Creates a permanent automatic blade that tracks and cuts melons near zombies with a slight angle offset.\nUnaffected by blade-size and trail-duration upgrades. Selected {0}/5 times.",
+    "西瓜发射速度增加{0}%\n当前每{1:F2}秒发射一轮，最快每{2:F2}秒一轮": "Melon fire rate +{0}%\nCurrent volley interval: {1:F2}s. Minimum interval: {2:F2}s.",
+    "西瓜攻击力增加{0}%": "Melon attack power +{0}%",
+    "每轮额外发射{0}个西瓜\n当前每轮{1}个，其中{2}个为特种瓜固定加发": "Launch {0} extra melons per volley.\nCurrently {1} per volley, including {2} guaranteed extra special melons.",
+    "冰瓜施加的冻结值提高30\n当前冻结值{0}": "Winter Melon freeze value +30\nCurrent freeze value: {0}",
+    "冰瓜必定冻结范围内僵尸，冻结时长×2（8秒）": "Winter Melon always freezes zombies in range. Freeze duration is doubled to 8s.",
+    "每级金瓜雨概率增加5%\n当前触发概率{0:F0}%": "Golden melon rain chance +5 percentage points per level\nCurrent chance: {0:F0}%",
+    "切开时有10%概率触发15发金瓜雨": "Cutting has a 10% chance to launch a rain of 15 golden melons.",
+    "切开时造成普通西瓜2倍的伤害": "Deals twice a normal melon's damage when cut.",
+    "僵尸死亡触发红温爆炸时，在死亡位置额外发射1发火瓜": "When a zombie's death triggers an Overheat explosion, launch 1 extra Summer Melon from its death position.",
+    "毁灭爆炸范围升级为全屏；直接切割命中的僵尸仍附带余烬": "Doom explosion range becomes the entire screen. Zombies directly hit by the cut still receive Embers.",
+    "每次蒜瓜命中立即叠加3层蒜毒，并按叠加后的层数计算增伤": "Each garlic melon hit immediately adds 3 Garlic Poison stacks, then calculates bonus damage using the updated stack count.",
+    "按住鼠标左键切西瓜，右键切换持续挥刀\n在僵尸身旁切开西瓜造成伤害": "Hold left click to cut melons; right click toggles continuous cutting.\nCut melons near zombies to deal damage.",
+    "当前没有可控制的水果忍者对局": "No active Melon Ninja game to control.",
+    "无法设置：请先解锁对应瓜种，或检查词条上限": "Cannot apply: unlock the melon type first and check its modifier limit.",
+    "F8 水果词条控制台": "F8: Melon modifier console",
+    "水果忍者 · 词条控制台": "Melon Ninja: Modifier Console",
+    "水果战术状态": "Fruit Tactics Status",
+    "诸神水果忍者状态": "Melon Ninja: Evolved Status",
+    "诸神进化：水果忍者，第{0}/{1}轮": "Melon Ninja: Evolved, Round {0}/{1}",
+    "每轮100波，共{0}波\n{1}\n轮回时保留全部西瓜词条，流程与诸神进化一致": "100 waves per round; {0} waves total.\n{1}\nKeep all melon modifiers between cycles, following the Gods: Evolved progression.",
+    "漂亮！一刀 {0} 瓜": "Nice! {0} melons in one cut",
+    "痛快！一刀 {0} 瓜": "Great! {0} melons in one cut",
+    "能源补偿：\n◆<nobr><color=red>究极流光射手</color></nobr>：光能输送效率提高50%，对光能小于1000的目标额外提高250%\n◆<nobr><color=red>究极影蚀射手</color></nobr>：攻击时后脑勺额外发射2发子弹": "<nobr>Energy Discharge</nobr>:\nPhoton Splitter: Transfer efficiency is 1.5x, or 4x when the target has less than 1000 energy.\nAxion Orbiter: Fires 2 extra projectiles from its rear head per attack.",
+    "{0}轮": "Rounds: {0}",
+    "击败随机的大帅、将军或渊海后通关": "Win by defeating a randomly selected Vengeful Archduke, Last Striker or Channeler Pozeidon.",
+    "切开时对范围内僵尸施加红温效果": "Cutting applies Overheat to zombies in range.",
+    "切开时触发1次50%伤害的毁灭爆炸，直接命中的僵尸附带余烬": "Cutting triggers one Doom explosion dealing 50% damage. Zombies hit directly receive Embers.",
+    "幸运提高{0}，上限250\n提高好品质和稀有词条出现率，当前幸运{1:F0}": "Gain {0} Luck, up to 250.\nLuck increases the chance of higher-quality and rare modifiers. Current Luck: {1:F0}",
+    "第三轮进入诸神白天或沙漠，击败黄金僵王或白车后通关": "Round 3 takes place in the Gods day or desert setting. Defeat Dr. Zomboss Auric Prime or Jackson Universe to win.",
+    "获得持续攻击的豌豆西瓜投手\n瞄准鼠标位置，以鼠标所在行确定落点；每发投掷弹飞行0.5秒\n随机发射已解锁瓜种，落地触发该瓜效果": "Gain a PeaMelon-pult that attacks continuously.\nIt aims at the pointer, using its lane to choose the impact point. Each projectile flies for 0.5 seconds.\nIt fires a random unlocked melon type and triggers that melon's effect on landing.",
+    "双人成行": "Team Up",
+    "曾经的你会帮助你作战": "A recording of your past run will fight alongside you.",
+    "系统会记录你这一局选择的初始植物、进化路线、初始植物的词条选择和移动数据\n\n你可以将这些数据带到未来": "Record this run's starting plant, evolution route, modifier choices and starting-plant movements.\n\nYou can use this recording in a future run.",
+    "诸神进化：双人成行": "The Gods: Evolved - Duos",
+    "铭记此刻": "Record This Run",
+    "第二轮进入夜晚或雪夜，击败僵王或雪皇后通关": "Round 2 takes place at night or on a snowy night. Defeat Dr. Zomboss or Ice-borg Executrix Mk. Alpha to win."
+  },
+  "catalog": [
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 11,
+      "field": "info",
+      "source": "毁灭菇可以造成爆炸，消灭大范围的僵尸，并留下一个无法种植的坑洞。\n\n<color=#3D1400>伤害：</color><color=red>1800（灰烬）</color>\n<color=#3D1400>范围：</color><color=red>5×5（半径3.7格的圆）</color>\n<color=#3D1400>特点：</color><color=red>爆炸后留下一个180秒不能种植的坑洞</color>",
+      "before": "Doom-shroom can cause an explosion, destroying a large area of ​​Zombie and leaving a hole that cannot be planted.\n\n<color=#3D1400>damage:</color><color=red>1800 (Ashes)</color>\n<color=#3D1400> range: </color><color=red>5 × 5 (circle with radius 3.7 grid) </color>\n<color=#3D1400> Features: </color><color=red> leaves a 180 hole that cannot be planted for seconds after the explosion</color>",
+      "after": "Doom-shrooms destroy everything in a large area and leave a crater that can't be planted on.\n\n<color=#3D1400>Damage: </color><color=red>1800 (Cremator)</color>\n<color=#3D1400>Range: </color><color=red>5×5 (A circle with a radius of 3.7 tiles)</color>\n<color=#3D1400>Special: </color><color=red>After explosion, leaves a crater that lasts for 180 seconds.</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 16,
+      "field": "info",
+      "source": "火爆辣椒可以造成爆炸，消灭整行僵尸。\n\n<color=#3D1400>伤害：</color><color=red>1800（灰烬）</color>\n<color=#3D1400>范围：</color><color=red>本行</color>",
+      "before": "Jalapeno can cause an explosion, destroying an entire row of Zombie.\n\n<color=#3D1400>damage:</color><color=red>1800 (Ashes)</color>\n<color=#3D1400> Scope: </color><color=red>Our Bank</color>",
+      "after": "Jalapenos destroy an entire row of zombies.\n\n<color=#3D1400>Damage: </color><color=red>1800 (Cremator)</color>\n<color=#3D1400>Range: </color><color=red> Single lane</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 36,
+      "field": "info",
+      "source": "发射杉木箭矢贯穿敌人。\n\n<color=#3D1400>伤害：</color><color=red>20/1.5秒</color>\n<color=#3D1400>特点：</color><color=red>子弹可穿透1次（可穿透冰块），无视二类防具</color>",
+      "before": "Fires fir arrows that pierce enemies.\n\n<color=#3D1400>damage:</color><color=red>20/1.5 seconds</color>\n<color=#3D1400> Features: </color><color=red> bullets can penetrate 1 times (can penetrate ice), ignoring Type II armor</color>",
+      "after": "Spruce Sharpshooter fires piercing spruce needles.\n\n<color=#3D1400>Damage: </color><color=red>20/1.5s</color>\n<color=#3D1400>Special: </color><color=red>Projectiles pierce once (including ice blocks) and ignore Type 2 armor.</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 41,
+      "field": "info",
+      "source": "奋不顾身地滚向敌人造成单体伤害。\n\n<color=#3D1400>韧性：</color><color=red>500</color>\n<color=#3D1400>伤害：</color><color=red>50</color>\n<color=#3D1400>特点：①</color><color=red>出场1秒后离开本格，向本行最左侧的僵尸滚去，每约0.25秒造成伤害。无目标时向右方缓慢离去</color>\n<color=#3D1400>②</color><color=red>滚动期间不可融合，可被手套、手推车抓取</color>",
+      "before": "Roll towards the enemy desperately, causing a single damage.\n\n<color=#3D1400>HP:</color><color=red>500</color>\n<color=#3D1400>damage:</color><color=red>50</color>\nFeatures of <color=#3D1400>: ①</color><color=red> appears and leaves the grid after 1 seconds, and rolls to the Zombie on the far left side of the row, causing damage every 0.25 seconds. When there is no target, leave slowly to the right</color>\n<color=#3D1400>②</color><color=red> cannot be fused during rolling, and can be grabbed by gloves and trolleys</color>",
+      "after": "Tundraweed rolls towards enemies and deals single-target damage.\n\n<color=#3D1400>Toughness: </color><color=red>500</color>\n<color=#3D1400>Damage: </color><color=red>50/0.25s</color>\n<color=#3D1400>Special: </color><color=red>\n<color=#3D1400>•</color> Leaves its tile 1 second after appearing and rolls toward the leftmost zombie in its row, dealing 50 damage to every 0.25s. If there is no target, slowly rolls away to the right.\n<color=#3D1400>•</color> Cannot be fused while it's rolling. But can be picked up by the Glove & the Wheelbarrow.</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 251,
+      "field": "info",
+      "source": "巨型阳光坚果保龄球！向前滚动，对沿途僵尸造成伤害。\n\n<color=#3D1400>伤害：</color><color=red>600/0.02秒</color>\n<color=#3D1400>标准移速：</color><color=red>约1.5格/1秒</color>\n<color=#3D1400>特点：</color><color=red>滚动期间免疫伤害，不可被手套、手推车抓取</color>",
+      "before": "Giant Solar-nut is the summoned reinforcement for Twin Solar-nut and their fusions, he crushes zombies by rolling on them like a bowling ball.\n\n<color=#3D1400>Damage: </color><color=red>600/0.02 seconds</color>\n<color=#3D1400> standard moving speed: </color><color=red> about 1.5 grid/1 seconds</color>\n<color=#3D1400>Special: </color><color=red> is immune to damage during rolling and cannot be grabbed by gloves or trolleys</color>",
+      "after": "Giant Solar-nut is the summoned reinforcement for Twin Solar-nut and their fusions, he crushes zombies by rolling on them like a bowling ball.\n\n<color=#3D1400>Damage: </color><color=red>600/0.02s</color>\n<color=#3D1400>Speed: </color><color=red>1.5 tiles per second</color>\n<color=#3D1400>Special: </color><color=red>Cannot be picked up by the Glove or the Wheelbarrow but is immune to damage while rolling.</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    },
+    {
+      "asset": "LawnStrings",
+      "group": "plants",
+      "id_field": "seedType",
+      "id": 255,
+      "field": "info",
+      "source": "巨型坚果保龄球！向前滚动，伤害沿途的僵尸。\n\n<color=#3D1400>融合配方：</color><color=red>坚果×2</color>\n<color=#3D1400>伤害：</color><color=red>600/0.02秒</color>\n<color=#3D1400>移速：</color><color=red>约1.5格/1秒</color>\n<color=#3D1400>特点：</color><color=red>滚动期间免疫伤害，不可被手套、手推车抓取</color>",
+      "before": "Giant Wall-nut BOWLING! Scroll forward, damage Zombie along the way.\n\n<color=#3D1400> fusion formula: </color><color=red>Wall-nut×2</color>\n<color=#3D1400>damage:</color><color=red>600/0.02 seconds</color>\n<color=#3D1400> moving speed: </color><color=red> about 1.5 grid/1 seconds</color>\n<color=#3D1400> Features: </color><color=red> is immune to damage during rolling and cannot be grabbed by gloves or trolleys</color>",
+      "after": "Giant Wall-nut rolls forward, knocking down all zombies in its path.\n\n<color=#3D1400>Damage: </color><color=red>600/0.02s</color>\n<color=#3D1400>Speed: </color><color=red>1.5 tiles per second</color>\n<color=#3D1400>Special: </color><color=red>Rolls down the lane, damaging zombies in its path. Cannot be picked up by the Glove or the Wheelbarrow but is immune to damage while rolling.</color>\n<color=#3D1400>Fusion Recipe: </color><color=red>Wall-nut + Wall-nut</color>",
+      "provenance": "Latest Blooms field; current Chinese source and retained recipe reviewed"
+    }
+  ],
+  "upstream_review": [
+    {
+      "kind": "plant",
+      "id": "11",
+      "name": "Doom-shroom",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "16",
+      "name": "Jalapeno",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "36",
+      "name": "Spruce Sharpshooter",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "41",
+      "name": "Tundraweed",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "222",
+      "name": "Bamboom",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "251",
+      "name": "Giant Solar-nut",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "255",
+      "name": "Giant Wall-nut",
+      "field": "info",
+      "disposition": "Merge current Blooms wording; preserve current Chinese radius and existing recipe."
+    },
+    {
+      "kind": "plant",
+      "id": "901",
+      "name": "Gatling Cherrybomber",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "903",
+      "name": "Cherrizilla",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "904",
+      "name": "Doominator",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "910",
+      "name": "Shroomageddon",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "911",
+      "name": "Laser Pumpkin",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "922",
+      "name": "Blast Pumpkin",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "928",
+      "name": "Calamity-shroom",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "933",
+      "name": "Thornminator",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "935",
+      "name": "Omni Pumpkin",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "938",
+      "name": "Avarice-shroom",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "939",
+      "name": "Cherrybomber Drone",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "967",
+      "name": "Pumpkaptivator",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "972",
+      "name": "SP Gatling Frenzy-shroom",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "984",
+      "name": "Photon Splitter",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "plant",
+      "id": "997",
+      "name": "Obsidian Jugger-nut",
+      "field": "info",
+      "disposition": "Retain current source-reviewed Android description; upstream correction already represented, including newer Android details and recipes."
+    },
+    {
+      "kind": "menu",
+      "source": "水果忍者2：进化",
+      "english": "Melon Ninja: Odyssey",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "menu",
+      "source": "水果忍者2，推荐难度0~3",
+      "english": "Melon Ninja: Odyssey, Recommended Diff: 0-3",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "menu",
+      "source": "诸神进化：\n水果忍者",
+      "english": "<size=70%>Melon Ninja: Evolved</size>",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "menu",
+      "source": "诸神进化：水果忍者",
+      "english": "Melon Ninja: Evolved",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "menu",
+      "source": "诸神进化：\n双人成行",
+      "english": "The God Evolved: Duos",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "menu",
+      "source": "坚果\n俄罗斯方块",
+      "english": "Tetrominut",
+      "disposition": "Current Blooms name; omit PC-only untranslated marker"
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "advancedBuffs",
+        "34",
+        "desc"
+      ],
+      "before": "Omni Pumpkin: On entry, grants all connected Magnetic Plants a Shield equal to 30 × number of Magnetic Plants | Quasar: On entry, resets and grants them an Attack buff of 0.5% × number of Magnetic Plants instead",
+      "after": "Omni Pumpkin , Laser Pumpkin & Blast Pumpkin: On entry, grants all connected Magnetic Plants a Shield equal to 30 × number of Magnetic Plants | Quasar: On entry, resets and grants them an Attack buff of 0.5% × number of Magnetic Plants instead",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "advancedBuffs",
+        "35",
+        "desc"
+      ],
+      "before": "Omni Pumpkin & Quasar: Now counts twice towards the number of Magnetic Plants",
+      "after": "Omni Pumpkin , Quasar , Laser Pumpkin & Blast Pumpkin: Now counts twice towards the number of Magnetic Plants",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "2",
+        "desc"
+      ],
+      "before": "Gatling Cherrybomber: Explosive cherries from plants ×3 damage",
+      "after": "Gatling Cherrybomber & Cherrybomber Drone: Attack damage +200%",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "4",
+        "desc"
+      ],
+      "before": "Doominator: Attack speed ×3; Thornminator attack damage ×3; Iceclaw Zombie attack damage ×3",
+      "after": "Doominator: Attack speed ×3 | Thornminator: attack damage ×3 | Iceclaw Zombies: attack damage ×3",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "5",
+        "desc"
+      ],
+      "before": "Doominator: Zombies will take 30% of their current health as damage when unfrozen",
+      "after": "Doominator: Gains 20% attack speed for every second that it's attacking, at a maximum of 200%. The buff is cleared after not attacking for 5s | Thornminator: Attack speed ×2. And the chance to hypnotize air units is 1% at minimum.",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "11",
+        "desc"
+      ],
+      "before": "Shroomageddon: Becomes immune to damage, but dies instantly after blocking too many hits | Atomheart Plantern: Attack damage ×3",
+      "after": "Shroomageddon: Gains 10% attack speed for 10s when affected by a Doom-shroom explosion, at a maximum of 300% | Atomheart Plantern: Attack damage ×3",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "24",
+        "desc"
+      ],
+      "before": "Laser & Blast Pumpkin: Wingmen Amount 1 → 3",
+      "after": "Laser Pumpkin & Blast Pumpkin: Wingmen Amount 1 → 3 | Laser Pumpkin: Laser Drone generates twice as fast",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "25",
+        "desc"
+      ],
+      "before": "Laser Pumpkin: Wingmen and Drone DMG ×3",
+      "after": "Laser Pumpkin: Wingmen and Drone DMG ×3, Zombies hit by the Wingmen lose 200 of their DR value. | Blast Pumpkin: Wingmen now attaches a half-ripe cherry to a random non-attached zombie in explosion range",
+      "disposition": "Current-source corrected Android modifier already contains this mechanics change; retain existing source-matched title."
+    },
+    {
+      "kind": "modifier",
+      "path": [
+        "ultimateBuffs",
+        "49",
+        "desc"
+      ],
+      "before": "Photon Splitter: Boosts Transfer efficiency by 50%, and by 250% if target's energy < 1000 | Axion Orbiter: Now fires 2 extra projectiles each attack",
+      "after": "Photon Splitter: Transfer efficiency increases to ×1.5, and by ×4 if target's energy < 1000 | Axion Orbiter: Now fires 2 extra projectiles each attack",
+      "disposition": "Apply clarified 1.5x/4x efficiency to the current source, preserving existing title and Axion Orbiter effect."
+    }
+  ],
+  "protected_display_only": [
+    {
+      "kind": "metadata",
+      "index": 16764,
+      "source": "伤害增幅：{0:F0}%\n",
+      "current": "伤害增幅：{0:F0}%\n",
+      "reason": "Protected internal lookup string; display-only dictionary translation retained"
+    },
+    {
+      "kind": "metadata",
+      "index": 19783,
+      "source": "独立伤害增幅：{0:F0}%\n",
+      "current": "独立伤害增幅：{0:F0}%\n",
+      "reason": "Protected internal lookup string; display-only dictionary translation retained"
+    }
+  ],
+  "regex": [
+    [
+      "^全体植物获得(-?[0-9]+(?:[.][0-9]+)?)%伤害增幅\\n当前增幅：(-?[0-9]+(?:[.][0-9]+)?)%\\n([\\s\\S]{0,4096})$",
+      "All plants gain {0}% bonus damage\nCurrent Bonus: {1}%\n{2}"
+    ],
+    [
+      "^([^\\r\\n]{1,128})获得(-?[0-9]+(?:[.][0-9]+)?)%(?:独立伤害增幅|independent damage bonus)$",
+      "{0} gains {1}% independent damage bonus"
+    ],
+    [
+      "^([^\\r\\n]{1,128})获得(-?[0-9]+(?:[.][0-9]+)?)%(?:速度增幅|speed bonus)$",
+      "{0} gains {1}% speed bonus"
+    ]
+  ],
+  "base_edition_sha256": {
+    "EN": "d517dc98cbe23230198c20b27d7498dc8852f6e8a188ce7949314d61b68613e3",
+    "ENAI": "dc6a1ede9e4b107761339d519fdb87de55a74b8b542c11d088976a2f18a2cbbb"
+  }
+}
