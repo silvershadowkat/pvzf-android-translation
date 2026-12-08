@@ -606,5 +606,7 @@
     "stay_awake_restored": 0,
     "portal_final_editions": "Signed public pre11 EN and ENAI, ARM64; original saves restored",
     "qa_fixtures_removed": true
-  }
+  },
+  "source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8",
+  "source_tag": "v4.2-release-11"
 }

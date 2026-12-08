@@ -1,0 +1,36 @@
+{
+  "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-11",
+  "tag": "v4.2-release-11",
+  "published_at": "2026-12-08T02:02:58Z",
+  "prerelease": true,
+  "source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8",
+  "assets": [
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease11-AI.apk",
+      "bytes": 1606313978,
+      "digest": "sha256:38f86950bc522bb5a3e016fa9bddc9acec9b10842d7030ad468e666eb8696985",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease11.apk",
+      "bytes": 1340698700,
+      "digest": "sha256:fc52c38638b1a261fe457710129e07c03bc06f5dca6fa341b7bc8c5db4d85c68",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11.apk"
+    },
+    {
+      "name": "RELEASE-BUILD.json",
+      "bytes": 37201,
+      "digest": "sha256:7c499894879aacc536a14ffe01ed679fb13e07d01cf498bdbf3f591978d86e11",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/RELEASE-BUILD.json"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 215,
+      "digest": "sha256:d7885a72f28510ce268517baab7c5ad21dd4b190430e750cef2d5d787802c013",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/SHA256SUMS.txt"
+    }
+  ],
+  "portal_original_saves_restored": true,
+  "s26_used": false,
+  "cleanup_bytes": 8811155465
+}

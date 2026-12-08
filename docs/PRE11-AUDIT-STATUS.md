@@ -1,6 +1,6 @@
 # 4.2 pre11 audit checkpoint
 
-Status: translation review, independent Season 1 integration, Portal QA and signed-public smoke gates passed. Publication is the next step.
+Status: published as [4.2 English / ENAI pre-release 11](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-11). Translation review, independent Season 1 integration, Portal QA, signed-public smoke and GitHub asset-digest gates passed.
 
 ## Reviewed display changes
 
