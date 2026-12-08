@@ -4,10 +4,10 @@ Choose one download:
 
 | Download | Approximate size | Abyss Season 1 | Magic Plantbrush |
 | --- | ---: | --- | --- |
-| EN Standard | 761 MB | No | Official online service |
-| ENAI Standard | 1.03 GB | No | Bundled offline plant recognition |
-| EN + Abyss S1 | 1.34 GB | Included | Official online service |
-| ENAI + Abyss S1 | 1.61 GB | Included | Bundled offline plant recognition |
+| [EN Standard](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-Standard.apk) | 761 MB | No | Official online service |
+| [ENAI Standard](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI-Standard.apk) | 1.03 GB | No | Bundled offline plant recognition |
+| [EN + Abyss S1](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AbyssS1.apk) | 1.34 GB | Included | Official online service |
+| [ENAI + Abyss S1](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI-AbyssS1.apk) | 1.61 GB | Included | Bundled offline plant recognition |
 
 Standard is the smaller default choice. Both options for the same edition use the same package/signature and can be installed over each other without uninstalling. Modern and Season 1 progress stay separate; selecting Standard keeps existing Season 1 saves for a later switch back. EN and ENAI remain separate apps with separate saves.
 

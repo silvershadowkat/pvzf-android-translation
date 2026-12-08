@@ -99,6 +99,6 @@ A minor cosmetic issue remains: the long Purgatory title can extend beyond its R
 
 Pre11 now has standard EN/ENAI and optional AbyssS1 EN/ENAI downloads. Standard packaging is the default; --with-season1 explicitly enables the frozen runtime. The standard builds exclude legacy activities, Java classes, native launcher hooks and all 21 legacy payload entries. The original included APKs remain byte-identical under explicit AbyssS1 filenames.
 
-Paired APK comparison proves every modern entry except AndroidManifest.xml, classes2.dex and the two feature-configured translation bridges remains identical. Standard EN is760,569,828 bytes; standard ENAI is1,026,192,198 bytes, saving about580 MB each. Package IDs, certificate and per-edition version codes are unchanged.
+Paired APK comparison proves every modern entry except AndroidManifest.xml, classes2.dex and the two feature-configured translation bridges remains identical. Standard EN is 760,569,828 bytes; standard ENAI is 1,026,192,198 bytes, saving about 580 MB each. Package IDs, certificate and per-edition version codes are unchanged.
 
 Portal confirms standard EN ARM64 startup and menu cleanup, standard ENAI ARMv7/ARM64 startup and real offline inference, untouched old-profile bytes while using Standard, and restored Season1 progression on an in-place switch back. All four original save files and the sleep setting were restored after these checks. See testing/ANDROID42-PRE11-SPLIT.json.

@@ -12,6 +12,7 @@ An English fan translation of Plants vs. Zombies Fusion, using Blooms community 
 Standard omits the old runtime and saves about 580 MB. Install either option over the same EN or ENAI edition to keep its saves. Season 1 progress is separate and remains available when switching back to an AbyssS1 download.
 
 - [Release notes](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v4.2-release-11)
+- [Pre11 packaging source](https://github.com/silvershadowkat/pvzf-android-translation/tree/v4.2-release-11-options)
 - [Earlier releases](https://github.com/silvershadowkat/pvzf-android-translation/releases)
 
 ## Install or update

@@ -6,31 +6,91 @@
   "source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8",
   "assets": [
     {
-      "name": "PvZ-Fusion-4.2-English-prerelease11-AI.apk",
-      "bytes": 1606313978,
-      "digest": "sha256:38f86950bc522bb5a3e016fa9bddc9acec9b10842d7030ad468e666eb8696985",
-      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI.apk"
-    },
-    {
-      "name": "PvZ-Fusion-4.2-English-prerelease11.apk",
+      "name": "PvZ-Fusion-4.2-English-prerelease11-AbyssS1.apk",
       "bytes": 1340698700,
       "digest": "sha256:fc52c38638b1a261fe457710129e07c03bc06f5dca6fa341b7bc8c5db4d85c68",
-      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11.apk"
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AbyssS1.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease11-AI-AbyssS1.apk",
+      "bytes": 1606313978,
+      "digest": "sha256:38f86950bc522bb5a3e016fa9bddc9acec9b10842d7030ad468e666eb8696985",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI-AbyssS1.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease11-AI-Standard.apk",
+      "bytes": 1026192198,
+      "digest": "sha256:94ec6a7a3bbb0a9aaf6266ee8813e1fcb1e3ff2c1636c0b8d551381701f5a2cc",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-AI-Standard.apk"
+    },
+    {
+      "name": "PvZ-Fusion-4.2-English-prerelease11-Standard.apk",
+      "bytes": 760569828,
+      "digest": "sha256:41c0581ea995ff85943453d7391f027841114ac4d4879f8511693a9c75dfc01b",
+      "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/PvZ-Fusion-4.2-English-prerelease11-Standard.apk"
     },
     {
       "name": "RELEASE-BUILD.json",
-      "bytes": 37201,
-      "digest": "sha256:7c499894879aacc536a14ffe01ed679fb13e07d01cf498bdbf3f591978d86e11",
+      "bytes": 70999,
+      "digest": "sha256:f769a4cc127086821ddb749b23dfcc4220559b7408eff67433c59173b95e4857",
       "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/RELEASE-BUILD.json"
     },
     {
       "name": "SHA256SUMS.txt",
-      "bytes": 215,
-      "digest": "sha256:d7885a72f28510ce268517baab7c5ad21dd4b190430e750cef2d5d787802c013",
+      "bytes": 464,
+      "digest": "sha256:1e02614561200e9554a712e735143019ce35a2cb4a4b189c90150c3298b6aa70",
       "url": "https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-11/SHA256SUMS.txt"
     }
   ],
   "portal_original_saves_restored": true,
   "s26_used": false,
-  "cleanup_bytes": 8811155465
+  "cleanup_bytes": 8811155465,
+  "packaging_revision": 2,
+  "standard_source_commit": "662810d588270c4a3dd66f4b066affe0b681de86",
+  "standard_source_tag": "v4.2-release-11-options",
+  "season1_source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8",
+  "default_readme_commit": "1df4fd38bd26ed175e87d8330275dbc481ccbf99",
+  "download_variants": [
+    {
+      "edition": "EN",
+      "season1": false,
+      "asset_name": "PvZ-Fusion-4.2-English-prerelease11-Standard.apk",
+      "bytes": 760569828,
+      "sha256": "41c0581ea995ff85943453d7391f027841114ac4d4879f8511693a9c75dfc01b",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4200121,
+      "source_commit": "662810d588270c4a3dd66f4b066affe0b681de86"
+    },
+    {
+      "edition": "ENAI",
+      "season1": false,
+      "asset_name": "PvZ-Fusion-4.2-English-prerelease11-AI-Standard.apk",
+      "bytes": 1026192198,
+      "sha256": "94ec6a7a3bbb0a9aaf6266ee8813e1fcb1e3ff2c1636c0b8d551381701f5a2cc",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4200122,
+      "source_commit": "662810d588270c4a3dd66f4b066affe0b681de86"
+    },
+    {
+      "edition": "EN",
+      "season1": true,
+      "asset_name": "PvZ-Fusion-4.2-English-prerelease11-AbyssS1.apk",
+      "bytes": 1340698700,
+      "sha256": "fc52c38638b1a261fe457710129e07c03bc06f5dca6fa341b7bc8c5db4d85c68",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesEN",
+      "version_code": 4200121,
+      "source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8"
+    },
+    {
+      "edition": "ENAI",
+      "season1": true,
+      "asset_name": "PvZ-Fusion-4.2-English-prerelease11-AI-AbyssS1.apk",
+      "bytes": 1606313978,
+      "sha256": "38f86950bc522bb5a3e016fa9bddc9acec9b10842d7030ad468e666eb8696985",
+      "package": "com.LanPiaoPiao.PlantsVsZombiesENAI",
+      "version_code": 4200122,
+      "source_commit": "7c415bf6cfee87ce619dbe9d2abc9a7c6b891cd8"
+    }
+  ],
+  "split_cleanup_bytes": 1179058366
 }
