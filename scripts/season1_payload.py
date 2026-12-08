@@ -8,7 +8,7 @@ SOURCE_SHA='bd70dccf2efd4d511247f5e30f7cb1a014b3a974d04d1ad490f840a068c1370a'
 ABIS=('arm64-v8a','armeabi-v7a')
 def sha(path):
  with Path(path).open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
-def legacy_manifest(data,package,version,name,debuggable=False):
+def legacy_manifest(data,package,version,name,debuggable=False,include_season1=True):
  data=manifest(data,package,version,name)
  parts=list(chunks(data));pool=Pool(next(b for _,k,_,b in parts if k==1));resids=list(struct.unpack('<'+'I'*((len(b)-8)//4),b[8:])) if (b:=next((b for _,k,_,b in parts if k==0x180),None)) else []
  android=pool.add('http://schemas.android.com/apk/res/android')
@@ -33,7 +33,7 @@ def legacy_manifest(data,package,version,name,debuggable=False):
  unity=next(bytearray(b) for _,k,_,b in parts if k==0x102 and tag(b)=='activity' and any(text(U32(b,16+struct.unpack_from('<H',b,24)[0]+i*20+4))=='name' and text(U32(b,16+struct.unpack_from('<H',b,24)[0]+i*20+16))=='com.unity3d.player.UnityPlayerActivity' for i in range(struct.unpack_from('<H',b,28)[0])))
  end=next(bytearray(b) for _,k,_,b in parts if k==0x103 and tag(b)=='activity')
  additions=[]
- for name,exported in [('LegacyBootstrapActivity',0),('LegacyUnityActivity',0)]:
+ for name,exported in ([('LegacyBootstrapActivity',0),('LegacyUnityActivity',0)] if include_season1 else []):
   b=bytearray(unity);attr(b,'name','com.silvershadow.pvzf.legacy.'+name);attr(b,'exported',exported,0x12);attr(b,'launchMode',0,0x10);attr(b,'process',':abyss_season1',rid=0x01010011);additions.extend([normalize(b),bytearray(end)])
  for _,k,_,b in parts:
   if k==0x102 and tag(b)=='application':attr(b,'debuggable',int(debuggable),0x12,rid=0x0101000f);normalize(b)

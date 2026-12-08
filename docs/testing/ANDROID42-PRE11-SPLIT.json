@@ -1,0 +1,218 @@
+{
+  "device": "AYN Odin 2 Portal",
+  "adb_serial": "ee7e5a5c",
+  "standard_en_arm64_startup": true,
+  "standard_challenge_entry_removed": true,
+  "standard_enai_armv7_startup": true,
+  "standard_enai_arm64_startup": true,
+  "standard_enai_armv7_inference": {
+    "success": true,
+    "recognized": true,
+    "plantType": 0,
+    "candidates": [
+      {
+        "plantType": 0,
+        "enumName": "Peashooter",
+        "displayName": "Peashooter",
+        "similarity": 0.79368,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1294,
+        "enumName": "SeaScaredyshroom",
+        "displayName": "Hermit-shroom",
+        "similarity": 0.79347,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1030,
+        "enumName": "DoubleShooter",
+        "displayName": "Repeater",
+        "similarity": 0.78558,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1001,
+        "enumName": "Cherryshooter",
+        "displayName": "Cherryshooter",
+        "similarity": 0.77607,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1032,
+        "enumName": "GatlingPea",
+        "displayName": "Gatling Pea",
+        "similarity": 0.77399,
+        "skinIndex": 0
+      }
+    ],
+    "strength": 3.37,
+    "needsConfirmation": false,
+    "appearance": {
+      "valid": true,
+      "strength": 3.37,
+      "body": 0.506,
+      "structure": 0.449,
+      "density": 1,
+      "colorPresence": 0.754,
+      "healthMultiplier": 2.66,
+      "damageMultiplier": 2.18,
+      "speedMultiplier": 1.24,
+      "message": "Strength reflects body size, structure, density, and color."
+    },
+    "model": "CLIP ViT-B/32, Android local prototype",
+    "recognitionRevision": 3,
+    "targetPlantType": 0,
+    "evidence": {
+      "plantSimilarity": 0.88622,
+      "nonPlantSimilarity": 0.77592,
+      "margin": 0.1103
+    },
+    "enumName": "Peashooter",
+    "displayName": "Peashooter",
+    "similarity": 0.79368,
+    "message": "Calculated similarity and strength for the selected plant."
+  },
+  "standard_enai_arm64_inference": {
+    "success": true,
+    "recognized": true,
+    "plantType": 0,
+    "candidates": [
+      {
+        "plantType": 0,
+        "enumName": "Peashooter",
+        "displayName": "Peashooter",
+        "similarity": 0.79368,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1294,
+        "enumName": "SeaScaredyshroom",
+        "displayName": "Hermit-shroom",
+        "similarity": 0.79347,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1030,
+        "enumName": "DoubleShooter",
+        "displayName": "Repeater",
+        "similarity": 0.78558,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1001,
+        "enumName": "Cherryshooter",
+        "displayName": "Cherryshooter",
+        "similarity": 0.77607,
+        "skinIndex": 0
+      },
+      {
+        "plantType": 1032,
+        "enumName": "GatlingPea",
+        "displayName": "Gatling Pea",
+        "similarity": 0.77399,
+        "skinIndex": 0
+      }
+    ],
+    "strength": 3.37,
+    "needsConfirmation": false,
+    "appearance": {
+      "valid": true,
+      "strength": 3.37,
+      "body": 0.506,
+      "structure": 0.449,
+      "density": 1,
+      "colorPresence": 0.754,
+      "healthMultiplier": 2.66,
+      "damageMultiplier": 2.18,
+      "speedMultiplier": 1.24,
+      "message": "Strength reflects body size, structure, density, and color."
+    },
+    "model": "CLIP ViT-B/32, Android local prototype",
+    "recognitionRevision": 3,
+    "targetPlantType": 0,
+    "evidence": {
+      "plantSimilarity": 0.88622,
+      "nonPlantSimilarity": 0.77592,
+      "margin": 0.1103
+    },
+    "enumName": "Peashooter",
+    "displayName": "Peashooter",
+    "similarity": 0.79368,
+    "message": "Calculated similarity and strength for the selected plant."
+  },
+  "season1_save_byte_identical_while_standard": true,
+  "roundtrip": {
+    "season1_progress_preserved": true,
+    "level": 1,
+    "money": 2000,
+    "checked_fields": [
+      "abyssLevel",
+      "abyssMoney",
+      "abyssDatas",
+      "abyssBagDatas",
+      "abyssPlantLevels",
+      "abyssRefreshCount"
+    ]
+  },
+  "all_four_original_saves_restored": [
+    {
+      "path": "/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesEN/files/NewPvz/Player/newSaveData.json",
+      "sha256": "526dbb7a32b792c66175f94c4f4c202d1c073d3e21be16c2fb4103191a866b3d",
+      "owner": "10130:660"
+    },
+    {
+      "path": "/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesEN/files/playerData.json",
+      "sha256": "ed145d8f8dc5ac27f0f9282fa6339f18a6dfb2ff5f7ee86de45bb597013e8eb0",
+      "owner": "10130:660"
+    },
+    {
+      "path": "/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesENAI/files/playerData.json",
+      "sha256": "ed145d8f8dc5ac27f0f9282fa6339f18a6dfb2ff5f7ee86de45bb597013e8eb0",
+      "owner": "10131:660"
+    },
+    {
+      "path": "/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesENAI/files/abyss-season1/playerData.json",
+      "sha256": "43af6699421ceebaa88220273028942f3b61beb75c7558c643d05b075e0ceced",
+      "owner": "10131:660"
+    }
+  ],
+  "stay_awake_restored": 0,
+  "final_portal_packages": "Standard EN and ENAI, ARM64",
+  "s26_used": false,
+  "python_tests": 154,
+  "comparison": {
+    "EN": {
+      "standard": "PvZ-Fusion-4.2-English-prerelease11-Standard.apk",
+      "with_season1": "PvZ-Fusion-4.2-English-prerelease11-AbyssS1.apk",
+      "standard_bytes": 760569828,
+      "season1_bytes": 1340698700,
+      "saved_bytes": 580128872,
+      "legacy_entries_removed": 21,
+      "changed_modern_entries": [
+        "AndroidManifest.xml",
+        "classes2.dex",
+        "lib/arm64-v8a/libpvzfenglish.so",
+        "lib/armeabi-v7a/libpvzfenglish.so"
+      ],
+      "all_other_modern_entries_identical": true,
+      "standard_contains_legacy": false
+    },
+    "ENAI": {
+      "standard": "PvZ-Fusion-4.2-English-prerelease11-AI-Standard.apk",
+      "with_season1": "PvZ-Fusion-4.2-English-prerelease11-AI-AbyssS1.apk",
+      "standard_bytes": 1026192198,
+      "season1_bytes": 1606313978,
+      "saved_bytes": 580121780,
+      "legacy_entries_removed": 21,
+      "changed_modern_entries": [
+        "AndroidManifest.xml",
+        "classes2.dex",
+        "lib/arm64-v8a/libpvzfenglish.so",
+        "lib/armeabi-v7a/libpvzfenglish.so"
+      ],
+      "all_other_modern_entries_identical": true,
+      "standard_contains_legacy": false
+    }
+  }
+}
