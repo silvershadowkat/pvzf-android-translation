@@ -38,6 +38,9 @@ public final class EnglishActivity extends Activity {
             recipe=r.startsWith("You haven't discovered this plant yet!");
             reviewedTemplate=p.contains("([^\\r\\n]{1,160})");}
     }
+    public static native void continueCurrentAbyss();
+    public static native void cancelAbyssChoice();
+    public static void chooseAbyssSeason(){Season1Launcher.choose();}
     private static native void startRuntime(boolean blooms);
     private static final ProcessStartGate processStart = new ProcessStartGate();
 

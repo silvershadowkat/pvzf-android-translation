@@ -404,7 +404,14 @@ static void musicNotice(){
     for(P other:children(call(menu,"get_gameObject"),cls("","UIButton")))
         if(other!=button)label(call(other,"get_gameObject"),"Close");
 }
+static bool hook(P,const char*,int,P,P*);
+#ifdef PVZF_SEASON1
+#include "season1_launcher.inc"
+#endif
 static void click(P o,M m){
+#ifdef PVZF_SEASON1
+    if(season1Click(o,m))return;
+#endif
     P go=call(o,"get_gameObject");std::string id=name(go);
     if(o==target(musicNoticeButton)){release(musicNoticeButton);call(stat("GameAPP","UIManager"),"Pop");return;}
     if(id=="EnglishProjectileInfo") {
@@ -508,6 +515,9 @@ static void update(P o,M m){
     offlinePendingTick();
 #endif
     refreshDamage();
+#ifdef PVZF_SEASON1
+    season1ChoiceTick();
+#endif
 #ifdef PVZF_MUSIC_DIAGNOSTICS
     musicAuditTick();
 #endif
@@ -541,13 +551,17 @@ static void initialize(){
     hook(cls("TMPro","TMP_Text"),"ParseInputText",0,(P)parseText,(P*)&oldParse);
     hook(cls("GameLevel","CustomLevelData"),"OnBoardAwake",1,(P)customAwake,(P*)&oldCustomAwake);
     hook(cls("UnityEngine.UI","Text"),"OnPopulateMesh",1,(P)populateText,(P*)&oldPopulate);
-    if(hook(cls("","UIButton"),"OnClicked",0,(P)click,(P*)&oldClick)){
+    bool buttonHooked=hook(cls("","UIButton"),"OnClicked",0,(P)click,(P*)&oldClick);
+    if(buttonHooked){
         hook(cls("","InGameUI"),"Start",0,(P)inGameStart,(P*)&oldInGameStart);
         hook(cls("","OptionMenu"),"Start",0,(P)optionStart,(P*)&oldOptionStart);
     }
     hook(cls("","GameAPP"),"Update",0,(P)update,(P*)&oldUpdate);
     hook(cls("NewPVZ","AlmanacMenu"),"ShowPlantDetails",1,(P)parallelPlantDetails,(P*)&oldParallelPlantDetails);
     initializeModifierDisplay();
+#ifdef PVZF_SEASON1
+    if(buttonHooked)initializeSeason1Choice();
+#endif
     initializeVehicleSprites();
 #ifndef PVZF_GAME_42
     initializeVehicleGrounding();
@@ -586,6 +600,10 @@ extern "C" JNIEXPORT void JNICALL Java_com_silvershadow_pvzf_EnglishActivity_sta
     onlineTitleJava=e->GetStaticMethodID(c,"onlineTitle","(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;");
     registerOnlineJava=e->GetStaticMethodID(c,"registerOnlineLevel","(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V");
     blooms=useBlooms;selectedBlooms=blooms;
+#ifdef PVZF_SEASON1
+    chooseAbyssSeasonJava=e->GetStaticMethodID(c,"chooseAbyssSeason","()V");
+    if(!chooseAbyssSeasonJava)return;
+#endif
     P lib=dlopen("libil2cpp.so",RTLD_NOW|RTLD_NOLOAD);
     if(!lib||!bind(lib)||DobbyHook(dlsym(lib,"il2cpp_init"),(P)runtimeInit,(P*)&originalInit)!=0||DobbyHook(dlsym(lib,"il2cpp_init_utf16"),(P)runtimeInit16,(P*)&originalInit16)!=0){
         e->ThrowNew(e->FindClass("java/lang/IllegalStateException"),"Cannot install safe IL2CPP initialization hook");return;

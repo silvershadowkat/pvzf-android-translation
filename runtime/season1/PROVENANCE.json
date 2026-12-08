@@ -1,0 +1,11 @@
+{
+  "source_repository": "https://github.com/silvershadowkat/pvzf-android-translation.git",
+  "source_tag": "v3.0.1-release-4",
+  "original_english_apk_sha256": "bd70dccf2efd4d511247f5e30f7cb1a014b3a974d04d1ad490f840a068c1370a",
+  "game_libraries": "Original IL2CPP, main and Burst bytes. Unity edits are restricted to read-only asset path strings.",
+  "data": "Every original assets/bin/Data entry remains byte-identical in assets/aby/Data.",
+  "bridge": "Original English display, ghost fix and almanac captions, plus independent storage/entry/exit integration and an almanac-only preview scope.",
+  "spanish_native_binary_used": false,
+  "release_gate": "Portal targeted gameplay/save isolation, both-ABI QA and signed-public ARM64 smoke gates passed",
+  "source_commit": "b30773ef77ebd98c6106f2ced131f3fc93991411"
+}

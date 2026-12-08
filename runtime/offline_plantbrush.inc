@@ -49,6 +49,7 @@ static void initializeOffline(){
     P args[]={str("http://127.0.0.1:17861"),str("offline-local")};call(configure,nullptr,args);
     JNIEnv* e=env();if(!e)return;
     offlineRequestJava=e->GetStaticMethodID(bridge,"requestPlantbrush","()I");
+    if(e->ExceptionCheck()){e->ExceptionClear();LOG("ENAI request bridge unavailable; local route retained");return;}
     offlineStatusJava=e->GetStaticMethodID(bridge,"plantbrushStatus","()I");
     if(e->ExceptionCheck()){e->ExceptionClear();return;}
     offlineReady=offlineRequestJava&&offlineStatusJava;
