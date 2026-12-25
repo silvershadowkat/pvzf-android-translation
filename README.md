@@ -6,12 +6,14 @@ An English fan translation of Plants vs. Zombies Fusion, using Blooms community 
 
 **Abyss Season 1 is experimental.** Choose Standard for regular 4.2 play. The two Abyss builds are for testing and may differ from 3.0.1. Back up your saves before updating.
 
+**December 25 almanac update.** All four pre12 downloads include 26 revised English entries. To update an earlier pre12 install, download the matching edition again and install over it. The version code stays the same.
+
 | Download | Size | Magic Plantbrush |
 | --- | ---: | --- |
-| [EN Standard](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-Standard.apk) | 761 MB | Online |
+| [EN Standard](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-Standard.apk) | 760 MB | Online |
 | [ENAI Standard](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-AI-Standard.apk) | 1,026 MB | Offline |
 | [EN + Abyss S1 (experimental)](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-AbyssS1.apk) | 793 MB | Online |
-| [ENAI + Abyss S1 (experimental)](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-AI-AbyssS1.apk) | 1,058 MB | Offline |
+| [ENAI + Abyss S1 (experimental)](https://github.com/silvershadowkat/pvzf-android-translation/releases/download/v4.2-release-12/PvZ-Fusion-4.2-English-prerelease12-AI-AbyssS1.apk) | 1,059 MB | Offline |
 
 Both Abyss editions run Season 1 in the 4.2 engine and add about 31 MiB over Standard. Open Challenge Mode for S1. Progress, equipment and almanac choices are separate. Pre12 imports prior pre11 S1 progress and leaves the old profile untouched. Changes in pre12 do not sync back to pre11.
 
